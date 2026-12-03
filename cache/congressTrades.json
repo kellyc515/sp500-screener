@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-02T07:54:03.617Z"
+    "updatedAt": "2026-12-03T12:32:24.067Z"
   },
   "trades": [
     {
@@ -145,6 +145,162 @@
       "transactionDate": "2026-11-07",
       "disclosureDate": "2026-11-25",
       "link": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf|AZO|2026-11-06|Sale (Full)|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "AZO",
+      "member": "William R. Keating",
+      "district": "MA09",
+      "assetDescription": "AutoZone, Inc. Common Stock",
+      "type": "Sale (Full)",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-06",
+      "disclosureDate": "2026-12-01",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf|BJ|2026-11-06|Sale (Full)|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "BJ",
+      "member": "William R. Keating",
+      "district": "MA09",
+      "assetDescription": "BJ's Wholesale Club Holdings, Inc. Common Stock",
+      "type": "Sale (Full)",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-06",
+      "disclosureDate": "2026-12-01",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf|CACI|2026-11-06|Sale (Full)|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "CACI",
+      "member": "William R. Keating",
+      "district": "MA09",
+      "assetDescription": "CACI International, Inc. Class A Common Stock",
+      "type": "Sale (Full)",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-06",
+      "disclosureDate": "2026-12-01",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf|CDW|2026-11-06|Sale (Full)|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "CDW",
+      "member": "William R. Keating",
+      "district": "MA09",
+      "assetDescription": "CDW Corporation - Common Stock",
+      "type": "Sale (Full)",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-06",
+      "disclosureDate": "2026-12-01",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf|CSGP|2026-11-06|Sale (Full)|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "CSGP",
+      "member": "William R. Keating",
+      "district": "MA09",
+      "assetDescription": "CoStar Group, Inc. - Common Stock",
+      "type": "Sale (Full)",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-06",
+      "disclosureDate": "2026-12-01",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf|ACN|2026-11-06|Sale (Full)|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "ACN",
+      "member": "William R. Keating",
+      "district": "MA09",
+      "assetDescription": "Accenture PLC Class A Ordinary Shares",
+      "type": "Sale (Full)",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-06",
+      "disclosureDate": "2026-12-01",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf|FISV|2026-11-06|Sale (Full)|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "FISV",
+      "member": "William R. Keating",
+      "district": "MA09",
+      "assetDescription": "Fiserv, Inc. - Common Stock",
+      "type": "Sale (Full)",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-06",
+      "disclosureDate": "2026-12-01",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf|ICE|2026-11-06|Sale (Full)|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "ICE",
+      "member": "William R. Keating",
+      "district": "MA09",
+      "assetDescription": "Intercontinental Exchange Inc. Common Stock",
+      "type": "Sale (Full)",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-06",
+      "disclosureDate": "2026-12-01",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf|INTU|2026-11-06|Sale (Full)|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "INTU",
+      "member": "William R. Keating",
+      "district": "MA09",
+      "assetDescription": "Intuit Inc. - Common Stock",
+      "type": "Sale (Full)",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-06",
+      "disclosureDate": "2026-12-01",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf|ISRG|2026-11-06|Sale (Full)|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "ISRG",
+      "member": "William R. Keating",
+      "district": "MA09",
+      "assetDescription": "Intuitive Surgical, Inc. - Common Stock",
+      "type": "Sale (Full)",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-06",
+      "disclosureDate": "2026-12-01",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf|J|2026-11-06|Sale (Full)|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "J",
+      "member": "William R. Keating",
+      "district": "MA09",
+      "assetDescription": "Jacobs Solutions Inc. Common Stock",
+      "type": "Sale (Full)",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-06",
+      "disclosureDate": "2026-12-01",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf|JPM|2026-11-06|Sale (Full)|$15,001 - $50,000",
+      "chamber": "House",
+      "ticker": "JPM",
+      "member": "William R. Keating",
+      "district": "MA09",
+      "assetDescription": "JP Morgan Chase & Co. Common Stock",
+      "type": "Sale (Full)",
+      "amount": "$15,001 - $50,000",
+      "transactionDate": "2026-11-06",
+      "disclosureDate": "2026-12-01",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
     },
     {
       "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf|AVGO|2026-11-05|Purchase|$1,001 - $15,000",
