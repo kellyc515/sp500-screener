@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T18:58:15.321Z",
+  "generatedAt": "2026-12-07T23:46:42.408Z",
   "source": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv + https://www.sec.gov/files/company_tickers_exchange.json",
   "count": 503,
   "constituents": [
@@ -44,12 +44,6 @@
       "name": "Advanced Micro Devices",
       "sector": "Information Technology",
       "exchange": "Nasdaq"
-    },
-    {
-      "ticker": "AES",
-      "name": "AES Corporation",
-      "sector": "Utilities",
-      "exchange": "NYSE"
     },
     {
       "ticker": "AFL",
@@ -374,12 +368,6 @@
       "name": "Best Buy",
       "sector": "Consumer Discretionary",
       "exchange": "NYSE"
-    },
-    {
-      "ticker": "TECH",
-      "name": "Bio-Techne",
-      "sector": "Health Care",
-      "exchange": "Nasdaq"
     },
     {
       "ticker": "BIIB",
@@ -2368,6 +2356,12 @@
       "exchange": "Nasdaq"
     },
     {
+      "ticker": "RKT",
+      "name": "Rocket Companies",
+      "sector": "Financials",
+      "exchange": "NYSE"
+    },
+    {
       "ticker": "ROK",
       "name": "Rockwell Automation",
       "sector": "Industrials",
@@ -2449,6 +2443,12 @@
       "ticker": "NOW",
       "name": "ServiceNow",
       "sector": "Information Technology",
+      "exchange": "NYSE"
+    },
+    {
+      "ticker": "SN",
+      "name": "SharkNinja",
+      "sector": "Consumer Discretionary",
       "exchange": "NYSE"
     },
     {

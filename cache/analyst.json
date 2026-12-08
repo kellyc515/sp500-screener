@@ -2,277 +2,277 @@
   "AAPL": {
     "analyst": 68.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:57:24.717Z"
+    "updatedAt": "2026-12-07T23:50:08.537Z"
   },
   "MSFT": {
     "analyst": 82.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:21:00.857Z"
+    "updatedAt": "2026-12-08T00:15:02.892Z"
   },
   "NVDA": {
     "analyst": 76.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:23:21.143Z"
+    "updatedAt": "2026-12-08T00:17:32.362Z"
   },
   "AMD": {
     "analyst": 78.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:54:39.362Z"
+    "updatedAt": "2026-12-07T23:47:21.927Z"
   },
   "GOOGL": {
     "analyst": 79,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:55:47.859Z"
+    "updatedAt": "2026-12-07T23:48:25.288Z"
   },
   "META": {
     "analyst": 79,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:20:30.211Z"
+    "updatedAt": "2026-12-08T00:14:30.334Z"
   },
   "AMZN": {
     "analyst": 80.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:56:02.917Z"
+    "updatedAt": "2026-12-07T23:48:41.277Z"
   },
   "TSLA": {
     "analyst": 67.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:31:31.990Z"
+    "updatedAt": "2026-12-08T00:26:18.315Z"
   },
   "AVGO": {
     "analyst": 80.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:00:26.319Z"
+    "updatedAt": "2026-12-07T23:53:06.964Z"
   },
   "ORCL": {
     "analyst": 78.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:24:13.158Z"
+    "updatedAt": "2026-12-08T00:18:25.076Z"
   },
   "JPM": {
     "analyst": 67.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:17:04.949Z"
+    "updatedAt": "2026-12-08T00:10:56.077Z"
   },
   "BAC": {
     "analyst": 75.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:59:01.309Z"
+    "updatedAt": "2026-12-07T23:51:49.512Z"
   },
   "GS": {
     "analyst": 66.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:13:11.391Z"
+    "updatedAt": "2026-12-08T00:06:45.770Z"
   },
   "MS": {
     "analyst": 69.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:21:37.143Z"
+    "updatedAt": "2026-12-08T00:15:41.775Z"
   },
   "V": {
     "analyst": 78.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:34:39.839Z"
+    "updatedAt": "2026-12-08T00:29:33.565Z"
   },
   "MA": {
     "analyst": 79.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:19:59.525Z"
+    "updatedAt": "2026-12-08T00:13:58.009Z"
   },
   "AXP": {
     "analyst": 67.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:56:23.475Z"
+    "updatedAt": "2026-12-07T23:49:03.446Z"
   },
   "BLK": {
     "analyst": 77,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:59:37.828Z"
+    "updatedAt": "2026-12-07T23:52:21.825Z"
   },
   "JNJ": {
     "analyst": 72.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:16:54.919Z"
+    "updatedAt": "2026-12-08T00:10:44.868Z"
   },
   "PFE": {
     "analyst": 59.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:25:08.938Z"
+    "updatedAt": "2026-12-08T00:19:25.128Z"
   },
   "UNH": {
     "analyst": 77.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:33:32.857Z"
+    "updatedAt": "2026-12-08T00:28:24.849Z"
   },
   "LLY": {
     "analyst": 77,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:18:36.914Z"
+    "updatedAt": "2026-12-08T00:12:32.852Z"
   },
   "ABBV": {
     "analyst": 77,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:54:24.323Z"
+    "updatedAt": "2026-12-07T23:47:05.648Z"
   },
   "MRK": {
     "analyst": 71.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:20:25.196Z"
+    "updatedAt": "2026-12-08T00:14:24.811Z"
   },
   "TMO": {
     "analyst": 77.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:31:52.036Z"
+    "updatedAt": "2026-12-08T00:26:39.436Z"
   },
   "XOM": {
     "analyst": 62.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:10:01.441Z"
+    "updatedAt": "2026-12-08T00:03:23.377Z"
   },
   "CVX": {
     "analyst": 76.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:02:40.113Z"
+    "updatedAt": "2026-12-07T23:55:26.132Z"
   },
   "COP": {
     "analyst": 69.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:04:28.068Z"
+    "updatedAt": "2026-12-07T23:57:19.009Z"
   },
   "SLB": {
     "analyst": 77.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:28:40.970Z"
+    "updatedAt": "2026-12-08T00:23:15.655Z"
   },
   "WMT": {
     "analyst": 78.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:35:17.957Z"
+    "updatedAt": "2026-12-08T00:30:12.551Z"
   },
   "COST": {
     "analyst": 72.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:05:14.414Z"
+    "updatedAt": "2026-12-07T23:58:06.715Z"
   },
   "HD": {
     "analyst": 69.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:14:02.705Z"
+    "updatedAt": "2026-12-08T00:07:41.242Z"
   },
   "LOW": {
     "analyst": 70,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:19:02.898Z"
+    "updatedAt": "2026-12-08T00:12:59.849Z"
   },
   "NKE": {
     "analyst": 55,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:22:34.804Z"
+    "updatedAt": "2026-12-08T00:16:43.215Z"
   },
   "MCD": {
     "analyst": 68.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:20:09.625Z"
+    "updatedAt": "2026-12-08T00:14:08.353Z"
   },
   "SBUX": {
     "analyst": 63.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:29:56.984Z"
+    "updatedAt": "2026-12-08T00:24:40.188Z"
   },
   "DIS": {
     "analyst": 78.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:35:22.965Z"
+    "updatedAt": "2026-12-08T00:30:18.444Z"
   },
   "CAT": {
     "analyst": 70.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:01:43.718Z"
+    "updatedAt": "2026-12-07T23:54:27.065Z"
   },
   "DE": {
     "analyst": 72.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:06:15.515Z"
+    "updatedAt": "2026-12-07T23:59:10.452Z"
   },
   "GE": {
     "analyst": 77.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:12:04.302Z"
+    "updatedAt": "2026-12-08T00:05:35.707Z"
   },
   "HON": {
     "analyst": 70,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:14:12.770Z"
+    "updatedAt": "2026-12-08T00:07:52.034Z"
   },
   "UPS": {
     "analyst": 66.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:33:22.328Z"
+    "updatedAt": "2026-12-08T00:28:14.155Z"
   },
   "KO": {
     "analyst": 76.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:03:52.307Z"
+    "updatedAt": "2026-12-07T23:56:41.061Z"
   },
   "PEP": {
     "analyst": 58.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:25:03.933Z"
+    "updatedAt": "2026-12-08T00:19:19.940Z"
   },
   "PG": {
     "analyst": 68.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:25:54.060Z"
+    "updatedAt": "2026-12-08T00:20:15.146Z"
   },
   "NEE": {
     "analyst": 72.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:22:29.254Z"
+    "updatedAt": "2026-12-08T00:16:37.956Z"
   },
   "DUK": {
     "analyst": 67.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:07:37.997Z"
+    "updatedAt": "2026-12-08T00:00:51.928Z"
   },
   "AMT": {
     "analyst": 78.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:56:33.490Z"
+    "updatedAt": "2026-12-07T23:49:14.453Z"
   },
   "PLD": {
     "analyst": 75,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:26:04.081Z"
+    "updatedAt": "2026-12-08T00:20:26.400Z"
   },
   "SPG": {
     "analyst": 64,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:29:06.520Z"
+    "updatedAt": "2026-12-08T00:23:48.119Z"
   },
   "MMM": {
     "analyst": 63,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:54:08.383Z"
+    "updatedAt": "2026-12-07T23:46:50.052Z"
   },
   "AOS": {
     "analyst": 45.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:54:13.935Z"
+    "updatedAt": "2026-12-07T23:46:55.246Z"
   },
   "ABT": {
     "analyst": 77.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:54:19.321Z"
+    "updatedAt": "2026-12-07T23:47:00.450Z"
   },
   "ACN": {
     "analyst": 66.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:54:29.341Z"
+    "updatedAt": "2026-12-07T23:47:10.857Z"
   },
   "ADBE": {
     "analyst": 57.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:54:34.345Z"
+    "updatedAt": "2026-12-07T23:47:16.493Z"
   },
   "AES": {
     "analyst": 38.5,
@@ -282,202 +282,202 @@
   "AFL": {
     "analyst": 42.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:54:50.090Z"
+    "updatedAt": "2026-12-07T23:47:27.128Z"
   },
   "A": {
     "analyst": 75.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:54:55.460Z"
+    "updatedAt": "2026-12-07T23:47:32.593Z"
   },
   "APD": {
     "analyst": 70.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:55:00.963Z"
+    "updatedAt": "2026-12-07T23:47:37.773Z"
   },
   "ABNB": {
     "analyst": 70.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:55:06.032Z"
+    "updatedAt": "2026-12-07T23:47:43.379Z"
   },
   "AKAM": {
     "analyst": 71.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:55:11.577Z"
+    "updatedAt": "2026-12-07T23:47:48.595Z"
   },
   "ALB": {
     "analyst": 71.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:55:16.593Z"
+    "updatedAt": "2026-12-07T23:47:53.777Z"
   },
   "ARE": {
     "analyst": 40.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:55:22.194Z"
+    "updatedAt": "2026-12-07T23:47:58.952Z"
   },
   "ALGN": {
     "analyst": 66.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:55:27.195Z"
+    "updatedAt": "2026-12-07T23:48:04.139Z"
   },
   "ALLE": {
     "analyst": 73.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:55:32.190Z"
+    "updatedAt": "2026-12-07T23:48:09.327Z"
   },
   "LNT": {
     "analyst": 71.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:55:37.819Z"
+    "updatedAt": "2026-12-07T23:48:14.521Z"
   },
   "ALL": {
     "analyst": 62.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:55:42.844Z"
+    "updatedAt": "2026-12-07T23:48:19.718Z"
   },
   "GOOG": {
     "analyst": 79,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:55:52.874Z"
+    "updatedAt": "2026-12-07T23:48:30.507Z"
   },
   "MO": {
     "analyst": 67.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:55:57.880Z"
+    "updatedAt": "2026-12-07T23:48:36.080Z"
   },
   "AMCR": {
     "analyst": 71.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:56:07.956Z"
+    "updatedAt": "2026-12-07T23:48:47.011Z"
   },
   "AEE": {
     "analyst": 70.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:56:12.942Z"
+    "updatedAt": "2026-12-07T23:48:53.058Z"
   },
   "AEP": {
     "analyst": 72.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:56:18.487Z"
+    "updatedAt": "2026-12-07T23:48:58.247Z"
   },
   "AIG": {
     "analyst": 64.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:56:28.485Z"
+    "updatedAt": "2026-12-07T23:49:08.638Z"
   },
   "AWK": {
     "analyst": 59.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:56:39.139Z"
+    "updatedAt": "2026-12-07T23:49:19.644Z"
   },
   "AMP": {
     "analyst": 64.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:56:44.145Z"
+    "updatedAt": "2026-12-07T23:49:24.900Z"
   },
   "AME": {
     "analyst": 69,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:56:49.178Z"
+    "updatedAt": "2026-12-07T23:49:30.486Z"
   },
   "AMGN": {
     "analyst": 61,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:56:54.194Z"
+    "updatedAt": "2026-12-07T23:49:36.047Z"
   },
   "APH": {
     "analyst": 80,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:56:59.208Z"
+    "updatedAt": "2026-12-07T23:49:41.558Z"
   },
   "ADI": {
     "analyst": 80.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:57:04.229Z"
+    "updatedAt": "2026-12-07T23:49:46.747Z"
   },
   "AON": {
     "analyst": 65.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:57:09.240Z"
+    "updatedAt": "2026-12-07T23:49:51.928Z"
   },
   "APA": {
     "analyst": 61,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:57:14.702Z"
+    "updatedAt": "2026-12-07T23:49:57.113Z"
   },
   "APO": {
     "analyst": 71.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:57:19.707Z"
+    "updatedAt": "2026-12-07T23:50:02.644Z"
   },
   "AMAT": {
     "analyst": 78.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:57:29.741Z"
+    "updatedAt": "2026-12-07T23:50:13.923Z"
   },
   "APP": {
     "analyst": 77,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:57:34.763Z"
+    "updatedAt": "2026-12-07T23:50:19.133Z"
   },
   "APTV": {
     "analyst": 73.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:57:39.784Z"
+    "updatedAt": "2026-12-07T23:50:24.342Z"
   },
   "ACGL": {
     "analyst": 67.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:57:44.946Z"
+    "updatedAt": "2026-12-07T23:50:30.328Z"
   },
   "ADM": {
     "analyst": 60,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:57:49.944Z"
+    "updatedAt": "2026-12-07T23:50:35.530Z"
   },
   "ARES": {
     "analyst": 74.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:57:54.943Z"
+    "updatedAt": "2026-12-07T23:50:40.718Z"
   },
   "ANET": {
     "analyst": 81.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:57:59.968Z"
+    "updatedAt": "2026-12-07T23:50:45.927Z"
   },
   "AJG": {
     "analyst": 69.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:58:04.992Z"
+    "updatedAt": "2026-12-07T23:50:51.112Z"
   },
   "AIZ": {
     "analyst": 75,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:58:10.019Z"
+    "updatedAt": "2026-12-07T23:50:56.745Z"
   },
   "T": {
     "analyst": 71.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:58:15.031Z"
+    "updatedAt": "2026-12-07T23:51:01.961Z"
   },
   "ATO": {
     "analyst": 61.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:58:20.061Z"
+    "updatedAt": "2026-12-07T23:51:07.569Z"
   },
   "ADSK": {
     "analyst": 79.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:58:25.079Z"
+    "updatedAt": "2026-12-07T23:51:13.155Z"
   },
   "ADP": {
     "analyst": 61,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:58:30.916Z"
+    "updatedAt": "2026-12-07T23:51:18.358Z"
   },
   "AZO": {
     "analyst": 77.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:58:35.962Z"
+    "updatedAt": "2026-12-07T23:51:23.572Z"
   },
   "AVB": {
     "analyst": 61.5,
@@ -487,42 +487,42 @@
   "AVY": {
     "analyst": 73.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:58:41.049Z"
+    "updatedAt": "2026-12-07T23:51:28.756Z"
   },
   "AXON": {
     "analyst": 79.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:58:46.080Z"
+    "updatedAt": "2026-12-07T23:51:33.931Z"
   },
   "BKR": {
     "analyst": 76.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:58:51.166Z"
+    "updatedAt": "2026-12-07T23:51:39.123Z"
   },
   "BALL": {
     "analyst": 76.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:58:56.175Z"
+    "updatedAt": "2026-12-07T23:51:44.331Z"
   },
   "BAX": {
     "analyst": 56.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:59:06.372Z"
+    "updatedAt": "2026-12-07T23:51:54.715Z"
   },
   "BDX": {
     "analyst": 71.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:59:12.144Z"
+    "updatedAt": "2026-12-07T23:51:59.925Z"
   },
   "BRK.B": {
     "analyst": 30,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:59:17.172Z"
+    "updatedAt": "2026-12-07T23:52:05.719Z"
   },
   "BBY": {
     "analyst": 46.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:59:22.660Z"
+    "updatedAt": "2026-12-07T23:52:10.933Z"
   },
   "TECH": {
     "analyst": 40.8,
@@ -532,57 +532,57 @@
   "BIIB": {
     "analyst": 73.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:59:32.798Z"
+    "updatedAt": "2026-12-07T23:52:16.300Z"
   },
   "BX": {
     "analyst": 71.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:59:42.847Z"
+    "updatedAt": "2026-12-07T23:52:27.018Z"
   },
   "XYZ": {
     "analyst": 75,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:59:47.917Z"
+    "updatedAt": "2026-12-07T23:52:32.213Z"
   },
   "BNY": {
     "analyst": 69,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T07:59:56.159Z"
+    "updatedAt": "2026-12-07T23:52:40.201Z"
   },
   "BA": {
     "analyst": 81.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:00:01.205Z"
+    "updatedAt": "2026-12-07T23:52:45.395Z"
   },
   "BKNG": {
     "analyst": 76.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:00:08.474Z"
+    "updatedAt": "2026-12-07T23:52:50.599Z"
   },
   "BSX": {
     "analyst": 70.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:00:14.545Z"
+    "updatedAt": "2026-12-07T23:52:55.810Z"
   },
   "BMY": {
     "analyst": 64,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:00:19.990Z"
+    "updatedAt": "2026-12-07T23:53:01.488Z"
   },
   "BR": {
     "analyst": 70.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:00:31.858Z"
+    "updatedAt": "2026-12-07T23:53:12.163Z"
   },
   "BRO": {
     "analyst": 62.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:00:37.042Z"
+    "updatedAt": "2026-12-07T23:53:17.371Z"
   },
   "BF.B": {
     "analyst": 41.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:00:42.571Z"
+    "updatedAt": "2026-12-07T23:53:22.566Z"
   },
   "BLDR": {
     "analyst": 65.2,
@@ -592,237 +592,237 @@
   "BG": {
     "analyst": 77.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:00:47.620Z"
+    "updatedAt": "2026-12-07T23:53:28.377Z"
   },
   "BXP": {
     "analyst": 65.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:00:52.683Z"
+    "updatedAt": "2026-12-07T23:53:34.259Z"
   },
   "CHRW": {
     "analyst": 75.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:00:57.769Z"
+    "updatedAt": "2026-12-07T23:53:39.522Z"
   },
   "CDNS": {
     "analyst": 80,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:01:02.793Z"
+    "updatedAt": "2026-12-07T23:53:44.723Z"
   },
   "CPT": {
     "analyst": 61.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:01:07.802Z"
+    "updatedAt": "2026-12-07T23:53:49.910Z"
   },
   "COF": {
     "analyst": 76.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:01:12.823Z"
+    "updatedAt": "2026-12-07T23:53:55.098Z"
   },
   "CAH": {
     "analyst": 78.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:01:17.843Z"
+    "updatedAt": "2026-12-07T23:54:00.344Z"
   },
   "CCL": {
     "analyst": 76.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:01:22.851Z"
+    "updatedAt": "2026-12-07T23:54:05.562Z"
   },
   "CARR": {
     "analyst": 70.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:01:27.853Z"
+    "updatedAt": "2026-12-07T23:54:10.753Z"
   },
   "CVNA": {
     "analyst": 75,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:01:33.375Z"
+    "updatedAt": "2026-12-07T23:54:15.919Z"
   },
   "CASY": {
     "analyst": 75.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:01:38.717Z"
+    "updatedAt": "2026-12-07T23:54:21.450Z"
   },
   "CBOE": {
     "analyst": 63,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:01:48.741Z"
+    "updatedAt": "2026-12-07T23:54:33.394Z"
   },
   "CBRE": {
     "analyst": 80,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:01:53.763Z"
+    "updatedAt": "2026-12-07T23:54:38.600Z"
   },
   "CDW": {
     "analyst": 73.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:01:58.741Z"
+    "updatedAt": "2026-12-07T23:54:43.807Z"
   },
   "COR": {
     "analyst": 72.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:02:03.747Z"
+    "updatedAt": "2026-12-07T23:54:49.042Z"
   },
   "CNC": {
     "analyst": 65.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:02:08.767Z"
+    "updatedAt": "2026-12-07T23:54:54.245Z"
   },
   "CNP": {
     "analyst": 67.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:02:13.775Z"
+    "updatedAt": "2026-12-07T23:54:59.461Z"
   },
   "CF": {
     "analyst": 61.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:02:19.288Z"
+    "updatedAt": "2026-12-07T23:55:04.885Z"
   },
   "CRL": {
     "analyst": 76.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:02:24.365Z"
+    "updatedAt": "2026-12-07T23:55:10.113Z"
   },
   "SCHW": {
     "analyst": 75.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:02:30.116Z"
+    "updatedAt": "2026-12-07T23:55:15.351Z"
   },
   "CHTR": {
     "analyst": 46.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:02:35.113Z"
+    "updatedAt": "2026-12-07T23:55:20.943Z"
   },
   "CMG": {
     "analyst": 72,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:02:45.848Z"
+    "updatedAt": "2026-12-07T23:55:31.312Z"
   },
   "CB": {
     "analyst": 66.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:02:50.857Z"
+    "updatedAt": "2026-12-07T23:55:36.538Z"
   },
   "CHD": {
     "analyst": 66,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:02:56.285Z"
+    "updatedAt": "2026-12-07T23:55:41.725Z"
   },
   "CIEN": {
     "analyst": 77.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:03:01.674Z"
+    "updatedAt": "2026-12-07T23:55:47.223Z"
   },
   "CI": {
     "analyst": 74.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:03:06.688Z"
+    "updatedAt": "2026-12-07T23:55:52.770Z"
   },
   "CINF": {
     "analyst": 65.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:03:11.719Z"
+    "updatedAt": "2026-12-07T23:55:58.361Z"
   },
   "CTAS": {
     "analyst": 67.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:03:16.750Z"
+    "updatedAt": "2026-12-07T23:56:03.589Z"
   },
   "CSCO": {
     "analyst": 73.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:03:21.759Z"
+    "updatedAt": "2026-12-07T23:56:08.810Z"
   },
   "C": {
     "analyst": 76.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:03:26.757Z"
+    "updatedAt": "2026-12-07T23:56:14.518Z"
   },
   "CFG": {
     "analyst": 79,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:03:31.774Z"
+    "updatedAt": "2026-12-07T23:56:19.699Z"
   },
   "CLX": {
     "analyst": 43.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:03:36.791Z"
+    "updatedAt": "2026-12-07T23:56:24.911Z"
   },
   "CME": {
     "analyst": 65.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:03:41.799Z"
+    "updatedAt": "2026-12-07T23:56:30.134Z"
   },
   "CMS": {
     "analyst": 65.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:03:47.306Z"
+    "updatedAt": "2026-12-07T23:56:35.334Z"
   },
   "CTSH": {
     "analyst": 64.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:03:57.328Z"
+    "updatedAt": "2026-12-07T23:56:46.580Z"
   },
   "COHR": {
     "analyst": 78.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:04:02.322Z"
+    "updatedAt": "2026-12-07T23:56:52.242Z"
   },
   "COIN": {
     "analyst": 71.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:04:07.327Z"
+    "updatedAt": "2026-12-07T23:56:57.790Z"
   },
   "CL": {
     "analyst": 70.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:04:13.008Z"
+    "updatedAt": "2026-12-07T23:57:02.999Z"
   },
   "CMCSA": {
     "analyst": 62.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:04:18.028Z"
+    "updatedAt": "2026-12-07T23:57:08.191Z"
   },
   "FIX": {
     "analyst": 81.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:04:23.054Z"
+    "updatedAt": "2026-12-07T23:57:13.780Z"
   },
   "ED": {
     "analyst": 40.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:04:33.088Z"
+    "updatedAt": "2026-12-07T23:57:24.614Z"
   },
   "STZ": {
     "analyst": 66.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:04:38.615Z"
+    "updatedAt": "2026-12-07T23:57:29.822Z"
   },
   "CEG": {
     "analyst": 75.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:04:43.946Z"
+    "updatedAt": "2026-12-07T23:57:35.008Z"
   },
   "COO": {
     "analyst": 61.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:04:49.329Z"
+    "updatedAt": "2026-12-07T23:57:40.570Z"
   },
   "CPRT": {
     "analyst": 73.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:04:54.322Z"
+    "updatedAt": "2026-12-07T23:57:45.803Z"
   },
   "GLW": {
     "analyst": 78.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:04:59.361Z"
+    "updatedAt": "2026-12-07T23:57:50.997Z"
   },
   "CPAY": {
     "analyst": 79.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:05:04.380Z"
+    "updatedAt": "2026-12-07T23:57:56.177Z"
   },
   "CTVA": {
     "analyst": 73.3,
@@ -832,212 +832,212 @@
   "CSGP": {
     "analyst": 67.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:05:09.391Z"
+    "updatedAt": "2026-12-07T23:58:01.368Z"
   },
   "CRH": {
     "analyst": 79,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:05:19.922Z"
+    "updatedAt": "2026-12-07T23:58:11.898Z"
   },
   "CRWD": {
     "analyst": 73.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:05:24.917Z"
+    "updatedAt": "2026-12-07T23:58:17.464Z"
   },
   "CCI": {
     "analyst": 67.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:05:29.942Z"
+    "updatedAt": "2026-12-07T23:58:22.676Z"
   },
   "CSX": {
     "analyst": 71.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:05:34.941Z"
+    "updatedAt": "2026-12-07T23:58:28.291Z"
   },
   "CMI": {
     "analyst": 72.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:05:39.960Z"
+    "updatedAt": "2026-12-07T23:58:33.530Z"
   },
   "CVS": {
     "analyst": 77.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:05:44.984Z"
+    "updatedAt": "2026-12-07T23:58:39.210Z"
   },
   "DHR": {
     "analyst": 79.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:05:49.984Z"
+    "updatedAt": "2026-12-07T23:58:44.467Z"
   },
   "DRI": {
     "analyst": 72.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:05:54.996Z"
+    "updatedAt": "2026-12-07T23:58:49.665Z"
   },
   "DDOG": {
     "analyst": 79.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:05:59.989Z"
+    "updatedAt": "2026-12-07T23:58:54.844Z"
   },
   "DVA": {
     "analyst": 63.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:06:05.092Z"
+    "updatedAt": "2026-12-07T23:59:00.049Z"
   },
   "DECK": {
     "analyst": 64.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:06:10.110Z"
+    "updatedAt": "2026-12-07T23:59:05.265Z"
   },
   "DELL": {
     "analyst": 75,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:06:20.920Z"
+    "updatedAt": "2026-12-07T23:59:15.994Z"
   },
   "DAL": {
     "analyst": 79.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:06:26.472Z"
+    "updatedAt": "2026-12-07T23:59:21.190Z"
   },
   "DVN": {
     "analyst": 79.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:06:31.475Z"
+    "updatedAt": "2026-12-07T23:59:26.404Z"
   },
   "DXCM": {
     "analyst": 82.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:06:36.484Z"
+    "updatedAt": "2026-12-07T23:59:31.597Z"
   },
   "FANG": {
     "analyst": 77.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:06:41.489Z"
+    "updatedAt": "2026-12-07T23:59:36.901Z"
   },
   "DLR": {
     "analyst": 78.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:06:47.026Z"
+    "updatedAt": "2026-12-07T23:59:42.300Z"
   },
   "DG": {
     "analyst": 69.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:06:52.353Z"
+    "updatedAt": "2026-12-07T23:59:47.892Z"
   },
   "DLTR": {
     "analyst": 60.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:06:57.360Z"
+    "updatedAt": "2026-12-07T23:59:53.087Z"
   },
   "D": {
     "analyst": 63,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:07:02.383Z"
+    "updatedAt": "2026-12-07T23:59:59.017Z"
   },
   "DPZ": {
     "analyst": 65.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:07:07.381Z"
+    "updatedAt": "2026-12-08T00:00:07.947Z"
   },
   "DASH": {
     "analyst": 79,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:07:12.372Z"
+    "updatedAt": "2026-12-08T00:00:19.886Z"
   },
   "DOV": {
     "analyst": 75,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:07:17.391Z"
+    "updatedAt": "2026-12-08T00:00:28.712Z"
   },
   "DOW": {
     "analyst": 60.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:07:22.401Z"
+    "updatedAt": "2026-12-08T00:00:35.863Z"
   },
   "DHI": {
     "analyst": 57.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:07:27.410Z"
+    "updatedAt": "2026-12-08T00:00:41.175Z"
   },
   "DTE": {
     "analyst": 71.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:07:32.426Z"
+    "updatedAt": "2026-12-08T00:00:46.545Z"
   },
   "DD": {
     "analyst": 77.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:07:43.345Z"
+    "updatedAt": "2026-12-08T00:00:57.677Z"
   },
   "ETN": {
     "analyst": 76.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:07:48.353Z"
+    "updatedAt": "2026-12-08T00:01:02.931Z"
   },
   "EBAY": {
     "analyst": 63.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:07:53.372Z"
+    "updatedAt": "2026-12-08T00:01:08.657Z"
   },
   "ECHO": {
     "analyst": 80.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:07:58.408Z"
+    "updatedAt": "2026-12-08T00:01:14.211Z"
   },
   "ECL": {
     "analyst": 78.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:08:03.417Z"
+    "updatedAt": "2026-12-08T00:01:19.815Z"
   },
   "EIX": {
     "analyst": 40,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:08:08.425Z"
+    "updatedAt": "2026-12-08T00:01:25.867Z"
   },
   "EW": {
     "analyst": 80.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:08:13.457Z"
+    "updatedAt": "2026-12-08T00:01:31.506Z"
   },
   "ELV": {
     "analyst": 74.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:08:18.489Z"
+    "updatedAt": "2026-12-08T00:01:37.179Z"
   },
   "EME": {
     "analyst": 75,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:08:23.502Z"
+    "updatedAt": "2026-12-08T00:01:42.834Z"
   },
   "EMR": {
     "analyst": 71.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:08:28.706Z"
+    "updatedAt": "2026-12-08T00:01:49.468Z"
   },
   "ETR": {
     "analyst": 75.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:08:33.745Z"
+    "updatedAt": "2026-12-08T00:01:54.799Z"
   },
   "EOG": {
     "analyst": 65.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:08:39.402Z"
+    "updatedAt": "2026-12-08T00:02:00.027Z"
   },
   "EQT": {
     "analyst": 75,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:08:44.653Z"
+    "updatedAt": "2026-12-08T00:02:05.401Z"
   },
   "EFX": {
     "analyst": 74.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:08:50.252Z"
+    "updatedAt": "2026-12-08T00:02:10.724Z"
   },
   "EQIX": {
     "analyst": 78.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:08:55.952Z"
+    "updatedAt": "2026-12-08T00:02:15.948Z"
   },
   "EQR": {
     "analyst": 64.4,
@@ -1047,437 +1047,437 @@
   "ERIE": {
     "analyst": 78.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:09:00.981Z"
+    "updatedAt": "2026-12-08T00:02:21.181Z"
   },
   "ESS": {
     "analyst": 58.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:09:05.971Z"
+    "updatedAt": "2026-12-08T00:02:26.875Z"
   },
   "EL": {
     "analyst": 67.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:09:11.542Z"
+    "updatedAt": "2026-12-08T00:02:32.076Z"
   },
   "EG": {
     "analyst": 67.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:09:16.948Z"
+    "updatedAt": "2026-12-08T00:02:37.272Z"
   },
   "EVRG": {
     "analyst": 76.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:09:22.387Z"
+    "updatedAt": "2026-12-08T00:02:42.507Z"
   },
   "ES": {
     "analyst": 62,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:09:30.415Z"
+    "updatedAt": "2026-12-08T00:02:51.467Z"
   },
   "EXC": {
     "analyst": 57.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:09:35.427Z"
+    "updatedAt": "2026-12-08T00:02:56.694Z"
   },
   "EXE": {
     "analyst": 77.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:09:40.997Z"
+    "updatedAt": "2026-12-08T00:03:01.908Z"
   },
   "EXPE": {
     "analyst": 66.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:09:46.001Z"
+    "updatedAt": "2026-12-08T00:03:07.675Z"
   },
   "EXPD": {
     "analyst": 59.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:09:51.415Z"
+    "updatedAt": "2026-12-08T00:03:12.921Z"
   },
   "EXR": {
     "analyst": 64,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:09:56.431Z"
+    "updatedAt": "2026-12-08T00:03:18.152Z"
   },
   "FFIV": {
     "analyst": 61.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:10:06.790Z"
+    "updatedAt": "2026-12-08T00:03:29.148Z"
   },
   "FDS": {
     "analyst": 42.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:10:11.820Z"
+    "updatedAt": "2026-12-08T00:03:34.394Z"
   },
   "FICO": {
     "analyst": 66.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:10:16.855Z"
+    "updatedAt": "2026-12-08T00:03:39.607Z"
   },
   "FAST": {
     "analyst": 46.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:10:21.876Z"
+    "updatedAt": "2026-12-08T00:03:45.210Z"
   },
   "FRT": {
     "analyst": 72.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:10:26.876Z"
+    "updatedAt": "2026-12-08T00:03:50.388Z"
   },
   "FDX": {
     "analyst": 72.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:10:31.892Z"
+    "updatedAt": "2026-12-08T00:03:56.149Z"
   },
   "FDXF": {
     "analyst": 73.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:10:36.899Z"
+    "updatedAt": "2026-12-08T00:04:01.712Z"
   },
   "FERG": {
     "analyst": 73.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:10:41.908Z"
+    "updatedAt": "2026-12-08T00:04:06.968Z"
   },
   "FIS": {
     "analyst": 57.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:10:47.153Z"
+    "updatedAt": "2026-12-08T00:04:12.772Z"
   },
   "FITB": {
     "analyst": 77.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:10:52.166Z"
+    "updatedAt": "2026-12-08T00:04:18.474Z"
   },
   "FSLR": {
     "analyst": 70.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:10:57.190Z"
+    "updatedAt": "2026-12-08T00:04:24.122Z"
   },
   "FE": {
     "analyst": 72.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:11:02.733Z"
+    "updatedAt": "2026-12-08T00:04:29.318Z"
   },
   "FISV": {
     "analyst": 58.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:11:08.451Z"
+    "updatedAt": "2026-12-08T00:04:34.586Z"
   },
   "FLEX": {
     "analyst": 82.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:11:13.504Z"
+    "updatedAt": "2026-12-08T00:04:40.295Z"
   },
   "F": {
     "analyst": 68.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:11:18.503Z"
+    "updatedAt": "2026-12-08T00:04:45.528Z"
   },
   "FTNT": {
     "analyst": 53.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:11:23.667Z"
+    "updatedAt": "2026-12-08T00:04:51.121Z"
   },
   "FTV": {
     "analyst": 59.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:11:28.686Z"
+    "updatedAt": "2026-12-08T00:04:56.640Z"
   },
   "FOXA": {
     "analyst": 72.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:11:34.252Z"
+    "updatedAt": "2026-12-08T00:05:02.062Z"
   },
   "FOX": {
     "analyst": 72.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:11:39.263Z"
+    "updatedAt": "2026-12-08T00:05:07.621Z"
   },
   "BEN": {
     "analyst": 57.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:11:44.279Z"
+    "updatedAt": "2026-12-08T00:05:12.852Z"
   },
   "FCX": {
     "analyst": 71.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:11:49.286Z"
+    "updatedAt": "2026-12-08T00:05:18.068Z"
   },
   "GRMN": {
     "analyst": 65.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:11:54.278Z"
+    "updatedAt": "2026-12-08T00:05:24.347Z"
   },
   "IT": {
     "analyst": 42.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:11:59.297Z"
+    "updatedAt": "2026-12-08T00:05:29.550Z"
   },
   "GEHC": {
     "analyst": 75.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:12:09.334Z"
+    "updatedAt": "2026-12-08T00:05:40.958Z"
   },
   "GEV": {
     "analyst": 76.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:12:14.855Z"
+    "updatedAt": "2026-12-08T00:05:46.154Z"
   },
   "GEN": {
     "analyst": 67.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:12:19.868Z"
+    "updatedAt": "2026-12-08T00:05:51.404Z"
   },
   "GNRC": {
     "analyst": 77.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:12:24.865Z"
+    "updatedAt": "2026-12-08T00:05:57.690Z"
   },
   "GD": {
     "analyst": 70,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:12:30.592Z"
+    "updatedAt": "2026-12-08T00:06:02.897Z"
   },
   "GIS": {
     "analyst": 42.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:12:35.781Z"
+    "updatedAt": "2026-12-08T00:06:08.534Z"
   },
   "GM": {
     "analyst": 77.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:12:40.799Z"
+    "updatedAt": "2026-12-08T00:06:13.748Z"
   },
   "GPC": {
     "analyst": 65.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:12:45.808Z"
+    "updatedAt": "2026-12-08T00:06:18.997Z"
   },
   "GILD": {
     "analyst": 77.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:12:50.827Z"
+    "updatedAt": "2026-12-08T00:06:24.974Z"
   },
   "GPN": {
     "analyst": 66.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:12:56.357Z"
+    "updatedAt": "2026-12-08T00:06:30.169Z"
   },
   "GL": {
     "analyst": 70.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:13:01.372Z"
+    "updatedAt": "2026-12-08T00:06:35.377Z"
   },
   "GDDY": {
     "analyst": 67,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:13:06.382Z"
+    "updatedAt": "2026-12-08T00:06:40.572Z"
   },
   "HAL": {
     "analyst": 74.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:13:16.411Z"
+    "updatedAt": "2026-12-08T00:06:51.413Z"
   },
   "HIG": {
     "analyst": 61.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:13:21.431Z"
+    "updatedAt": "2026-12-08T00:06:57.028Z"
   },
   "HAS": {
     "analyst": 81.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:13:26.460Z"
+    "updatedAt": "2026-12-08T00:07:02.239Z"
   },
   "HCA": {
     "analyst": 63.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:13:32.143Z"
+    "updatedAt": "2026-12-08T00:07:07.457Z"
   },
   "DOC": {
     "analyst": 63.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:13:37.172Z"
+    "updatedAt": "2026-12-08T00:07:13.124Z"
   },
   "HSIC": {
     "analyst": 69.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:13:42.186Z"
+    "updatedAt": "2026-12-08T00:07:18.312Z"
   },
   "HSY": {
     "analyst": 58.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:13:47.201Z"
+    "updatedAt": "2026-12-08T00:07:24.260Z"
   },
   "HPE": {
     "analyst": 71.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:13:52.657Z"
+    "updatedAt": "2026-12-08T00:07:29.746Z"
   },
   "HLT": {
     "analyst": 69.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:13:57.680Z"
+    "updatedAt": "2026-12-08T00:07:35.700Z"
   },
   "HONA": {
     "analyst": 63.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:14:07.724Z"
+    "updatedAt": "2026-12-08T00:07:46.834Z"
   },
   "HRL": {
     "analyst": 61.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:14:18.165Z"
+    "updatedAt": "2026-12-08T00:07:57.256Z"
   },
   "HST": {
     "analyst": 73,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:14:23.189Z"
+    "updatedAt": "2026-12-08T00:08:02.505Z"
   },
   "HWM": {
     "analyst": 80,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:14:28.197Z"
+    "updatedAt": "2026-12-08T00:08:07.705Z"
   },
   "HPQ": {
     "analyst": 39.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:14:33.578Z"
+    "updatedAt": "2026-12-08T00:08:12.903Z"
   },
   "HUBB": {
     "analyst": 70.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:14:38.592Z"
+    "updatedAt": "2026-12-08T00:08:18.144Z"
   },
   "HUM": {
     "analyst": 73.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:14:43.601Z"
+    "updatedAt": "2026-12-08T00:08:23.776Z"
   },
   "HBAN": {
     "analyst": 72.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:14:48.608Z"
+    "updatedAt": "2026-12-08T00:08:29.018Z"
   },
   "HII": {
     "analyst": 69.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:14:53.602Z"
+    "updatedAt": "2026-12-08T00:08:34.597Z"
   },
   "IBM": {
     "analyst": 67.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:14:58.611Z"
+    "updatedAt": "2026-12-08T00:08:39.779Z"
   },
   "IEX": {
     "analyst": 75,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:15:04.000Z"
+    "updatedAt": "2026-12-08T00:08:45.403Z"
   },
   "IDXX": {
     "analyst": 73.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:15:10.188Z"
+    "updatedAt": "2026-12-08T00:08:50.608Z"
   },
   "ITW": {
     "analyst": 41.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:15:15.198Z"
+    "updatedAt": "2026-12-08T00:08:56.392Z"
   },
   "INCY": {
     "analyst": 69.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:15:22.926Z"
+    "updatedAt": "2026-12-08T00:09:04.408Z"
   },
   "IR": {
     "analyst": 73.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:15:28.393Z"
+    "updatedAt": "2026-12-08T00:09:09.601Z"
   },
   "PODD": {
     "analyst": 67.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:15:34.034Z"
+    "updatedAt": "2026-12-08T00:09:14.834Z"
   },
   "INTC": {
     "analyst": 59.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:15:39.122Z"
+    "updatedAt": "2026-12-08T00:09:20.135Z"
   },
   "IBKR": {
     "analyst": 76,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:15:44.148Z"
+    "updatedAt": "2026-12-08T00:09:25.941Z"
   },
   "ICE": {
     "analyst": 76.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:15:49.151Z"
+    "updatedAt": "2026-12-08T00:09:31.200Z"
   },
   "IFF": {
     "analyst": 72,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:15:54.687Z"
+    "updatedAt": "2026-12-08T00:09:36.444Z"
   },
   "IP": {
     "analyst": 73.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:15:59.699Z"
+    "updatedAt": "2026-12-08T00:09:41.680Z"
   },
   "INTU": {
     "analyst": 68.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:16:04.703Z"
+    "updatedAt": "2026-12-08T00:09:47.324Z"
   },
   "ISRG": {
     "analyst": 76.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:16:09.850Z"
+    "updatedAt": "2026-12-08T00:09:53.235Z"
   },
   "IVZ": {
     "analyst": 64.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:16:14.864Z"
+    "updatedAt": "2026-12-08T00:09:59.149Z"
   },
   "INVH": {
     "analyst": 67.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:16:19.889Z"
+    "updatedAt": "2026-12-08T00:10:04.821Z"
   },
   "IQV": {
     "analyst": 79.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:16:24.890Z"
+    "updatedAt": "2026-12-08T00:10:10.281Z"
   },
   "IRM": {
     "analyst": 75,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:16:29.901Z"
+    "updatedAt": "2026-12-08T00:10:16.777Z"
   },
   "JBHT": {
     "analyst": 71,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:16:34.922Z"
+    "updatedAt": "2026-12-08T00:10:23.154Z"
   },
   "JBL": {
     "analyst": 82.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:16:39.922Z"
+    "updatedAt": "2026-12-08T00:10:28.382Z"
   },
   "JKHY": {
     "analyst": 74.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:16:44.930Z"
+    "updatedAt": "2026-12-08T00:10:33.645Z"
   },
   "J": {
     "analyst": 73.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:16:49.925Z"
+    "updatedAt": "2026-12-08T00:10:39.284Z"
   },
   "JCI": {
     "analyst": 69.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:16:59.940Z"
+    "updatedAt": "2026-12-08T00:10:50.430Z"
   },
   "KVUE": {
     "analyst": 60,
@@ -1487,207 +1487,207 @@
   "KDP": {
     "analyst": 72.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:17:09.971Z"
+    "updatedAt": "2026-12-08T00:11:01.279Z"
   },
   "KEY": {
     "analyst": 69,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:17:14.980Z"
+    "updatedAt": "2026-12-08T00:11:06.980Z"
   },
   "KEYS": {
     "analyst": 78.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:17:20.420Z"
+    "updatedAt": "2026-12-08T00:11:12.530Z"
   },
   "KMB": {
     "analyst": 63,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:17:25.431Z"
+    "updatedAt": "2026-12-08T00:11:17.837Z"
   },
   "KIM": {
     "analyst": 65.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:17:30.443Z"
+    "updatedAt": "2026-12-08T00:11:23.026Z"
   },
   "KMI": {
     "analyst": 67.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:17:35.457Z"
+    "updatedAt": "2026-12-08T00:11:28.588Z"
   },
   "KKR": {
     "analyst": 76.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:17:40.512Z"
+    "updatedAt": "2026-12-08T00:11:33.786Z"
   },
   "KLAC": {
     "analyst": 75,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:17:45.533Z"
+    "updatedAt": "2026-12-08T00:11:38.990Z"
   },
   "KHC": {
     "analyst": 42.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:17:50.546Z"
+    "updatedAt": "2026-12-08T00:11:44.197Z"
   },
   "KR": {
     "analyst": 73.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:17:55.555Z"
+    "updatedAt": "2026-12-08T00:11:49.782Z"
   },
   "LHX": {
     "analyst": 73.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:18:01.179Z"
+    "updatedAt": "2026-12-08T00:11:54.974Z"
   },
   "LH": {
     "analyst": 77.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:18:06.181Z"
+    "updatedAt": "2026-12-08T00:12:00.275Z"
   },
   "LRCX": {
     "analyst": 77.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:18:11.193Z"
+    "updatedAt": "2026-12-08T00:12:05.789Z"
   },
   "LVS": {
     "analyst": 71.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:18:16.205Z"
+    "updatedAt": "2026-12-08T00:12:10.989Z"
   },
   "LDOS": {
     "analyst": 65,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:18:21.211Z"
+    "updatedAt": "2026-12-08T00:12:16.637Z"
   },
   "LEN": {
     "analyst": 38.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:18:26.209Z"
+    "updatedAt": "2026-12-08T00:12:22.411Z"
   },
   "LII": {
     "analyst": 45.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:18:31.913Z"
+    "updatedAt": "2026-12-08T00:12:27.670Z"
   },
   "LIN": {
     "analyst": 71.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:18:41.927Z"
+    "updatedAt": "2026-12-08T00:12:38.044Z"
   },
   "LYV": {
     "analyst": 74.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:18:46.934Z"
+    "updatedAt": "2026-12-08T00:12:43.595Z"
   },
   "LMT": {
     "analyst": 68.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:18:52.451Z"
+    "updatedAt": "2026-12-08T00:12:48.804Z"
   },
   "L": {
     "analyst": 28.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:18:57.888Z"
+    "updatedAt": "2026-12-08T00:12:53.999Z"
   },
   "LULU": {
     "analyst": 44.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:19:08.265Z"
+    "updatedAt": "2026-12-08T00:13:05.620Z"
   },
   "LITE": {
     "analyst": 75.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:19:13.332Z"
+    "updatedAt": "2026-12-08T00:13:11.199Z"
   },
   "LYB": {
     "analyst": 57.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:19:18.347Z"
+    "updatedAt": "2026-12-08T00:13:16.475Z"
   },
   "MTB": {
     "analyst": 59.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:19:23.342Z"
+    "updatedAt": "2026-12-08T00:13:21.655Z"
   },
   "MPC": {
     "analyst": 64.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:19:28.348Z"
+    "updatedAt": "2026-12-08T00:13:26.825Z"
   },
   "MAR": {
     "analyst": 65,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:19:33.356Z"
+    "updatedAt": "2026-12-08T00:13:32.021Z"
   },
   "MRSH": {
     "analyst": 62.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:19:38.337Z"
+    "updatedAt": "2026-12-08T00:13:37.230Z"
   },
   "MLM": {
     "analyst": 70.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:19:44.142Z"
+    "updatedAt": "2026-12-08T00:13:42.430Z"
   },
   "MRVL": {
     "analyst": 77.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:19:49.496Z"
+    "updatedAt": "2026-12-08T00:13:47.638Z"
   },
   "MAS": {
     "analyst": 61.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:19:54.515Z"
+    "updatedAt": "2026-12-08T00:13:52.825Z"
   },
   "MKC": {
     "analyst": 67.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:20:04.561Z"
+    "updatedAt": "2026-12-08T00:14:03.187Z"
   },
   "MCK": {
     "analyst": 78.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:20:14.626Z"
+    "updatedAt": "2026-12-08T00:14:13.883Z"
   },
   "MDT": {
     "analyst": 72.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:20:20.168Z"
+    "updatedAt": "2026-12-08T00:14:19.060Z"
   },
   "MET": {
     "analyst": 74,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:20:35.229Z"
+    "updatedAt": "2026-12-08T00:14:35.535Z"
   },
   "MTD": {
     "analyst": 65.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:20:40.291Z"
+    "updatedAt": "2026-12-08T00:14:41.703Z"
   },
   "MGM": {
     "analyst": 63.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:20:45.297Z"
+    "updatedAt": "2026-12-08T00:14:46.873Z"
   },
   "MCHP": {
     "analyst": 76.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:20:50.821Z"
+    "updatedAt": "2026-12-08T00:14:52.042Z"
   },
   "MU": {
     "analyst": 80.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:20:55.829Z"
+    "updatedAt": "2026-12-08T00:14:57.650Z"
   },
   "MAA": {
     "analyst": 54.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:21:05.856Z"
+    "updatedAt": "2026-12-08T00:15:09.076Z"
   },
   "MRNA": {
     "analyst": 45.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:21:10.929Z"
+    "updatedAt": "2026-12-08T00:15:14.493Z"
   },
   "TAP": {
     "analyst": 44.8,
@@ -1697,172 +1697,172 @@
   "MDLZ": {
     "analyst": 74.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:21:15.960Z"
+    "updatedAt": "2026-12-08T00:15:20.316Z"
   },
   "MPWR": {
     "analyst": 81.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:21:20.970Z"
+    "updatedAt": "2026-12-08T00:15:25.981Z"
   },
   "MNST": {
     "analyst": 71.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:21:26.454Z"
+    "updatedAt": "2026-12-08T00:15:31.400Z"
   },
   "MCO": {
     "analyst": 76.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:21:31.455Z"
+    "updatedAt": "2026-12-08T00:15:36.586Z"
   },
   "MOS": {
     "analyst": 60,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:21:42.138Z"
+    "updatedAt": "2026-12-08T00:15:47.670Z"
   },
   "MSI": {
     "analyst": 77.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:21:47.816Z"
+    "updatedAt": "2026-12-08T00:15:52.861Z"
   },
   "MSCI": {
     "analyst": 76,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:21:52.816Z"
+    "updatedAt": "2026-12-08T00:15:58.481Z"
   },
   "NDAQ": {
     "analyst": 77,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:21:57.812Z"
+    "updatedAt": "2026-12-08T00:16:04.481Z"
   },
   "NTAP": {
     "analyst": 63.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:22:03.637Z"
+    "updatedAt": "2026-12-08T00:16:10.382Z"
   },
   "NFLX": {
     "analyst": 72.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:22:09.154Z"
+    "updatedAt": "2026-12-08T00:16:15.550Z"
   },
   "NEM": {
     "analyst": 78,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:22:14.158Z"
+    "updatedAt": "2026-12-08T00:16:20.736Z"
   },
   "NWSA": {
     "analyst": 78.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:22:19.205Z"
+    "updatedAt": "2026-12-08T00:16:26.636Z"
   },
   "NWS": {
     "analyst": 78.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:22:24.226Z"
+    "updatedAt": "2026-12-08T00:16:31.959Z"
   },
   "NI": {
     "analyst": 77.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:22:39.817Z"
+    "updatedAt": "2026-12-08T00:16:49.197Z"
   },
   "NDSN": {
     "analyst": 71.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:22:45.234Z"
+    "updatedAt": "2026-12-08T00:16:54.369Z"
   },
   "NSC": {
     "analyst": 60.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:22:50.612Z"
+    "updatedAt": "2026-12-08T00:16:59.542Z"
   },
   "NTRS": {
     "analyst": 60.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:22:55.610Z"
+    "updatedAt": "2026-12-08T00:17:05.152Z"
   },
   "NOC": {
     "analyst": 70.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:23:00.613Z"
+    "updatedAt": "2026-12-08T00:17:10.342Z"
   },
   "NCLH": {
     "analyst": 63.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:23:05.662Z"
+    "updatedAt": "2026-12-08T00:17:16.316Z"
   },
   "NRG": {
     "analyst": 78.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:23:10.669Z"
+    "updatedAt": "2026-12-08T00:17:21.514Z"
   },
   "NUE": {
     "analyst": 75,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:23:15.676Z"
+    "updatedAt": "2026-12-08T00:17:27.156Z"
   },
   "NVR": {
     "analyst": 36.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:23:26.520Z"
+    "updatedAt": "2026-12-08T00:17:37.552Z"
   },
   "NXPI": {
     "analyst": 72.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:23:31.526Z"
+    "updatedAt": "2026-12-08T00:17:42.751Z"
   },
   "ORLY": {
     "analyst": 77,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:23:36.531Z"
+    "updatedAt": "2026-12-08T00:17:48.314Z"
   },
   "OXY": {
     "analyst": 64.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:23:41.533Z"
+    "updatedAt": "2026-12-08T00:17:53.501Z"
   },
   "ODFL": {
     "analyst": 66.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:23:52.078Z"
+    "updatedAt": "2026-12-08T00:18:03.901Z"
   },
   "OMC": {
     "analyst": 67.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:23:57.082Z"
+    "updatedAt": "2026-12-08T00:18:09.083Z"
   },
   "ON": {
     "analyst": 67.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:24:02.673Z"
+    "updatedAt": "2026-12-08T00:18:14.381Z"
   },
   "OKE": {
     "analyst": 64.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:24:07.692Z"
+    "updatedAt": "2026-12-08T00:18:19.579Z"
   },
   "OTIS": {
     "analyst": 65.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:24:18.152Z"
+    "updatedAt": "2026-12-08T00:18:30.563Z"
   },
   "PCAR": {
     "analyst": 69.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:24:23.643Z"
+    "updatedAt": "2026-12-08T00:18:35.742Z"
   },
   "PKG": {
     "analyst": 71.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:24:28.664Z"
+    "updatedAt": "2026-12-08T00:18:41.044Z"
   },
   "PLTR": {
     "analyst": 74.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:24:33.768Z"
+    "updatedAt": "2026-12-08T00:18:46.216Z"
   },
   "PANW": {
     "analyst": 75.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:24:38.787Z"
+    "updatedAt": "2026-12-08T00:18:51.766Z"
   },
   "PSKY": {
     "analyst": 40.2,
@@ -1872,382 +1872,382 @@
   "PH": {
     "analyst": 75.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:24:43.797Z"
+    "updatedAt": "2026-12-08T00:18:58.399Z"
   },
   "PAYX": {
     "analyst": 59.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:24:48.812Z"
+    "updatedAt": "2026-12-08T00:19:03.963Z"
   },
   "PYPL": {
     "analyst": 54.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:24:53.829Z"
+    "updatedAt": "2026-12-08T00:19:09.490Z"
   },
   "PNR": {
     "analyst": 71.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:24:58.843Z"
+    "updatedAt": "2026-12-08T00:19:14.726Z"
   },
   "PCG": {
     "analyst": 67.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:25:13.953Z"
+    "updatedAt": "2026-12-08T00:19:30.410Z"
   },
   "PM": {
     "analyst": 76,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:25:18.974Z"
+    "updatedAt": "2026-12-08T00:19:36.031Z"
   },
   "PSX": {
     "analyst": 68,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:25:23.964Z"
+    "updatedAt": "2026-12-08T00:19:41.218Z"
   },
   "PNW": {
     "analyst": 64.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:25:28.990Z"
+    "updatedAt": "2026-12-08T00:19:47.182Z"
   },
   "PNC": {
     "analyst": 73.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:25:34.028Z"
+    "updatedAt": "2026-12-08T00:19:52.351Z"
   },
   "PPG": {
     "analyst": 68.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:25:39.037Z"
+    "updatedAt": "2026-12-08T00:19:57.965Z"
   },
   "PPL": {
     "analyst": 76,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:25:44.042Z"
+    "updatedAt": "2026-12-08T00:20:03.995Z"
   },
   "PFG": {
     "analyst": 42.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:25:49.048Z"
+    "updatedAt": "2026-12-08T00:20:09.580Z"
   },
   "PGR": {
     "analyst": 59.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:25:59.059Z"
+    "updatedAt": "2026-12-08T00:20:20.337Z"
   },
   "PRU": {
     "analyst": 39.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:26:10.016Z"
+    "updatedAt": "2026-12-08T00:20:31.581Z"
   },
   "PEG": {
     "analyst": 63.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:26:20.021Z"
+    "updatedAt": "2026-12-08T00:20:41.913Z"
   },
   "PTC": {
     "analyst": 57.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:26:15.016Z"
+    "updatedAt": "2026-12-08T00:20:36.746Z"
   },
   "PSA": {
     "analyst": 61.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:26:25.061Z"
+    "updatedAt": "2026-12-08T00:20:47.613Z"
   },
   "PHM": {
     "analyst": 66.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:26:30.051Z"
+    "updatedAt": "2026-12-08T00:20:53.111Z"
   },
   "PWR": {
     "analyst": 78.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:26:45.615Z"
+    "updatedAt": "2026-12-08T00:21:09.651Z"
   },
   "QCOM": {
     "analyst": 61.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:26:40.076Z"
+    "updatedAt": "2026-12-08T00:21:04.458Z"
   },
   "DGX": {
     "analyst": 70.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:26:50.635Z"
+    "updatedAt": "2026-12-08T00:21:14.819Z"
   },
   "Q": {
     "analyst": 79.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:26:35.049Z"
+    "updatedAt": "2026-12-08T00:20:58.899Z"
   },
   "RL": {
     "analyst": 78.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:26:55.632Z"
+    "updatedAt": "2026-12-08T00:21:20.099Z"
   },
   "RJF": {
     "analyst": 64.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:27:00.627Z"
+    "updatedAt": "2026-12-08T00:21:25.328Z"
   },
   "RTX": {
     "analyst": 70.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:28:14.969Z"
+    "updatedAt": "2026-12-08T00:22:49.717Z"
   },
   "O": {
     "analyst": 61.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:27:08.815Z"
+    "updatedAt": "2026-12-08T00:21:33.770Z"
   },
   "REG": {
     "analyst": 69.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:27:14.377Z"
+    "updatedAt": "2026-12-08T00:21:38.981Z"
   },
   "REGN": {
     "analyst": 73.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:27:19.398Z"
+    "updatedAt": "2026-12-08T00:21:44.156Z"
   },
   "RF": {
     "analyst": 62.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:27:24.406Z"
+    "updatedAt": "2026-12-08T00:21:49.345Z"
   },
   "RSG": {
     "analyst": 71.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:27:29.394Z"
+    "updatedAt": "2026-12-08T00:21:54.546Z"
   },
   "RMD": {
     "analyst": 63,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:27:34.454Z"
+    "updatedAt": "2026-12-08T00:22:00.213Z"
   },
   "RVTY": {
     "analyst": 66,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:27:39.460Z"
+    "updatedAt": "2026-12-08T00:22:05.408Z"
   },
   "HOOD": {
     "analyst": 75.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:27:44.467Z"
+    "updatedAt": "2026-12-08T00:22:10.674Z"
   },
   "ROK": {
     "analyst": 65.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:27:49.493Z"
+    "updatedAt": "2026-12-08T00:22:21.790Z"
   },
   "ROL": {
     "analyst": 63.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:27:54.510Z"
+    "updatedAt": "2026-12-08T00:22:27.451Z"
   },
   "ROP": {
     "analyst": 66,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:27:59.530Z"
+    "updatedAt": "2026-12-08T00:22:32.630Z"
   },
   "ROST": {
     "analyst": 77.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:28:04.972Z"
+    "updatedAt": "2026-12-08T00:22:38.208Z"
   },
   "RCL": {
     "analyst": 77.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:28:09.965Z"
+    "updatedAt": "2026-12-08T00:22:43.402Z"
   },
   "SPGI": {
     "analyst": 80.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:28:19.980Z"
+    "updatedAt": "2026-12-08T00:22:54.946Z"
   },
   "CRM": {
     "analyst": 74.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:28:25.607Z"
+    "updatedAt": "2026-12-08T00:23:00.115Z"
   },
   "SNDK": {
     "analyst": 79.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:28:30.934Z"
+    "updatedAt": "2026-12-08T00:23:05.300Z"
   },
   "SBAC": {
     "analyst": 69.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:28:35.959Z"
+    "updatedAt": "2026-12-08T00:23:10.472Z"
   },
   "STX": {
     "analyst": 77.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:28:45.956Z"
+    "updatedAt": "2026-12-08T00:23:21.325Z"
   },
   "SRE": {
     "analyst": 75,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:28:50.972Z"
+    "updatedAt": "2026-12-08T00:23:26.518Z"
   },
   "NOW": {
     "analyst": 78.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:28:55.981Z"
+    "updatedAt": "2026-12-08T00:23:32.054Z"
   },
   "SHW": {
     "analyst": 66.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:29:00.987Z"
+    "updatedAt": "2026-12-08T00:23:42.938Z"
   },
   "SWKS": {
     "analyst": 44.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:29:15.375Z"
+    "updatedAt": "2026-12-08T00:23:57.277Z"
   },
   "SJM": {
     "analyst": 70.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:29:20.366Z"
+    "updatedAt": "2026-12-08T00:24:02.459Z"
   },
   "SW": {
     "analyst": 78.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:29:25.372Z"
+    "updatedAt": "2026-12-08T00:24:08.178Z"
   },
   "SNA": {
     "analyst": 62.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:29:31.163Z"
+    "updatedAt": "2026-12-08T00:24:13.360Z"
   },
   "SOLV": {
     "analyst": 70.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:29:36.523Z"
+    "updatedAt": "2026-12-08T00:24:18.545Z"
   },
   "SO": {
     "analyst": 63.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:29:41.536Z"
+    "updatedAt": "2026-12-08T00:24:23.794Z"
   },
   "LUV": {
     "analyst": 61.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:29:46.979Z"
+    "updatedAt": "2026-12-08T00:24:28.971Z"
   },
   "SWK": {
     "analyst": 61.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:29:51.982Z"
+    "updatedAt": "2026-12-08T00:24:35.021Z"
   },
   "STT": {
     "analyst": 70.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:30:02.739Z"
+    "updatedAt": "2026-12-08T00:24:45.358Z"
   },
   "STLD": {
     "analyst": 69.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:30:08.228Z"
+    "updatedAt": "2026-12-08T00:24:51.660Z"
   },
   "STE": {
     "analyst": 75,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:30:13.690Z"
+    "updatedAt": "2026-12-08T00:24:57.262Z"
   },
   "SYK": {
     "analyst": 77.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:30:18.966Z"
+    "updatedAt": "2026-12-08T00:25:03.136Z"
   },
   "SMCI": {
     "analyst": 44,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:30:24.629Z"
+    "updatedAt": "2026-12-08T00:25:08.317Z"
   },
   "SYF": {
     "analyst": 69.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:30:29.814Z"
+    "updatedAt": "2026-12-08T00:25:13.508Z"
   },
   "SNPS": {
     "analyst": 80.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:30:35.214Z"
+    "updatedAt": "2026-12-08T00:25:19.143Z"
   },
   "SYY": {
     "analyst": 64.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:30:40.842Z"
+    "updatedAt": "2026-12-08T00:25:24.322Z"
   },
   "TMUS": {
     "analyst": 75.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:30:45.931Z"
+    "updatedAt": "2026-12-08T00:25:29.916Z"
   },
   "TROW": {
     "analyst": 38.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:30:50.930Z"
+    "updatedAt": "2026-12-08T00:25:35.108Z"
   },
   "TTWO": {
     "analyst": 81.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:30:55.950Z"
+    "updatedAt": "2026-12-08T00:25:40.954Z"
   },
   "TPR": {
     "analyst": 74.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:31:00.956Z"
+    "updatedAt": "2026-12-08T00:25:46.137Z"
   },
   "TRGP": {
     "analyst": 80.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:31:06.497Z"
+    "updatedAt": "2026-12-08T00:25:51.313Z"
   },
   "TGT": {
     "analyst": 62.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:31:11.892Z"
+    "updatedAt": "2026-12-08T00:25:56.477Z"
   },
   "TEL": {
     "analyst": 76.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:31:16.902Z"
+    "updatedAt": "2026-12-08T00:26:02.054Z"
   },
   "TDY": {
     "analyst": 72.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:31:21.926Z"
+    "updatedAt": "2026-12-08T00:26:07.232Z"
   },
   "TER": {
     "analyst": 73.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:31:26.963Z"
+    "updatedAt": "2026-12-08T00:26:12.814Z"
   },
   "TXN": {
     "analyst": 68.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:31:37.020Z"
+    "updatedAt": "2026-12-08T00:26:23.506Z"
   },
   "TPL": {
     "analyst": 68.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:31:42.037Z"
+    "updatedAt": "2026-12-08T00:26:29.076Z"
   },
   "TXT": {
     "analyst": 67.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:31:47.040Z"
+    "updatedAt": "2026-12-08T00:26:34.263Z"
   },
   "TJX": {
     "analyst": 75,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:31:57.931Z"
+    "updatedAt": "2026-12-08T00:26:45.031Z"
   },
   "TKO": {
     "analyst": 79.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:32:02.941Z"
+    "updatedAt": "2026-12-08T00:26:50.251Z"
   },
   "TTD": {
     "analyst": 46.7,
@@ -2257,162 +2257,162 @@
   "TSCO": {
     "analyst": 68.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:32:07.971Z"
+    "updatedAt": "2026-12-08T00:26:55.428Z"
   },
   "TT": {
     "analyst": 73.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:32:12.991Z"
+    "updatedAt": "2026-12-08T00:27:00.610Z"
   },
   "TDG": {
     "analyst": 67.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:32:18.057Z"
+    "updatedAt": "2026-12-08T00:27:05.821Z"
   },
   "TRV": {
     "analyst": 55,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:32:23.052Z"
+    "updatedAt": "2026-12-08T00:27:11.695Z"
   },
   "TRMB": {
     "analyst": 81,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:32:28.061Z"
+    "updatedAt": "2026-12-08T00:27:17.473Z"
   },
   "TFC": {
     "analyst": 58.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:32:33.097Z"
+    "updatedAt": "2026-12-08T00:27:22.644Z"
   },
   "TYL": {
     "analyst": 78.6,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:32:40.814Z"
+    "updatedAt": "2026-12-08T00:27:31.021Z"
   },
   "TSN": {
     "analyst": 59.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:32:45.831Z"
+    "updatedAt": "2026-12-08T00:27:36.209Z"
   },
   "USB": {
     "analyst": 72.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:32:51.441Z"
+    "updatedAt": "2026-12-08T00:27:41.383Z"
   },
   "UBER": {
     "analyst": 78,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:32:56.831Z"
+    "updatedAt": "2026-12-08T00:27:46.582Z"
   },
   "UDR": {
     "analyst": 62,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:33:01.838Z"
+    "updatedAt": "2026-12-08T00:27:52.387Z"
   },
   "ULTA": {
     "analyst": 74.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:33:07.268Z"
+    "updatedAt": "2026-12-08T00:27:57.583Z"
   },
   "UNP": {
     "analyst": 73.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:33:12.282Z"
+    "updatedAt": "2026-12-08T00:28:03.163Z"
   },
   "UAL": {
     "analyst": 77.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:33:17.306Z"
+    "updatedAt": "2026-12-08T00:28:08.375Z"
   },
   "URI": {
     "analyst": 73.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:33:27.336Z"
+    "updatedAt": "2026-12-08T00:28:19.671Z"
   },
   "UHS": {
     "analyst": 61.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:33:37.906Z"
+    "updatedAt": "2026-12-08T00:28:30.022Z"
   },
   "VLO": {
     "analyst": 61,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:33:43.373Z"
+    "updatedAt": "2026-12-08T00:28:35.207Z"
   },
   "VEEV": {
     "analyst": 74.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:33:48.716Z"
+    "updatedAt": "2026-12-08T00:28:40.810Z"
   },
   "VTR": {
     "analyst": 76.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:33:53.745Z"
+    "updatedAt": "2026-12-08T00:28:45.998Z"
   },
   "VLTO": {
     "analyst": 74,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:33:59.193Z"
+    "updatedAt": "2026-12-08T00:28:51.173Z"
   },
   "VRSN": {
     "analyst": 75,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:34:04.205Z"
+    "updatedAt": "2026-12-08T00:28:56.348Z"
   },
   "VRSK": {
     "analyst": 71.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:34:09.220Z"
+    "updatedAt": "2026-12-08T00:29:01.518Z"
   },
   "VZ": {
     "analyst": 68.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:34:14.219Z"
+    "updatedAt": "2026-12-08T00:29:06.737Z"
   },
   "VRTX": {
     "analyst": 76.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:34:19.227Z"
+    "updatedAt": "2026-12-08T00:29:12.379Z"
   },
   "VRT": {
     "analyst": 76.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:34:24.232Z"
+    "updatedAt": "2026-12-08T00:29:18.034Z"
   },
   "VTRS": {
     "analyst": 73.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:34:29.226Z"
+    "updatedAt": "2026-12-08T00:29:23.211Z"
   },
   "VICI": {
     "analyst": 72.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:34:34.240Z"
+    "updatedAt": "2026-12-08T00:29:28.378Z"
   },
   "VST": {
     "analyst": 79.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:34:44.856Z"
+    "updatedAt": "2026-12-08T00:29:38.739Z"
   },
   "VMC": {
     "analyst": 72.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:34:53.094Z"
+    "updatedAt": "2026-12-08T00:29:46.748Z"
   },
   "WRB": {
     "analyst": 39.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:35:02.961Z"
+    "updatedAt": "2026-12-08T00:29:55.954Z"
   },
   "GWW": {
     "analyst": 57.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:35:07.953Z"
+    "updatedAt": "2026-12-08T00:30:01.732Z"
   },
   "WAB": {
     "analyst": 75,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:35:12.945Z"
+    "updatedAt": "2026-12-08T00:30:07.242Z"
   },
   "WBD": {
     "analyst": 58,
@@ -2422,97 +2422,97 @@
   "WM": {
     "analyst": 75.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:35:27.987Z"
+    "updatedAt": "2026-12-08T00:30:24.514Z"
   },
   "WAT": {
     "analyst": 75.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:35:32.979Z"
+    "updatedAt": "2026-12-08T00:30:30.305Z"
   },
   "WEC": {
     "analyst": 62,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:35:37.993Z"
+    "updatedAt": "2026-12-08T00:30:36.301Z"
   },
   "WFC": {
     "analyst": 71.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:35:43.017Z"
+    "updatedAt": "2026-12-08T00:30:42.844Z"
   },
   "WELL": {
     "analyst": 77.7,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:35:48.041Z"
+    "updatedAt": "2026-12-08T00:30:48.015Z"
   },
   "WST": {
     "analyst": 81,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:35:53.056Z"
+    "updatedAt": "2026-12-08T00:30:54.253Z"
   },
   "WDC": {
     "analyst": 75,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:35:58.136Z"
+    "updatedAt": "2026-12-08T00:30:59.911Z"
   },
   "WY": {
     "analyst": 76.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:36:03.165Z"
+    "updatedAt": "2026-12-08T00:31:05.108Z"
   },
   "WSM": {
     "analyst": 68.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:36:08.171Z"
+    "updatedAt": "2026-12-08T00:31:10.487Z"
   },
   "WMB": {
     "analyst": 78.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:36:13.177Z"
+    "updatedAt": "2026-12-08T00:31:16.111Z"
   },
   "WTW": {
     "analyst": 71.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:36:18.189Z"
+    "updatedAt": "2026-12-08T00:31:21.648Z"
   },
   "WDAY": {
     "analyst": 66.8,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:36:23.203Z"
+    "updatedAt": "2026-12-08T00:31:26.838Z"
   },
   "WYNN": {
     "analyst": 79.3,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:36:28.225Z"
+    "updatedAt": "2026-12-08T00:31:32.507Z"
   },
   "XEL": {
     "analyst": 79,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:36:33.284Z"
+    "updatedAt": "2026-12-08T00:31:38.120Z"
   },
   "XYL": {
     "analyst": 70.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:36:38.288Z"
+    "updatedAt": "2026-12-08T00:31:43.320Z"
   },
   "YUM": {
     "analyst": 65.2,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:36:43.298Z"
+    "updatedAt": "2026-12-08T00:31:48.874Z"
   },
   "ZBRA": {
     "analyst": 72.9,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:36:48.320Z"
+    "updatedAt": "2026-12-08T00:31:54.460Z"
   },
   "ZBH": {
     "analyst": 62.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:36:53.319Z"
+    "updatedAt": "2026-12-08T00:32:00.026Z"
   },
   "ZTS": {
     "analyst": 61.4,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:36:58.328Z"
+    "updatedAt": "2026-12-08T00:32:05.223Z"
   },
   "BE": {
     "analyst": 70,
@@ -2542,7 +2542,7 @@
   "SKYD": {
     "analyst": 42.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:29:11.526Z"
+    "updatedAt": "2026-12-08T00:23:53.308Z"
   },
   "TWLO": {
     "analyst": 78.2,
@@ -2552,11 +2552,21 @@
   "VYLR": {
     "analyst": 76.1,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:34:58.433Z"
+    "updatedAt": "2026-12-08T00:29:51.961Z"
   },
   "OKTA": {
     "analyst": 75.5,
     "source": "finnhub",
-    "updatedAt": "2026-12-02T08:23:47.060Z"
+    "updatedAt": "2026-12-08T00:17:58.710Z"
+  },
+  "RKT": {
+    "analyst": 68.8,
+    "source": "finnhub",
+    "updatedAt": "2026-12-08T00:22:16.515Z"
+  },
+  "SN": {
+    "analyst": 84.4,
+    "source": "finnhub",
+    "updatedAt": "2026-12-08T00:23:37.749Z"
   }
 }

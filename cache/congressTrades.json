@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-04T18:58:18.005Z"
+    "updatedAt": "2026-12-07T23:46:45.111Z"
   },
   "trades": [
     {
@@ -160,6 +160,19 @@
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036891.pdf"
     },
     {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf|PG|2026-11-16|Purchase|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "PG",
+      "member": "Lloyd Doggett",
+      "district": "TX37",
+      "assetDescription": "The Procter & Gamble Co",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-16",
+      "disclosureDate": "2026-12-04",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf"
+    },
+    {
       "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036855.pdf|COST|2026-11-12|Sale (Partial)|$1,001 - $15,000",
       "chamber": "House",
       "ticker": "COST",
@@ -171,6 +184,19 @@
       "transactionDate": "2026-11-12",
       "disclosureDate": "2026-11-18",
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036855.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037961.pdf|MCD|2026-11-12|Sale (Full)|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "MCD",
+      "member": "Mike Kelly",
+      "district": "PA16",
+      "assetDescription": "McDonald's Corporation Common Stock",
+      "type": "Sale (Full)",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-12",
+      "disclosureDate": "2026-12-04",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037961.pdf"
     },
     {
       "id": "https://efdsearch.senate.gov/search/view/ptr/f0f7eba0-ca09-4b80-a97b-64b6dafb835e/|GS|2026-11-11|Sale (Partial)|$250,001 - $500,000",
@@ -745,6 +771,19 @@
       "link": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/"
     },
     {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035057.pdf|PNFP|2026-10-29|Sale|$15,001 - $50,000",
+      "chamber": "House",
+      "ticker": "PNFP",
+      "member": "W. Gregory Steube",
+      "district": "FL17",
+      "assetDescription": "Pinnacle Financial Partners Inc",
+      "type": "Sale",
+      "amount": "$15,001 - $50,000",
+      "transactionDate": "2026-10-29",
+      "disclosureDate": "2026-12-04",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035057.pdf"
+    },
+    {
       "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf|DIS|2026-10-28|Sale|$1,001 - $15,000",
       "chamber": "House",
       "ticker": "DIS",
@@ -1172,6 +1211,19 @@
       "transactionDate": "2026-10-22",
       "disclosureDate": "2026-11-16",
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035757.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf|ICAPITAL|2026-10-22|Purchase|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "ICAPITAL",
+      "member": "Sheri Biggs",
+      "district": "SC03",
+      "assetDescription": "SL Partners VII",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-10-22",
+      "disclosureDate": "2026-12-03",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf"
     },
     {
       "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf|REZI|2026-10-21|Sale|$0 - $1,000",
