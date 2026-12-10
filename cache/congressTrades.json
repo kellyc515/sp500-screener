@@ -1,8 +1,60 @@
 {
   "meta": {
-    "updatedAt": "2026-12-07T23:46:45.111Z"
+    "updatedAt": "2026-12-10T00:49:15.657Z"
   },
   "trades": [
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf|BEP|2026-11-30|Purchase|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "BEP",
+      "member": "Maria Elvira Salazar",
+      "district": "FL27",
+      "assetDescription": "Brookfield Renewable Partners LP",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-30",
+      "disclosureDate": "2026-12-08",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf|GLW|2026-11-30|Sale|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "GLW",
+      "member": "Maria Elvira Salazar",
+      "district": "FL27",
+      "assetDescription": "Corning Inc",
+      "type": "Sale",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-30",
+      "disclosureDate": "2026-12-08",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf|META|2026-11-30|Purchase|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "META",
+      "member": "Maria Elvira Salazar",
+      "district": "FL27",
+      "assetDescription": "Meta Platforms Inc",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-30",
+      "disclosureDate": "2026-12-08",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf|NVDA|2026-11-30|Purchase|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "NVDA",
+      "member": "Maria Elvira Salazar",
+      "district": "FL27",
+      "assetDescription": "NVIDIA Corporation",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-30",
+      "disclosureDate": "2026-12-08",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
+    },
     {
       "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf|HD|2026-11-24|Sale|$1,001 - $15,000",
       "chamber": "House",
@@ -108,6 +160,32 @@
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf"
     },
     {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf|AMZN|2026-11-20|Purchase|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "AMZN",
+      "member": "John McGuire",
+      "district": "VA05",
+      "assetDescription": "Amazon.com Inc",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-20",
+      "disclosureDate": "2026-12-08",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf|MSFT|2026-11-20|Purchase|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "MSFT",
+      "member": "John McGuire",
+      "district": "VA05",
+      "assetDescription": "Microsoft Corp",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-20",
+      "disclosureDate": "2026-12-08",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf"
+    },
+    {
       "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036883.pdf|VZ|2026-11-19|Sale (Partial)|$50,001 - $100,000",
       "chamber": "House",
       "ticker": "VZ",
@@ -199,6 +277,45 @@
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037961.pdf"
     },
     {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf|AVGO|2026-11-12|Purchase|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "AVGO",
+      "member": "John McGuire",
+      "district": "VA05",
+      "assetDescription": "Broadcom Inc",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-12",
+      "disclosureDate": "2026-12-08",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf|MU|2026-11-12|Purchase|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "MU",
+      "member": "John McGuire",
+      "district": "VA05",
+      "assetDescription": "Micron Technology Inc",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-12",
+      "disclosureDate": "2026-12-08",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf|NVDA|2026-11-12|Sale|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "NVDA",
+      "member": "John McGuire",
+      "district": "VA05",
+      "assetDescription": "NVIDIA Corporation",
+      "type": "Sale",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-12",
+      "disclosureDate": "2026-12-08",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf"
+    },
+    {
       "id": "https://efdsearch.senate.gov/search/view/ptr/f0f7eba0-ca09-4b80-a97b-64b6dafb835e/|GS|2026-11-11|Sale (Partial)|$250,001 - $500,000",
       "chamber": "Senate",
       "ticker": "GS",
@@ -210,6 +327,32 @@
       "transactionDate": "2026-11-11",
       "disclosureDate": "2026-11-20",
       "link": "https://efdsearch.senate.gov/search/view/ptr/f0f7eba0-ca09-4b80-a97b-64b6dafb835e/"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf|MRVL|2026-11-11|Purchase|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "MRVL",
+      "member": "Maria Elvira Salazar",
+      "district": "FL27",
+      "assetDescription": "Marvell Technology Inc",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-11",
+      "disclosureDate": "2026-12-08",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf|NVDA|2026-11-10|Purchase|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "NVDA",
+      "member": "Maria Elvira Salazar",
+      "district": "FL27",
+      "assetDescription": "NVIDIA Corporation",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-10",
+      "disclosureDate": "2026-12-08",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
     },
     {
       "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035807.pdf|JBGS|2026-11-09|Sale|$1,001 - $15,000",
@@ -548,6 +691,110 @@
       "transactionDate": "2026-11-05",
       "disclosureDate": "2026-11-25",
       "link": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf|MMM|2026-11-05|Purchase|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "MMM",
+      "member": "Maria Elvira Salazar",
+      "district": "FL27",
+      "assetDescription": "3M Co",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-05",
+      "disclosureDate": "2026-12-08",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf|AMZN|2026-11-05|Purchase|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "AMZN",
+      "member": "Maria Elvira Salazar",
+      "district": "FL27",
+      "assetDescription": "Amazon.com Inc",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-05",
+      "disclosureDate": "2026-12-08",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf|AAPL|2026-11-05|Purchase|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "AAPL",
+      "member": "Maria Elvira Salazar",
+      "district": "FL27",
+      "assetDescription": "Apple Inc",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-05",
+      "disclosureDate": "2026-12-08",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf|GEHC|2026-11-05|Purchase|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "GEHC",
+      "member": "Maria Elvira Salazar",
+      "district": "FL27",
+      "assetDescription": "GE HEALTHCARE TECHNOLOGI INC",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-05",
+      "disclosureDate": "2026-12-08",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf|META|2026-11-05|Purchase|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "META",
+      "member": "Maria Elvira Salazar",
+      "district": "FL27",
+      "assetDescription": "Meta Platforms Inc",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-05",
+      "disclosureDate": "2026-12-08",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf|MSFT|2026-11-05|Purchase|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "MSFT",
+      "member": "Maria Elvira Salazar",
+      "district": "FL27",
+      "assetDescription": "Microsoft Corp",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-05",
+      "disclosureDate": "2026-12-08",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf|PFE|2026-11-05|Purchase|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "PFE",
+      "member": "Maria Elvira Salazar",
+      "district": "FL27",
+      "assetDescription": "Pfizer Inc",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-05",
+      "disclosureDate": "2026-12-08",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf|GWW|2026-11-05|Purchase|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "GWW",
+      "member": "Maria Elvira Salazar",
+      "district": "FL27",
+      "assetDescription": "Grainger (W.W.) Inc",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-05",
+      "disclosureDate": "2026-12-08",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
     },
     {
       "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036855.pdf|GOOGL|2026-11-04|Sale (Partial)|$1,001 - $15,000",

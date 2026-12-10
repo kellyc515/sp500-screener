@@ -21593,180 +21593,198 @@
     "updatedAt": "2026-12-08T00:32:06.431Z"
   },
   "BE": {
-    "sentiment": 0.435,
-    "headlines": [
-      {
-        "title": "Stock Market Today: Nasdaq Tumbles On OpenAI Revenue Fears; AI Stocks, Nvidia Get A Jolt (Live Coverage)",
-        "url": "https://finnhub.io/api/news?id=27fb92e7e516397da59236d38e12365b673b4bc136698b1470b6a938fca648df",
-        "source": "Yahoo",
-        "date": "2026-12-04"
-      },
-      {
-        "title": "Nvidia, Microsoft, Oracle, CoreWeave, Anthropic, and More Stocks That Explain Today’s Market",
-        "url": "https://finnhub.io/api/news?id=9999b1b3f4694f28b537ae6fd5dd2ded60b5b7edeb893b1789552e7b1515cde3",
-        "source": "Yahoo",
-        "date": "2026-12-04"
-      },
-      {
-        "title": "Should You Buy BE as Growth Accelerates Despite a Premium Valuation?",
-        "url": "https://finnhub.io/api/news?id=86bdd5ad6cffaa4c73ca223883dba6904b8fac9cdfadb164157e789041ebd649",
-        "source": "Yahoo",
-        "date": "2026-12-04"
-      },
-      {
-        "title": "Stock Market Today: Dow Flat, Nasdaq Tumbles Amid Jobs Report Stunner; AI Stocks Get A Jolt (Live Coverage)",
-        "url": "https://finnhub.io/api/news?id=a0d22c00f5fe5e60d85c5ec8669ccdffdf5e74581f8270a20f112604a90918be",
-        "source": "Yahoo",
-        "date": "2026-12-04"
-      },
-      {
-        "title": "BE Gains 14.5% in a Week as Power Demand Grows: Can the Rally Last?",
-        "url": "https://finnhub.io/api/news?id=cd1821f840c0780ffc69f0d9fd6aeec80eb21632371342dafa71abb23467bb83",
-        "source": "Yahoo",
-        "date": "2026-12-04"
-      },
-      {
-        "title": "Bloom Energy Falls 5% as OpenAI Revenue Report Revives AI Fears",
-        "url": "https://finnhub.io/api/news?id=76355edc844f8737b6d153641efa447f72c60fa02ff60c3889913ef37185b6b7",
-        "source": "Yahoo",
-        "date": "2026-12-04"
-      }
-    ],
-    "source": "finnhub",
-    "updatedAt": "2026-12-04T19:01:42.578Z"
-  },
-  "P": {
-    "sentiment": 0.182,
-    "headlines": [
-      {
-        "title": "Morgan Stanley 'Bullish' On 2027 AI Enterprise Spending, Names These Stocks Winners",
-        "url": "https://finnhub.io/api/news?id=7916b74b8971f8c5cc7df879baa8512f0390aa009615a7b70c4058c6a3d11527",
-        "source": "Yahoo",
-        "date": "2026-12-03"
-      },
-      {
-        "title": "Monolithic Power Systems And 2 AI Hardware Stocks To Watch",
-        "url": "https://finnhub.io/api/news?id=b1cbd8dbee1c7b963125bacc173c845c1b1f0128fc6bf344b3c6b7628eb5b547",
-        "source": "Yahoo",
-        "date": "2026-12-03"
-      },
-      {
-        "title": "3 Semiconductor Stocks To Own In December 2026",
-        "url": "https://finnhub.io/api/news?id=08c51003ef565e5968822a8b7c5d3a7068e08027bba6cc884fbd7f4fa76b3077",
-        "source": "Yahoo",
-        "date": "2026-12-03"
-      },
-      {
-        "title": "Everpure (P) Stock May Be Overvalued On Fresh AI Enthusiasm",
-        "url": "https://finnhub.io/api/news?id=d8bd800f59b3f2620fc96380fb7cb3cfa24e417272d9ababd7d516ae7816f03e",
-        "source": "Yahoo",
-        "date": "2026-12-03"
-      },
-      {
-        "title": "Everpure (P) is Winning Hyperscaler Deals. But Is It a Top Data Storage Stock?",
-        "url": "https://finnhub.io/api/news?id=15682725ab001a001723e06f7211b7c87dc9b2cf5ff366f4a17fddde999db898",
-        "source": "Yahoo",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "S&P 500 Gap Movers for November 30, 2026",
-        "url": "https://finnhub.io/api/news?id=2819425bec27b491cd63db490072e4aef05fc67bd145b602d87e9e345a8bbb42",
-        "source": "ChartMill",
-        "date": "2026-11-30"
-      }
-    ],
-    "source": "finnhub",
-    "updatedAt": "2026-12-04T19:07:12.095Z"
-  },
-  "ILMN": {
-    "sentiment": 0.563,
-    "headlines": [
-      {
-        "title": "Cytokinetics (CYTK) Up 14.3% Since Last Earnings Report: Can It Continue?",
-        "url": "https://finnhub.io/api/news?id=6a1e28b0ebf762bdd10d382a7fd5a4674cad4a3b83189909421c0b01e972e8ab",
-        "source": "Yahoo",
-        "date": "2026-12-04"
-      },
-      {
-        "title": "Epigenetic Drug and Diagnostic Technology - Global Strategic Business Report: Capture 19.6% CAGR to $32.8B by 2032 as Illumina, Merck KGaA, Novartis and Thermo Fisher Disrupt Precision Medicine",
-        "url": "https://finnhub.io/api/news?id=fd259b2df6f255620438e52954ad79151965e2282ae0abfeb73204372a51ea3d",
-        "source": "Yahoo",
-        "date": "2026-12-04"
-      },
-      {
-        "title": "Illumina: 3 Key Takeaways for Long-Term Investors",
-        "url": "https://finnhub.io/api/news?id=e41dd9f29de645e713b8a52b09dd8158e8a19269752c8570b1e34b11c3d1b583",
-        "source": "Yahoo",
-        "date": "2026-12-04"
-      },
-      {
-        "title": "NGS-Based RNA-Sequencing - Global Strategic Business Report 2026-2032 Featuring Illumina, Agilent, Qiagen, Oxford Nanopore and Thermo Fisher",
-        "url": "https://finnhub.io/api/news?id=5b8b185f1f856730e116fe94bed5ccb2b860ccf5ff7350085f4400aac0b7842a",
-        "source": "Yahoo",
-        "date": "2026-12-03"
-      },
-      {
-        "title": "Biological Information Analysis System Market - Global Forecast 2026-2032: Growth from $14.42 Billion (2026) to $30.22 Billion by 2032, Profiling Illumina, Thermo Fisher, Roche, QIAGEN & Other Key Players",
-        "url": "https://finnhub.io/api/news?id=52166369d97cb8e245b26a4923d8f1e59357d70b37a643a6ad7fbaf847710806",
-        "source": "Yahoo",
-        "date": "2026-12-03"
-      },
-      {
-        "title": "Sector Update: Healthcare Stocks Gain Late Afternoon",
-        "url": "https://finnhub.io/api/news?id=9d635b849b993629a448061617c1d693d095be20d04796b026d92ba8e5f9cc45",
-        "source": "Yahoo",
-        "date": "2026-12-02"
-      }
-    ],
-    "source": "finnhub",
-    "updatedAt": "2026-12-04T19:10:37.462Z"
-  },
-  "RDDT": {
     "sentiment": 0.125,
     "headlines": [
       {
-        "title": "Reddit Stock And 2 More Growth Stocks To Watch",
-        "url": "https://finnhub.io/api/news?id=aa7719b8fabe7186ff0652ca46f40545409f04ae2bfd7c03360edfec5e73ec7f",
+        "title": "3 AI Stocks With Revenue Growth Over 20%",
+        "url": "https://finnhub.io/api/news?id=12da00e3d30acfb4faec67956c7fb6a236e7630f59f24c409542a703f6d23df2",
         "source": "Yahoo",
-        "date": "2026-12-04"
+        "date": "2026-12-09"
       },
       {
-        "title": "Musk Says “Data Starvation Will Be the Training Challenge Next Year.” That’s Good News for Reddit",
-        "url": "https://finnhub.io/api/news?id=ecbf5616d87a78a52ff682f546fea634d89ceeb3cd86168a087f321dadc79da8",
+        "title": "Vertiv Sinks 12% in a Week on AI Spending Fears. Is a Capex “Plateau” Already in the Price?",
+        "url": "https://finnhub.io/api/news?id=1b47a9842c83d0238dd687624ce0ff3c41c148cd9c9900436bd1fdc96ffdf128",
         "source": "Yahoo",
-        "date": "2026-12-04"
+        "date": "2026-12-09"
       },
       {
-        "title": "Reddit Is Down 63% on “AI Search-Traffic Panic.” Is 12x Forward Earnings Too Cheap for 53% Growth?",
-        "url": "https://finnhub.io/api/news?id=9162699e87d4d77eeb9e7dc4540d887eac8442d91ff0a5667de9859282d24f04",
+        "title": "Bloom Energy (BE) Stock Could Be Reasonable Given Its Cash Flow Outlook",
+        "url": "https://finnhub.io/api/news?id=63d146978879f4db865a50db804fb9b84d02ce3566a9d1a70b858069a88acef8",
         "source": "Yahoo",
-        "date": "2026-12-04"
+        "date": "2026-12-09"
       },
       {
-        "title": "Reddit, Elon Musk’s X Received Social Security Numbers, Other Sensitive Applicant Data From US Banks: Report",
-        "url": "https://finnhub.io/api/news?id=09ad8c0adf42edf0da0a8b3edb154b60dc6e07cdc7bb51ec866fe188ccefe960",
-        "source": "Benzinga",
-        "date": "2026-12-04"
+        "title": "Prediction: Bloom Energy Stock Could Have Another Big Year After 3 Guidance Raises",
+        "url": "https://finnhub.io/api/news?id=7d9e9853ab228af8e57b2be2ebeb47571bc79c180d456299003db9f3164050e3",
+        "source": "Yahoo",
+        "date": "2026-12-09"
       },
       {
-        "title": "A TikTok Video Brought This Candle Business 2,100 Orders Overnight. Now the Owner Is Panicking",
-        "url": "https://finnhub.io/api/news?id=47f8be85f89e7f10617e364726c024842c26669aa34940009b8c40611e56b8f9",
+        "title": "SpaceX Just Named This Industrial Stock in Plans for a $24 Billion AI Data Center",
+        "url": "https://finnhub.io/api/news?id=8123de44fb701bfa6a30ca1668f30f4e3adc4433e0786e1c32efdccffda8d0b3",
         "source": "Yahoo",
-        "date": "2026-12-04"
+        "date": "2026-12-09"
       },
       {
-        "title": "Pinterest vs. Reddit: Which Social Media Stock Is a Better Buy for 2027?",
-        "url": "https://finnhub.io/api/news?id=642804bd1e4e2922afa2e1c412130921f91db1f00f22836cfb82365c2864e752",
+        "title": "What Can Make Bloom Energy Stock A Buy?",
+        "url": "https://finnhub.io/api/news?id=3dfebfb195aba8062e2517778510ec23f3b28a2bd7fb2b00338e8777d937f21e",
         "source": "Yahoo",
-        "date": "2026-12-03"
+        "date": "2026-12-09"
       }
     ],
     "source": "finnhub",
-    "updatedAt": "2026-12-04T19:17:45.081Z"
+    "updatedAt": "2026-12-10T00:52:41.776Z"
+  },
+  "P": {
+    "sentiment": 0.222,
+    "headlines": [
+      {
+        "title": "S&P 500 Premarket Decliners: LULU, TPL, OKTA Among Losers",
+        "url": "https://finnhub.io/api/news?id=2c5fd93743819f3af3f0b96b67f39e29a2f6854548064bbc8c2d671d6d41e81e",
+        "source": "ChartMill",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "Everpure, Inc. (P) Presents at 10th Annual Wells Fargo TMT Summit Transcript",
+        "url": "https://finnhub.io/api/news?id=a276152a86cd978f9e6332a80c6d9747a4a59ccf64ad6da0696b881211bc5df7",
+        "source": "SeekingAlpha",
+        "date": "2026-12-08"
+      },
+      {
+        "title": "Canaan Reports Cryptocurrency Treasury Of 1,778 BTC And 3,951 ETH; Delivers 83 BTC In January 2026",
+        "url": "https://finnhub.io/api/news?id=b92162e8732fb82c453f5d6ebd24f9724a09d51b61b92023cb5f5d1fca25fd5a",
+        "source": "Benzinga",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "TTEC vs. P: Which Stock Is the Better Value Option?",
+        "url": "https://finnhub.io/api/news?id=4b3ad02eb604c3800cbe18ad2be0529888b48488114460e948590531f9a457f8",
+        "source": "Yahoo",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Benzinga's 'Stock Whisper' Index: Five Stocks Investors Secretly Monitor But Don't Talk About Yet",
+        "url": "https://finnhub.io/api/news?id=1760b7721d1a175ea742ac3d1df736f4ae8229f376d23739da183bef77822f7f",
+        "source": "Benzinga",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Everpure Sees Hyperscaler Revenue Grow as Enterprise Storage Demand Holds Strong",
+        "url": "https://finnhub.io/api/news?id=ece57eda51bc0c0ec73ca822e74fb28a4374ab3f88cdf979b97be2941f44f304",
+        "source": "Yahoo",
+        "date": "2026-12-05"
+      }
+    ],
+    "source": "finnhub",
+    "updatedAt": "2026-12-10T00:58:27.443Z"
+  },
+  "ILMN": {
+    "sentiment": 0.722,
+    "headlines": [
+      {
+        "title": "Children's Hospital Colorado and Illumina Launch Strategic Collaboration to Advance Pediatric Genomic Research",
+        "url": "https://finnhub.io/api/news?id=00d103fc9e52a8dc1cccf70b16b259936a5d023f63e83e4379527bf86133f67e",
+        "source": "Yahoo",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "Synthetic Biology Platforms Market Forecast to Grow from $6.18 Billion (2026) to $22.08 Billion by 2032, Profiling Agilent, Ginkgo Bioworks, Twist Bioscience, Illumina, Codexis & Other Key Players",
+        "url": "https://finnhub.io/api/news?id=4b8d8e449fa79c5b75ff2c1a4eb336b8f9750ff54309c7dc957cd1a67d59ebab",
+        "source": "Yahoo",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "Illumina Ranks No. 3 on Newsweek's America's Most Responsible Companies 2027 List",
+        "url": "https://finnhub.io/api/news?id=a00ec3e3e82b9950180992cc58c530a35398d4d380cf3dd5ced68f42adb9373a",
+        "source": "Yahoo",
+        "date": "2026-12-08"
+      },
+      {
+        "title": "Illumina (ILMN) Stock May Look Reasonable After Expanded FDA Approval",
+        "url": "https://finnhub.io/api/news?id=e3f2857a4761d2b7f2002b1c09e4abfca1e73b4341e51fc2070da4c32b093491",
+        "source": "Yahoo",
+        "date": "2026-12-08"
+      },
+      {
+        "title": "Illumina (ILMN), What Is Behind The Fresh Attention?",
+        "url": "https://finnhub.io/api/news?id=9563a7c4ef77fe3775fde05abbb15c2c971ae1014ed6ff9813041dc81ca7e30d",
+        "source": "Yahoo",
+        "date": "2026-12-08"
+      },
+      {
+        "title": "What Could Illumina (ILMN) FDA Cancer Test Approval Change For Its Oncology Reach?",
+        "url": "https://finnhub.io/api/news?id=675a5cb7b87ce0867019146e3026aa61b240977912b0424b2a30a8d7fa62b271",
+        "source": "Yahoo",
+        "date": "2026-12-08"
+      }
+    ],
+    "source": "finnhub",
+    "updatedAt": "2026-12-10T01:01:57.323Z"
+  },
+  "RDDT": {
+    "sentiment": 0.188,
+    "headlines": [
+      {
+        "title": "Analysts See Pinterest’s Earnings Up 15% in 2027. Is the Stock a Buy Before 2027?",
+        "url": "https://finnhub.io/api/news?id=753df0ec44168f717f7b263049cd84b093cb6bc1bcb55bfad07444570a396144",
+        "source": "Yahoo",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "Reddit (RDDT) Stock Sees Modest Fair Value Cut As Analysts Split On Growth",
+        "url": "https://finnhub.io/api/news?id=71a05681d070d1ef4379e0f7010f34a1a46b34b74ac8cc02f28eec2b010be7bf",
+        "source": "Yahoo",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "3 Stocks That Can Double in 2027 After Being Cut in Half in 2026",
+        "url": "https://finnhub.io/api/news?id=5aabdc2b15b4372d97a7a53ffb5984d0ab34aeaf8c0122084138a4e8b254ab68",
+        "source": "Yahoo",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "SNAP vs RDDT: comparing balance sheets and fundamentals",
+        "url": "https://finnhub.io/api/news?id=28fe2d3cd093da8849a417c85cf9eadb0052185e7c8d3f5f8f2f9bb81b4447c4",
+        "source": "Yahoo",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "Reddit vs. Snap: Which Stock Is a Better Buy for 2027?",
+        "url": "https://finnhub.io/api/news?id=743688b794bbd5e3b0ab5497f6159da40a3a677eae57410c7d9a5c0833bc14a8",
+        "source": "Yahoo",
+        "date": "2026-12-08"
+      },
+      {
+        "title": "Did The Market Read Reddit's Fall Right?",
+        "url": "https://finnhub.io/api/news?id=63c9eb155fb1831b5278165b72730bf491d158eb7ba92dc4f87f56b55a51ecbe",
+        "source": "Yahoo",
+        "date": "2026-12-08"
+      }
+    ],
+    "source": "finnhub",
+    "updatedAt": "2026-12-10T01:08:52.754Z"
   },
   "VMRK": {
-    "sentiment": 0.556,
+    "sentiment": 0.778,
     "headlines": [
+      {
+        "title": "Barclays Maintains Equal-Weight on Vivmark Residential, Raises Price Target to $75",
+        "url": "https://finnhub.io/api/news?id=aef4408bfa8ca2a31d6cb0ceeabcdec85eafca3976389fa6797ecbf21a8ff780",
+        "source": "Benzinga",
+        "date": "2026-12-08"
+      },
+      {
+        "title": "'Twas The Hike Before Christmas",
+        "url": "https://finnhub.io/api/news?id=4cabd745139bc7c2c752b86593970f02ec2182bdab98c70d847fd99949848d54",
+        "source": "SeekingAlpha",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "Is Vivmark Residential (VMRK) Trading At A Discount To Cash Flow?",
+        "url": "https://finnhub.io/api/news?id=c11552139085ea60def90a2a41ba43c01331ab95ae42eb5c27116bf4e365a619",
+        "source": "Yahoo",
+        "date": "2026-12-04"
+      },
       {
         "title": "Is Vivmark Residential (VMRK) Undervalued On Its Latest Dividend Declaration?",
         "url": "https://finnhub.io/api/news?id=685ef7af1275c886cee8da0c1035acef04eabcd343676a5a9e94bb123b6ebbd4",
@@ -21784,75 +21802,81 @@
         "url": "https://finnhub.io/api/news?id=23f59314ed12e0bd8ebf6562ed989e222eabf7df46d761d7c5a057ba81de3b2e",
         "source": "Yahoo",
         "date": "2026-12-03"
-      },
-      {
-        "title": "A $1.5 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
-        "url": "https://finnhub.io/api/news?id=82036d3919d8b3137a4daf0954875b8e2816b9439d7b0663ba33e607cd4d461e",
-        "source": "Yahoo",
-        "date": "2026-12-03"
-      },
-      {
-        "title": "Scotiabank Maintains Sector Perform on Vivmark Residential, Raises Price Target to $68",
-        "url": "https://finnhub.io/api/news?id=7e8dc5adda9ee1f60df3cfe6ea7945be8ecab4bf51d5ad0149794c7cad7582ec",
-        "source": "Benzinga",
-        "date": "2026-12-03"
-      },
-      {
-        "title": "Property Type Round-Up From REITWorld 2026",
-        "url": "https://finnhub.io/api/news?id=d56fb119ef2c9f381d0d44a4879466aaafbce99c66f505c9566e487ecce88340",
-        "source": "SeekingAlpha",
-        "date": "2026-12-01"
       }
     ],
     "source": "finnhub",
-    "updatedAt": "2026-12-04T19:22:18.075Z"
+    "updatedAt": "2026-12-10T01:13:50.372Z"
   },
   "SKYD": {
-    "sentiment": 0.158,
+    "sentiment": -0.043,
     "headlines": [
       {
-        "title": "Skydance Could Cut Up to 8,000 Jobs After Its $111 Billion Warner Bros. Deal. Where Is the Ax Falling?",
-        "url": "https://finnhub.io/api/news?id=7509b9c889e8f4e88808d2ba43e13a027447163a3dd499fe26abe9d1ad774715",
+        "title": "Skydance still planning to cut $6 billion in costs over 3 years, co-CEO Ynon Kreiz says",
+        "url": "https://finnhub.io/api/news?id=4fa01391688805c900b7389f91c2e8a80730cb08587b92122b89656c8324d66b",
+        "source": "Yahoo",
+        "date": "2026-12-08"
+      },
+      {
+        "title": "Skydance Corporation (SKYD) Presents at UBS Global Media and Communications Conference Transcript",
+        "url": "https://finnhub.io/api/news?id=9ddfd0a5a467e773ce46dd71c0960af0fa788a2370e2226912b7622727b50648",
+        "source": "SeekingAlpha",
+        "date": "2026-12-08"
+      },
+      {
+        "title": "A $13 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
+        "url": "https://finnhub.io/api/news?id=22da705469b1c06be5adf9d6e30307fa7cd9be9303ce1ec5466e35dcc9583408",
+        "source": "Yahoo",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Skydance Signs Five-Year Television Content Agreement With France’s Mediawan to Expand International Streaming Offering",
+        "url": "https://finnhub.io/api/news?id=588723b6eaa6ee3ac8da6422a59d531ed90916b802e9b1d417972a413d854f86",
+        "source": "Yahoo",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Skydance Reportedly Weighs Up to 8,000 Warner Bros. Job Cuts. Elizabeth Warren Blames Trump",
+        "url": "https://finnhub.io/api/news?id=ecd985020fea16fb182776da297302a995218300dc68886bd5301d5cda97932c",
+        "source": "Yahoo",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Warner Bros. Employees Face Sobering Reality in 2027(edit1)",
+        "url": "https://finnhub.io/api/news?id=95d2b3b6dfc29c3c4991db252a8eb2e78c105301c730069faafbdeb6a98a251b",
         "source": "Yahoo",
         "date": "2026-12-04"
-      },
-      {
-        "title": "Elizabeth Warren Blasts Trump as Skydance Reportedly Eyes Thousands of Job Cuts, Says He ‘Rubber Stamped’ Paramount-Warner Bros. Merger: ‘I Warned’",
-        "url": "https://finnhub.io/api/news?id=91ac0b5bd47d7080defe0382300c94b5cbc7b59aa9dc1ea9b46931ccd92c28d7",
-        "source": "Benzinga",
-        "date": "2026-12-04"
-      },
-      {
-        "title": "Sector Update: Consumer Stocks Softer Late Afternoon",
-        "url": "https://finnhub.io/api/news?id=c69110818a712d6003eb1cfda4fc2f7e4f058b0d2cecd5156df6534e4a79d336",
-        "source": "Yahoo",
-        "date": "2026-12-03"
-      },
-      {
-        "title": "Staggering number of layoffs from Skydance-Warner Bros. merger revealed: report",
-        "url": "https://finnhub.io/api/news?id=51072af173fc1a91681490077f3e01c2820aeb8cfeecd6e0c8a354503b08a80a",
-        "source": "Yahoo",
-        "date": "2026-12-03"
-      },
-      {
-        "title": "Skydance (SKYD) Stock May Trade At A Discount Following A 70% Fall",
-        "url": "https://finnhub.io/api/news?id=728539328f44c54c27186ecae03b0a844f9d925b18ffdeab7d462ab0553b8e53",
-        "source": "Yahoo",
-        "date": "2026-12-03"
-      },
-      {
-        "title": "Skydance (SKYD) Shares Dropped, So What Is Driving Attention Now?",
-        "url": "https://finnhub.io/api/news?id=e18d012f6ccf98a13fa38d539c709e272fefee973218db2ee75ccfc547ec2eb2",
-        "source": "Yahoo",
-        "date": "2026-12-03"
       }
     ],
     "source": "finnhub",
-    "updatedAt": "2026-12-04T19:18:58.623Z"
+    "updatedAt": "2026-12-10T01:10:17.577Z"
   },
   "TWLO": {
-    "sentiment": 0.55,
+    "sentiment": 0.706,
     "headlines": [
+      {
+        "title": "Twilio (TWLO) Positioned to Monetize AI Agent Activity Across Digital Engagement Channels",
+        "url": "https://finnhub.io/api/news?id=4011708b4fab0b7408ae7d433afc8a900df6b168e5b700537d3baa0f93cc11b5",
+        "source": "Yahoo",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "Encore Raises $7M to Help AI Coding Agents Safely Ship to Production in Your Own Cloud",
+        "url": "https://finnhub.io/api/news?id=005538d3f1245f162b3e6fdd4c6b88ac58f4741215be33a23b2b30cfffd2d48e",
+        "source": "Yahoo",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "Our Twilio Stock Pick Keeps Rising—and Is Now in the S&P 500. Hold It.",
+        "url": "https://finnhub.io/api/news?id=01816352bd0d0a0daedb4c7e609579b4d14494bf7373c8cc41926c9c88980285",
+        "source": "Yahoo",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "Canaan Reports Cryptocurrency Treasury Of 1,778 BTC And 3,951 ETH; Delivers 83 BTC In January 2026",
+        "url": "https://finnhub.io/api/news?id=b92162e8732fb82c453f5d6ebd24f9724a09d51b61b92023cb5f5d1fca25fd5a",
+        "source": "Benzinga",
+        "date": "2026-12-07"
+      },
       {
         "title": "Beat-and-Raise Q2 Financial Results Drive Twilio’s (TWLO) Outperformance",
         "url": "https://finnhub.io/api/news?id=822044dfa5c2a4f66c1b6dfe21ecbc0fed4115fe00157bfe20d1528781da7386",
@@ -21864,38 +21888,20 @@
         "url": "https://finnhub.io/api/news?id=174c7b01935e9a3b5192ddafeaa264264568cb61e3b8d62e6ab89f7f53262832",
         "source": "Yahoo",
         "date": "2026-12-03"
-      },
-      {
-        "title": "Twilio Inc. (TWLO) Is a Trending Stock: Facts to Know Before Betting on It",
-        "url": "https://finnhub.io/api/news?id=60091e1c522056a74ed042d9688dcfedc9cc61d75d63334d666d6c92e3768c5b",
-        "source": "Yahoo",
-        "date": "2026-12-03"
-      },
-      {
-        "title": "AI Agents Move to the Center of Software Security and Operations",
-        "url": "https://finnhub.io/api/news?id=12b6384af0bf20435f6d5193f87a22502793d7bec9d4554f3c475388fa78e401",
-        "source": "Yahoo",
-        "date": "2026-12-03"
-      },
-      {
-        "title": "Solid Organic Revenue Growth and Voice AI Adoption Support Bright Outlook for Twilio (TWLO )",
-        "url": "https://finnhub.io/api/news?id=9a98787846a6ca1d2c1764a68a6be3083d9cd5c7d2c87ee049d0976213ff56ae",
-        "source": "Yahoo",
-        "date": "2026-12-02"
-      },
-      {
-        "title": "Is Twilio (TWLO) a Buy as Wall Street Analysts Look Optimistic?",
-        "url": "https://finnhub.io/api/news?id=c86cfd6ecdb971b0fa1c2a5ba92919d60e6789f42b4267a6ca133ca65ce21a0d",
-        "source": "Yahoo",
-        "date": "2026-12-02"
       }
     ],
     "source": "finnhub",
-    "updatedAt": "2026-12-04T19:20:59.666Z"
+    "updatedAt": "2026-12-10T01:12:24.166Z"
   },
   "VYLR": {
-    "sentiment": 0,
+    "sentiment": -1,
     "headlines": [
+      {
+        "title": "Unlocking Shareholder Value: Why Corporate Spinoffs Could Rebound In 2027",
+        "url": "https://finnhub.io/api/news?id=657487e180c0300ef3c0e8dc1df64cacb0c2df33e31eb2dc3a10c6753b7be762",
+        "source": "SeekingAlpha",
+        "date": "2026-12-09"
+      },
       {
         "title": "Argus Research Initiates Coverage of Vylor at Buy",
         "url": "https://finnhub.io/api/news?id=6c13b72e31204cb80231703d2466cf087520c8ca2d683a91b49a351224d62aef",
@@ -21925,16 +21931,10 @@
         "url": "https://finnhub.io/api/news?id=320ecba3544e022a89d8c3a1102c859f59706db7c9212262b88a16715a23dc6f",
         "source": "Yahoo",
         "date": "2026-11-24"
-      },
-      {
-        "title": "Jefferies Initiates Coverage On Vylor with Buy Rating, Announces Price Target of $94",
-        "url": "https://finnhub.io/api/news?id=3b4f494bc07ab2ee04b2b9f26717ebf36ceb5199616619aa1c7bfe1ddacac3af",
-        "source": "Benzinga",
-        "date": "2026-11-24"
       }
     ],
     "source": "finnhub",
-    "updatedAt": "2026-12-04T19:22:24.886Z"
+    "updatedAt": "2026-12-10T01:13:57.939Z"
   },
   "OKTA": {
     "sentiment": 0.455,
