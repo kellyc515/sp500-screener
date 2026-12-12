@@ -49479,133 +49479,69 @@
   "CIEN": {
     "name": "CIENA CORP",
     "sector": "Telephone & Telegraph Apparatus",
-    "roe": 4.03,
-    "debtEquity": 1.057,
-    "secEps": 0.85,
-    "secBookValuePerShare": 21.5554,
-    "revenueGrowth": 18.79,
-    "epsGrowth": 46.55,
-    "fcfGrowth": 76.05,
-    "operatingMargin": 4.14,
-    "marginTrend": -0.01,
+    "roe": 27.04,
+    "debtEquity": 1.03,
+    "secEps": 5.81,
+    "secBookValuePerShare": 22.1374,
+    "revenueGrowth": 35.58,
+    "epsGrowth": 583.53,
+    "fcfGrowth": 2.82,
+    "operatingMargin": 14.93,
+    "marginTrend": 10.79,
     "source": "sec",
-    "updatedAt": "2026-12-11T03:24:14.884Z",
-    "annualFcf": 665292000,
-    "annualFcfPeriodEnd": "2025-11-01",
-    "sharesOutstanding": 141808525,
+    "updatedAt": "2026-12-12T03:23:55.609Z",
+    "annualFcf": 684085000,
+    "annualFcfPeriodEnd": "2026-10-31",
+    "sharesOutstanding": 141751120,
     "sic": 3661,
-    "annualOcf": 806093000,
-    "annualCapex": 140801000,
-    "annualFcfPeriodStart": "2024-11-03",
-    "roic": 4.7244,
-    "fcfConversion": 539.4055,
+    "annualOcf": 943882000,
+    "annualCapex": 259797000,
+    "annualFcfPeriodStart": "2025-11-02",
+    "roic": 22.6241,
+    "fcfConversion": 80.6123,
     "roicAudit": {
       "reason": null,
       "period": {
-        "start": "2024-11-03",
-        "end": "2025-11-01"
+        "start": "2025-11-02",
+        "end": "2026-10-31"
       },
       "operatingIncome": {
-        "start": "2024-11-03",
-        "end": "2025-11-01",
-        "value": 197531000,
-        "fy": 2025,
+        "start": "2025-11-02",
+        "end": "2026-10-31",
+        "value": 965486000,
+        "fy": 2026,
         "fp": "FY",
         "form": "10-K",
-        "filed": "2025-12-12",
-        "accn": "0001628280-25-056698",
-        "frame": "CY2025",
+        "filed": "2026-12-11",
+        "accn": "0001628280-26-078523",
+        "frame": "CY2026",
         "tagName": "OperatingIncomeLoss"
       },
       "taxExpense": {
-        "start": "2024-11-03",
-        "end": "2025-11-01",
-        "value": 32949000,
-        "fy": 2025,
+        "start": "2025-11-02",
+        "end": "2026-10-31",
+        "value": 125354000,
+        "fy": 2026,
         "fp": "FY",
         "form": "10-K",
-        "filed": "2025-12-12",
-        "accn": "0001628280-25-056698",
-        "frame": "CY2025",
+        "filed": "2026-12-11",
+        "accn": "0001628280-26-078523",
+        "frame": "CY2026",
         "tagName": "IncomeTaxExpenseBenefit"
       },
       "pretaxIncome": {
-        "start": "2024-11-03",
-        "end": "2025-11-01",
-        "value": 156287000,
-        "fy": 2025,
+        "start": "2025-11-02",
+        "end": "2026-10-31",
+        "value": 973965000,
+        "fy": 2026,
         "fp": "FY",
         "form": "10-K",
-        "filed": "2025-12-12",
-        "accn": "0001628280-25-056698",
-        "frame": "CY2025",
+        "filed": "2026-12-11",
+        "accn": "0001628280-26-078523",
+        "frame": "CY2026",
         "tagName": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest"
       },
       "begin": {
-        "targetDate": "2024-11-02",
-        "debt": {
-          "value": 1544774000,
-          "reason": null,
-          "method": [
-            "LongTermDebtCurrent",
-            "LongTermDebtNoncurrent"
-          ],
-          "facts": [
-            {
-              "value": 11700000,
-              "end": "2024-11-02",
-              "form": "10-K",
-              "filed": "2025-12-12",
-              "accn": "0001628280-25-056698",
-              "frame": "CY2024Q3I",
-              "offsetDays": 0,
-              "tagName": "LongTermDebtCurrent"
-            },
-            {
-              "value": 1533074000,
-              "end": "2024-11-02",
-              "form": "10-K",
-              "filed": "2025-12-12",
-              "accn": "0001628280-25-056698",
-              "frame": "CY2024Q3I",
-              "offsetDays": 0,
-              "tagName": "LongTermDebtNoncurrent"
-            }
-          ]
-        },
-        "equity": {
-          "value": 2816138000,
-          "end": "2024-11-02",
-          "form": "10-K",
-          "filed": "2025-12-12",
-          "accn": "0001628280-25-056698",
-          "frame": null,
-          "offsetDays": 0,
-          "tagName": "StockholdersEquity"
-        },
-        "cash": {
-          "value": 934863000,
-          "end": "2024-11-02",
-          "form": "10-K",
-          "filed": "2025-12-12",
-          "accn": "0001628280-25-056698",
-          "frame": "CY2024Q3I",
-          "offsetDays": 0,
-          "tagName": "CashAndCashEquivalentsAtCarryingValue"
-        },
-        "assets": {
-          "value": 5641337000,
-          "end": "2024-11-02",
-          "form": "10-K",
-          "filed": "2025-12-12",
-          "accn": "0001628280-25-056698",
-          "frame": "CY2024Q3I",
-          "offsetDays": 0,
-          "tagName": "Assets"
-        },
-        "investedCapital": 3426049000
-      },
-      "end": {
         "targetDate": "2025-11-01",
         "debt": {
           "value": 1535738000,
@@ -49619,9 +49555,9 @@
               "value": 11580000,
               "end": "2025-11-01",
               "form": "10-K",
-              "filed": "2025-12-12",
-              "accn": "0001628280-25-056698",
-              "frame": null,
+              "filed": "2026-12-11",
+              "accn": "0001628280-26-078523",
+              "frame": "CY2025Q3I",
               "offsetDays": 0,
               "tagName": "LongTermDebtCurrent"
             },
@@ -49629,9 +49565,9 @@
               "value": 1524158000,
               "end": "2025-11-01",
               "form": "10-K",
-              "filed": "2025-12-12",
-              "accn": "0001628280-25-056698",
-              "frame": null,
+              "filed": "2026-12-11",
+              "accn": "0001628280-26-078523",
+              "frame": "CY2025Q3I",
               "offsetDays": 0,
               "tagName": "LongTermDebtNoncurrent"
             }
@@ -49641,9 +49577,9 @@
           "value": 2729323000,
           "end": "2025-11-01",
           "form": "10-K",
-          "filed": "2025-12-12",
-          "accn": "0001628280-25-056698",
-          "frame": null,
+          "filed": "2026-12-11",
+          "accn": "0001628280-26-078523",
+          "frame": "CY2025Q3I",
           "offsetDays": 0,
           "tagName": "StockholdersEquity"
         },
@@ -49651,9 +49587,9 @@
           "value": 1091952000,
           "end": "2025-11-01",
           "form": "10-K",
-          "filed": "2025-12-12",
-          "accn": "0001628280-25-056698",
-          "frame": null,
+          "filed": "2026-12-11",
+          "accn": "0001628280-26-078523",
+          "frame": "CY2025Q3I",
           "offsetDays": 0,
           "tagName": "CashAndCashEquivalentsAtCarryingValue"
         },
@@ -49661,122 +49597,235 @@
           "value": 5864667000,
           "end": "2025-11-01",
           "form": "10-K",
-          "filed": "2025-12-12",
-          "accn": "0001628280-25-056698",
-          "frame": null,
+          "filed": "2026-12-11",
+          "accn": "0001628280-26-078523",
+          "frame": "CY2025Q3I",
           "offsetDays": 0,
           "tagName": "Assets"
         },
         "investedCapital": 3173109000
       },
-      "effectiveTaxRate": 0.21082367695329746,
-      "averageInvestedCapital": 3299579000,
-      "averageAssets": 5753002000,
-      "nopat": 155886788.26773822,
-      "rawValue": 4.724444793342976
+      "end": {
+        "targetDate": "2026-10-31",
+        "debt": {
+          "value": 3232126000,
+          "reason": null,
+          "method": [
+            "LongTermDebtCurrent",
+            "LongTermDebtNoncurrent"
+          ],
+          "facts": [
+            {
+              "value": 0,
+              "end": "2026-10-31",
+              "form": "10-K",
+              "filed": "2026-12-11",
+              "accn": "0001628280-26-078523",
+              "frame": "CY2026Q3I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtCurrent"
+            },
+            {
+              "value": 3232126000,
+              "end": "2026-10-31",
+              "form": "10-K",
+              "filed": "2026-12-11",
+              "accn": "0001628280-26-078523",
+              "frame": "CY2026Q3I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtNoncurrent"
+            }
+          ]
+        },
+        "equity": {
+          "value": 3138000000,
+          "end": "2026-10-31",
+          "form": "10-K",
+          "filed": "2026-12-11",
+          "accn": "0001628280-26-078523",
+          "frame": "CY2026Q3I",
+          "offsetDays": 0,
+          "tagName": "StockholdersEquity"
+        },
+        "cash": {
+          "value": 2106710000,
+          "end": "2026-10-31",
+          "form": "10-K",
+          "filed": "2026-12-11",
+          "accn": "0001628280-26-078523",
+          "frame": "CY2026Q3I",
+          "offsetDays": 0,
+          "tagName": "CashAndCashEquivalentsAtCarryingValue"
+        },
+        "assets": {
+          "value": 8239508000,
+          "end": "2026-10-31",
+          "form": "10-K",
+          "filed": "2026-12-11",
+          "accn": "0001628280-26-078523",
+          "frame": "CY2026Q3I",
+          "offsetDays": 0,
+          "tagName": "Assets"
+        },
+        "investedCapital": 4263416000
+      },
+      "effectiveTaxRate": 0.12870483025570734,
+      "averageInvestedCapital": 3718262500,
+      "averageAssets": 7052087500,
+      "nopat": 841223288.2557381,
+      "rawValue": 22.624096288407237
     },
     "fcfConversionAudit": {
       "reason": null,
       "period": {
-        "start": "2024-11-03",
-        "end": "2025-11-01"
+        "start": "2025-11-02",
+        "end": "2026-10-31"
       },
       "operatingCashFlow": {
-        "start": "2024-11-03",
-        "end": "2025-11-01",
-        "value": 806093000,
-        "fy": 2025,
+        "start": "2025-11-02",
+        "end": "2026-10-31",
+        "value": 943882000,
+        "fy": 2026,
         "fp": "FY",
         "form": "10-K",
-        "filed": "2025-12-12",
-        "accn": "0001628280-25-056698",
-        "frame": "CY2025",
+        "filed": "2026-12-11",
+        "accn": "0001628280-26-078523",
+        "frame": "CY2026",
         "tagName": "NetCashProvidedByUsedInOperatingActivities"
       },
       "capex": {
-        "start": "2024-11-03",
-        "end": "2025-11-01",
-        "value": 140801000,
-        "fy": 2025,
+        "start": "2025-11-02",
+        "end": "2026-10-31",
+        "value": 259797000,
+        "fy": 2026,
         "fp": "FY",
         "form": "10-K",
-        "filed": "2025-12-12",
-        "accn": "0001628280-25-056698",
-        "frame": "CY2025",
+        "filed": "2026-12-11",
+        "accn": "0001628280-26-078523",
+        "frame": "CY2026",
         "tagName": "PaymentsToAcquirePropertyPlantAndEquipment"
       },
       "netIncome": {
-        "start": "2024-11-03",
-        "end": "2025-11-01",
-        "value": 123338000,
-        "fy": 2025,
+        "start": "2025-11-02",
+        "end": "2026-10-31",
+        "value": 848611000,
+        "fy": 2026,
         "fp": "FY",
         "form": "10-K",
-        "filed": "2025-12-12",
-        "accn": "0001628280-25-056698",
-        "frame": "CY2025",
+        "filed": "2026-12-11",
+        "accn": "0001628280-26-078523",
+        "frame": "CY2026",
         "tagName": "NetIncomeLoss"
       },
       "revenue": {
-        "start": "2024-11-03",
-        "end": "2025-11-01",
-        "value": 4769507000,
+        "start": "2025-11-02",
+        "end": "2026-10-31",
+        "value": 6466491000,
         "sourceTag": "Revenues",
-        "fy": 2025,
+        "fy": 2026,
         "fp": "FY",
         "form": "10-K",
-        "filed": "2025-12-12",
-        "accn": "0001628280-25-056698",
-        "frame": "CY2025"
+        "filed": "2026-12-11",
+        "accn": "0001628280-26-078523",
+        "frame": "CY2026"
       },
-      "revenueFloor": 4769507,
-      "annualFcf": 665292000,
-      "rawValue": 539.4055360067457
+      "revenueFloor": 6466491,
+      "annualFcf": 684085000,
+      "rawValue": 80.61231824711204
     },
     "displayQualityUpdatedAt": "2026-08-17T00:54:09.588Z",
-    "basicShareChange": -1.7234,
+    "basicShareChange": 0.0176,
     "basicShareChangeAudit": {
       "reason": null,
       "concept": "WeightedAverageNumberOfSharesOutstandingBasic",
       "unit": "shares",
       "current": {
-        "value": 142221000,
-        "start": "2024-11-03",
-        "end": "2025-11-01",
+        "value": 142246000,
+        "start": "2025-11-02",
+        "end": "2026-10-31",
         "durationDays": 363,
-        "fy": 2025,
+        "fy": 2026,
         "fp": "FY",
         "form": "10-K",
-        "filed": "2025-12-12",
-        "accn": "0001628280-25-056698",
-        "frame": "CY2025",
+        "filed": "2026-12-11",
+        "accn": "0001628280-26-078523",
+        "frame": "CY2026",
         "duplicateCount": 1,
         "duplicatesAgree": true
       },
       "prior": {
-        "value": 144715000,
-        "start": "2023-10-29",
-        "end": "2024-11-02",
-        "durationDays": 370,
-        "fy": 2025,
+        "value": 142221000,
+        "start": "2024-11-03",
+        "end": "2025-11-01",
+        "durationDays": 363,
+        "fy": 2026,
         "fp": "FY",
         "form": "10-K",
-        "filed": "2025-12-12",
-        "accn": "0001628280-25-056698",
-        "frame": "CY2024",
+        "filed": "2026-12-11",
+        "accn": "0001628280-26-078523",
+        "frame": "CY2025",
         "duplicateCount": 1,
         "duplicatesAgree": true
       },
-      "rawValue": -1.72338734754518,
-      "accession": "0001628280-25-056698",
-      "filingDate": "2025-12-12",
+      "rawValue": 0.017578276063301423,
+      "accession": "0001628280-26-078523",
+      "filingDate": "2026-12-11",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-11",
-      "currentPeriodAgeDays": 405,
+      "asOfDate": "2026-12-12",
+      "currentPeriodAgeDays": 42,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:01:07.448Z",
     "netDebtBalanceCandidates": [
+      {
+        "date": "2026-10-31",
+        "form": "10-K",
+        "filed": "2026-12-11",
+        "accession": "0001628280-26-078523",
+        "assets": 8239508000,
+        "debt": {
+          "value": 3232126000,
+          "reason": null,
+          "method": [
+            "LongTermDebtCurrent",
+            "LongTermDebtNoncurrent"
+          ],
+          "facts": [
+            {
+              "value": 0,
+              "end": "2026-10-31",
+              "form": "10-K",
+              "filed": "2026-12-11",
+              "accn": "0001628280-26-078523",
+              "frame": "CY2026Q3I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtCurrent"
+            },
+            {
+              "value": 3232126000,
+              "end": "2026-10-31",
+              "form": "10-K",
+              "filed": "2026-12-11",
+              "accn": "0001628280-26-078523",
+              "frame": "CY2026Q3I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtNoncurrent"
+            }
+          ]
+        },
+        "cash": {
+          "value": 2106710000,
+          "end": "2026-10-31",
+          "form": "10-K",
+          "filed": "2026-12-11",
+          "accn": "0001628280-26-078523",
+          "frame": "CY2026Q3I",
+          "offsetDays": 0,
+          "tagName": "CashAndCashEquivalentsAtCarryingValue"
+        },
+        "netDebt": 1125416000,
+        "reason": null
+      },
       {
         "date": "2026-08-01",
         "form": "10-Q",
@@ -49926,9 +49975,9 @@
       },
       {
         "date": "2025-11-01",
-        "form": "10-Q",
-        "filed": "2026-09-03",
-        "accession": "0001628280-26-060361",
+        "form": "10-K",
+        "filed": "2026-12-11",
+        "accession": "0001628280-26-078523",
         "assets": 5864667000,
         "debt": {
           "value": 1535738000,
@@ -49941,9 +49990,9 @@
             {
               "value": 11580000,
               "end": "2025-11-01",
-              "form": "10-Q",
-              "filed": "2026-09-03",
-              "accn": "0001628280-26-060361",
+              "form": "10-K",
+              "filed": "2026-12-11",
+              "accn": "0001628280-26-078523",
               "frame": "CY2025Q3I",
               "offsetDays": 0,
               "tagName": "LongTermDebtCurrent"
@@ -49951,9 +50000,9 @@
             {
               "value": 1524158000,
               "end": "2025-11-01",
-              "form": "10-Q",
-              "filed": "2026-09-03",
-              "accn": "0001628280-26-060361",
+              "form": "10-K",
+              "filed": "2026-12-11",
+              "accn": "0001628280-26-078523",
               "frame": "CY2025Q3I",
               "offsetDays": 0,
               "tagName": "LongTermDebtNoncurrent"
@@ -49963,9 +50012,9 @@
         "cash": {
           "value": 1091952000,
           "end": "2025-11-01",
-          "form": "10-Q",
-          "filed": "2026-09-03",
-          "accn": "0001628280-26-060361",
+          "form": "10-K",
+          "filed": "2026-12-11",
+          "accn": "0001628280-26-078523",
           "frame": "CY2025Q3I",
           "offsetDays": 0,
           "tagName": "CashAndCashEquivalentsAtCarryingValue"
@@ -50023,8 +50072,8 @@
         "reason": null
       }
     ],
-    "lastFiledDate": "2026-09-03",
-    "nextExpectedFilingDate": "2026-12-03"
+    "lastFiledDate": "2026-12-11",
+    "nextExpectedFilingDate": "2027-03-12"
   },
   "CI": {
     "name": "Cigna Group",
@@ -135325,24 +135374,24 @@
   "KR": {
     "name": "KROGER CO",
     "sector": "Retail-Grocery Stores",
-    "roe": 17.4,
-    "debtEquity": 2.631,
+    "roe": 18.45,
+    "debtEquity": 2.932,
     "secEps": 1.54,
-    "secBookValuePerShare": 9.8884,
+    "secBookValuePerShare": 9.4494,
     "revenueGrowth": 0.35,
     "epsGrowth": -58.04,
     "operatingMargin": 1.28,
     "marginTrend": -1.34,
     "source": "sec",
-    "updatedAt": "2026-12-08T00:11:46.185Z",
+    "updatedAt": "2026-12-12T03:38:54.055Z",
     "annualFcf": null,
     "annualFcfPeriodEnd": null,
-    "sharesOutstanding": 590588700,
+    "sharesOutstanding": 582895608,
     "sic": 5411,
     "annualOcf": null,
     "annualCapex": null,
     "annualFcfPeriodStart": null,
-    "roic": 8.3332,
+    "roic": 7.9844,
     "fcfConversion": null,
     "roicAudit": {
       "reason": null,
@@ -135453,32 +135502,32 @@
       "end": {
         "targetDate": "2026-01-31",
         "debt": {
-          "value": 15875000000,
+          "value": 17566000000,
           "reason": null,
           "method": [
-            "LongTermDebtCurrent",
-            "LongTermDebtNoncurrent"
+            "LongTermDebtAndCapitalLeaseObligationsCurrent",
+            "LongTermDebtAndCapitalLeaseObligations"
           ],
           "facts": [
             {
-              "value": 1366000000,
+              "value": 1802000000,
               "end": "2026-01-31",
-              "form": "10-K",
-              "filed": "2026-03-31",
-              "accn": "0001104659-26-037723",
-              "frame": null,
+              "form": "10-Q",
+              "filed": "2026-12-11",
+              "accn": "0001104659-26-136547",
+              "frame": "CY2025Q4I",
               "offsetDays": 0,
-              "tagName": "LongTermDebtCurrent"
+              "tagName": "LongTermDebtAndCapitalLeaseObligationsCurrent"
             },
             {
-              "value": 14509000000,
+              "value": 15764000000,
               "end": "2026-01-31",
-              "form": "10-K",
-              "filed": "2026-03-31",
-              "accn": "0001104659-26-037723",
-              "frame": null,
+              "form": "10-Q",
+              "filed": "2026-12-11",
+              "accn": "0001104659-26-136547",
+              "frame": "CY2025Q4I",
               "offsetDays": 0,
-              "tagName": "LongTermDebtNoncurrent"
+              "tagName": "LongTermDebtAndCapitalLeaseObligations"
             }
           ]
         },
@@ -135512,13 +135561,13 @@
           "offsetDays": 0,
           "tagName": "Assets"
         },
-        "investedCapital": 18477000000
+        "investedCapital": 20168000000
       },
       "effectiveTaxRate": 0.14666666666666667,
-      "averageInvestedCapital": 19354000000,
+      "averageInvestedCapital": 20199500000,
       "averageAssets": 51284500000,
       "nopat": 1612800000,
-      "rawValue": 8.333161103647825
+      "rawValue": 7.984356048417041
     },
     "fcfConversionAudit": {
       "reason": "missing matching-period CapEx, net income, or revenue",
@@ -135602,12 +135651,61 @@
       "accession": "0001104659-26-037723",
       "filingDate": "2026-03-31",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-08",
-      "currentPeriodAgeDays": 311,
+      "asOfDate": "2026-12-12",
+      "currentPeriodAgeDays": 315,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:02:42.079Z",
     "netDebtBalanceCandidates": [
+      {
+        "date": "2026-11-07",
+        "form": "10-Q",
+        "filed": "2026-12-11",
+        "accession": "0001104659-26-136547",
+        "assets": 49992000000,
+        "debt": {
+          "value": 17743000000,
+          "reason": null,
+          "method": [
+            "LongTermDebtAndCapitalLeaseObligationsCurrent",
+            "LongTermDebtAndCapitalLeaseObligations"
+          ],
+          "facts": [
+            {
+              "value": 1008000000,
+              "end": "2026-11-07",
+              "form": "10-Q",
+              "filed": "2026-12-11",
+              "accn": "0001104659-26-136547",
+              "frame": "CY2026Q3I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtAndCapitalLeaseObligationsCurrent"
+            },
+            {
+              "value": 16735000000,
+              "end": "2026-11-07",
+              "form": "10-Q",
+              "filed": "2026-12-11",
+              "accn": "0001104659-26-136547",
+              "frame": "CY2026Q3I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtAndCapitalLeaseObligations"
+            }
+          ]
+        },
+        "cash": {
+          "value": 1310000000,
+          "end": "2026-11-07",
+          "form": "10-Q",
+          "filed": "2026-12-11",
+          "accn": "0001104659-26-136547",
+          "frame": "CY2026Q3I",
+          "offsetDays": 0,
+          "tagName": "CashAndCashEquivalentsAtCarryingValue"
+        },
+        "netDebt": 16433000000,
+        "reason": null
+      },
       {
         "date": "2026-08-15",
         "form": "10-Q",
@@ -135628,7 +135726,7 @@
               "form": "10-Q",
               "filed": "2026-09-18",
               "accn": "0001104659-26-108926",
-              "frame": "CY2026Q3I",
+              "frame": null,
               "offsetDays": 0,
               "tagName": "LongTermDebtCurrent"
             },
@@ -135638,7 +135736,7 @@
               "form": "10-Q",
               "filed": "2026-09-18",
               "accn": "0001104659-26-108926",
-              "frame": "CY2026Q3I",
+              "frame": null,
               "offsetDays": 0,
               "tagName": "LongTermDebtNoncurrent"
             }
@@ -135650,7 +135748,7 @@
           "form": "10-Q",
           "filed": "2026-09-18",
           "accn": "0001104659-26-108926",
-          "frame": "CY2026Q3I",
+          "frame": null,
           "offsetDays": 0,
           "tagName": "CashAndCashEquivalentsAtCarryingValue"
         },
@@ -135709,36 +135807,36 @@
       {
         "date": "2026-01-31",
         "form": "10-Q",
-        "filed": "2026-09-18",
-        "accession": "0001104659-26-108926",
+        "filed": "2026-12-11",
+        "accession": "0001104659-26-136547",
         "assets": 49953000000,
         "debt": {
-          "value": 15875000000,
+          "value": 17566000000,
           "reason": null,
           "method": [
-            "LongTermDebtCurrent",
-            "LongTermDebtNoncurrent"
+            "LongTermDebtAndCapitalLeaseObligationsCurrent",
+            "LongTermDebtAndCapitalLeaseObligations"
           ],
           "facts": [
             {
-              "value": 1366000000,
+              "value": 1802000000,
               "end": "2026-01-31",
               "form": "10-Q",
-              "filed": "2026-09-18",
-              "accn": "0001104659-26-108926",
+              "filed": "2026-12-11",
+              "accn": "0001104659-26-136547",
               "frame": "CY2025Q4I",
               "offsetDays": 0,
-              "tagName": "LongTermDebtCurrent"
+              "tagName": "LongTermDebtAndCapitalLeaseObligationsCurrent"
             },
             {
-              "value": 14509000000,
+              "value": 15764000000,
               "end": "2026-01-31",
               "form": "10-Q",
-              "filed": "2026-09-18",
-              "accn": "0001104659-26-108926",
+              "filed": "2026-12-11",
+              "accn": "0001104659-26-136547",
               "frame": "CY2025Q4I",
               "offsetDays": 0,
-              "tagName": "LongTermDebtNoncurrent"
+              "tagName": "LongTermDebtAndCapitalLeaseObligations"
             }
           ]
         },
@@ -135746,13 +135844,13 @@
           "value": 3334000000,
           "end": "2026-01-31",
           "form": "10-Q",
-          "filed": "2026-09-18",
-          "accn": "0001104659-26-108926",
+          "filed": "2026-12-11",
+          "accn": "0001104659-26-136547",
           "frame": "CY2025Q4I",
           "offsetDays": 0,
           "tagName": "CashAndCashEquivalentsAtCarryingValue"
         },
-        "netDebt": 12541000000,
+        "netDebt": 14232000000,
         "reason": null
       },
       {
@@ -135854,8 +135952,8 @@
         "reason": null
       }
     ],
-    "lastFiledDate": "2026-09-18",
-    "nextExpectedFilingDate": "2026-12-18"
+    "lastFiledDate": "2026-12-11",
+    "nextExpectedFilingDate": "2027-03-12"
   },
   "LHX": {
     "name": "L3HARRIS TECHNOLOGIES, INC. /DE/",
