@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-15T07:33:51.358Z"
+    "updatedAt": "2026-12-16T04:43:45.216Z"
   },
   "trades": [
     {
@@ -28,6 +28,19 @@
       "transactionDate": "2026-12-09",
       "disclosureDate": "2026-12-10",
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf"
+    },
+    {
+      "id": "https://efdsearch.senate.gov/search/view/ptr/8025fb1f-7af2-4781-8bfc-4e6baa319996/|WFC|2026-12-01|Purchase|$15,001 - $50,000",
+      "chamber": "Senate",
+      "ticker": "WFC",
+      "member": "Mitch McConnell",
+      "district": "KY",
+      "assetDescription": "Wells Fargo & Company Common Stock",
+      "type": "Purchase",
+      "amount": "$15,001 - $50,000",
+      "transactionDate": "2026-12-01",
+      "disclosureDate": "2026-12-15",
+      "link": "https://efdsearch.senate.gov/search/view/ptr/8025fb1f-7af2-4781-8bfc-4e6baa319996/"
     },
     {
       "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf|BEP|2026-11-30|Purchase|$1,001 - $15,000",
@@ -80,6 +93,45 @@
       "transactionDate": "2026-11-30",
       "disclosureDate": "2026-12-08",
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf|C|2026-11-30|Sale|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "C",
+      "member": "Jonathan Jackson",
+      "district": "IL01",
+      "assetDescription": "Citigroup Inc",
+      "type": "Sale",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-30",
+      "disclosureDate": "2026-12-14",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf|ELF|2026-11-30|Purchase|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "ELF",
+      "member": "Jonathan Jackson",
+      "district": "IL01",
+      "assetDescription": "e.l.f. Beauty Inc",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-30",
+      "disclosureDate": "2026-12-14",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf|WMB|2026-11-30|Sale|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "WMB",
+      "member": "Jonathan Jackson",
+      "district": "IL01",
+      "assetDescription": "The Williams Cos Inc",
+      "type": "Sale",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-30",
+      "disclosureDate": "2026-12-14",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
     },
     {
       "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf|HD|2026-11-24|Sale|$1,001 - $15,000",
@@ -238,6 +290,19 @@
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036883.pdf"
     },
     {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf|PANW|2026-11-19|Purchase|$15,001 - $50,000",
+      "chamber": "House",
+      "ticker": "PANW",
+      "member": "Jonathan Jackson",
+      "district": "IL01",
+      "assetDescription": "Palo Alto Networks Inc",
+      "type": "Purchase",
+      "amount": "$15,001 - $50,000",
+      "transactionDate": "2026-11-19",
+      "disclosureDate": "2026-12-14",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
+    },
+    {
       "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf|LLY|2026-11-17|Purchase|$1,001 - $15,000",
       "chamber": "House",
       "ticker": "LLY",
@@ -275,6 +340,45 @@
       "transactionDate": "2026-11-17",
       "disclosureDate": "2026-12-10",
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036867.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf|DDOG|2026-11-17|Sale|$15,001 - $50,000",
+      "chamber": "House",
+      "ticker": "DDOG",
+      "member": "Jonathan Jackson",
+      "district": "IL01",
+      "assetDescription": "Datadog Inc",
+      "type": "Sale",
+      "amount": "$15,001 - $50,000",
+      "transactionDate": "2026-11-17",
+      "disclosureDate": "2026-12-14",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf|GH|2026-11-17|Sale|$15,001 - $50,000",
+      "chamber": "House",
+      "ticker": "GH",
+      "member": "Jonathan Jackson",
+      "district": "IL01",
+      "assetDescription": "Guardant Health Inc",
+      "type": "Sale",
+      "amount": "$15,001 - $50,000",
+      "transactionDate": "2026-11-17",
+      "disclosureDate": "2026-12-14",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf|PANW|2026-11-17|Purchase|$50,001 - $100,000",
+      "chamber": "House",
+      "ticker": "PANW",
+      "member": "Jonathan Jackson",
+      "district": "IL01",
+      "assetDescription": "Palo Alto Networks Inc",
+      "type": "Purchase",
+      "amount": "$50,001 - $100,000",
+      "transactionDate": "2026-11-17",
+      "disclosureDate": "2026-12-14",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
     },
     {
       "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036891.pdf|AAPL|2026-11-16|Purchase|$1,001 - $15,000",
@@ -1263,6 +1367,19 @@
       "transactionDate": "2026-11-02",
       "disclosureDate": "2026-11-10",
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf|NVDA|2026-11-02|Sale|$15,001 - $50,000",
+      "chamber": "House",
+      "ticker": "NVDA",
+      "member": "Jonathan Jackson",
+      "district": "IL01",
+      "assetDescription": "NVIDIA Corporation",
+      "type": "Sale",
+      "amount": "$15,001 - $50,000",
+      "transactionDate": "2026-11-02",
+      "disclosureDate": "2026-12-14",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
     },
     {
       "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf|ZBH|2026-10-30|Sale|$1,001 - $15,000",
