@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-17T16:28:44.759Z"
+    "updatedAt": "2026-12-18T16:44:16.731Z"
   },
   "trades": [
     {
@@ -171,6 +171,32 @@
       "transactionDate": "2026-11-30",
       "disclosureDate": "2026-12-14",
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf|SYK|2026-11-30|Sale|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "SYK",
+      "member": "Thomas Kean",
+      "district": "NJ07",
+      "assetDescription": "Stryker Corp",
+      "type": "Sale",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-30",
+      "disclosureDate": "2026-12-17",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf|AKAM|2026-11-25|Purchase|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "AKAM",
+      "member": "Thomas Kean",
+      "district": "NJ07",
+      "assetDescription": "AKAMAI TECHNOLOGIES Inc",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-25",
+      "disclosureDate": "2026-12-17",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf"
     },
     {
       "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf|HD|2026-11-24|Sale|$1,001 - $15,000",
@@ -769,6 +795,32 @@
       "transactionDate": "2026-11-10",
       "disclosureDate": "2026-12-08",
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf|FIS|2026-11-10|Sale|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "FIS",
+      "member": "Thomas Kean",
+      "district": "NJ07",
+      "assetDescription": "Fidelity National Information Services Inc",
+      "type": "Sale",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-10",
+      "disclosureDate": "2026-12-17",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf|TLN|2026-11-10|Purchase|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "TLN",
+      "member": "Thomas Kean",
+      "district": "NJ07",
+      "assetDescription": "Talen Energy Corp",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-10",
+      "disclosureDate": "2026-12-17",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf"
     },
     {
       "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035807.pdf|JBGS|2026-11-09|Sale|$1,001 - $15,000",
@@ -1627,6 +1679,32 @@
       "transactionDate": "2026-11-03",
       "disclosureDate": "2026-12-15",
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf|MTZ|2026-11-03|Purchase|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "MTZ",
+      "member": "Thomas Kean",
+      "district": "NJ07",
+      "assetDescription": "MasTec Inc",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-03",
+      "disclosureDate": "2026-12-17",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf|NVT|2026-11-03|Sale|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "NVT",
+      "member": "Thomas Kean",
+      "district": "NJ07",
+      "assetDescription": "nVent Electric PLC",
+      "type": "Sale",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-03",
+      "disclosureDate": "2026-12-17",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf"
     },
     {
       "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf|BBIO|2026-11-02|Purchase|$1,001 - $15,000",
@@ -15639,19 +15717,6 @@
       "type": "Sale",
       "amount": "$1,001 - $15,000",
       "transactionDate": "2025-11-20",
-      "disclosureDate": "2026-08-24",
-      "link": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/"
-    },
-    {
-      "id": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/|CRM|2025-11-13|Sale|$1,001 - $15,000",
-      "chamber": "Senate",
-      "ticker": "CRM",
-      "member": "John Boozman",
-      "district": "AR",
-      "assetDescription": "salesforce.com Inc",
-      "type": "Sale",
-      "amount": "$1,001 - $15,000",
-      "transactionDate": "2025-11-13",
       "disclosureDate": "2026-08-24",
       "link": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/"
     }
