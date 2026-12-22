@@ -13752,7 +13752,7 @@
     "secBookValuePerShare": 75.0002,
     "revenueGrowth": -1.75,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:35:10.396Z",
+    "updatedAt": "2026-12-22T17:57:45.064Z",
     "annualFcf": null,
     "annualFcfPeriodEnd": null,
     "sharesOutstanding": 518438878,
@@ -13847,8 +13847,8 @@
       "accession": "0000005272-26-000023",
       "filingDate": "2026-02-12",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:00:20.311Z",
@@ -18951,7 +18951,7 @@
     "revenueGrowth": 22.73,
     "epsGrowth": -24.42,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:35:42.495Z",
+    "updatedAt": "2026-12-22T17:58:13.290Z",
     "annualFcf": null,
     "annualFcfPeriodEnd": null,
     "sharesOutstanding": 590432584,
@@ -19046,8 +19046,8 @@
       "accession": "0001858681-26-000013",
       "filingDate": "2026-02-25",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:00:27.075Z",
@@ -19758,7 +19758,7 @@
     "operatingMargin": 32.19,
     "marginTrend": 2.97,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:35:49.014Z",
+    "updatedAt": "2026-12-22T17:58:19.557Z",
     "annualFcf": 6196000000,
     "annualFcfPeriodEnd": "2026-10-25",
     "sharesOutstanding": 787127571,
@@ -20062,8 +20062,8 @@
       "accession": "0001628280-26-078645",
       "filingDate": "2026-12-11",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 51,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 58,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:00:27.762Z",
@@ -22321,7 +22321,7 @@
     "secBookValuePerShare": 37.0699,
     "revenueGrowth": 44.19,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:36:04.021Z",
+    "updatedAt": "2026-12-22T17:58:33.951Z",
     "annualFcf": -1435521000,
     "annualFcfPeriodEnd": "2018-12-31",
     "sharesOutstanding": 103332418,
@@ -25376,17 +25376,17 @@
     "name": "AUTOZONE INC",
     "sector": "Retail-Auto & Home Supply Stores",
     "secEps": 152.55,
-    "secBookValuePerShare": -155.4876,
+    "secBookValuePerShare": -184.2799,
     "revenueGrowth": 7.39,
     "epsGrowth": 5.3,
     "fcfGrowth": 1.42,
     "operatingMargin": 18.31,
     "marginTrend": -0.75,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:36:29.566Z",
+    "updatedAt": "2026-12-22T17:58:56.620Z",
     "annualFcf": 1815530000,
     "annualFcfPeriodEnd": "2026-08-29",
-    "sharesOutstanding": 16094341,
+    "sharesOutstanding": 15891531,
     "sic": 5531,
     "annualOcf": 3249117000,
     "annualCapex": 1433587000,
@@ -25459,7 +25459,7 @@
           "form": "10-K",
           "filed": "2026-10-26",
           "accn": "0001104659-26-118791",
-          "frame": "CY2025Q3I",
+          "frame": null,
           "offsetDays": 0,
           "tagName": "StockholdersEquity"
         },
@@ -25497,7 +25497,7 @@
               "form": "10-K",
               "filed": "2026-10-26",
               "accn": "0001104659-26-118791",
-              "frame": "CY2026Q3I",
+              "frame": null,
               "offsetDays": 0,
               "tagName": "LongTermDebtNoncurrent"
             }
@@ -25509,7 +25509,7 @@
           "form": "10-K",
           "filed": "2026-10-26",
           "accn": "0001104659-26-118791",
-          "frame": "CY2026Q3I",
+          "frame": null,
           "offsetDays": 0,
           "tagName": "StockholdersEquity"
         },
@@ -25519,7 +25519,7 @@
           "form": "10-K",
           "filed": "2026-10-26",
           "accn": "0001104659-26-118791",
-          "frame": "CY2026Q3I",
+          "frame": null,
           "offsetDays": 0,
           "tagName": "CashAndCashEquivalentsAtCarryingValue"
         },
@@ -25529,7 +25529,7 @@
           "form": "10-K",
           "filed": "2026-10-26",
           "accn": "0001104659-26-118791",
-          "frame": "CY2026Q3I",
+          "frame": null,
           "offsetDays": 0,
           "tagName": "Assets"
         },
@@ -25632,17 +25632,52 @@
       "accession": "0001104659-26-118791",
       "filingDate": "2026-10-26",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 108,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 115,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:00:34.860Z",
     "netDebtBalanceCandidates": [
       {
+        "date": "2026-11-21",
+        "form": "10-Q",
+        "filed": "2026-12-18",
+        "accession": "0001104659-26-139127",
+        "assets": 21549644000,
+        "debt": {
+          "value": null,
+          "reason": "incomplete conventional current/noncurrent debt representation",
+          "facts": [
+            {
+              "value": 9282637000,
+              "end": "2026-11-21",
+              "form": "10-Q",
+              "filed": "2026-12-18",
+              "accn": "0001104659-26-139127",
+              "frame": "CY2026Q4I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtNoncurrent"
+            }
+          ]
+        },
+        "cash": {
+          "value": 293050000,
+          "end": "2026-11-21",
+          "form": "10-Q",
+          "filed": "2026-12-18",
+          "accn": "0001104659-26-139127",
+          "frame": "CY2026Q4I",
+          "offsetDays": 0,
+          "tagName": "CashAndCashEquivalentsAtCarryingValue"
+        },
+        "netDebt": null,
+        "reason": "incomplete conventional current/noncurrent debt representation"
+      },
+      {
         "date": "2026-08-29",
-        "form": "10-K",
-        "filed": "2026-10-26",
-        "accession": "0001104659-26-118791",
+        "form": "10-Q",
+        "filed": "2026-12-18",
+        "accession": "0001104659-26-139127",
         "assets": 21630510000,
         "debt": {
           "value": null,
@@ -25651,9 +25686,9 @@
             {
               "value": 9078320000,
               "end": "2026-08-29",
-              "form": "10-K",
-              "filed": "2026-10-26",
-              "accn": "0001104659-26-118791",
+              "form": "10-Q",
+              "filed": "2026-12-18",
+              "accn": "0001104659-26-139127",
               "frame": "CY2026Q3I",
               "offsetDays": 0,
               "tagName": "LongTermDebtNoncurrent"
@@ -25663,9 +25698,9 @@
         "cash": {
           "value": 326115000,
           "end": "2026-08-29",
-          "form": "10-K",
-          "filed": "2026-10-26",
-          "accn": "0001104659-26-118791",
+          "form": "10-Q",
+          "filed": "2026-12-18",
+          "accn": "0001104659-26-139127",
           "frame": "CY2026Q3I",
           "offsetDays": 0,
           "tagName": "CashAndCashEquivalentsAtCarryingValue"
@@ -25814,8 +25849,8 @@
         "reason": "incomplete conventional current/noncurrent debt representation"
       }
     ],
-    "lastFiledDate": "2026-10-26",
-    "nextExpectedFilingDate": "2027-01-25"
+    "lastFiledDate": "2026-12-18",
+    "nextExpectedFilingDate": "2027-03-19"
   },
   "AVB": {
     "name": "AVALONBAY COMMUNITIES INC",
@@ -31578,7 +31613,7 @@
     "operatingMargin": 7.06,
     "marginTrend": 3.36,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:37:07.481Z",
+    "updatedAt": "2026-12-22T17:59:34.309Z",
     "annualFcf": 2424676000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": null,
@@ -31805,8 +31840,8 @@
       "accession": "0001628280-26-012254",
       "filingDate": "2026-02-26",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:00:44.796Z",
@@ -38010,7 +38045,7 @@
     "operatingMargin": 4.9,
     "marginTrend": 1.12,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:37:48.790Z",
+    "updatedAt": "2026-12-22T18:00:10.784Z",
     "annualFcf": 894891000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 115941629,
@@ -38292,8 +38327,8 @@
       "accession": "0001043277-26-000009",
       "filingDate": "2026-02-13",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:00:51.725Z",
@@ -38595,7 +38630,7 @@
     "operatingMargin": 28.17,
     "marginTrend": -0.93,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:37:51.941Z",
+    "updatedAt": "2026-12-22T18:00:14.268Z",
     "annualFcf": 1586910000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 274379000,
@@ -38847,8 +38882,8 @@
       "accession": "0000813672-26-000016",
       "filingDate": "2026-02-19",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:00:52.392Z",
@@ -39320,7 +39355,7 @@
     "epsGrowth": -65.23,
     "fcfGrowth": 54.17,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:37:58.030Z",
+    "updatedAt": "2026-12-22T18:00:21.104Z",
     "annualFcf": 26140000000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 601533153,
@@ -39426,8 +39461,8 @@
       "accession": "0000927628-26-000024",
       "filingDate": "2026-02-19",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:00:53.707Z",
@@ -40276,7 +40311,7 @@
     "operatingMargin": 16.84,
     "marginTrend": 2.56,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:38:04.003Z",
+    "updatedAt": "2026-12-22T18:00:27.382Z",
     "annualFcf": 2607000000,
     "annualFcfPeriodEnd": "2025-11-30",
     "sharesOutstanding": 1344610129,
@@ -40536,8 +40571,8 @@
       "accession": "0000815097-26-000007",
       "filingDate": "2026-01-27",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 380,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 387,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:00:55.259Z",
@@ -44618,7 +44653,7 @@
     "operatingMargin": 1.16,
     "marginTrend": 0.34,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:38:28.176Z",
+    "updatedAt": "2026-12-22T18:00:50.734Z",
     "annualFcf": 3880666000,
     "annualFcfPeriodEnd": "2026-09-30",
     "sharesOutstanding": 190379777,
@@ -44867,8 +44902,8 @@
       "accession": "0001140859-26-000044",
       "filingDate": "2026-11-24",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 76,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 83,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:01:00.871Z",
@@ -48072,7 +48107,7 @@
     "revenueGrowth": -6.79,
     "epsGrowth": -31.79,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:38:48.548Z",
+    "updatedAt": "2026-12-22T18:01:10.704Z",
     "annualFcf": null,
     "annualFcfPeriodEnd": null,
     "sharesOutstanding": 1965421686,
@@ -48167,8 +48202,8 @@
       "accession": "0000093410-26-000078",
       "filingDate": "2026-02-24",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:01:05.713Z",
@@ -48764,7 +48799,7 @@
     "revenueGrowth": 6.54,
     "epsGrowth": 13.13,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:38:58.111Z",
+    "updatedAt": "2026-12-22T18:01:17.346Z",
     "annualFcf": null,
     "annualFcfPeriodEnd": null,
     "sharesOutstanding": 382079222,
@@ -48775,18 +48810,253 @@
     "roic": null,
     "fcfConversion": null,
     "roicAudit": {
-      "reason": "missing SEC company facts"
+      "reason": "excluded financial institution SIC 6000-6499"
     },
     "fcfConversionAudit": {
-      "reason": "missing SEC company facts"
+      "reason": "excluded financial institution SIC 6000-6499",
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      "operatingCashFlow": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "value": 12816000000,
+        "fy": 2025,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-02-27",
+        "accn": "0000896159-26-000005",
+        "frame": "CY2025",
+        "tagName": "NetCashProvidedByUsedInOperatingActivities"
+      },
+      "capex": null,
+      "netIncome": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "value": 10310000000,
+        "fy": 2025,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-02-27",
+        "accn": "0000896159-26-000005",
+        "frame": "CY2025",
+        "tagName": "NetIncomeLoss"
+      },
+      "revenue": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "value": 59402000000,
+        "sourceTag": "Revenues",
+        "fy": 2025,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-02-27",
+        "accn": "0000896159-26-000005",
+        "frame": "CY2025"
+      }
     },
     "displayQualityUpdatedAt": "2026-08-17T00:54:08.519Z",
     "basicShareChange": -1.6274,
     "basicShareChangeAudit": {
-      "reason": "missing SEC company facts"
+      "reason": null,
+      "concept": "WeightedAverageNumberOfSharesOutstandingBasic",
+      "unit": "shares",
+      "current": {
+        "value": 397611884,
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "durationDays": 364,
+        "fy": 2025,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-02-27",
+        "accn": "0000896159-26-000005",
+        "frame": "CY2025",
+        "duplicateCount": 1,
+        "duplicatesAgree": true
+      },
+      "prior": {
+        "value": 404189749,
+        "start": "2024-01-01",
+        "end": "2024-12-31",
+        "durationDays": 365,
+        "fy": 2025,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-02-27",
+        "accn": "0000896159-26-000005",
+        "frame": "CY2024",
+        "duplicateCount": 1,
+        "duplicatesAgree": true
+      },
+      "rawValue": -1.6274200462219057,
+      "accession": "0000896159-26-000005",
+      "filingDate": "2026-02-27",
+      "contradictoryPeriodCount": 0,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
+      "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:01:06.556Z",
-    "netDebtBalanceCandidates": [],
+    "netDebtBalanceCandidates": [
+      {
+        "date": "2026-09-30",
+        "form": "10-Q",
+        "filed": "2026-10-28",
+        "accession": "0000896159-26-000021",
+        "assets": 283509000000,
+        "debt": {
+          "value": null,
+          "reason": "incomplete conventional current/noncurrent debt representation",
+          "facts": [
+            {
+              "value": 668000000,
+              "end": "2026-09-30",
+              "form": "10-Q",
+              "filed": "2026-10-28",
+              "accn": "0000896159-26-000021",
+              "frame": "CY2026Q3I",
+              "offsetDays": 0,
+              "tagName": "ShortTermBorrowings"
+            }
+          ]
+        },
+        "cash": null,
+        "netDebt": null,
+        "reason": "incomplete conventional current/noncurrent debt representation"
+      },
+      {
+        "date": "2026-06-30",
+        "form": "10-Q",
+        "filed": "2026-07-28",
+        "accession": "0000896159-26-000017",
+        "assets": 281322000000,
+        "debt": {
+          "value": null,
+          "reason": "incomplete conventional current/noncurrent debt representation",
+          "facts": [
+            {
+              "value": 663000000,
+              "end": "2026-06-30",
+              "form": "10-Q",
+              "filed": "2026-07-28",
+              "accn": "0000896159-26-000017",
+              "frame": "CY2026Q2I",
+              "offsetDays": 0,
+              "tagName": "ShortTermBorrowings"
+            }
+          ]
+        },
+        "cash": null,
+        "netDebt": null,
+        "reason": "incomplete conventional current/noncurrent debt representation"
+      },
+      {
+        "date": "2026-03-31",
+        "form": "10-Q",
+        "filed": "2026-04-28",
+        "accession": "0000896159-26-000011",
+        "assets": 275456000000,
+        "debt": {
+          "value": null,
+          "reason": "incomplete conventional current/noncurrent debt representation",
+          "facts": [
+            {
+              "value": 1500000000,
+              "end": "2026-03-31",
+              "form": "10-Q",
+              "filed": "2026-04-28",
+              "accn": "0000896159-26-000011",
+              "frame": "CY2026Q1I",
+              "offsetDays": 0,
+              "tagName": "ShortTermBorrowings"
+            }
+          ]
+        },
+        "cash": null,
+        "netDebt": null,
+        "reason": "incomplete conventional current/noncurrent debt representation"
+      },
+      {
+        "date": "2025-12-31",
+        "form": "10-Q",
+        "filed": "2026-10-28",
+        "accession": "0000896159-26-000021",
+        "assets": 272327000000,
+        "debt": {
+          "value": null,
+          "reason": "incomplete conventional current/noncurrent debt representation",
+          "facts": [
+            {
+              "value": 1499000000,
+              "end": "2025-12-31",
+              "form": "10-Q",
+              "filed": "2026-10-28",
+              "accn": "0000896159-26-000021",
+              "frame": "CY2025Q4I",
+              "offsetDays": 0,
+              "tagName": "ShortTermBorrowings"
+            }
+          ]
+        },
+        "cash": null,
+        "netDebt": null,
+        "reason": "incomplete conventional current/noncurrent debt representation"
+      },
+      {
+        "date": "2025-09-30",
+        "form": "10-Q",
+        "filed": "2025-10-27",
+        "accession": "0000896159-25-000017",
+        "assets": 270210000000,
+        "debt": {
+          "value": null,
+          "reason": "incomplete conventional current/noncurrent debt representation",
+          "facts": [
+            {
+              "value": 1499000000,
+              "end": "2025-09-30",
+              "form": "10-Q",
+              "filed": "2025-10-27",
+              "accn": "0000896159-25-000017",
+              "frame": "CY2025Q3I",
+              "offsetDays": 0,
+              "tagName": "ShortTermBorrowings"
+            }
+          ]
+        },
+        "cash": null,
+        "netDebt": null,
+        "reason": "incomplete conventional current/noncurrent debt representation"
+      },
+      {
+        "date": "2025-06-30",
+        "form": "10-Q",
+        "filed": "2025-07-28",
+        "accession": "0000896159-25-000012",
+        "assets": 261563000000,
+        "debt": {
+          "value": null,
+          "reason": "incomplete conventional current/noncurrent debt representation",
+          "facts": [
+            {
+              "value": 1499000000,
+              "end": "2025-06-30",
+              "form": "10-Q",
+              "filed": "2025-07-28",
+              "accn": "0000896159-25-000012",
+              "frame": "CY2025Q2I",
+              "offsetDays": 0,
+              "tagName": "ShortTermBorrowings"
+            }
+          ]
+        },
+        "cash": null,
+        "netDebt": null,
+        "reason": "incomplete conventional current/noncurrent debt representation"
+      }
+    ],
     "lastFiledDate": "2026-10-28",
     "nextExpectedFilingDate": "2027-01-27"
   },
@@ -50607,7 +50877,7 @@
     "operatingMargin": 23.14,
     "marginTrend": 0.32,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:39:24.202Z",
+    "updatedAt": "2026-12-22T18:01:31.878Z",
     "annualFcf": 1881175000,
     "annualFcfPeriodEnd": "2026-05-31",
     "sharesOutstanding": 397075093,
@@ -50618,18 +50888,515 @@
     "roic": 29.4629,
     "fcfConversion": 94.0603,
     "roicAudit": {
-      "reason": "missing SEC company facts"
+      "reason": null,
+      "period": {
+        "start": "2025-06-01",
+        "end": "2026-05-31"
+      },
+      "operatingIncome": {
+        "start": "2025-06-01",
+        "end": "2026-05-31",
+        "value": 2606512000,
+        "fy": 2026,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-07-29",
+        "accn": "0000723254-26-000028",
+        "frame": "CY2025",
+        "tagName": "OperatingIncomeLoss"
+      },
+      "taxExpense": {
+        "start": "2025-06-01",
+        "end": "2026-05-31",
+        "value": 505366000,
+        "fy": 2026,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-07-29",
+        "accn": "0000723254-26-000028",
+        "frame": "CY2025",
+        "tagName": "IncomeTaxExpenseBenefit"
+      },
+      "pretaxIncome": {
+        "start": "2025-06-01",
+        "end": "2026-05-31",
+        "value": 2505334000,
+        "fy": 2026,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-07-29",
+        "accn": "0000723254-26-000028",
+        "frame": "CY2025",
+        "tagName": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest"
+      },
+      "begin": {
+        "targetDate": "2025-05-31",
+        "debt": {
+          "value": 2424999000,
+          "reason": null,
+          "method": [
+            "LongTermDebtCurrent",
+            "LongTermDebtNoncurrent"
+          ],
+          "facts": [
+            {
+              "value": 0,
+              "end": "2025-05-31",
+              "form": "10-K",
+              "filed": "2026-07-29",
+              "accn": "0000723254-26-000028",
+              "frame": "CY2025Q2I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtCurrent"
+            },
+            {
+              "value": 2424999000,
+              "end": "2025-05-31",
+              "form": "10-K",
+              "filed": "2026-07-29",
+              "accn": "0000723254-26-000028",
+              "frame": "CY2025Q2I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtNoncurrent"
+            }
+          ]
+        },
+        "equity": {
+          "value": 4684481000,
+          "end": "2025-05-31",
+          "form": "10-K",
+          "filed": "2026-07-29",
+          "accn": "0000723254-26-000028",
+          "frame": null,
+          "offsetDays": 0,
+          "tagName": "StockholdersEquity"
+        },
+        "cash": {
+          "value": 263973000,
+          "end": "2025-05-31",
+          "form": "10-K",
+          "filed": "2026-07-29",
+          "accn": "0000723254-26-000028",
+          "frame": "CY2025Q2I",
+          "offsetDays": 0,
+          "tagName": "CashAndCashEquivalentsAtCarryingValue"
+        },
+        "assets": {
+          "value": 9825241000,
+          "end": "2025-05-31",
+          "form": "10-K",
+          "filed": "2026-07-29",
+          "accn": "0000723254-26-000028",
+          "frame": "CY2025Q2I",
+          "offsetDays": 0,
+          "tagName": "Assets"
+        },
+        "investedCapital": 6845507000
+      },
+      "end": {
+        "targetDate": "2026-05-31",
+        "debt": {
+          "value": 2428073000,
+          "reason": null,
+          "method": [
+            "LongTermDebtCurrent",
+            "LongTermDebtNoncurrent"
+          ],
+          "facts": [
+            {
+              "value": 998987000,
+              "end": "2026-05-31",
+              "form": "10-K",
+              "filed": "2026-07-29",
+              "accn": "0000723254-26-000028",
+              "frame": null,
+              "offsetDays": 0,
+              "tagName": "LongTermDebtCurrent"
+            },
+            {
+              "value": 1429086000,
+              "end": "2026-05-31",
+              "form": "10-K",
+              "filed": "2026-07-29",
+              "accn": "0000723254-26-000028",
+              "frame": null,
+              "offsetDays": 0,
+              "tagName": "LongTermDebtNoncurrent"
+            }
+          ]
+        },
+        "equity": {
+          "value": 5139887000,
+          "end": "2026-05-31",
+          "form": "10-K",
+          "filed": "2026-07-29",
+          "accn": "0000723254-26-000028",
+          "frame": null,
+          "offsetDays": 0,
+          "tagName": "StockholdersEquity"
+        },
+        "cash": {
+          "value": 289018000,
+          "end": "2026-05-31",
+          "form": "10-K",
+          "filed": "2026-07-29",
+          "accn": "0000723254-26-000028",
+          "frame": null,
+          "offsetDays": 0,
+          "tagName": "CashAndCashEquivalentsAtCarryingValue"
+        },
+        "assets": {
+          "value": 10529140000,
+          "end": "2026-05-31",
+          "form": "10-K",
+          "filed": "2026-07-29",
+          "accn": "0000723254-26-000028",
+          "frame": null,
+          "offsetDays": 0,
+          "tagName": "Assets"
+        },
+        "investedCapital": 7278942000
+      },
+      "effectiveTaxRate": 0.20171601870249636,
+      "averageInvestedCapital": 7062224500,
+      "averageAssets": 10177190500,
+      "nopat": 2080736776.6597188,
+      "rawValue": 29.462908983702214
     },
     "fcfConversionAudit": {
-      "reason": "missing SEC company facts"
+      "reason": null,
+      "period": {
+        "start": "2025-06-01",
+        "end": "2026-05-31"
+      },
+      "operatingCashFlow": {
+        "start": "2025-06-01",
+        "end": "2026-05-31",
+        "value": 2276280000,
+        "fy": 2026,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-07-29",
+        "accn": "0000723254-26-000028",
+        "frame": "CY2025",
+        "tagName": "NetCashProvidedByUsedInOperatingActivities"
+      },
+      "capex": {
+        "start": "2025-06-01",
+        "end": "2026-05-31",
+        "value": 395105000,
+        "fy": 2026,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-07-29",
+        "accn": "0000723254-26-000028",
+        "frame": "CY2025",
+        "tagName": "PaymentsToAcquirePropertyPlantAndEquipment"
+      },
+      "netIncome": {
+        "start": "2025-06-01",
+        "end": "2026-05-31",
+        "value": 1999968000,
+        "fy": 2026,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-07-29",
+        "accn": "0000723254-26-000028",
+        "frame": null,
+        "tagName": "NetIncomeLoss"
+      },
+      "revenue": {
+        "start": "2025-06-01",
+        "end": "2026-05-31",
+        "value": 11264761000,
+        "sourceTag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "fy": 2026,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-07-29",
+        "accn": "0000723254-26-000028",
+        "frame": "CY2025"
+      },
+      "revenueFloor": 11264761,
+      "annualFcf": 1881175000,
+      "rawValue": 94.06025496407942
     },
     "displayQualityUpdatedAt": "2026-08-17T00:54:11.075Z",
     "basicShareChange": -0.5608,
     "basicShareChangeAudit": {
-      "reason": "missing SEC company facts"
+      "reason": null,
+      "concept": "WeightedAverageNumberOfSharesOutstandingBasic",
+      "unit": "shares",
+      "current": {
+        "value": 401267000,
+        "start": "2025-06-01",
+        "end": "2026-05-31",
+        "durationDays": 364,
+        "fy": 2026,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-07-29",
+        "accn": "0000723254-26-000028",
+        "frame": "CY2025",
+        "duplicateCount": 1,
+        "duplicatesAgree": true
+      },
+      "prior": {
+        "value": 403530000,
+        "start": "2024-06-01",
+        "end": "2025-05-31",
+        "durationDays": 364,
+        "fy": 2026,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-07-29",
+        "accn": "0000723254-26-000028",
+        "frame": "CY2024",
+        "duplicateCount": 1,
+        "duplicatesAgree": true
+      },
+      "rawValue": -0.5608009317770724,
+      "accession": "0000723254-26-000028",
+      "filingDate": "2026-07-29",
+      "contradictoryPeriodCount": 0,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 205,
+      "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:01:09.378Z",
-    "netDebtBalanceCandidates": [],
+    "netDebtBalanceCandidates": [
+      {
+        "date": "2026-08-31",
+        "form": "10-Q",
+        "filed": "2026-10-07",
+        "accession": "0000723254-26-000047",
+        "assets": 10652735000,
+        "debt": {
+          "value": 2428845000,
+          "reason": null,
+          "method": [
+            "LongTermDebtCurrent",
+            "LongTermDebtNoncurrent"
+          ],
+          "facts": [
+            {
+              "value": 999291000,
+              "end": "2026-08-31",
+              "form": "10-Q",
+              "filed": "2026-10-07",
+              "accn": "0000723254-26-000047",
+              "frame": "CY2026Q3I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtCurrent"
+            },
+            {
+              "value": 1429554000,
+              "end": "2026-08-31",
+              "form": "10-Q",
+              "filed": "2026-10-07",
+              "accn": "0000723254-26-000047",
+              "frame": "CY2026Q3I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtNoncurrent"
+            }
+          ]
+        },
+        "cash": {
+          "value": 243599000,
+          "end": "2026-08-31",
+          "form": "10-Q",
+          "filed": "2026-10-07",
+          "accn": "0000723254-26-000047",
+          "frame": "CY2026Q3I",
+          "offsetDays": 0,
+          "tagName": "CashAndCashEquivalentsAtCarryingValue"
+        },
+        "netDebt": 2185246000,
+        "reason": null
+      },
+      {
+        "date": "2026-05-31",
+        "form": "10-Q",
+        "filed": "2026-10-07",
+        "accession": "0000723254-26-000047",
+        "assets": 10529140000,
+        "debt": {
+          "value": 2428073000,
+          "reason": null,
+          "method": [
+            "LongTermDebtCurrent",
+            "LongTermDebtNoncurrent"
+          ],
+          "facts": [
+            {
+              "value": 998987000,
+              "end": "2026-05-31",
+              "form": "10-Q",
+              "filed": "2026-10-07",
+              "accn": "0000723254-26-000047",
+              "frame": "CY2026Q2I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtCurrent"
+            },
+            {
+              "value": 1429086000,
+              "end": "2026-05-31",
+              "form": "10-Q",
+              "filed": "2026-10-07",
+              "accn": "0000723254-26-000047",
+              "frame": "CY2026Q2I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtNoncurrent"
+            }
+          ]
+        },
+        "cash": {
+          "value": 289018000,
+          "end": "2026-05-31",
+          "form": "10-Q",
+          "filed": "2026-10-07",
+          "accn": "0000723254-26-000047",
+          "frame": "CY2026Q2I",
+          "offsetDays": 0,
+          "tagName": "CashAndCashEquivalentsAtCarryingValue"
+        },
+        "netDebt": 2139055000,
+        "reason": null
+      },
+      {
+        "date": "2026-02-28",
+        "form": "10-Q",
+        "filed": "2026-04-07",
+        "accession": "0000723254-26-000012",
+        "assets": 10233721000,
+        "debt": {
+          "value": 2656791000,
+          "reason": null,
+          "method": [
+            "LongTermDebtCurrent",
+            "LongTermDebtNoncurrent"
+          ],
+          "facts": [
+            {
+              "value": 229490000,
+              "end": "2026-02-28",
+              "form": "10-Q",
+              "filed": "2026-04-07",
+              "accn": "0000723254-26-000012",
+              "frame": "CY2026Q1I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtCurrent"
+            },
+            {
+              "value": 2427301000,
+              "end": "2026-02-28",
+              "form": "10-Q",
+              "filed": "2026-04-07",
+              "accn": "0000723254-26-000012",
+              "frame": "CY2026Q1I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtNoncurrent"
+            }
+          ]
+        },
+        "cash": {
+          "value": 183204000,
+          "end": "2026-02-28",
+          "form": "10-Q",
+          "filed": "2026-04-07",
+          "accn": "0000723254-26-000012",
+          "frame": "CY2026Q1I",
+          "offsetDays": 0,
+          "tagName": "CashAndCashEquivalentsAtCarryingValue"
+        },
+        "netDebt": 2473587000,
+        "reason": null
+      },
+      {
+        "date": "2025-11-30",
+        "form": "10-Q",
+        "filed": "2026-01-07",
+        "accession": "0000723254-26-000002",
+        "assets": 10132881000,
+        "debt": {
+          "value": 2977279000,
+          "reason": null,
+          "method": [
+            "LongTermDebtCurrent",
+            "LongTermDebtNoncurrent"
+          ],
+          "facts": [
+            {
+              "value": 550750000,
+              "end": "2025-11-30",
+              "form": "10-Q",
+              "filed": "2026-01-07",
+              "accn": "0000723254-26-000002",
+              "frame": "CY2025Q4I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtCurrent"
+            },
+            {
+              "value": 2426529000,
+              "end": "2025-11-30",
+              "form": "10-Q",
+              "filed": "2026-01-07",
+              "accn": "0000723254-26-000002",
+              "frame": "CY2025Q4I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtNoncurrent"
+            }
+          ]
+        },
+        "cash": {
+          "value": 200842000,
+          "end": "2025-11-30",
+          "form": "10-Q",
+          "filed": "2026-01-07",
+          "accn": "0000723254-26-000002",
+          "frame": "CY2025Q4I",
+          "offsetDays": 0,
+          "tagName": "CashAndCashEquivalentsAtCarryingValue"
+        },
+        "netDebt": 2776437000,
+        "reason": null
+      },
+      {
+        "date": "2025-08-31",
+        "form": "10-Q",
+        "filed": "2026-10-07",
+        "accession": "0000723254-26-000047",
+        "assets": 9837690000,
+        "debt": {
+          "value": null,
+          "reason": "incomplete conventional current/noncurrent debt representation",
+          "facts": [
+            {
+              "value": 2425757000,
+              "end": "2025-08-31",
+              "form": "10-Q",
+              "filed": "2025-10-08",
+              "accn": "0000723254-25-000033",
+              "frame": "CY2025Q3I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtNoncurrent"
+            }
+          ]
+        },
+        "cash": {
+          "value": 138143000,
+          "end": "2025-08-31",
+          "form": "10-Q",
+          "filed": "2025-10-08",
+          "accn": "0000723254-25-000033",
+          "frame": "CY2025Q3I",
+          "offsetDays": 0,
+          "tagName": "CashAndCashEquivalentsAtCarryingValue"
+        },
+        "netDebt": null,
+        "reason": "incomplete conventional current/noncurrent debt representation"
+      }
+    ],
     "lastFiledDate": "2026-10-07",
     "nextExpectedFilingDate": "2027-01-06"
   },
@@ -51717,7 +52484,7 @@
     "epsGrowth": 189.78,
     "fcfGrowth": 57.56,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:39:40.339Z",
+    "updatedAt": "2026-12-22T18:01:43.471Z",
     "annualFcf": 761000000,
     "annualFcfPeriodEnd": "2025-06-30",
     "sharesOutstanding": 121147396,
@@ -51826,8 +52593,8 @@
       "accession": "0000021076-25-000039",
       "filingDate": "2025-08-08",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 533,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 540,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:01:11.397Z",
@@ -60033,7 +60800,7 @@
     "operatingMargin": 14.58,
     "marginTrend": 5.93,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:40:35.347Z",
+    "updatedAt": "2026-12-22T18:02:28.322Z",
     "annualFcf": null,
     "annualFcfPeriodEnd": null,
     "sharesOutstanding": 861401106,
@@ -60319,8 +61086,8 @@
       "accession": "0000024741-26-000124",
       "filingDate": "2026-02-12",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:01:18.391Z",
@@ -61291,7 +62058,7 @@
     "operatingMargin": -2.22,
     "marginTrend": -2.39,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:40:41.535Z",
+    "updatedAt": "2026-12-22T18:02:34.479Z",
     "annualFcf": 123000000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 402337328,
@@ -61540,8 +62307,8 @@
       "accession": "0001057352-26-000020",
       "filingDate": "2026-02-26",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:01:19.831Z",
@@ -61763,20 +62530,20 @@
   "COST": {
     "name": "COSTCO WHOLESALE CORP /NEW",
     "sector": "Retail-Variety Stores",
-    "roe": 25.77,
-    "debtEquity": 0.173,
+    "roe": 38.66,
+    "debtEquity": 0.26,
     "secEps": 20.76,
-    "secBookValuePerShare": 80.7958,
+    "secBookValuePerShare": 53.7797,
     "revenueGrowth": 10.14,
     "epsGrowth": 14,
     "fcfGrowth": 19.71,
     "operatingMargin": 3.85,
     "marginTrend": 0.08,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:40:44.985Z",
+    "updatedAt": "2026-12-22T18:02:37.668Z",
     "annualFcf": 9382000000,
     "annualFcfPeriodEnd": "2026-08-30",
-    "sharesOutstanding": 443129349,
+    "sharesOutstanding": 443773236,
     "sic": 5331,
     "annualOcf": 15817000000,
     "annualCapex": 6435000000,
@@ -61905,7 +62672,7 @@
               "form": "10-K",
               "filed": "2026-10-07",
               "accn": "0000909832-26-000093",
-              "frame": "CY2026Q3I",
+              "frame": null,
               "offsetDays": 0,
               "tagName": "LongTermDebtCurrent"
             },
@@ -61915,7 +62682,7 @@
               "form": "10-K",
               "filed": "2026-10-07",
               "accn": "0000909832-26-000093",
-              "frame": "CY2026Q3I",
+              "frame": null,
               "offsetDays": 0,
               "tagName": "LongTermDebtNoncurrent"
             }
@@ -61927,7 +62694,7 @@
           "form": "10-K",
           "filed": "2026-10-07",
           "accn": "0000909832-26-000093",
-          "frame": "CY2026Q3I",
+          "frame": null,
           "offsetDays": 0,
           "tagName": "StockholdersEquity"
         },
@@ -61937,7 +62704,7 @@
           "form": "10-K",
           "filed": "2026-10-07",
           "accn": "0000909832-26-000093",
-          "frame": "CY2026Q3I",
+          "frame": null,
           "offsetDays": 0,
           "tagName": "CashAndCashEquivalentsAtCarryingValue"
         },
@@ -61947,7 +62714,7 @@
           "form": "10-K",
           "filed": "2026-10-07",
           "accn": "0000909832-26-000093",
-          "frame": "CY2026Q3I",
+          "frame": null,
           "offsetDays": 0,
           "tagName": "Assets"
         },
@@ -62055,17 +62822,66 @@
       "accession": "0000909832-26-000093",
       "filingDate": "2026-10-07",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 107,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 114,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:01:20.201Z",
     "netDebtBalanceCandidates": [
       {
+        "date": "2026-11-22",
+        "form": "10-Q",
+        "filed": "2026-12-16",
+        "accession": "0000909832-26-000185",
+        "assets": 95167000000,
+        "debt": {
+          "value": 6161000000,
+          "reason": null,
+          "method": [
+            "LongTermDebtCurrent",
+            "LongTermDebtNoncurrent"
+          ],
+          "facts": [
+            {
+              "value": 2249000000,
+              "end": "2026-11-22",
+              "form": "10-Q",
+              "filed": "2026-12-16",
+              "accn": "0000909832-26-000185",
+              "frame": "CY2026Q4I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtCurrent"
+            },
+            {
+              "value": 3912000000,
+              "end": "2026-11-22",
+              "form": "10-Q",
+              "filed": "2026-12-16",
+              "accn": "0000909832-26-000185",
+              "frame": "CY2026Q4I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtNoncurrent"
+            }
+          ]
+        },
+        "cash": {
+          "value": 22333000000,
+          "end": "2026-11-22",
+          "form": "10-Q",
+          "filed": "2026-12-16",
+          "accn": "0000909832-26-000185",
+          "frame": "CY2026Q4I",
+          "offsetDays": 0,
+          "tagName": "CashAndCashEquivalentsAtCarryingValue"
+        },
+        "netDebt": -16172000000,
+        "reason": null
+      },
+      {
         "date": "2026-08-30",
-        "form": "10-K",
-        "filed": "2026-10-07",
-        "accession": "0000909832-26-000093",
+        "form": "10-Q",
+        "filed": "2026-12-16",
+        "accession": "0000909832-26-000185",
         "assets": 89045000000,
         "debt": {
           "value": 6162000000,
@@ -62078,9 +62894,9 @@
             {
               "value": 2248000000,
               "end": "2026-08-30",
-              "form": "10-K",
-              "filed": "2026-10-07",
-              "accn": "0000909832-26-000093",
+              "form": "10-Q",
+              "filed": "2026-12-16",
+              "accn": "0000909832-26-000185",
               "frame": "CY2026Q3I",
               "offsetDays": 0,
               "tagName": "LongTermDebtCurrent"
@@ -62088,9 +62904,9 @@
             {
               "value": 3914000000,
               "end": "2026-08-30",
-              "form": "10-K",
-              "filed": "2026-10-07",
-              "accn": "0000909832-26-000093",
+              "form": "10-Q",
+              "filed": "2026-12-16",
+              "accn": "0000909832-26-000185",
               "frame": "CY2026Q3I",
               "offsetDays": 0,
               "tagName": "LongTermDebtNoncurrent"
@@ -62100,9 +62916,9 @@
         "cash": {
           "value": 20207000000,
           "end": "2026-08-30",
-          "form": "10-K",
-          "filed": "2026-10-07",
-          "accn": "0000909832-26-000093",
+          "form": "10-Q",
+          "filed": "2026-12-16",
+          "accn": "0000909832-26-000185",
           "frame": "CY2026Q3I",
           "offsetDays": 0,
           "tagName": "CashAndCashEquivalentsAtCarryingValue"
@@ -62307,8 +63123,8 @@
         "reason": null
       }
     ],
-    "lastFiledDate": "2026-10-07",
-    "nextExpectedFilingDate": "2027-01-06"
+    "lastFiledDate": "2026-12-16",
+    "nextExpectedFilingDate": "2027-03-17"
   },
   "CRH": {
     "name": "CRH PUBLIC LTD CO",
@@ -63483,7 +64299,7 @@
     "operatingMargin": 48.66,
     "marginTrend": 93.39,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:40:54.648Z",
+    "updatedAt": "2026-12-22T18:02:46.589Z",
     "annualFcf": null,
     "annualFcfPeriodEnd": null,
     "sharesOutstanding": 425481189,
@@ -63744,8 +64560,8 @@
       "accession": "0001051470-26-000016",
       "filingDate": "2026-02-23",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:01:21.519Z",
@@ -66272,7 +67088,7 @@
     "operatingMargin": 11.98,
     "marginTrend": 0.7,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:41:10.322Z",
+    "updatedAt": "2026-12-22T18:03:01.192Z",
     "annualFcf": null,
     "annualFcfPeriodEnd": null,
     "sharesOutstanding": 113143224,
@@ -66486,8 +67302,8 @@
       "accession": "0000940944-26-000025",
       "filingDate": "2026-07-24",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 198,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 205,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:01:25.165Z",
@@ -66692,7 +67508,7 @@
     "operatingMargin": -1.29,
     "marginTrend": -3.31,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:41:13.430Z",
+    "updatedAt": "2026-12-22T18:03:04.378Z",
     "annualFcf": 1000557000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": null,
@@ -66919,8 +67735,8 @@
       "accession": "0001628280-26-008819",
       "filingDate": "2026-02-18",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:01:26.332Z",
@@ -69595,7 +70411,7 @@
     "operatingMargin": -23.74,
     "marginTrend": 133.94,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:41:34.269Z",
+    "updatedAt": "2026-12-22T18:03:22.210Z",
     "annualFcf": 2863000000,
     "annualFcfPeriodEnd": "2017-12-31",
     "sharesOutstanding": 1139714310,
@@ -69606,18 +70422,586 @@
     "roic": null,
     "fcfConversion": null,
     "roicAudit": {
-      "reason": "missing SEC company facts"
+      "reason": "annual period is stale or future-dated",
+      "period": {
+        "start": "2016-01-01",
+        "end": "2016-12-31"
+      },
+      "operatingIncome": {
+        "start": "2016-01-01",
+        "end": "2016-12-31",
+        "value": -2895000000,
+        "fy": 2016,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2017-02-15",
+        "accn": "0001564590-17-001607",
+        "frame": "CY2016",
+        "tagName": "OperatingIncomeLoss"
+      },
+      "taxExpense": {
+        "start": "2016-01-01",
+        "end": "2016-12-31",
+        "value": -173000000,
+        "fy": 2016,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2017-02-15",
+        "accn": "0001564590-17-001607",
+        "frame": null,
+        "tagName": "IncomeTaxExpenseBenefit"
+      },
+      "pretaxIncome": null,
+      "begin": {
+        "targetDate": "2015-12-31",
+        "debt": {
+          "value": null,
+          "reason": "incomplete conventional current/noncurrent debt representation",
+          "facts": [
+            {
+              "value": 12056000000,
+              "end": "2015-12-31",
+              "form": "10-K",
+              "filed": "2017-02-15",
+              "accn": "0001564590-17-001607",
+              "frame": "CY2015Q4I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtNoncurrent"
+            }
+          ]
+        },
+        "equity": {
+          "value": 10989000000,
+          "end": "2015-12-31",
+          "form": "10-K",
+          "filed": "2017-02-15",
+          "accn": "0001564590-17-001607",
+          "frame": null,
+          "offsetDays": 0,
+          "tagName": "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"
+        },
+        "cash": {
+          "value": 2310000000,
+          "end": "2015-12-31",
+          "form": "10-K",
+          "filed": "2017-02-15",
+          "accn": "0001564590-17-001607",
+          "frame": null,
+          "offsetDays": 0,
+          "tagName": "CashAndCashEquivalentsAtCarryingValue"
+        },
+        "assets": {
+          "value": 29451000000,
+          "end": "2015-12-31",
+          "form": "10-K",
+          "filed": "2017-02-15",
+          "accn": "0001564590-17-001607",
+          "frame": null,
+          "offsetDays": 0,
+          "tagName": "Assets"
+        },
+        "investedCapital": null
+      },
+      "end": {
+        "targetDate": "2016-12-31",
+        "debt": {
+          "value": null,
+          "reason": "incomplete conventional current/noncurrent debt representation",
+          "facts": [
+            {
+              "value": 10154000000,
+              "end": "2016-12-31",
+              "form": "10-K",
+              "filed": "2017-02-15",
+              "accn": "0001564590-17-001607",
+              "frame": null,
+              "offsetDays": 0,
+              "tagName": "LongTermDebtNoncurrent"
+            }
+          ]
+        },
+        "equity": {
+          "value": 10375000000,
+          "end": "2016-12-31",
+          "form": "10-K",
+          "filed": "2017-02-15",
+          "accn": "0001564590-17-001607",
+          "frame": null,
+          "offsetDays": 0,
+          "tagName": "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"
+        },
+        "cash": {
+          "value": 1959000000,
+          "end": "2016-12-31",
+          "form": "10-K",
+          "filed": "2017-02-15",
+          "accn": "0001564590-17-001607",
+          "frame": null,
+          "offsetDays": 0,
+          "tagName": "CashAndCashEquivalentsAtCarryingValue"
+        },
+        "assets": {
+          "value": 25913000000,
+          "end": "2016-12-31",
+          "form": "10-K",
+          "filed": "2017-02-15",
+          "accn": "0001564590-17-001607",
+          "frame": null,
+          "offsetDays": 0,
+          "tagName": "Assets"
+        },
+        "investedCapital": null
+      }
     },
     "fcfConversionAudit": {
-      "reason": "missing SEC company facts"
+      "reason": "missing matching-period CapEx, net income, or revenue",
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      "operatingCashFlow": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "value": 6711000000,
+        "fy": 2025,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-02-18",
+        "accn": "0001193125-26-056485",
+        "frame": "CY2025",
+        "tagName": "NetCashProvidedByUsedInOperatingActivities"
+      },
+      "capex": null,
+      "netIncome": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "value": 2642000000,
+        "fy": 2025,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-02-18",
+        "accn": "0001193125-26-056485",
+        "frame": null,
+        "tagName": "NetIncomeLoss"
+      },
+      "revenue": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "value": 17188000000,
+        "sourceTag": "Revenues",
+        "fy": 2025,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-02-18",
+        "accn": "0001193125-26-056485",
+        "frame": "CY2025"
+      }
     },
     "displayQualityUpdatedAt": "2026-08-17T00:54:29.961Z",
     "basicShareChange": 0,
     "basicShareChangeAudit": {
-      "reason": "missing SEC company facts"
+      "reason": null,
+      "concept": "WeightedAverageNumberOfSharesOutstandingBasic",
+      "unit": "shares",
+      "current": {
+        "value": 632000000,
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "durationDays": 364,
+        "fy": 2025,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-02-18",
+        "accn": "0001193125-26-056485",
+        "frame": "CY2025",
+        "duplicateCount": 1,
+        "duplicatesAgree": true
+      },
+      "prior": {
+        "value": 632000000,
+        "start": "2024-01-01",
+        "end": "2024-12-31",
+        "durationDays": 365,
+        "fy": 2025,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-02-18",
+        "accn": "0001193125-26-056485",
+        "frame": "CY2024",
+        "duplicateCount": 1,
+        "duplicatesAgree": true
+      },
+      "rawValue": 0,
+      "accession": "0001193125-26-056485",
+      "filingDate": "2026-02-18",
+      "contradictoryPeriodCount": 0,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
+      "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:01:29.504Z",
-    "netDebtBalanceCandidates": [],
+    "netDebtBalanceCandidates": [
+      {
+        "date": "2026-09-30",
+        "form": "10-Q",
+        "filed": "2026-11-06",
+        "accession": "0001193125-26-451216",
+        "assets": 70814000000,
+        "debt": {
+          "value": 11458000000,
+          "reason": null,
+          "method": [
+            "LongTermDebtCurrent",
+            "LongTermDebtNoncurrent",
+            "ShortTermBorrowings"
+          ],
+          "facts": [
+            {
+              "value": 822000000,
+              "end": "2026-09-30",
+              "form": "10-Q",
+              "filed": "2026-11-06",
+              "accn": "0001193125-26-451216",
+              "frame": "CY2026Q3I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtCurrent"
+            },
+            {
+              "value": 9814000000,
+              "end": "2026-09-30",
+              "form": "10-Q",
+              "filed": "2026-11-06",
+              "accn": "0001193125-26-451216",
+              "frame": "CY2026Q3I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtNoncurrent"
+            },
+            {
+              "value": 822000000,
+              "end": "2026-09-30",
+              "form": "10-Q",
+              "filed": "2026-11-06",
+              "accn": "0001193125-26-451216",
+              "frame": "CY2026Q3I",
+              "offsetDays": 0,
+              "tagName": "ShortTermBorrowings"
+            }
+          ]
+        },
+        "cash": {
+          "value": 352000000,
+          "end": "2026-09-30",
+          "form": "10-Q",
+          "filed": "2026-11-06",
+          "accn": "0001193125-26-451216",
+          "frame": "CY2026Q3I",
+          "offsetDays": 0,
+          "tagName": "CashAndCashEquivalentsAtCarryingValue"
+        },
+        "netDebt": 11106000000,
+        "reason": null
+      },
+      {
+        "date": "2026-06-30",
+        "form": "10-Q",
+        "filed": "2026-08-05",
+        "accession": "0001193125-26-334340",
+        "assets": 70893000000,
+        "debt": {
+          "value": 12885000000,
+          "reason": null,
+          "method": [
+            "LongTermDebtCurrent",
+            "LongTermDebtNoncurrent",
+            "ShortTermBorrowings"
+          ],
+          "facts": [
+            {
+              "value": 1497000000,
+              "end": "2026-06-30",
+              "form": "10-Q",
+              "filed": "2026-08-05",
+              "accn": "0001193125-26-334340",
+              "frame": "CY2026Q2I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtCurrent"
+            },
+            {
+              "value": 9891000000,
+              "end": "2026-06-30",
+              "form": "10-Q",
+              "filed": "2026-08-05",
+              "accn": "0001193125-26-334340",
+              "frame": "CY2026Q2I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtNoncurrent"
+            },
+            {
+              "value": 1497000000,
+              "end": "2026-06-30",
+              "form": "10-Q",
+              "filed": "2026-08-05",
+              "accn": "0001193125-26-334340",
+              "frame": "CY2026Q2I",
+              "offsetDays": 0,
+              "tagName": "ShortTermBorrowings"
+            }
+          ]
+        },
+        "cash": {
+          "value": 950000000,
+          "end": "2026-06-30",
+          "form": "10-Q",
+          "filed": "2026-08-05",
+          "accn": "0001193125-26-334340",
+          "frame": "CY2026Q2I",
+          "offsetDays": 0,
+          "tagName": "CashAndCashEquivalentsAtCarryingValue"
+        },
+        "netDebt": 11935000000,
+        "reason": null
+      },
+      {
+        "date": "2026-03-31",
+        "form": "10-Q",
+        "filed": "2026-05-06",
+        "accession": "0001193125-26-208143",
+        "assets": 32543000000,
+        "debt": {
+          "value": 9385000000,
+          "reason": null,
+          "method": [
+            "LongTermDebtCurrent",
+            "LongTermDebtNoncurrent",
+            "ShortTermBorrowings"
+          ],
+          "facts": [
+            {
+              "value": 999000000,
+              "end": "2026-03-31",
+              "form": "10-Q",
+              "filed": "2026-05-06",
+              "accn": "0001193125-26-208143",
+              "frame": "CY2026Q1I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtCurrent"
+            },
+            {
+              "value": 7387000000,
+              "end": "2026-03-31",
+              "form": "10-Q",
+              "filed": "2026-05-06",
+              "accn": "0001193125-26-208143",
+              "frame": "CY2026Q1I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtNoncurrent"
+            },
+            {
+              "value": 999000000,
+              "end": "2026-03-31",
+              "form": "10-Q",
+              "filed": "2026-05-06",
+              "accn": "0001193125-26-208143",
+              "frame": "CY2026Q1I",
+              "offsetDays": 0,
+              "tagName": "ShortTermBorrowings"
+            }
+          ]
+        },
+        "cash": {
+          "value": 1763000000,
+          "end": "2026-03-31",
+          "form": "10-Q",
+          "filed": "2026-05-06",
+          "accn": "0001193125-26-208143",
+          "frame": "CY2026Q1I",
+          "offsetDays": 0,
+          "tagName": "CashAndCashEquivalentsAtCarryingValue"
+        },
+        "netDebt": 7622000000,
+        "reason": null
+      },
+      {
+        "date": "2025-12-31",
+        "form": "10-Q",
+        "filed": "2026-11-06",
+        "accession": "0001193125-26-451216",
+        "assets": 31599000000,
+        "debt": {
+          "value": 9387000000,
+          "reason": null,
+          "method": [
+            "LongTermDebtCurrent",
+            "LongTermDebtNoncurrent",
+            "ShortTermBorrowings"
+          ],
+          "facts": [
+            {
+              "value": 998000000,
+              "end": "2025-12-31",
+              "form": "10-Q",
+              "filed": "2026-11-06",
+              "accn": "0001193125-26-451216",
+              "frame": "CY2025Q4I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtCurrent"
+            },
+            {
+              "value": 7391000000,
+              "end": "2025-12-31",
+              "form": "10-Q",
+              "filed": "2026-11-06",
+              "accn": "0001193125-26-451216",
+              "frame": "CY2025Q4I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtNoncurrent"
+            },
+            {
+              "value": 998000000,
+              "end": "2025-12-31",
+              "form": "10-Q",
+              "filed": "2026-11-06",
+              "accn": "0001193125-26-451216",
+              "frame": "CY2025Q4I",
+              "offsetDays": 0,
+              "tagName": "ShortTermBorrowings"
+            }
+          ]
+        },
+        "cash": {
+          "value": 1384000000,
+          "end": "2025-12-31",
+          "form": "10-K",
+          "filed": "2026-02-18",
+          "accn": "0001193125-26-056485",
+          "frame": "CY2025Q4I",
+          "offsetDays": 0,
+          "tagName": "CashAndCashEquivalentsAtCarryingValue"
+        },
+        "netDebt": 8003000000,
+        "reason": null
+      },
+      {
+        "date": "2025-09-30",
+        "form": "10-Q",
+        "filed": "2026-11-06",
+        "accession": "0001193125-26-451216",
+        "assets": 31221000000,
+        "debt": {
+          "value": 9389000000,
+          "reason": null,
+          "method": [
+            "LongTermDebtCurrent",
+            "LongTermDebtNoncurrent",
+            "ShortTermBorrowings"
+          ],
+          "facts": [
+            {
+              "value": 998000000,
+              "end": "2025-09-30",
+              "form": "10-Q",
+              "filed": "2025-11-06",
+              "accn": "0001193125-25-268574",
+              "frame": "CY2025Q3I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtCurrent"
+            },
+            {
+              "value": 7393000000,
+              "end": "2025-09-30",
+              "form": "10-Q",
+              "filed": "2025-11-06",
+              "accn": "0001193125-25-268574",
+              "frame": "CY2025Q3I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtNoncurrent"
+            },
+            {
+              "value": 998000000,
+              "end": "2025-09-30",
+              "form": "10-Q",
+              "filed": "2025-11-06",
+              "accn": "0001193125-25-268574",
+              "frame": "CY2025Q3I",
+              "offsetDays": 0,
+              "tagName": "ShortTermBorrowings"
+            }
+          ]
+        },
+        "cash": {
+          "value": 1229000000,
+          "end": "2025-09-30",
+          "form": "10-Q",
+          "filed": "2026-11-06",
+          "accn": "0001193125-26-451216",
+          "frame": "CY2025Q3I",
+          "offsetDays": 0,
+          "tagName": "CashAndCashEquivalentsAtCarryingValue"
+        },
+        "netDebt": 8160000000,
+        "reason": null
+      },
+      {
+        "date": "2025-06-30",
+        "form": "10-Q",
+        "filed": "2026-08-05",
+        "accession": "0001193125-26-334340",
+        "assets": 31390000000,
+        "debt": {
+          "value": 9363000000,
+          "reason": null,
+          "method": [
+            "LongTermDebtCurrent",
+            "LongTermDebtNoncurrent",
+            "ShortTermBorrowings"
+          ],
+          "facts": [
+            {
+              "value": 485000000,
+              "end": "2025-06-30",
+              "form": "10-Q",
+              "filed": "2025-08-06",
+              "accn": "0000950170-25-103695",
+              "frame": "CY2025Q2I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtCurrent"
+            },
+            {
+              "value": 8393000000,
+              "end": "2025-06-30",
+              "form": "10-Q",
+              "filed": "2025-08-06",
+              "accn": "0000950170-25-103695",
+              "frame": "CY2025Q2I",
+              "offsetDays": 0,
+              "tagName": "LongTermDebtNoncurrent"
+            },
+            {
+              "value": 485000000,
+              "end": "2025-06-30",
+              "form": "10-Q",
+              "filed": "2025-08-06",
+              "accn": "0000950170-25-103695",
+              "frame": "CY2025Q2I",
+              "offsetDays": 0,
+              "tagName": "ShortTermBorrowings"
+            }
+          ]
+        },
+        "cash": {
+          "value": 1713000000,
+          "end": "2025-06-30",
+          "form": "10-Q",
+          "filed": "2026-08-05",
+          "accn": "0001193125-26-334340",
+          "frame": "CY2025Q2I",
+          "offsetDays": 0,
+          "tagName": "CashAndCashEquivalentsAtCarryingValue"
+        },
+        "netDebt": 7650000000,
+        "reason": null
+      }
+    ],
     "lastFiledDate": "2026-11-06",
     "nextExpectedFilingDate": "2027-02-05"
   },
@@ -71524,7 +72908,7 @@
     "operatingMargin": 8.52,
     "marginTrend": 0.2,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:41:52.956Z",
+    "updatedAt": "2026-12-22T18:03:36.920Z",
     "annualFcf": 948900000,
     "annualFcfPeriodEnd": "2019-02-02",
     "sharesOutstanding": 185919516,
@@ -71814,8 +73198,8 @@
       "accession": "0000935703-26-000025",
       "filingDate": "2026-03-16",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 318,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 325,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:01:32.393Z",
@@ -73610,7 +74994,7 @@
     "operatingMargin": 16.97,
     "marginTrend": 1.4,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:42:05.007Z",
+    "updatedAt": "2026-12-22T18:03:48.763Z",
     "annualFcf": 1143753000,
     "annualFcfPeriodEnd": "2023-12-31",
     "sharesOutstanding": 133007687,
@@ -73888,8 +75272,8 @@
       "accession": "0000029905-26-000009",
       "filingDate": "2026-02-13",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:01:35.000Z",
@@ -79422,7 +80806,7 @@
     "operatingMargin": 20.84,
     "marginTrend": -4.51,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:42:40.833Z",
+    "updatedAt": "2026-12-22T18:04:20.926Z",
     "annualFcf": 1335000000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 575000000,
@@ -79671,8 +81055,8 @@
       "accession": "0001099800-26-000009",
       "filingDate": "2026-02-25",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:01:40.194Z",
@@ -79904,7 +81288,7 @@
     "operatingMargin": 3.62,
     "marginTrend": -0.82,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:42:44.241Z",
+    "updatedAt": "2026-12-22T18:04:24.124Z",
     "annualFcf": 3174000000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 216055891,
@@ -80200,8 +81584,8 @@
       "accession": "0001156039-26-000013",
       "filingDate": "2026-02-06",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:01:41.145Z",
@@ -80581,7 +81965,7 @@
     "operatingMargin": 10.09,
     "marginTrend": 0.86,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:42:47.911Z",
+    "updatedAt": "2026-12-22T18:04:27.375Z",
     "annualFcf": null,
     "annualFcfPeriodEnd": null,
     "sharesOutstanding": 43782004,
@@ -80808,8 +82192,8 @@
       "accession": "0000105634-26-000025",
       "filingDate": "2026-02-26",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:01:41.489Z",
@@ -84567,7 +85951,7 @@
     "operatingMargin": 47.65,
     "marginTrend": 8.03,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:43:11.517Z",
+    "updatedAt": "2026-12-22T18:04:50.807Z",
     "annualFcf": null,
     "annualFcfPeriodEnd": null,
     "sharesOutstanding": 64268439,
@@ -84758,8 +86142,8 @@
       "accession": "0000920522-26-000003",
       "filingDate": "2026-02-20",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:01:45.628Z",
@@ -87552,7 +88936,7 @@
     "operatingMargin": 12.7,
     "marginTrend": 3.07,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:43:38.507Z",
+    "updatedAt": "2026-12-22T18:05:13.652Z",
     "annualFcf": 3110000000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 113122000,
@@ -87834,8 +89218,8 @@
       "accession": "0001324424-26-000008",
       "filingDate": "2026-02-13",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:01:49.377Z",
@@ -89019,7 +90403,7 @@
     "operatingMargin": 23.95,
     "marginTrend": -0.85,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:43:50.321Z",
+    "updatedAt": "2026-12-22T18:05:25.226Z",
     "annualFcf": 868944000,
     "annualFcfPeriodEnd": "2026-09-30",
     "sharesOutstanding": 56936090,
@@ -89246,8 +90630,8 @@
       "accession": "0001048695-26-000077",
       "filingDate": "2026-11-17",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 76,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 83,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:01:52.447Z",
@@ -91466,7 +92850,7 @@
     "operatingMargin": 5.77,
     "marginTrend": -0.16,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:44:05.427Z",
+    "updatedAt": "2026-12-22T18:05:39.851Z",
     "annualFcf": null,
     "annualFcfPeriodEnd": null,
     "sharesOutstanding": 234199353,
@@ -91744,8 +93128,8 @@
       "accession": "0001048911-26-000105",
       "filingDate": "2026-07-20",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 198,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 205,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:01:55.087Z",
@@ -96384,7 +97768,7 @@
     "operatingMargin": 30.66,
     "marginTrend": 0.38,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:44:38.030Z",
+    "updatedAt": "2026-12-22T18:06:08.219Z",
     "annualFcf": null,
     "annualFcfPeriodEnd": null,
     "sharesOutstanding": 734709741,
@@ -96650,8 +98034,8 @@
       "accession": "0001262039-26-000007",
       "filingDate": "2026-02-25",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:02:01.638Z",
@@ -99004,7 +100388,7 @@
     "operatingMargin": 25.89,
     "marginTrend": 0.58,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:44:56.108Z",
+    "updatedAt": "2026-12-22T18:06:25.940Z",
     "annualFcf": 1362913000,
     "annualFcfPeriodEnd": "2025-12-27",
     "sharesOutstanding": 192695298,
@@ -99231,8 +100615,8 @@
       "accession": "0001193125-26-056028",
       "filingDate": "2026-02-18",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 353,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 360,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:02:03.802Z",
@@ -99980,7 +101364,7 @@
     "operatingMargin": 15.53,
     "marginTrend": 1.51,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:45:02.226Z",
+    "updatedAt": "2026-12-22T18:06:32.279Z",
     "annualFcf": 4545000000,
     "annualFcfPeriodEnd": "2022-12-31",
     "sharesOutstanding": 1033351921,
@@ -100220,8 +101604,8 @@
       "accession": "0000040545-26-000008",
       "filingDate": "2026-01-29",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:02:05.213Z",
@@ -102038,7 +103422,7 @@
     "operatingMargin": 6.87,
     "marginTrend": -5.62,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:45:13.904Z",
+    "updatedAt": "2026-12-22T18:06:44.273Z",
     "annualFcf": 268128000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 58988982,
@@ -102338,8 +103722,8 @@
       "accession": "0001437749-26-004568",
       "filingDate": "2026-02-18",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:02:07.205Z",
@@ -103191,7 +104575,7 @@
     "operatingMargin": 4.81,
     "marginTrend": -12.15,
     "source": "sec",
-    "updatedAt": "2026-12-18T16:54:45.034Z",
+    "updatedAt": "2026-12-22T18:06:50.562Z",
     "annualFcf": 1626300000,
     "annualFcfPeriodEnd": "2026-05-31",
     "sharesOutstanding": 534890109,
@@ -103486,8 +104870,8 @@
       "accession": "0001628280-26-046466",
       "filingDate": "2026-07-01",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-18",
-      "currentPeriodAgeDays": 201,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 205,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:02:07.884Z",
@@ -107355,7 +108739,7 @@
     "operatingMargin": 6.61,
     "marginTrend": 49.27,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:45:43.355Z",
+    "updatedAt": "2026-12-22T18:07:13.367Z",
     "annualFcf": null,
     "annualFcfPeriodEnd": null,
     "sharesOutstanding": 827126342,
@@ -107633,8 +109017,8 @@
       "accession": "0000045012-26-000015",
       "filingDate": "2026-02-06",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:02:11.905Z",
@@ -109871,7 +111255,7 @@
     "operatingMargin": 12.33,
     "marginTrend": -13.54,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:46:02.242Z",
+    "updatedAt": "2026-12-22T18:07:31.252Z",
     "annualFcf": 1822745000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 223805223,
@@ -110148,8 +111532,8 @@
       "accession": "0000047111-15-000010",
       "filingDate": "2015-02-20",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 4367
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 4374
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:02:15.971Z",
     "netDebtBalanceCandidates": [
@@ -111075,7 +112459,7 @@
     "operatingMargin": 22.37,
     "marginTrend": 1.16,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:46:08.515Z",
+    "updatedAt": "2026-12-22T18:07:37.425Z",
     "annualFcf": 2028000000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 222504355,
@@ -111357,8 +112741,8 @@
       "accession": "0001585689-26-000007",
       "filingDate": "2026-02-11",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:02:18.363Z",
@@ -111673,7 +113057,7 @@
     "operatingMargin": 12.68,
     "marginTrend": -0.81,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:46:11.645Z",
+    "updatedAt": "2026-12-22T18:07:40.704Z",
     "annualFcf": null,
     "annualFcfPeriodEnd": null,
     "sharesOutstanding": 997852247,
@@ -111959,8 +113343,8 @@
       "accession": "0001628280-26-019436",
       "filingDate": "2026-03-18",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 317,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 324,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:02:18.934Z",
@@ -112277,7 +113661,7 @@
     "sector": "Aircraft Engines & Engine Parts",
     "secBookValuePerShare": -8.1127,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:46:14.885Z",
+    "updatedAt": "2026-12-22T18:07:43.887Z",
     "annualFcf": null,
     "annualFcfPeriodEnd": null,
     "sharesOutstanding": 317031836,
@@ -115858,7 +117242,7 @@
     "operatingMargin": 2.09,
     "marginTrend": -0.09,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:46:36.050Z",
+    "updatedAt": "2026-12-22T18:08:03.998Z",
     "annualFcf": 375000000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 120103250,
@@ -116104,8 +117488,8 @@
       "accession": "0000049071-26-000009",
       "filingDate": "2026-02-19",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:02:22.678Z",
@@ -118754,7 +120138,7 @@
     "operatingMargin": 26.28,
     "marginTrend": -0.54,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:46:57.807Z",
+    "updatedAt": "2026-12-22T18:08:21.320Z",
     "annualFcf": 2707000000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 284200000,
@@ -118998,8 +120382,8 @@
       "accession": "0000049826-26-000008",
       "filingDate": "2026-02-13",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:02:25.452Z",
@@ -123491,7 +124875,7 @@
     "operatingMargin": 27.43,
     "marginTrend": 1.29,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:47:29.488Z",
+    "updatedAt": "2026-12-22T18:08:50.033Z",
     "annualFcf": 8663000000,
     "annualFcfPeriodEnd": "2026-07-31",
     "sharesOutstanding": 264015000,
@@ -123773,8 +125157,8 @@
       "accession": "0000896878-26-000037",
       "filingDate": "2026-09-09",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 137,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 144,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:02:30.118Z",
@@ -124088,7 +125472,7 @@
     "operatingMargin": 29.27,
     "marginTrend": 1.15,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:47:32.716Z",
+    "updatedAt": "2026-12-22T18:08:53.240Z",
     "annualFcf": null,
     "annualFcfPeriodEnd": null,
     "sharesOutstanding": 346643718,
@@ -124301,8 +125685,8 @@
       "accession": "0001035267-26-000010",
       "filingDate": "2026-02-03",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:02:30.670Z",
@@ -124856,7 +126240,7 @@
     "epsGrowth": 29.73,
     "fcfGrowth": 3.83,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:47:38.961Z",
+    "updatedAt": "2026-12-22T18:08:59.595Z",
     "annualFcf": 255703000,
     "annualFcfPeriodEnd": "2017-12-31",
     "sharesOutstanding": 576154556,
@@ -125047,8 +126431,8 @@
       "accession": "0001687229-26-000016",
       "filingDate": "2026-02-19",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:02:31.656Z",
@@ -128009,7 +129393,7 @@
     "operatingMargin": 4.32,
     "marginTrend": 0.41,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:47:57.195Z",
+    "updatedAt": "2026-12-22T18:09:17.097Z",
     "annualFcf": 528501000,
     "annualFcfPeriodEnd": "2026-10-02",
     "sharesOutstanding": 116151741,
@@ -128215,7 +129599,7 @@
         "form": "10-K",
         "filed": "2026-11-23",
         "accn": "0001628280-26-075495",
-        "frame": "CY2026",
+        "frame": null,
         "tagName": "NetIncomeLoss"
       },
       "revenue": {
@@ -128272,8 +129656,8 @@
       "accession": "0001628280-26-075495",
       "filingDate": "2026-11-23",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 74,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 81,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:02:34.698Z",
@@ -128531,7 +129915,7 @@
     "epsGrowth": 90.5,
     "fcfGrowth": -0.73,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:48:00.404Z",
+    "updatedAt": "2026-12-22T18:09:20.239Z",
     "annualFcf": 19698000000,
     "annualFcfPeriodEnd": "2025-12-28",
     "sharesOutstanding": 2407310266,
@@ -128789,8 +130173,8 @@
       "accession": "0000200406-26-000016",
       "filingDate": "2026-02-11",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 352,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 359,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:02:35.272Z",
@@ -129096,7 +130480,7 @@
     "operatingMargin": 8.93,
     "marginTrend": 2.19,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:48:03.796Z",
+    "updatedAt": "2026-12-22T18:09:23.393Z",
     "annualFcf": null,
     "annualFcfPeriodEnd": null,
     "sharesOutstanding": 600199736,
@@ -129298,8 +130682,8 @@
       "accession": "0000833444-26-000108",
       "filingDate": "2026-11-12",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 76,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 83,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:02:37.062Z",
@@ -129630,7 +131014,7 @@
     "revenueGrowth": 2.75,
     "epsGrowth": 1.37,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:48:07.079Z",
+    "updatedAt": "2026-12-22T18:09:26.736Z",
     "annualFcf": null,
     "annualFcfPeriodEnd": null,
     "sharesOutstanding": 2655609509,
@@ -129725,8 +131109,8 @@
       "accession": "0001628280-26-008131",
       "filingDate": "2026-02-13",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:02:37.422Z",
@@ -131029,7 +132413,7 @@
     "revenueGrowth": 62.65,
     "fcfGrowth": -30.54,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:48:13.209Z",
+    "updatedAt": "2026-12-22T18:09:32.802Z",
     "annualFcf": 1203000000,
     "annualFcfPeriodEnd": "2012-12-31",
     "sharesOutstanding": 1055979769,
@@ -131124,8 +132508,8 @@
       "accession": "0001628280-26-010546",
       "filingDate": "2026-02-23",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:02:38.594Z",
@@ -134346,7 +135730,7 @@
     "operatingMargin": 1.28,
     "marginTrend": -1.34,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:48:36.628Z",
+    "updatedAt": "2026-12-22T18:09:55.455Z",
     "annualFcf": null,
     "annualFcfPeriodEnd": null,
     "sharesOutstanding": 582895608,
@@ -134614,8 +135998,8 @@
       "accession": "0001104659-26-037723",
       "filingDate": "2026-03-31",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 318,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 325,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:02:42.079Z",
@@ -136142,7 +137526,7 @@
     "operatingMargin": 35.29,
     "marginTrend": 3.28,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:48:45.529Z",
+    "updatedAt": "2026-12-22T18:10:04.308Z",
     "annualFcf": null,
     "annualFcfPeriodEnd": null,
     "sharesOutstanding": 1249171000,
@@ -136410,8 +137794,8 @@
       "accession": "0000707549-26-000037",
       "filingDate": "2026-08-07",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 170,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 177,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:02:43.681Z",
@@ -138052,7 +139436,7 @@
     "operatingMargin": 15.48,
     "marginTrend": 3.01,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:48:55.335Z",
+    "updatedAt": "2026-12-22T18:10:13.081Z",
     "annualFcf": 28183000,
     "annualFcfPeriodEnd": "2025-11-30",
     "sharesOutstanding": null,
@@ -138279,8 +139663,8 @@
       "accession": "0001628280-26-003870",
       "filingDate": "2026-01-28",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 380,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 387,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:02:45.349Z",
@@ -142509,7 +143893,7 @@
     "operatingMargin": 17.41,
     "marginTrend": 28.36,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:49:25.550Z",
+    "updatedAt": "2026-12-22T18:10:38.703Z",
     "annualFcf": 300100000,
     "annualFcfPeriodEnd": "2026-06-27",
     "sharesOutstanding": 90700000,
@@ -142794,8 +144178,8 @@
       "accession": "0001628280-26-057358",
       "filingDate": "2026-08-17",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 171,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 178,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:02:51.567Z",
@@ -150910,7 +152294,7 @@
     "operatingMargin": 41.44,
     "marginTrend": -0.74,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:50:08.428Z",
+    "updatedAt": "2026-12-22T18:11:21.198Z",
     "annualFcf": 46109000000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": null,
@@ -151173,8 +152557,8 @@
       "accession": "0001628280-26-003942",
       "filingDate": "2026-01-29",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:03:03.553Z",
@@ -154574,7 +155958,7 @@
     "operatingMargin": 26.2,
     "marginTrend": 3.99,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:50:30.437Z",
+    "updatedAt": "2026-12-22T18:11:41.298Z",
     "annualFcf": null,
     "annualFcfPeriodEnd": null,
     "sharesOutstanding": 116384802,
@@ -154776,8 +156160,8 @@
       "accession": "0001193125-26-041208",
       "filingDate": "2026-02-06",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:03:10.143Z",
@@ -156414,7 +157798,7 @@
     "operatingMargin": 26.11,
     "marginTrend": 1.67,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:50:41.106Z",
+    "updatedAt": "2026-12-22T18:11:50.475Z",
     "annualFcf": 666189000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 48768000,
@@ -156641,8 +158025,8 @@
       "accession": "0001437749-26-006113",
       "filingDate": "2026-02-27",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:03:13.337Z",
@@ -159311,7 +160695,7 @@
     "operatingMargin": 54.67,
     "marginTrend": 1.15,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:51:01.087Z",
+    "updatedAt": "2026-12-22T18:12:08.533Z",
     "annualFcf": 1549127000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 71500000,
@@ -159574,8 +160958,8 @@
       "accession": "0001408198-26-000011",
       "filingDate": "2026-02-06",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:03:19.018Z",
@@ -160366,7 +161750,7 @@
     "operatingMargin": 24.17,
     "marginTrend": 3.83,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:51:08.237Z",
+    "updatedAt": "2026-12-22T18:12:14.647Z",
     "annualFcf": 1869000000,
     "annualFcfPeriodEnd": "2026-04-24",
     "sharesOutstanding": 195447354,
@@ -160648,8 +162032,8 @@
       "accession": "0001193125-26-259683",
       "filingDate": "2026-06-05",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 235,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 242,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:03:20.845Z",
@@ -162735,7 +164119,7 @@
     "operatingMargin": 22.98,
     "marginTrend": 0.96,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:51:23.208Z",
+    "updatedAt": "2026-12-22T18:12:29.049Z",
     "annualFcf": null,
     "annualFcfPeriodEnd": null,
     "sharesOutstanding": 2085341456,
@@ -163001,8 +164385,8 @@
       "accession": "0000753308-26-000015",
       "filingDate": "2026-02-13",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:03:24.202Z",
@@ -163612,7 +164996,7 @@
     "operatingMargin": 28.14,
     "marginTrend": 0.59,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:51:29.295Z",
+    "updatedAt": "2026-12-22T18:12:35.508Z",
     "annualFcf": -420000000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 479668642,
@@ -163878,8 +165262,8 @@
       "accession": "0001111711-26-000027",
       "filingDate": "2026-02-11",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:03:25.310Z",
@@ -165367,7 +166751,7 @@
     "revenueGrowth": -2.46,
     "epsGrowth": -10.54,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:51:38.278Z",
+    "updatedAt": "2026-12-22T18:12:44.531Z",
     "annualFcf": 5459500000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 181117806,
@@ -165473,8 +166857,8 @@
       "accession": "0000073124-26-000016",
       "filingDate": "2026-02-24",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:03:29.005Z",
@@ -167536,7 +168920,7 @@
     "epsGrowth": -11.11,
     "fcfGrowth": -123.33,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:51:50.819Z",
+    "updatedAt": "2026-12-22T18:12:56.562Z",
     "annualFcf": -188000000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 224944177,
@@ -167645,8 +169029,8 @@
       "accession": "0001193125-26-071575",
       "filingDate": "2026-02-25",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:03:31.783Z",
@@ -169511,7 +170895,7 @@
     "operatingMargin": 19.46,
     "marginTrend": 0,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:52:02.704Z",
+    "updatedAt": "2026-12-22T18:13:08.562Z",
     "annualFcf": 1593178000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 802048733,
@@ -169760,8 +171144,8 @@
       "accession": "0000898173-26-000009",
       "filingDate": "2026-02-27",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:03:33.690Z",
@@ -175836,7 +177220,7 @@
     "operatingMargin": 23.57,
     "marginTrend": 1.67,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:52:41.340Z",
+    "updatedAt": "2026-12-22T18:13:45.120Z",
     "annualFcf": 3905000000,
     "annualFcfPeriodEnd": "2026-06-30",
     "sharesOutstanding": 126096795,
@@ -176118,8 +177502,8 @@
       "accession": "0000076334-26-000105",
       "filingDate": "2026-08-21",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 168,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 175,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:03:39.681Z",
@@ -179570,7 +180954,7 @@
     "operatingMargin": 36.64,
     "marginTrend": 1.26,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:53:02.692Z",
+    "updatedAt": "2026-12-22T18:14:05.523Z",
     "annualFcf": 10664000000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 1558655629,
@@ -179870,8 +181254,8 @@
       "accession": "0001628280-26-005939",
       "filingDate": "2026-02-06",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:03:43.427Z",
@@ -180523,7 +181907,7 @@
     "operatingMargin": 19.99,
     "marginTrend": 0.24,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:53:08.779Z",
+    "updatedAt": "2026-12-22T18:14:11.935Z",
     "annualFcf": null,
     "annualFcfPeriodEnd": null,
     "sharesOutstanding": 121201207,
@@ -180769,8 +182153,8 @@
       "accession": "0000764622-26-000011",
       "filingDate": "2026-02-25",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:03:44.365Z",
@@ -181224,7 +182608,7 @@
     "operatingMargin": 14.66,
     "marginTrend": 3.09,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:53:15.338Z",
+    "updatedAt": "2026-12-22T18:14:18.002Z",
     "annualFcf": 1163000000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 220900000,
@@ -181523,8 +182907,8 @@
       "accession": "0000079879-26-000046",
       "filingDate": "2026-02-19",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:03:45.531Z",
@@ -183436,7 +184820,7 @@
     "operatingMargin": 49.58,
     "marginTrend": -4.26,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:53:31.445Z",
+    "updatedAt": "2026-12-22T18:14:32.491Z",
     "annualFcf": null,
     "annualFcfPeriodEnd": null,
     "sharesOutstanding": 932338000,
@@ -183649,8 +185033,8 @@
       "accession": "0001193125-26-051453",
       "filingDate": "2026-02-13",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:03:47.788Z",
@@ -186436,7 +187820,7 @@
     "operatingMargin": 20.08,
     "marginTrend": -7.82,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:53:52.463Z",
+    "updatedAt": "2026-12-22T18:14:53.020Z",
     "annualFcf": null,
     "annualFcfPeriodEnd": null,
     "sharesOutstanding": 1070000000,
@@ -186702,8 +188086,8 @@
       "accession": "0000804328-26-000128",
       "filingDate": "2026-11-04",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 79,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 86,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:03:52.599Z",
@@ -187484,7 +188868,7 @@
     "revenueGrowth": 9.67,
     "epsGrowth": -0.3,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:53:49.247Z",
+    "updatedAt": "2026-12-22T18:14:49.677Z",
     "annualFcf": null,
     "annualFcfPeriodEnd": null,
     "sharesOutstanding": 209043355,
@@ -187579,8 +188963,8 @@
       "accession": "0002058873-26-000010",
       "filingDate": "2026-02-26",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:03:53.442Z",
@@ -188598,7 +189982,7 @@
     "operatingMargin": 10.5,
     "marginTrend": 2.4,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:54:53.660Z",
+    "updatedAt": "2026-12-22T18:15:51.159Z",
     "annualFcf": 7940000000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 1349440548,
@@ -188898,8 +190282,8 @@
       "accession": "0000101829-26-000006",
       "filingDate": "2026-02-06",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:03:55.403Z",
@@ -189265,7 +190649,7 @@
     "revenueGrowth": 9.07,
     "epsGrowth": 19.39,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:54:12.378Z",
+    "updatedAt": "2026-12-22T18:15:10.184Z",
     "annualFcf": null,
     "annualFcfPeriodEnd": null,
     "sharesOutstanding": 950997048,
@@ -189360,8 +190744,8 @@
       "accession": "0000726728-26-000011",
       "filingDate": "2026-02-25",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:03:55.736Z",
@@ -193332,7 +194716,7 @@
     "operatingMargin": 19.3,
     "marginTrend": -0.09,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:54:41.441Z",
+    "updatedAt": "2026-12-22T18:15:38.509Z",
     "annualFcf": 650021000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 478045280,
@@ -193581,8 +194965,8 @@
       "accession": "0000084839-26-000008",
       "filingDate": "2026-02-12",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:04:00.626Z",
@@ -194365,7 +195749,7 @@
     "operatingMargin": 11.9,
     "marginTrend": -0.34,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:54:47.493Z",
+    "updatedAt": "2026-12-22T18:15:44.792Z",
     "annualFcf": 2207608000,
     "annualFcfPeriodEnd": "2026-01-31",
     "sharesOutstanding": 319453110,
@@ -194647,8 +196031,8 @@
       "accession": "0000745732-26-000006",
       "filingDate": "2026-03-31",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 318,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 325,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:04:01.484Z",
@@ -199093,7 +200477,7 @@
     "operatingMargin": 13.74,
     "marginTrend": 1.32,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:55:19.268Z",
+    "updatedAt": "2026-12-22T18:16:14.017Z",
     "annualFcf": 4576000000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 1038000000,
@@ -199331,8 +200715,8 @@
       "accession": "0001373715-26-000007",
       "filingDate": "2026-01-29",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:04:05.336Z",
@@ -201487,7 +202871,7 @@
     "operatingMargin": 5.51,
     "marginTrend": 0.74,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:55:42.148Z",
+    "updatedAt": "2026-12-22T18:16:33.949Z",
     "annualFcf": null,
     "annualFcfPeriodEnd": null,
     "sharesOutstanding": 524526976,
@@ -201753,8 +203137,8 @@
       "accession": "0001628280-26-012555",
       "filingDate": "2026-02-27",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:04:07.658Z",
@@ -205709,7 +207093,7 @@
     "operatingMargin": 8.12,
     "marginTrend": -2.96,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:56:07.666Z",
+    "updatedAt": "2026-12-22T18:16:56.708Z",
     "annualFcf": 501509000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 142217487,
@@ -205991,8 +207375,8 @@
       "accession": "0001104659-26-021395",
       "filingDate": "2026-02-27",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:04:11.488Z",
@@ -206870,7 +208254,7 @@
     "operatingMargin": 19.47,
     "marginTrend": 3.14,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:56:14.643Z",
+    "updatedAt": "2026-12-22T18:17:02.828Z",
     "annualFcf": 4283000000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 380691004,
@@ -207119,8 +208503,8 @@
       "accession": "0000310764-26-000010",
       "filingDate": "2026-02-11",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:04:12.661Z",
@@ -215696,7 +217080,7 @@
     "operatingMargin": 12.28,
     "marginTrend": -0.55,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:57:15.651Z",
+    "updatedAt": "2026-12-22T18:17:56.181Z",
     "annualFcf": 4917000000,
     "annualFcfPeriodEnd": "2026-01-31",
     "sharesOutstanding": 1094143141,
@@ -215945,8 +217329,8 @@
       "accession": "0000109198-26-000008",
       "filingDate": "2026-03-31",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 318,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 325,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:04:21.547Z",
@@ -219766,7 +221150,7 @@
     "operatingMargin": 15.34,
     "marginTrend": 1.33,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:57:46.351Z",
+    "updatedAt": "2026-12-22T18:18:21.836Z",
     "annualFcf": 637528000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 39759524,
@@ -220018,8 +221402,8 @@
       "accession": "0000860731-26-000016",
       "filingDate": "2026-02-18",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:04:26.753Z",
@@ -221617,7 +223001,7 @@
     "operatingMargin": 32.33,
     "marginTrend": 15.31,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:57:58.003Z",
+    "updatedAt": "2026-12-22T18:18:33.559Z",
     "annualFcf": null,
     "annualFcfPeriodEnd": null,
     "sharesOutstanding": 316888770,
@@ -221830,8 +223214,8 @@
       "accession": "0000074208-26-000013",
       "filingDate": "2026-02-17",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:04:28.345Z",
@@ -223677,7 +225061,7 @@
     "operatingMargin": 8.87,
     "marginTrend": -0.43,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:58:10.085Z",
+    "updatedAt": "2026-12-22T18:18:45.315Z",
     "annualFcf": 4765000000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 713924267,
@@ -223957,8 +225341,8 @@
       "accession": "0001628280-26-008432",
       "filingDate": "2026-02-17",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:04:29.990Z",
@@ -226327,7 +227711,7 @@
     "operatingMargin": 28.68,
     "marginTrend": 3.51,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:58:25.726Z",
+    "updatedAt": "2026-12-22T18:18:59.843Z",
     "annualFcf": 434262000,
     "annualFcfPeriodEnd": "2020-01-31",
     "sharesOutstanding": 163769007,
@@ -226540,8 +227924,8 @@
       "accession": "0001393052-26-000014",
       "filingDate": "2026-03-20",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 318,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 325,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:04:32.028Z",
@@ -228983,7 +230367,7 @@
     "operatingMargin": 34.77,
     "marginTrend": 36.88,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:58:44.348Z",
+    "updatedAt": "2026-12-22T18:19:17.085Z",
     "annualFcf": 3193800000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 253537674,
@@ -229235,8 +230619,8 @@
       "accession": "0000875320-26-000056",
       "filingDate": "2026-02-13",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:04:34.593Z",
@@ -229453,7 +230837,7 @@
     "operatingMargin": 17.89,
     "marginTrend": 0.82,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:58:47.915Z",
+    "updatedAt": "2026-12-22T18:19:20.262Z",
     "annualFcf": 1893800000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 385060421,
@@ -229735,8 +231119,8 @@
       "accession": "0001674101-26-000008",
       "filingDate": "2026-02-13",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:04:35.055Z",
@@ -233157,7 +234541,7 @@
     "operatingMargin": 13.91,
     "marginTrend": -1.45,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:59:17.045Z",
+    "updatedAt": "2026-12-22T18:19:45.783Z",
     "annualFcf": 1331000000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 46814148,
@@ -233439,8 +234823,8 @@
       "accession": "0000277135-26-000011",
       "filingDate": "2026-02-19",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:04:38.140Z",
@@ -234965,7 +236349,7 @@
     "operatingMargin": 19.28,
     "marginTrend": 0.69,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:59:25.996Z",
+    "updatedAt": "2026-12-22T18:19:54.609Z",
     "annualFcf": 10572000000,
     "annualFcfPeriodEnd": "2026-10-03",
     "sharesOutstanding": 1708029668,
@@ -235247,8 +236631,8 @@
       "accession": "0001744489-26-000066",
       "filingDate": "2026-11-17",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 73,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 80,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:04:39.499Z",
@@ -236111,7 +237495,7 @@
     "operatingMargin": 17.09,
     "marginTrend": -1.33,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:59:29.485Z",
+    "updatedAt": "2026-12-22T18:19:58.090Z",
     "annualFcf": 1727000000,
     "annualFcfPeriodEnd": "2022-12-31",
     "sharesOutstanding": 397634916,
@@ -236387,8 +237771,8 @@
       "accession": "0001104659-26-012049",
       "filingDate": "2026-02-09",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:04:40.177Z",
@@ -236707,7 +238091,7 @@
     "operatingMargin": 25.36,
     "marginTrend": -2.57,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:59:33.152Z",
+    "updatedAt": "2026-12-22T18:20:01.331Z",
     "annualFcf": null,
     "annualFcfPeriodEnd": null,
     "sharesOutstanding": 98285634,
@@ -236953,8 +238337,8 @@
       "accession": "0001193125-26-062604",
       "filingDate": "2026-02-23",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:04:40.792Z",
@@ -237203,7 +238587,7 @@
     "operatingMargin": 22.91,
     "marginTrend": -2.12,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:59:36.531Z",
+    "updatedAt": "2026-12-22T18:20:04.529Z",
     "annualFcf": -636200000,
     "annualFcfPeriodEnd": "2022-12-31",
     "sharesOutstanding": 328992329,
@@ -237493,8 +238877,8 @@
       "accession": "0000783325-26-000018",
       "filingDate": "2026-02-20",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:04:41.133Z",
@@ -238394,7 +239778,7 @@
     "operatingMargin": 19.03,
     "marginTrend": -0.67,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:59:46.874Z",
+    "updatedAt": "2026-12-22T18:20:13.446Z",
     "annualFcf": 468900000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 69661036,
@@ -238676,8 +240060,8 @@
       "accession": "0000105770-26-000010",
       "filingDate": "2026-02-17",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:04:42.186Z",
@@ -238991,7 +240375,7 @@
     "operatingMargin": 34.47,
     "marginTrend": 9.95,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:59:50.282Z",
+    "updatedAt": "2026-12-22T18:20:16.940Z",
     "annualFcf": 3511000000,
     "annualFcfPeriodEnd": "2026-07-03",
     "sharesOutstanding": 374323269,
@@ -239273,8 +240657,8 @@
       "accession": "0001628280-26-057139",
       "filingDate": "2026-08-14",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 165,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 172,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:04:42.526Z",
@@ -240482,7 +241866,7 @@
     "operatingMargin": 28.16,
     "marginTrend": 1.73,
     "source": "sec",
-    "updatedAt": "2026-12-15T07:59:59.127Z",
+    "updatedAt": "2026-12-22T18:20:25.868Z",
     "annualFcf": 1005000000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 1223167472,
@@ -240741,8 +242125,8 @@
       "accession": "0000107263-26-000006",
       "filingDate": "2026-02-24",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:04:44.206Z",
@@ -240964,7 +242348,7 @@
     "operatingMargin": 23.01,
     "marginTrend": 16.7,
     "source": "sec",
-    "updatedAt": "2026-12-15T08:00:02.301Z",
+    "updatedAt": "2026-12-22T18:20:29.062Z",
     "annualFcf": 97000000,
     "annualFcfPeriodEnd": "2015-12-31",
     "sharesOutstanding": 92216232,
@@ -241227,8 +242611,8 @@
       "accession": "0001193125-26-069307",
       "filingDate": "2026-02-25",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:04:44.887Z",
@@ -242094,7 +243478,7 @@
     "operatingMargin": 10.95,
     "marginTrend": -5.79,
     "source": "sec",
-    "updatedAt": "2026-12-15T08:00:08.549Z",
+    "updatedAt": "2026-12-22T18:20:35.154Z",
     "annualFcf": 692220000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 102551611,
@@ -242376,8 +243760,8 @@
       "accession": "0001174922-26-000013",
       "filingDate": "2026-03-02",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:04:45.942Z",
@@ -243770,7 +245154,7 @@
     "operatingMargin": 31.34,
     "marginTrend": -0.49,
     "source": "sec",
-    "updatedAt": "2026-12-15T08:00:18.590Z",
+    "updatedAt": "2026-12-22T18:20:44.002Z",
     "annualFcf": 1639000000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 268258657,
@@ -244070,8 +245454,8 @@
       "accession": "0001041061-26-000084",
       "filingDate": "2026-02-20",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:04:47.765Z",
@@ -244376,7 +245760,7 @@
     "operatingMargin": 12.97,
     "marginTrend": -1.93,
     "source": "sec",
-    "updatedAt": "2026-12-15T08:00:21.971Z",
+    "updatedAt": "2026-12-22T18:20:47.313Z",
     "annualFcf": 831000000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 47087454,
@@ -244658,8 +246042,8 @@
       "accession": "0001628280-26-007668",
       "filingDate": "2026-02-12",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:04:48.491Z",
@@ -244975,7 +246359,7 @@
     "operatingMargin": 13.34,
     "marginTrend": -3.4,
     "source": "sec",
-    "updatedAt": "2026-12-15T08:00:25.428Z",
+    "updatedAt": "2026-12-22T18:20:50.535Z",
     "annualFcf": 1472600000,
     "annualFcfPeriodEnd": "2025-12-31",
     "sharesOutstanding": 189253888,
@@ -245257,8 +246641,8 @@
       "accession": "0001193125-26-059853",
       "filingDate": "2026-02-20",
       "contradictoryPeriodCount": 0,
-      "asOfDate": "2026-12-15",
-      "currentPeriodAgeDays": 349,
+      "asOfDate": "2026-12-22",
+      "currentPeriodAgeDays": 356,
       "boundaryGapDays": 1
     },
     "basicShareChangeUpdatedAt": "2026-08-17T03:04:49.115Z",
