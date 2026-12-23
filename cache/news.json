@@ -22058,5 +22058,91 @@
     ],
     "source": "finnhub",
     "updatedAt": "2026-12-21T20:23:37.518Z"
+  },
+  "LNG": {
+    "sentiment": 0.8,
+    "headlines": [
+      {
+        "title": "Midstream 2027 EBITDA Guidance Builds On Strong 2026",
+        "url": "https://finnhub.io/api/news?id=819fc79c36403f1051c637048da00fb59441115731f5e9d21d688f48aef31ef7",
+        "source": "SeekingAlpha",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "Will ExxonMobil's Papua LNG Project Boost Its Long-Term LNG Growth?",
+        "url": "https://finnhub.io/api/news?id=c80e0633e92277114f130618a46912e77f6650bad94e6d5fffadb2133c35c631",
+        "source": "Yahoo",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "Cheniere Energy Shares Gain Nearly 3% in S&P 500 Debut: NYSE Content Update",
+        "url": "https://finnhub.io/api/news?id=1e83fca534b3e6665f702c0f40b2127bb37d0d8573c97a3861727fe8cf422c63",
+        "source": "Yahoo",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "Natural Gas Is the Bright Spot in This Winter's Home Heating Budget",
+        "url": "https://finnhub.io/api/news?id=ab035240d1347b5e62b2a715cde80e3e22f4b9bb473baf649bdffc1fc4406805",
+        "source": "Yahoo",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "Cheniere Energy: Record Cash Flow, Expanding Capacity, And 46% Upside",
+        "url": "https://finnhub.io/api/news?id=36a34cd135060377cc18a9fd818e2ce194477621254f5967f6d8c41224d4b3c3",
+        "source": "SeekingAlpha",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "Opening Bell: December 22, 2026",
+        "url": "https://finnhub.io/api/news?id=d101aeec3929e035a55c3bf793dc2e7ae52fa6674392d27c9e71b2825bef06ef",
+        "source": "CNBC",
+        "date": "2026-12-22"
+      }
+    ],
+    "source": "finnhub",
+    "updatedAt": "2026-12-23T17:16:59.494Z"
+  },
+  "ROIV": {
+    "sentiment": 0.75,
+    "headlines": [
+      {
+        "title": "How Big Could Roivant Sciences Stock's Next Fall Be?",
+        "url": "https://finnhub.io/api/news?id=09dd16f3e06efce91285f6a06195a06788772cc3254b4ab22963832cf3595f31",
+        "source": "Yahoo",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "Gilead’s $7.8B Cancer Bet, 3 FDA Deadlines And A New S&P 500 Entrant — Biotech Stocks To Watch This Week",
+        "url": "https://finnhub.io/api/news?id=b2d9c82efe9dc6dfc0bb5c9ca514583cb1f6576b398c5e6f869b76b3835befef",
+        "source": "Yahoo",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "Why Is Roivant Sciences (ROIV) Joining The S&P 500 Such A Big Deal?",
+        "url": "https://finnhub.io/api/news?id=9d54bf013e38c388ba09b97183d181ee78101d5ef1f194db78331650e2ed730b",
+        "source": "Yahoo",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "Can Roivant Sciences (ROIV) Justify Its Valuation After Russell Index Exits?",
+        "url": "https://finnhub.io/api/news?id=e693d21bdd6720f617ad8a627074c366dd738035624a6368bc585fde9b65ff13",
+        "source": "Yahoo",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "Roivant Sciences (ROIV) Stock Trades At A Premium To Book Value",
+        "url": "https://finnhub.io/api/news?id=7ef3013b1b44a808aa1208c8523426a470e0e72e40ce1286e514b0694a22cf87",
+        "source": "Yahoo",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "What To Expect From The New Stocks Joining The S&P 500 And Nasdaq-100",
+        "url": "https://finnhub.io/api/news?id=f2a46a23824c42102820d3bae86289305c515e37e4bc56509f0f9be475488b76",
+        "source": "Yahoo",
+        "date": "2026-12-18"
+      }
+    ],
+    "source": "finnhub",
+    "updatedAt": "2026-12-23T17:31:35.813Z"
   }
 }

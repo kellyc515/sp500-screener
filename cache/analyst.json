@@ -2568,5 +2568,15 @@
     "analyst": 84.4,
     "source": "finnhub",
     "updatedAt": "2026-12-21T20:23:36.335Z"
+  },
+  "LNG": {
+    "analyst": 78.7,
+    "source": "finnhub",
+    "updatedAt": "2026-12-23T17:16:58.288Z"
+  },
+  "ROIV": {
+    "analyst": 82.5,
+    "source": "finnhub",
+    "updatedAt": "2026-12-23T17:31:34.606Z"
   }
 }

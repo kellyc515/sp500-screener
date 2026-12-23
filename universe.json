@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:56:27.379Z",
+  "generatedAt": "2026-12-23T17:11:59.603Z",
   "source": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv + https://www.sec.gov/files/company_tickers_exchange.json",
   "count": 503,
   "constituents": [
@@ -79,12 +79,6 @@
       "ticker": "ALB",
       "name": "Albemarle Corporation",
       "sector": "Materials",
-      "exchange": "NYSE"
-    },
-    {
-      "ticker": "ARE",
-      "name": "Alexandria Real Estate Equities",
-      "sector": "Real Estate",
       "exchange": "NYSE"
     },
     {
@@ -584,6 +578,12 @@
       "name": "Charter Communications",
       "sector": "Communication Services",
       "exchange": "Nasdaq"
+    },
+    {
+      "ticker": "LNG",
+      "name": "Cheniere Energy",
+      "sector": "Energy",
+      "exchange": "NYSE"
     },
     {
       "ticker": "CVX",
@@ -1924,12 +1924,6 @@
       "exchange": "NYSE"
     },
     {
-      "ticker": "MOS",
-      "name": "Mosaic Company (The)",
-      "sector": "Materials",
-      "exchange": "NYSE"
-    },
-    {
       "ticker": "MSI",
       "name": "Motorola Solutions",
       "sector": "Information Technology",
@@ -2366,6 +2360,12 @@
       "name": "Rockwell Automation",
       "sector": "Industrials",
       "exchange": "NYSE"
+    },
+    {
+      "ticker": "ROIV",
+      "name": "Roivant Sciences",
+      "sector": "Health Care",
+      "exchange": "Nasdaq"
     },
     {
       "ticker": "ROL",

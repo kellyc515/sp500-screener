@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-22T17:56:30.159Z"
+    "updatedAt": "2026-12-23T17:12:02.565Z"
   },
   "trades": [
     {
@@ -498,6 +498,58 @@
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf"
     },
     {
+      "id": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/|WFC|2026-11-27|Sale|$1,001 - $15,000",
+      "chamber": "Senate",
+      "ticker": "WFC",
+      "member": "John Boozman",
+      "district": "AR",
+      "assetDescription": "Wells Fargo & Co",
+      "type": "Sale",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-27",
+      "disclosureDate": "2026-12-22",
+      "link": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
+    },
+    {
+      "id": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/|ETN|2026-11-27|Sale|$1,001 - $15,000",
+      "chamber": "Senate",
+      "ticker": "ETN",
+      "member": "John Boozman",
+      "district": "AR",
+      "assetDescription": "Eaton Corp PLC",
+      "type": "Sale",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-27",
+      "disclosureDate": "2026-12-22",
+      "link": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
+    },
+    {
+      "id": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/|DVN|2026-11-27|Sale|$1,001 - $15,000",
+      "chamber": "Senate",
+      "ticker": "DVN",
+      "member": "John Boozman",
+      "district": "AR",
+      "assetDescription": "Devon Energy Corp",
+      "type": "Sale",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-27",
+      "disclosureDate": "2026-12-22",
+      "link": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
+    },
+    {
+      "id": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/|SPYM|2026-11-27|Purchase|$1,001 - $15,000",
+      "chamber": "Senate",
+      "ticker": "SPYM",
+      "member": "John Boozman",
+      "district": "AR",
+      "assetDescription": "TRADR 2X LONG SPY MNTHLY ETF",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-27",
+      "disclosureDate": "2026-12-22",
+      "link": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/"
+    },
+    {
       "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf|AKAM|2026-11-25|Purchase|$1,001 - $15,000",
       "chamber": "House",
       "ticker": "AKAM",
@@ -756,6 +808,32 @@
       "transactionDate": "2026-11-19",
       "disclosureDate": "2026-12-18",
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036884.pdf"
+    },
+    {
+      "id": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/|MSI|2026-11-19|Sale|$1,001 - $15,000",
+      "chamber": "Senate",
+      "ticker": "MSI",
+      "member": "John Boozman",
+      "district": "AR",
+      "assetDescription": "Motorola Solutions Inc",
+      "type": "Sale",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-19",
+      "disclosureDate": "2026-12-22",
+      "link": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
+    },
+    {
+      "id": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/|NVDA|2026-11-19|Purchase|$1,001 - $15,000",
+      "chamber": "Senate",
+      "ticker": "NVDA",
+      "member": "John Boozman",
+      "district": "AR",
+      "assetDescription": "NVIDIA Corporation",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-19",
+      "disclosureDate": "2026-12-22",
+      "link": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/"
     },
     {
       "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf|LLY|2026-11-17|Purchase|$1,001 - $15,000",
@@ -1146,6 +1224,188 @@
       "transactionDate": "2026-11-10",
       "disclosureDate": "2026-12-17",
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf"
+    },
+    {
+      "id": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/|VEA|2026-11-10|Sale|$1,001 - $15,000",
+      "chamber": "Senate",
+      "ticker": "VEA",
+      "member": "John Boozman",
+      "district": "AR",
+      "assetDescription": "Vanguard FTSE Developed Markets ETF",
+      "type": "Sale",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-10",
+      "disclosureDate": "2026-12-22",
+      "link": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
+    },
+    {
+      "id": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/|SPYM|2026-11-10|Sale|$1,001 - $15,000",
+      "chamber": "Senate",
+      "ticker": "SPYM",
+      "member": "John Boozman",
+      "district": "AR",
+      "assetDescription": "TRADR 2X LONG SPY MNTHLY ETF",
+      "type": "Sale",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-10",
+      "disclosureDate": "2026-12-22",
+      "link": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
+    },
+    {
+      "id": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/|IVV|2026-11-10|Sale|$1,001 - $15,000",
+      "chamber": "Senate",
+      "ticker": "IVV",
+      "member": "John Boozman",
+      "district": "AR",
+      "assetDescription": "iShares Core S&P 500 ETF",
+      "type": "Sale",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-10",
+      "disclosureDate": "2026-12-22",
+      "link": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
+    },
+    {
+      "id": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/|DALCX|2026-11-10|Sale|$1,001 - $15,000",
+      "chamber": "Senate",
+      "ticker": "DALCX",
+      "member": "John Boozman",
+      "district": "AR",
+      "assetDescription": "DEAN MID CAP VALUE FUND",
+      "type": "Sale",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-10",
+      "disclosureDate": "2026-12-22",
+      "link": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
+    },
+    {
+      "id": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/|MSFT|2026-11-10|Sale|$1,001 - $15,000",
+      "chamber": "Senate",
+      "ticker": "MSFT",
+      "member": "John Boozman",
+      "district": "AR",
+      "assetDescription": "Microsoft Corp",
+      "type": "Sale",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-10",
+      "disclosureDate": "2026-12-22",
+      "link": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
+    },
+    {
+      "id": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/|MDY|2026-11-10|Sale|$1,001 - $15,000",
+      "chamber": "Senate",
+      "ticker": "MDY",
+      "member": "John Boozman",
+      "district": "AR",
+      "assetDescription": "SPDR MidCap 400 ETF Trust",
+      "type": "Sale",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-10",
+      "disclosureDate": "2026-12-22",
+      "link": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
+    },
+    {
+      "id": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/|EFA|2026-11-10|Sale|$1,001 - $15,000",
+      "chamber": "Senate",
+      "ticker": "EFA",
+      "member": "John Boozman",
+      "district": "AR",
+      "assetDescription": "iShares MSCI EAFE ETF",
+      "type": "Sale",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-10",
+      "disclosureDate": "2026-12-22",
+      "link": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
+    },
+    {
+      "id": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/|IWM|2026-11-10|Sale|$1,001 - $15,000",
+      "chamber": "Senate",
+      "ticker": "IWM",
+      "member": "John Boozman",
+      "district": "AR",
+      "assetDescription": "iShares Trust - iShares Russell 2000 ETF",
+      "type": "Sale",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-10",
+      "disclosureDate": "2026-12-22",
+      "link": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
+    },
+    {
+      "id": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/|AAPL|2026-11-10|Sale|$1,001 - $15,000",
+      "chamber": "Senate",
+      "ticker": "AAPL",
+      "member": "John Boozman",
+      "district": "AR",
+      "assetDescription": "Apple Inc",
+      "type": "Sale",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-10",
+      "disclosureDate": "2026-12-22",
+      "link": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
+    },
+    {
+      "id": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/|TPYP|2026-11-10|Purchase|$1,001 - $15,000",
+      "chamber": "Senate",
+      "ticker": "TPYP",
+      "member": "John Boozman",
+      "district": "AR",
+      "assetDescription": "Managed Portfolio Series Tortoise North American Pipeline Fund",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-10",
+      "disclosureDate": "2026-12-22",
+      "link": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/"
+    },
+    {
+      "id": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/|CMBS|2026-11-10|Purchase|$1,001 - $15,000",
+      "chamber": "Senate",
+      "ticker": "CMBS",
+      "member": "John Boozman",
+      "district": "AR",
+      "assetDescription": "iShares CMBS ETF",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-10",
+      "disclosureDate": "2026-12-22",
+      "link": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/"
+    },
+    {
+      "id": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/|RNWGX|2026-11-10|Purchase|$1,001 - $15,000",
+      "chamber": "Senate",
+      "ticker": "RNWGX",
+      "member": "John Boozman",
+      "district": "AR",
+      "assetDescription": "NEW WORLD FUND INC",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-10",
+      "disclosureDate": "2026-12-22",
+      "link": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/"
+    },
+    {
+      "id": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/|GIGB|2026-11-10|Purchase|$1,001 - $15,000",
+      "chamber": "Senate",
+      "ticker": "GIGB",
+      "member": "John Boozman",
+      "district": "AR",
+      "assetDescription": "Goldman Sachs Access Investment Grade Corporate Bond ETF",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-10",
+      "disclosureDate": "2026-12-22",
+      "link": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/"
+    },
+    {
+      "id": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/|JMBS|2026-11-10|Purchase|$1,001 - $15,000",
+      "chamber": "Senate",
+      "ticker": "JMBS",
+      "member": "John Boozman",
+      "district": "AR",
+      "assetDescription": "Janus Henderson Mortgage-Backed Securities ETF",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-10",
+      "disclosureDate": "2026-12-22",
+      "link": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/"
     },
     {
       "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035807.pdf|JBGS|2026-11-09|Sale|$1,001 - $15,000",
@@ -1577,6 +1837,19 @@
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116437.pdf"
     },
     {
+      "id": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/|IVV|2026-11-06|Sale|$1,001 - $15,000",
+      "chamber": "Senate",
+      "ticker": "IVV",
+      "member": "John Boozman",
+      "district": "AR",
+      "assetDescription": "iShares Core S&P 500 ETF",
+      "type": "Sale",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-06",
+      "disclosureDate": "2026-12-22",
+      "link": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
+    },
+    {
       "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf|AVGO|2026-11-05|Purchase|$1,001 - $15,000",
       "chamber": "House",
       "ticker": "AVGO",
@@ -1770,6 +2043,58 @@
       "transactionDate": "2026-11-05",
       "disclosureDate": "2026-12-10",
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116437.pdf"
+    },
+    {
+      "id": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/|COST|2026-11-05|Sale|$1,001 - $15,000",
+      "chamber": "Senate",
+      "ticker": "COST",
+      "member": "John Boozman",
+      "district": "AR",
+      "assetDescription": "Costco Wholesale Corp",
+      "type": "Sale",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-05",
+      "disclosureDate": "2026-12-22",
+      "link": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
+    },
+    {
+      "id": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/|ABBV|2026-11-05|Sale|$1,001 - $15,000",
+      "chamber": "Senate",
+      "ticker": "ABBV",
+      "member": "John Boozman",
+      "district": "AR",
+      "assetDescription": "AbbVie Inc",
+      "type": "Sale",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-05",
+      "disclosureDate": "2026-12-22",
+      "link": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
+    },
+    {
+      "id": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/|MA|2026-11-05|Sale|$1,001 - $15,000",
+      "chamber": "Senate",
+      "ticker": "MA",
+      "member": "John Boozman",
+      "district": "AR",
+      "assetDescription": "Mastercard Inc",
+      "type": "Sale",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-05",
+      "disclosureDate": "2026-12-22",
+      "link": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
+    },
+    {
+      "id": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/|ECL|2026-11-05|Sale|$1,001 - $15,000",
+      "chamber": "Senate",
+      "ticker": "ECL",
+      "member": "John Boozman",
+      "district": "AR",
+      "assetDescription": "Ecolab Inc",
+      "type": "Sale",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-05",
+      "disclosureDate": "2026-12-22",
+      "link": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
     },
     {
       "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036855.pdf|GOOGL|2026-11-04|Sale (Partial)|$1,001 - $15,000",
@@ -2082,6 +2407,19 @@
       "transactionDate": "2026-10-30",
       "disclosureDate": "2026-11-10",
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf|DELL|2026-10-30|Sale (Partial)|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "DELL",
+      "member": "Lucia Kay Ms McBath",
+      "district": "GA07",
+      "assetDescription": "Dell Technologies Inc. Class C Common Stock",
+      "type": "Sale (Partial)",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-10-30",
+      "disclosureDate": "2026-12-22",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "id": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/|SIRI|2026-10-29|Sale (Full)|$100,001 - $250,000",
@@ -7635,6 +7973,19 @@
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035622.pdf"
     },
     {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf|DELL|2026-09-16|Purchase|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "DELL",
+      "member": "Lucia Kay Ms McBath",
+      "district": "GA07",
+      "assetDescription": "Dell Technologies Inc. Class C Common Stock",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-09-16",
+      "disclosureDate": "2026-12-22",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf|CNP|2026-09-15|Sale|$15,001 - $50,000",
       "chamber": "House",
       "ticker": "CNP",
@@ -12016,6 +12367,19 @@
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116378.pdf"
     },
     {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf|ALB|2026-08-20|Purchase|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "ALB",
+      "member": "Lucia Kay Ms McBath",
+      "district": "GA07",
+      "assetDescription": "Albemarle Corporation Common Stock",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-08-20",
+      "disclosureDate": "2026-12-22",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "id": "https://efdsearch.senate.gov/search/view/ptr/b999bc0e-3eb0-4ca9-ab07-8e8f2e04b41f/|WMB|2026-08-19|Purchase|$1,001 - $15,000",
       "chamber": "Senate",
       "ticker": "WMB",
@@ -15591,6 +15955,32 @@
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034898.pdf"
     },
     {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf|DELL|2026-06-30|Sale (Partial)|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "DELL",
+      "member": "Lucia Kay Ms McBath",
+      "district": "GA07",
+      "assetDescription": "Dell Technologies Inc. Class C Common Stock",
+      "type": "Sale (Partial)",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-06-30",
+      "disclosureDate": "2026-12-22",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf|DELL|2026-06-23|Purchase|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "DELL",
+      "member": "Lucia Kay Ms McBath",
+      "district": "GA07",
+      "assetDescription": "Dell Technologies Inc. Class C Common Stock",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-06-23",
+      "disclosureDate": "2026-12-22",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf|STRC|2026-06-05|Purchase|$15,001 - $50,000",
       "chamber": "House",
       "ticker": "STRC",
@@ -15615,6 +16005,45 @@
       "transactionDate": "2026-06-01",
       "disclosureDate": "2026-11-24",
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf|DE|2026-05-14|Sale (Partial)|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "DE",
+      "member": "Lucia Kay Ms McBath",
+      "district": "GA07",
+      "assetDescription": "Deere & Company Common Stock",
+      "type": "Sale (Partial)",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-05-14",
+      "disclosureDate": "2026-12-22",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf|DELL|2026-05-14|Purchase|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "DELL",
+      "member": "Lucia Kay Ms McBath",
+      "district": "GA07",
+      "assetDescription": "Dell Technologies Inc. Class C Common Stock",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-05-14",
+      "disclosureDate": "2026-12-22",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf|ABT|2026-05-06|Sale (Full)|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "ABT",
+      "member": "Lucia Kay Ms McBath",
+      "district": "GA07",
+      "assetDescription": "Abbott Laboratories Common Stock",
+      "type": "Sale (Full)",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-05-06",
+      "disclosureDate": "2026-12-22",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf|APD|2026-04-29|Purchase|$1,001 - $15,000",
@@ -15719,6 +16148,19 @@
       "transactionDate": "2026-02-24",
       "disclosureDate": "2026-11-24",
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf|DE|2026-02-19|Sale (Partial)|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "DE",
+      "member": "Lucia Kay Ms McBath",
+      "district": "GA07",
+      "assetDescription": "Deere & Company Common Stock",
+      "type": "Sale (Partial)",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-02-19",
+      "disclosureDate": "2026-12-22",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf|ACN|2026-02-17|Sale|$1,001 - $15,000",
@@ -16044,6 +16486,19 @@
       "transactionDate": "2025-11-20",
       "disclosureDate": "2026-08-24",
       "link": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf|DE|2025-11-19|Sale (Partial)|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "DE",
+      "member": "Lucia Kay Ms McBath",
+      "district": "GA07",
+      "assetDescription": "Deere & Company Common Stock",
+      "type": "Sale (Partial)",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2025-11-19",
+      "disclosureDate": "2026-12-22",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     }
   ]
 }
