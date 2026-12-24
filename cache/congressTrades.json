@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-23T17:12:02.565Z"
+    "updatedAt": "2026-12-24T17:12:34.852Z"
   },
   "trades": [
     {
@@ -314,6 +314,19 @@
       "transactionDate": "2026-12-11",
       "disclosureDate": "2026-12-18",
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+    },
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf|NVDA|2026-12-11|Sale|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "NVDA",
+      "member": "Dwight Evans",
+      "district": "PA03",
+      "assetDescription": "NVIDIA Corporation",
+      "type": "Sale",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-12-11",
+      "disclosureDate": "2026-12-23",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf"
     },
     {
       "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf|T|2026-12-09|Sale|$1,001 - $15,000",
@@ -16486,19 +16499,6 @@
       "transactionDate": "2025-11-20",
       "disclosureDate": "2026-08-24",
       "link": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/"
-    },
-    {
-      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf|DE|2025-11-19|Sale (Partial)|$1,001 - $15,000",
-      "chamber": "House",
-      "ticker": "DE",
-      "member": "Lucia Kay Ms McBath",
-      "district": "GA07",
-      "assetDescription": "Deere & Company Common Stock",
-      "type": "Sale (Partial)",
-      "amount": "$1,001 - $15,000",
-      "transactionDate": "2025-11-19",
-      "disclosureDate": "2026-12-22",
-      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     }
   ]
 }
