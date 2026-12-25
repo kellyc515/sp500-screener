@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-24T17:12:34.852Z"
+    "updatedAt": "2026-12-25T17:12:08.626Z"
   },
   "trades": [
     {
@@ -16458,45 +16458,6 @@
       "type": "Sale",
       "amount": "$1,001 - $15,000",
       "transactionDate": "2025-11-21",
-      "disclosureDate": "2026-08-24",
-      "link": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/"
-    },
-    {
-      "id": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/|RNWGX|2025-11-20|Sale|$1,001 - $15,000",
-      "chamber": "Senate",
-      "ticker": "RNWGX",
-      "member": "John Boozman",
-      "district": "AR",
-      "assetDescription": "NEW WORLD FUND INC",
-      "type": "Sale",
-      "amount": "$1,001 - $15,000",
-      "transactionDate": "2025-11-20",
-      "disclosureDate": "2026-08-24",
-      "link": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/"
-    },
-    {
-      "id": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/|EFA|2025-11-20|Sale|$1,001 - $15,000",
-      "chamber": "Senate",
-      "ticker": "EFA",
-      "member": "John Boozman",
-      "district": "AR",
-      "assetDescription": "iShares MSCI EAFE ETF",
-      "type": "Sale",
-      "amount": "$1,001 - $15,000",
-      "transactionDate": "2025-11-20",
-      "disclosureDate": "2026-08-24",
-      "link": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/"
-    },
-    {
-      "id": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/|GEM|2025-11-20|Sale|$1,001 - $15,000",
-      "chamber": "Senate",
-      "ticker": "GEM",
-      "member": "John Boozman",
-      "district": "AR",
-      "assetDescription": "Goldman Sachs ActiveBeta Emerging Markets Equity ETF",
-      "type": "Sale",
-      "amount": "$1,001 - $15,000",
-      "transactionDate": "2025-11-20",
       "disclosureDate": "2026-08-24",
       "link": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/"
     }
