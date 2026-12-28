@@ -22060,51 +22060,57 @@
     "updatedAt": "2026-12-25T17:47:09.692Z"
   },
   "LNG": {
-    "sentiment": 0.8,
+    "sentiment": 0.5,
     "headlines": [
       {
-        "title": "Midstream 2027 EBITDA Guidance Builds On Strong 2026",
-        "url": "https://finnhub.io/api/news?id=819fc79c36403f1051c637048da00fb59441115731f5e9d21d688f48aef31ef7",
-        "source": "SeekingAlpha",
-        "date": "2026-12-23"
-      },
-      {
-        "title": "Will ExxonMobil's Papua LNG Project Boost Its Long-Term LNG Growth?",
-        "url": "https://finnhub.io/api/news?id=c80e0633e92277114f130618a46912e77f6650bad94e6d5fffadb2133c35c631",
+        "title": "Venture Global vs. Cheniere Energy: Which LNG Stock Has the Edge?",
+        "url": "https://finnhub.io/api/news?id=81b849124902be4e6d1dca11bc659d0ea8616442208bd92ebe7a5d5d6e9d604b",
         "source": "Yahoo",
-        "date": "2026-12-22"
+        "date": "2026-12-28"
       },
       {
-        "title": "Cheniere Energy Shares Gain Nearly 3% in S&P 500 Debut: NYSE Content Update",
-        "url": "https://finnhub.io/api/news?id=1e83fca534b3e6665f702c0f40b2127bb37d0d8573c97a3861727fe8cf422c63",
+        "title": "Cheniere Energy (NYSE:LNG) Clears Minervini Trend Template With High Growth Momentum",
+        "url": "https://finnhub.io/api/news?id=acdd09a0759724f75bbaebecb2ed0b6fedc42d17e677ff28a0abef88076dbc20",
+        "source": "ChartMill",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "Bessent: EU’s Russian LNG Ban Means “Supply From the USA.” Exxon and Chevron Stand to Gain",
+        "url": "https://finnhub.io/api/news?id=75e13839eb5898cf6883fad8db6715ed55864dfb65ccbf44fe208deb0347ce32",
         "source": "Yahoo",
-        "date": "2026-12-22"
+        "date": "2026-12-27"
       },
       {
-        "title": "Natural Gas Is the Bright Spot in This Winter's Home Heating Budget",
-        "url": "https://finnhub.io/api/news?id=ab035240d1347b5e62b2a715cde80e3e22f4b9bb473baf649bdffc1fc4406805",
+        "title": "Cheniere Energy Stock In Focus As LNG Infrastructure Replaces Vulnerable Oil Routes",
+        "url": "https://finnhub.io/api/news?id=3f7a12497ecf25f2a593f7f2e0a6d0df7c3e59c2dfa55d8918305145b3163265",
         "source": "Yahoo",
-        "date": "2026-12-22"
+        "date": "2026-12-25"
       },
       {
-        "title": "Cheniere Energy: Record Cash Flow, Expanding Capacity, And 46% Upside",
-        "url": "https://finnhub.io/api/news?id=36a34cd135060377cc18a9fd818e2ce194477621254f5967f6d8c41224d4b3c3",
-        "source": "SeekingAlpha",
-        "date": "2026-12-22"
+        "title": "Top Stock Reports for NextEra Energy, Union Pacific & Lockheed Martin",
+        "url": "https://finnhub.io/api/news?id=425dce00a288263edf23450b6d32d2bdeec17f73679f93d699b4007006a5cfed",
+        "source": "Yahoo",
+        "date": "2026-12-24"
       },
       {
-        "title": "Opening Bell: December 22, 2026",
-        "url": "https://finnhub.io/api/news?id=d101aeec3929e035a55c3bf793dc2e7ae52fa6674392d27c9e71b2825bef06ef",
-        "source": "CNBC",
-        "date": "2026-12-22"
+        "title": "APA or LNG: Which Is the Better Value Stock Right Now?",
+        "url": "https://finnhub.io/api/news?id=c53f7cda059f0115352289a1aaf05e6cc2fcf8005a9199774437382af49c0789",
+        "source": "Yahoo",
+        "date": "2026-12-24"
       }
     ],
     "source": "finnhub",
-    "updatedAt": "2026-12-23T17:16:59.494Z"
+    "updatedAt": "2026-12-28T20:50:00.905Z"
   },
   "ROIV": {
-    "sentiment": 0.75,
+    "sentiment": 0.714,
     "headlines": [
+      {
+        "title": "Roivant Sciences: Keith Manchester Sells $42 Million In Stock",
+        "url": "https://finnhub.io/api/news?id=332cfb1ac41137e1b9245c3cd1bc926163281456c933010b74596b46145321c7",
+        "source": "Benzinga",
+        "date": "2026-12-23"
+      },
       {
         "title": "How Big Could Roivant Sciences Stock's Next Fall Be?",
         "url": "https://finnhub.io/api/news?id=09dd16f3e06efce91285f6a06195a06788772cc3254b4ab22963832cf3595f31",
@@ -22134,15 +22140,9 @@
         "url": "https://finnhub.io/api/news?id=7ef3013b1b44a808aa1208c8523426a470e0e72e40ce1286e514b0694a22cf87",
         "source": "Yahoo",
         "date": "2026-12-19"
-      },
-      {
-        "title": "What To Expect From The New Stocks Joining The S&P 500 And Nasdaq-100",
-        "url": "https://finnhub.io/api/news?id=f2a46a23824c42102820d3bae86289305c515e37e4bc56509f0f9be475488b76",
-        "source": "Yahoo",
-        "date": "2026-12-18"
       }
     ],
     "source": "finnhub",
-    "updatedAt": "2026-12-23T17:31:35.813Z"
+    "updatedAt": "2026-12-28T21:03:57.076Z"
   }
 }

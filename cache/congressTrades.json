@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-25T17:12:08.626Z"
+    "updatedAt": "2026-12-28T20:45:23.742Z"
   },
   "trades": [
     {
@@ -16343,123 +16343,6 @@
       "transactionDate": "2025-12-16",
       "disclosureDate": "2026-08-17",
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035130.pdf"
-    },
-    {
-      "id": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/|VNQI|2025-11-21|Sale|$1,001 - $15,000",
-      "chamber": "Senate",
-      "ticker": "VNQI",
-      "member": "John Boozman",
-      "district": "AR",
-      "assetDescription": "Vanguard Global ex-U.S. Real Estate ETF",
-      "type": "Sale",
-      "amount": "$1,001 - $15,000",
-      "transactionDate": "2025-11-21",
-      "disclosureDate": "2026-08-24",
-      "link": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/"
-    },
-    {
-      "id": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/|FTGC|2025-11-21|Sale|$1,001 - $15,000",
-      "chamber": "Senate",
-      "ticker": "FTGC",
-      "member": "John Boozman",
-      "district": "AR",
-      "assetDescription": "FIRST TR GLOBAL TACTICAL CMD",
-      "type": "Sale",
-      "amount": "$1,001 - $15,000",
-      "transactionDate": "2025-11-21",
-      "disclosureDate": "2026-08-24",
-      "link": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/"
-    },
-    {
-      "id": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/|EIPI|2025-11-21|Sale|$1,001 - $15,000",
-      "chamber": "Senate",
-      "ticker": "EIPI",
-      "member": "John Boozman",
-      "district": "AR",
-      "assetDescription": "FT EGY  PARTNER ENHANCED ETF",
-      "type": "Sale",
-      "amount": "$1,001 - $15,000",
-      "transactionDate": "2025-11-21",
-      "disclosureDate": "2026-08-24",
-      "link": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/"
-    },
-    {
-      "id": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/|LLY|2025-11-21|Sale|$1,001 - $15,000",
-      "chamber": "Senate",
-      "ticker": "LLY",
-      "member": "John Boozman",
-      "district": "AR",
-      "assetDescription": "Eli Lilly and Co",
-      "type": "Sale",
-      "amount": "$1,001 - $15,000",
-      "transactionDate": "2025-11-21",
-      "disclosureDate": "2026-08-24",
-      "link": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/"
-    },
-    {
-      "id": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/|VEA|2025-11-21|Sale|$1,001 - $15,000",
-      "chamber": "Senate",
-      "ticker": "VEA",
-      "member": "John Boozman",
-      "district": "AR",
-      "assetDescription": "Vanguard FTSE Developed Markets ETF",
-      "type": "Sale",
-      "amount": "$1,001 - $15,000",
-      "transactionDate": "2025-11-21",
-      "disclosureDate": "2026-08-24",
-      "link": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/"
-    },
-    {
-      "id": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/|FISV|2025-11-21|Sale|$1,001 - $15,000",
-      "chamber": "Senate",
-      "ticker": "FISV",
-      "member": "John Boozman",
-      "district": "AR",
-      "assetDescription": "Fiserv Inc",
-      "type": "Sale",
-      "amount": "$1,001 - $15,000",
-      "transactionDate": "2025-11-21",
-      "disclosureDate": "2026-08-24",
-      "link": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/"
-    },
-    {
-      "id": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/|IWM|2025-11-21|Sale|$1,001 - $15,000",
-      "chamber": "Senate",
-      "ticker": "IWM",
-      "member": "John Boozman",
-      "district": "AR",
-      "assetDescription": "iShares Trust - iShares Russell 2000 ETF",
-      "type": "Sale",
-      "amount": "$1,001 - $15,000",
-      "transactionDate": "2025-11-21",
-      "disclosureDate": "2026-08-24",
-      "link": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/"
-    },
-    {
-      "id": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/|TPYP|2025-11-21|Sale|$1,001 - $15,000",
-      "chamber": "Senate",
-      "ticker": "TPYP",
-      "member": "John Boozman",
-      "district": "AR",
-      "assetDescription": "Managed Portfolio Series Tortoise North American Pipeline Fund",
-      "type": "Sale",
-      "amount": "$1,001 - $15,000",
-      "transactionDate": "2025-11-21",
-      "disclosureDate": "2026-08-24",
-      "link": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/"
-    },
-    {
-      "id": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/|IVV|2025-11-21|Sale|$1,001 - $15,000",
-      "chamber": "Senate",
-      "ticker": "IVV",
-      "member": "John Boozman",
-      "district": "AR",
-      "assetDescription": "iShares Core S&P 500 ETF",
-      "type": "Sale",
-      "amount": "$1,001 - $15,000",
-      "transactionDate": "2025-11-21",
-      "disclosureDate": "2026-08-24",
-      "link": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/"
     }
   ]
 }
