@@ -1460,7 +1460,12 @@ function buildHTML(scored, sectors, watchlist, stockDetails, metricDistributions
   const colPickerCheckboxes = TOGGLEABLE_COLUMN_KEYS.map((k) =>
     '<label><input type="checkbox" data-col-toggle="' + k + '" checked>' + toggleColLabel(k) + '</label>').join('');
 
-  const generated = new Date().toLocaleString();
+  // The build runs on a UTC server, so a plain toLocaleString() here showed UTC
+  // with no label. The page script below rewrites this <time> in the viewer's
+  // own time zone; the labeled Eastern text is the no-JavaScript fallback.
+  const generatedAt = new Date();
+  const generated = '<time class="gen-time" datetime="' + generatedAt.toISOString() + '">' +
+    generatedAt.toLocaleString('en-US', { timeZone: 'America/New_York', timeZoneName: 'short' }) + '</time>';
   const changesCardHTML = buildChangesCardHTML(changes);
   const dashboardHTML = buildDashboardHTML(scored, sectors, watchlist, changes, changesCardHTML, generated);
 
@@ -2190,6 +2195,7 @@ dashboardHTML +
 
 'function escapeHtml(s){return String(s).replace(/[&<>"\']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\\"":"&quot;","\'":"&#39;"}[c];});}' +
 'function safeUrl(u){try{var p=new URL(u);return (p.protocol==="http:"||p.protocol==="https:")?p.href:"#";}catch(e){return "#";}}' +
+'document.querySelectorAll("time.gen-time").forEach(function(el){try{el.textContent=new Date(el.getAttribute("datetime")).toLocaleString(undefined,{year:"numeric",month:"numeric",day:"numeric",hour:"numeric",minute:"2-digit",timeZoneName:"short"});}catch(e){}});' +
 'function fmtDate(iso){if(!iso)return null;try{return new Date(iso).toLocaleString();}catch(e){return iso;}}' +
 
 'function buildPriceHTML(ticker){' +
