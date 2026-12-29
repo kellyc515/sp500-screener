@@ -1,8 +1,21 @@
 {
   "meta": {
-    "updatedAt": "2026-12-28T20:45:23.742Z"
+    "updatedAt": "2026-12-29T17:54:35.600Z"
   },
   "trades": [
+    {
+      "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038113.pdf|MPC|2026-12-21|Purchase|$1,001 - $15,000",
+      "chamber": "House",
+      "ticker": "MPC",
+      "member": "David Taylor",
+      "district": "OH02",
+      "assetDescription": "Marathon Petroleum Corp",
+      "type": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-12-21",
+      "disclosureDate": "2026-12-28",
+      "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038113.pdf"
+    },
     {
       "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf|ACN|2026-12-11|Sale|$1,001 - $15,000",
       "chamber": "House",
