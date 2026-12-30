@@ -19,29 +19,22 @@
  * (module.exports added there for exactly this - require()'ing it no longer
  * runs its main(), so this never touches companies.json or the report).
  *
- * Run: node research.js
+ * Run:
+ *   node research.js               rebuild the queue, fetch packets for it
+ *   node research.js EIX           fetch one ticker's packet; queue untouched
+ *   node research.js --weekly      same as no arguments, but does nothing if
+ *                                  the queue was already rebuilt in the last
+ *                                  7 days (what the Daily Refresh uses)
+ *   node research.js --queue-only  rebuild the queue, fetch nothing
  */
 
 const fs = require('fs');
 const path = require('path');
 const { scoreUniverse, loadCompanies, loadWatchlist, CLASSIFICATION, selectResearchCandidates } = require('./screener.js');
 
-function loadEnvFile(file) {
-  if (!fs.existsSync(file)) return;
-  for (const line of fs.readFileSync(file, 'utf8').split('\n')) {
-    const trimmed = line.trim();
-    if (!trimmed || trimmed.startsWith('#')) continue;
-    const eq = trimmed.indexOf('=');
-    if (eq === -1) continue;
-    const key = trimmed.slice(0, eq).trim();
-    let value = trimmed.slice(eq + 1).trim();
-    if ((value.startsWith('"') && value.endsWith('"')) || (value.startsWith("'") && value.endsWith("'"))) value = value.slice(1, -1);
-    if (process.env[key] === undefined) process.env[key] = value;
-  }
-}
-loadEnvFile(path.join(__dirname, '.env'));
+const { requireSecUserAgent } = require('./providers/secContact');
 
-const SEC_USER_AGENT = process.env.SEC_USER_AGENT || 'ScreenerResearchTool/1.0 (contreraskelly515@gmail.com)';
+const SEC_USER_AGENT = requireSecUserAgent();
 const SEC_DATA = 'https://data.sec.gov';
 const SEC_ARCHIVES = 'https://www.sec.gov/Archives/edgar/data';
 
@@ -62,10 +55,51 @@ const MAX_RESEARCH_PER_RUN = 25;
 // re-running names that haven't had time to meaningfully move.
 const RESEARCH_STALE_DAYS = 14;
 
+// --weekly: minimum UTC calendar days between queue rebuilds. Counted from
+// the last rebuild rather than pinned to a weekday, so a skipped or late
+// refresh only delays the weekly run by a day instead of losing the week.
+const WEEKLY_INTERVAL_DAYS = 7;
+
+// 8-Ks: how far back to look, and the most to download per ticker.
+const EIGHT_K_WINDOW_DAYS = 180;
+const MAX_8K_PER_TICKER = 8;
+const MAX_EXHIBITS_PER_8K = 3;
+const MAX_8K_TEXT = 10000;
+const MAX_EXHIBIT_TEXT = 20000;
+
+// SEC's own 8-K item numbers, limited to events that can change an investment
+// view. An 8-K is "major" if it reports at least one of these. Left out:
+// shareholder votes (5.07), bylaw changes (5.03), exhibit lists (9.01), etc.
+// Anything left out is still listed in the packet with the reason.
+const MAJOR_8K_ITEMS = {
+  '1.01': 'Material agreement signed',
+  '1.02': 'Material agreement ended',
+  '1.03': 'Bankruptcy or receivership',
+  '1.05': 'Material cybersecurity incident',
+  '2.01': 'Acquisition or sale of assets completed',
+  '2.02': 'Earnings results',
+  '2.03': 'New material debt or obligation',
+  '2.04': 'Debt or obligation accelerated',
+  '2.05': 'Restructuring or exit costs',
+  '2.06': 'Material impairment',
+  '3.01': 'Delisting notice',
+  '4.01': 'Auditor change',
+  '4.02': 'Past financial statements no longer reliable',
+  '5.01': 'Change in control',
+  '5.02': 'Executive or director change',
+  '7.01': 'Regulation FD disclosure',
+  '8.01': 'Other important event',
+};
+
 const QUEUE_REASON_PRIORITY = { STALE_FILING: 0, NEW: 1, STALE_AGE: 2 };
 
 function researchFilePath(ticker) {
   return path.join(RESEARCH_DIR, ticker + '.json');
+}
+
+// SEC writes share classes with a dash (BRK-B), the S&P 500 list with a dot.
+function findCik(cikMap, ticker) {
+  return cikMap.tickers[ticker] || cikMap.tickers[ticker.replace(/\./g, '-')] || null;
 }
 
 function existingResearchTickers() {
@@ -148,7 +182,7 @@ async function buildResearchQueue(cikMap) {
       queueItems.push({ ticker, tier, reason: 'NEW' });
       continue;
     }
-    const cikEntry = cikMap.tickers[ticker];
+    const cikEntry = findCik(cikMap, ticker);
     const result = await categorizeExisting(ticker, cikEntry);
     await sleep(250);
     if (result.reason === 'FRESH') {
@@ -192,13 +226,15 @@ async function buildResearchQueue(cikMap) {
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+const REQUEST_TIMEOUT_MS = 60000; // one stuck download must not use up the whole step
+
 async function getText(url) {
-  const res = await fetch(url, { headers: { 'User-Agent': SEC_USER_AGENT, Accept: '*/*' } });
+  const res = await fetch(url, { headers: { 'User-Agent': SEC_USER_AGENT, Accept: '*/*' }, signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS) });
   if (!res.ok) throw new Error(url + ' -> HTTP ' + res.status);
   return res.text();
 }
 async function getJSON(url) {
-  const res = await fetch(url, { headers: { 'User-Agent': SEC_USER_AGENT, Accept: 'application/json' } });
+  const res = await fetch(url, { headers: { 'User-Agent': SEC_USER_AGENT, Accept: 'application/json' }, signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS) });
   if (!res.ok) throw new Error(url + ' -> HTTP ' + res.status);
   return res.json();
 }
@@ -332,7 +368,115 @@ async function latestFilings(cik) {
       };
     }
   }
-  return { entityName: data.name, byForm };
+  return { entityName: data.name, byForm, eightKs: select8Ks(r, cik) };
+}
+
+/* ---- recent major 8-Ks ---- */
+// Sorts the filing list's 8-Ks inside the window into "download" and "skipped"
+// (with a reason), newest first. No network calls.
+function select8Ks(r, cik) {
+  const since = new Date(Date.now() - EIGHT_K_WINDOW_DAYS * 86400000).toISOString().slice(0, 10);
+  const download = [];
+  const skipped = [];
+  for (let i = 0; i < r.form.length; i++) {
+    if ((r.form[i] !== '8-K' && r.form[i] !== '8-K/A') || r.filingDate[i] < since) continue;
+    const base = SEC_ARCHIVES + '/' + Number(cik) + '/' + r.accessionNumber[i].replace(/-/g, '') + '/';
+    const items = String((r.items && r.items[i]) || '').split(',').map((s) => s.trim()).filter(Boolean);
+    download.push({
+      form: r.form[i],
+      filingDate: r.filingDate[i],
+      reportDate: r.reportDate[i],
+      accessionNumber: r.accessionNumber[i],
+      items,
+      majorItems: items.filter((it) => MAJOR_8K_ITEMS[it]).map((it) => it + ' ' + MAJOR_8K_ITEMS[it]),
+      url: base + r.primaryDocument[i],
+      filingIndexUrl: base + r.accessionNumber[i] + '-index.htm',
+    });
+  }
+  download.sort((a, b) => (a.filingDate < b.filingDate ? 1 : a.filingDate > b.filingDate ? -1 : 0));
+  const keep = [];
+  for (const f of download) {
+    if (!f.majorItems.length) skipped.push({ ...f, reason: 'no major item' });
+    else if (keep.length >= MAX_8K_PER_TICKER) skipped.push({ ...f, reason: 'over the limit of ' + MAX_8K_PER_TICKER + ' per ticker' });
+    else keep.push(f);
+  }
+  return { since, download: keep, skipped };
+}
+
+// Press releases and slides are attached to an 8-K as "EX-99" exhibits, and
+// usually hold the real content. The filing's index page is the only place
+// that labels which attached file is which exhibit.
+function parseExhibits99(indexHtml) {
+  const out = [];
+  for (const row of indexHtml.match(/<tr[\s\S]*?<\/tr>/gi) || []) {
+    const cells = (row.match(/<td[\s\S]*?<\/td>/gi) || []).map((c) => htmlToText(c).trim());
+    const type = cells.find((c) => /^EX-99(\.|$)/i.test(c));
+    const href = (row.match(/href="([^"]+)"/i) || [])[1];
+    if (!type || !href) continue;
+    const url = new URL(href.replace(/^\/ix\?doc=/, ''), 'https://www.sec.gov');
+    // Only ever follow links to SEC's own filing archive.
+    if (url.origin !== 'https://www.sec.gov' || !url.pathname.startsWith('/Archives/edgar/data/')) continue;
+    out.push({ type, url: url.href });
+  }
+  return out;
+}
+
+// Drops the invisible data block SEC's inline-tagged pages start with.
+function visibleText(html) {
+  return htmlToText(html.replace(/<(ix:header|script|style)\b[\s\S]*?<\/\1>/gi, ' '));
+}
+
+function capText(text, max) {
+  return { textLength: text.length, truncated: text.length > max, text: text.slice(0, max) };
+}
+
+async function fetch8K(filing) {
+  const text = visibleText(await getText(filing.url));
+  await sleep(300);
+  // Skip the cover page: start at the first "Item 2.02"-style heading.
+  const start = text.search(/item\s+\d\.\d\d/i);
+  const result = { ...filing, ...capText(text.slice(Math.max(0, start)), MAX_8K_TEXT), exhibits: [], problems: [] };
+
+  let exhibits = [];
+  try {
+    exhibits = parseExhibits99(await getText(filing.filingIndexUrl));
+  } catch (err) {
+    result.problems.push('could not read the exhibit list: ' + err.message);
+  }
+  await sleep(300);
+
+  let read = 0;
+  for (const ex of exhibits) {
+    if (!/\.(htm|html|txt)$/i.test(ex.url)) { result.problems.push(ex.type + ' is not a web page, not read: ' + ex.url); continue; }
+    if (read >= MAX_EXHIBITS_PER_8K) { result.problems.push(ex.type + ' not read, over the limit of ' + MAX_EXHIBITS_PER_8K + ' exhibits: ' + ex.url); continue; }
+    read++;
+    try {
+      result.exhibits.push({ ...ex, ...capText(visibleText(await getText(ex.url)), MAX_EXHIBIT_TEXT) });
+    } catch (err) {
+      result.problems.push(ex.type + ' could not be downloaded: ' + err.message);
+    }
+    await sleep(300);
+  }
+  return result;
+}
+
+// One bad 8-K never costs the ticker its packet, but it is always recorded in
+// the packet so a gap is visible to whoever writes the note.
+async function fetch8Ks(selection) {
+  const downloaded = [];
+  const failed = [];
+  for (const f of selection.download) {
+    console.log('  fetching ' + f.form + ' (' + f.filingDate + ') items ' + f.items.join(', ') + ': ' + f.url);
+    try {
+      const result = await fetch8K(f);
+      for (const p of result.problems) console.warn('  ! 8-K ' + f.filingDate + ': ' + p);
+      downloaded.push(result);
+    } catch (err) {
+      console.warn('  ! 8-K ' + f.filingDate + ' failed: ' + err.message);
+      failed.push({ ...f, error: err.message });
+    }
+  }
+  return { windowDays: EIGHT_K_WINDOW_DAYS, since: selection.since, downloaded, failed, skipped: selection.skipped };
 }
 
 /* ---- multi-period XBRL trend (Revenues, EPS, operating margin inputs) ---- */
@@ -387,7 +531,7 @@ function loadExistingData(ticker) {
 
 async function buildPacket(ticker, cikMap) {
   console.log('\n  === ' + ticker + ' ===');
-  const cikEntry = cikMap.tickers[ticker];
+  const cikEntry = findCik(cikMap, ticker);
   if (!cikEntry) throw new Error(ticker + ' not found in SEC ticker/CIK map');
   const cik = cikEntry.cik;
 
@@ -415,6 +559,8 @@ async function buildPacket(ticker, cikMap) {
     };
   }
 
+  filingExtracts['8-K'] = await fetch8Ks(filingsInfo.eightKs);
+
   console.log('  fetching XBRL multi-period trend...');
   const trend = await fetchTrend(cik);
   await sleep(300);
@@ -433,7 +579,11 @@ async function buildPacket(ticker, cikMap) {
   };
 
   const outPath = path.join(PACKET_DIR, ticker + '.json');
-  fs.writeFileSync(outPath, JSON.stringify(packet, null, 2));
+  // Write-then-rename, so a run stopped mid-write can't leave a broken packet.
+  // The temp file sits outside research/, which gets published as a whole.
+  const tmpPath = path.join(__dirname, 'research-packet.tmp');
+  fs.writeFileSync(tmpPath, JSON.stringify(packet, null, 2));
+  fs.renameSync(tmpPath, outPath);
   console.log('  packet written -> ' + outPath);
   return packet;
 }
@@ -462,15 +612,52 @@ function printQueueSummary(result) {
   console.log('\n  research-queue.json written (generated ' + result.generatedAt + ')');
 }
 
+function parseArgs(argv) {
+  const flags = argv.filter((a) => a.startsWith('--'));
+  const tickers = argv.filter((a) => !a.startsWith('--')).map((a) => a.trim().toUpperCase());
+  const unknown = flags.filter((f) => f !== '--weekly' && f !== '--queue-only');
+  if (unknown.length) throw new Error('Unknown option: ' + unknown.join(', '));
+  if (tickers.length > 1) throw new Error('Give one ticker at a time, like: node research.js EIX');
+  if (tickers.length && flags.length) throw new Error('Use either a ticker or an option, not both');
+  // The ticker becomes part of a file name, so only real ticker shapes pass.
+  if (tickers.length && !/^[A-Z][A-Z0-9]{0,5}([.-][A-Z]{1,2})?$/.test(tickers[0])) {
+    throw new Error('"' + tickers[0] + '" does not look like a ticker');
+  }
+  return { ticker: tickers[0] || null, weekly: flags.includes('--weekly'), queueOnly: flags.includes('--queue-only') };
+}
+
+function daysSinceLastQueue() {
+  const last = readJSONSafe(path.join(__dirname, 'research-queue.json'));
+  const day = (d) => Math.floor(new Date(d).getTime() / 86400000);
+  const days = last && last.generatedAt ? day(Date.now()) - day(last.generatedAt) : NaN;
+  return Number.isFinite(days) ? days : Infinity;
+}
+
 async function main() {
+  const args = parseArgs(process.argv.slice(2));
+
+  if (args.weekly) {
+    const days = daysSinceLastQueue();
+    if (days < WEEKLY_INTERVAL_DAYS) {
+      console.log('\n  Weekly research: last run was ' + days + ' day(s) ago, next is due at ' + WEEKLY_INTERVAL_DAYS + '. Nothing to do.\n');
+      return;
+    }
+  }
+
   const cikMap = readJSONSafe(path.join(__dirname, 'cache', 'sec-cik-map.json'));
   if (!cikMap) { console.error('cache/sec-cik-map.json not found - run fetchData.js at least once first'); process.exit(1); }
+
+  if (args.ticker) {
+    await buildPacket(args.ticker, cikMap);
+    console.log('\nDone. Read the packet and write research/' + args.ticker + '.json with the actual sourced analysis.\n');
+    return;
+  }
 
   console.log('\n  Building research queue (diffing current scores against research/*.json, checking SEC filing dates)...');
   const result = await buildResearchQueue(cikMap);
   printQueueSummary(result);
 
-  if (process.argv.includes('--queue-only')) {
+  if (args.queueOnly) {
     console.log('\n  --queue-only: stopping before fetch. Run `node research.js` (no flag) to fetch packets for the queue above.\n');
     return;
   }
@@ -495,7 +682,17 @@ async function main() {
   if (results.failed.length) {
     console.log('  Failed (no packet, skipped): ' + results.failed.map((f) => f.ticker).join(', '));
   }
+  // A few failures are normal; none succeeding means something is broken
+  // (e.g. SEC refusing us), which must not be reported as a finished run.
+  if (!results.ok.length) throw new Error('every packet download failed');
   console.log('\nDone. Packets in research/_packets/ - read them and write research/<ticker>.json with the actual sourced analysis.\n');
 }
 
-main();
+if (require.main === module) {
+  main().catch((err) => {
+    console.error('\n  Research failed: ' + err.message + '\n');
+    process.exit(1);
+  });
+}
+
+module.exports = { select8Ks, parseExhibits99 };

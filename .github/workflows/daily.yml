@@ -1,7 +1,16 @@
 name: Daily Refresh
 
 on:
-  workflow_dispatch: {}
+  # Manual run ("Run workflow" button). This is always a FULL refresh; filling
+  # in a ticker also downloads that one company's SEC filings along the way, so
+  # the result is saved in the refresh's own single commit to origin/state.
+  workflow_dispatch:
+    inputs:
+      research_ticker:
+        description: 'Optional: one ticker to research, like EIX. Leave blank for a normal refresh.'
+        required: false
+        default: ''
+        type: string
   # Targets ~6:10 AM America/New_York, weekdays only. GitHub cron is UTC-only
   # with no timezone/DST awareness, and US DST transition dates (2nd Sunday
   # of March / 1st Sunday of November) shift by about a week every year - a
@@ -138,6 +147,8 @@ jobs:
       # ever pushes to main).
       - name: Refresh S&P 500 universe (falls back to the hydrated copy on failure)
         if: github.event_name != 'schedule' || steps.time_guard.outputs.proceed == 'true'
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
         run: |
           set -euo pipefail
           node buildUniverse.js || echo "::warning::buildUniverse.js failed or returned an implausible constituent count - keeping the existing universe.json (from origin/state) unchanged. See the error above for why."
@@ -151,6 +162,35 @@ jobs:
         run: |
           set -euo pipefail
           node fetchData.js 2>&1 | tee fetchdata.log
+
+      # Downloads SEC filings (10-Q, 10-K, recent major 8-Ks) for research.
+      # Scheduled runs: does real work about once a week (--weekly makes
+      # research.js exit straight away if its queue is under 7 days old).
+      # Manual runs with a ticker filled in: downloads just that ticker.
+      #
+      # It sits inside this job, not in its own workflow, because any separate
+      # push to origin/state would make the guard above skip that day's
+      # refresh. Output lands in research/ and research-queue.json, which
+      # "Publish state" already saves in the refresh's one commit.
+      #
+      # It can never fail the refresh: errors become a warning, `timeout` caps
+      # the run, and continue-on-error covers anything else. On failure the
+      # previous queue file is put back, so the weekly run is retried at the
+      # next refresh instead of being counted as done.
+      - name: Research filings (weekly, or one ticker on a manual run)
+        if: github.event_name != 'schedule' || steps.time_guard.outputs.proceed == 'true'
+        continue-on-error: true
+        timeout-minutes: 25
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+          RESEARCH_TICKER: ${{ inputs.research_ticker }}
+        run: |
+          set -uo pipefail
+          target="${RESEARCH_TICKER:---weekly}"
+          if ! timeout 20m node research.js "$target" 2>&1 | tee research.log; then
+            echo "::warning::Research step failed or ran out of time - the daily refresh continues without it. See the log above."
+            git checkout origin/state -- research-queue.json
+          fi
 
       - name: Score + build report
         if: github.event_name != 'schedule' || steps.time_guard.outputs.proceed == 'true'
@@ -167,6 +207,7 @@ jobs:
             screener-report.html
             fetchdata.log
             screener.log
+            research.log
           if-no-files-found: warn
           retention-days: 14
 

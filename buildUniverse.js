@@ -13,8 +13,9 @@
 
 const fs = require('fs');
 const path = require('path');
+const { requireSecUserAgent } = require('./providers/secContact');
 
-const SEC_USER_AGENT = process.env.SEC_USER_AGENT || 'ScreenerResearchTool/1.0 (contreraskelly515@gmail.com)';
+const SEC_USER_AGENT = requireSecUserAgent();
 const SP500_CSV_URL = 'https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv';
 const SEC_EXCHANGE_URL = 'https://www.sec.gov/files/company_tickers_exchange.json';
 const OUT_PATH = path.join(__dirname, 'universe.json');
