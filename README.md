@@ -92,11 +92,11 @@ Two more scores then ask whether a stock looks cheap and healthy (**Value Opport
 **Want your own copy?** Download it and double-click to start. You don't need any API keys.
 
 <p align="center">
-  <a href="https://github.com/kellyc515/sp500-screener/archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/Download_the_ZIP-10b981?style=for-the-badge" alt="Download the ZIP"></a>
+  <a href="https://github.com/kellyc515/sp500-screener/archive/refs/heads/download.zip"><img src="https://img.shields.io/badge/Download_the_ZIP-10b981?style=for-the-badge" alt="Download the ZIP"></a>
 </p>
 
 1. Install [Node.js](https://nodejs.org/en/download) if you don't have it. It's free.
-2. Download the ZIP and unzip it.
+2. Download the ZIP and unzip it. On Windows, right-click it and choose **Extract All**.
 3. Open the folder and double-click **Start on Windows** or **Start on Mac**.
 
 It downloads the latest published data, builds the report, and opens it in your browser. Run it again any weekday for newer data.
@@ -105,7 +105,7 @@ It downloads the latest published data, builds the report, and opens it in your 
 <summary><b>If your computer shows a security warning</b></summary>
 <br>
 
-Windows and Mac often warn about files downloaded from the internet. Both start files are short, and you can read them here first: [Windows](Start%20on%20Windows.bat), [Mac](Start%20on%20Mac.command), and [the script they run](start.js).
+Windows and Mac often warn about files downloaded from the internet. Both start files are short, and you can read them here first: [Windows](https://github.com/kellyc515/sp500-screener/blob/download/Start%20on%20Windows.bat), [Mac](https://github.com/kellyc515/sp500-screener/blob/download/Start%20on%20Mac.command), and [the script they run](https://github.com/kellyc515/sp500-screener/blob/download/app/start.js).
 
 - **Windows:** click **More info**, then **Run anyway**.
 - **Mac:** close the warning, open **System Settings → Privacy & Security**, scroll down, and click **Open Anyway**.
@@ -211,12 +211,12 @@ flowchart TD
 
 | File | What it does |
 |---|---|
-| `start.js` | Builds and opens the report from the latest published data, for the start files |
 | `buildUniverse.js` | Builds the list of S&P 500 companies |
 | `fetchData.js` | Downloads data from SEC EDGAR, Finnhub, and FMP |
 | `screener.js` | Scores and ranks the stocks, then builds the report |
 | `research.js` | Pulls extracts from a company's SEC filings |
 | `scripts/` | Backtest tools |
+| [`download` branch](https://github.com/kellyc515/sp500-screener/tree/download) | The double-click download |
 
 <details>
 <summary><b>How the data pipeline works</b></summary>
