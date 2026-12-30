@@ -130,6 +130,13 @@ function mergeCacheEntry(cache, ticker, fields, source) {
     entry[k] = v;
     changed = true;
   }
+  // debtEquityAudit is only set when SEC data was actually read, so a missing
+  // ratio beside it means "can't be calculated", not "the fetch failed", and
+  // must clear the old number. (mergeFields() drops nulls before this point.)
+  if (fields.debtEquityAudit) {
+    entry.debtEquity = fields.debtEquity ?? null;
+    entry.roe = fields.roe ?? null;
+  }
   if (changed) {
     entry.source = source;
     entry.updatedAt = nowISO();
@@ -248,7 +255,10 @@ function missedRefreshSlot(entry, ticker, nowMs = Date.now()) {
 async function refreshFundamentalsGroup(cache, ticker, stats, tickerLog) {
   const cached = cache[ticker];
 
-  if (!isFresh(cached, WEEKLY_MAX_AGE_MS) || missedRefreshSlot(cached, ticker)) {
+  // Entries without debtEquityAudit predate the Dec 2026 Debt/Equity and ROE
+  // fix, so they are recalculated once instead of waiting out the week.
+  const predatesRatioFix = !cached || !cached.debtEquityAudit;
+  if (predatesRatioFix || !isFresh(cached, WEEKLY_MAX_AGE_MS) || missedRefreshSlot(cached, ticker)) {
     stats.fetchAttempts++;
     tickerLog.fetched.push('fundamentals');
     const fresh = await fetchFundamentals(ticker);
@@ -376,6 +386,7 @@ const FUNDAMENTALS_MERGE_FIELDS = [
   'sharesOutstanding',
   'sic',
   'roicAudit',
+  'debtEquityAudit',
   'fcfConversionAudit',
   'basicShareChangeAudit',
   'netDebtBalanceCandidates',
