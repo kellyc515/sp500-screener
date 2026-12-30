@@ -9,10 +9,11 @@
 const fs = require('fs');
 const path = require('path');
 const { createHttpClient } = require('./httpClient');
+const { requireSecUserAgent } = require('./secContact');
 
 // SEC requires a descriptive User-Agent (app name + contact) on every request,
-// or it returns 403. Override via .env if you want your own contact on record.
-const SEC_USER_AGENT = process.env.SEC_USER_AGENT || 'ScreenerResearchTool/1.0 (contreraskelly515@gmail.com)';
+// or it returns 403. Comes only from the SEC_USER_AGENT setting.
+const SEC_USER_AGENT = requireSecUserAgent();
 
 const SEC_WWW = 'https://www.sec.gov';
 const SEC_DATA = 'https://data.sec.gov';

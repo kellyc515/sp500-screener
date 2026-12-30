@@ -104,23 +104,23 @@ flowchart TD
     subgraph CI["GitHub Actions: Daily Refresh (weekday mornings)"]
         HYD["Load saved state"]
         FETCH["fetchData.js<br/>503 tickers, tiered cache"]
+        RESEARCH["research.js<br/>SEC filings, weekly or on demand"]
         SCORE["screener.js<br/>scoring + HTML build"]
         GUARD["Integrity guard"]
     end
 
     STATE[("state branch<br/>cache, history, companies.json")]
-    RESEARCH["research.js<br/>(manual)"]
     PAGES["GitHub Pages<br/>screener-report.html"]
     USER(["Browser<br/>static page, no API keys exposed"])
 
     SEC --> FETCH
+    SEC --> RESEARCH
     FH --> FETCH
     FMP --> FETCH
     UNI --> FETCH
-    STATE --> HYD --> FETCH --> SCORE --> GUARD
+    STATE --> HYD --> FETCH --> RESEARCH --> SCORE --> GUARD
     GUARD --> PAGES --> USER
     GUARD -->|"save updated cache"| STATE
-    RESEARCH -.->|"research packets"| SCORE
 ```
 
 ### How the data pipeline works
@@ -144,6 +144,25 @@ a separate orphan `state` git branch rather than `main`; each run hydrates
 from it before fetching and pushes updates back afterward. The published
 report itself is a single static HTML file with all data baked in at
 generation time — no API keys or backend are ever exposed to the browser.
+
+### Researching a company's filings
+
+`research.js` downloads a company's latest 10-Q, latest 10-K, and major 8-Ks
+from the last 180 days, and saves the extracts with their SEC links to
+`research/_packets/<TICKER>.json`. It does not write the research note.
+
+- **Weekly:** the Daily Refresh runs it about once every 7 days for the
+  flagged companies. If it fails, the refresh still finishes.
+- **One company, on GitHub:** Actions → Daily Refresh → Run workflow → type
+  a ticker. This is a full refresh, saved as one commit.
+- **One company, on your computer:** `node research.js EIX`
+
+**Saving to the `state` branch.** Any commit there counts as that day's
+refresh, and "day" means the UTC day, which starts at 7 PM Eastern in winter
+and 8 PM in summer. So merge finished notes, and start manual runs, only
+*after* that day's refresh has finished and *before* that cutoff. Earlier, or
+while a refresh is running, can block that day's refresh; later can make the
+next day's refresh skip.
 
 ---
 
