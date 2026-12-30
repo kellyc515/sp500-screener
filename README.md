@@ -174,6 +174,8 @@ flowchart TD
     class HYD,FETCH,RESEARCH,SCORE,GUARD step
     class UNI,STATE store
     class PAGES,USER out
+    style Sources fill:transparent,stroke:#8b949e
+    style CI fill:transparent,stroke:#10b981
 ```
 
 | File | What it does |
