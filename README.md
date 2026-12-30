@@ -152,11 +152,11 @@ node screener.js        # scores it and updates the report
 
 After that, the everyday routine is just the last two commands.
 
-> [!TIP]
-> The first download takes around an hour for all 503 stocks. Later runs only refetch what is out of date. To skip the wait, start from the data the automated run already saved:
-> ```bash
-> git fetch origin state && git checkout origin/state -- .
-> ```
+The first download takes around an hour for all 503 stocks. Later runs only refetch what is out of date. To skip the wait, start from the data the automated run already saved:
+
+```bash
+git fetch origin state && git checkout origin/state -- .
+```
 
 **Want different priorities?** Edit `BUCKET_WEIGHTS` at the top of `screener.js`. The weights must add up to 1.
 
