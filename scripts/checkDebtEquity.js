@@ -40,3 +40,8 @@ const emit = (title, lines) => {
   flush();
 };
 emit(process.env.PART === 'resolved' ? 'Resolved' : 'Unresolved', process.env.PART === 'resolved' ? resolved : unresolved);
+if (process.env.PART === 'unresolved') {
+  emit('EquityRows', ['QCOM', 'AVGO', 'UNH', 'CARR', 'HAS', 'ITW', 'CPRT', 'WDC', 'VTRS'].map((t) => t + '|' + (facts[t].StockholdersEquity || [])
+    .slice().sort((a, b) => (a.end < b.end ? 1 : -1)).slice(0, 7)
+    .map((r) => [r.end.slice(2), M(r.val), r.form, r.filed.slice(2), r.accn.slice(-4)].join(',')).join(' ; ')));
+}
