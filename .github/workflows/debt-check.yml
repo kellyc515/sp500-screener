@@ -1,20 +1,27 @@
 name: Debt data check
 
-# Temporary, for the fix-debt-equity branch only. Read-only: it downloads SEC
-# filings data and saves it as a file on this run. It never touches the state
-# branch or the live site.
+# Temporary, for the fix-debt-equity branch only. Read-only: it reuses the SEC
+# data an earlier run exported and reports how Debt/Equity changes. It never
+# touches the state branch or the live site.
 on:
   push:
     branches: [fix-debt-equity]
-    paths: ['.github/workflows/debt-check.yml', 'scripts/exportDebtFacts.js']
+    paths: ['.github/workflows/debt-check.yml', 'scripts/checkDebtEquity.js', 'providers/sec.js']
 
 permissions:
   contents: read
+  actions: read
+
+env:
+  SEC_USER_AGENT: offline check, makes no requests
 
 jobs:
-  export:
+  report:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 10
+    strategy:
+      matrix:
+        part: [resolved, unresolved]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
@@ -24,13 +31,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - env:
-          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
-        run: |
-          node scripts/exportDebtFacts.js saved-state/companies.json debt-facts.json
-          gzip debt-facts.json
-      - uses: actions/upload-artifact@v4
+      - uses: actions/download-artifact@v4
         with:
           name: debt-facts
-          path: debt-facts.json.gz
-          retention-days: 7
+          run-id: 52647152567
+          github-token: ${{ github.token }}
+      - env:
+          PART: ${{ matrix.part }}
+        run: |
+          gunzip debt-facts.json.gz
+          node --test
+          node scripts/checkDebtEquity.js saved-state/companies.json debt-facts.json
