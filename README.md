@@ -1,95 +1,139 @@
-# Stock Screener
+<p align="center">
+  <a href="https://kellyc515.github.io/sp500-screener/"><img src="docs/images/banner.png" alt="S&P 500 Screener. Ranks every company in the index each weekday and separates the bargains from the value traps." width="100%"></a>
+</p>
 
-Two scripts:
-- **screener.js** — grades and ranks stocks, makes the report
-- **fetchData.js** — pulls real stock data from SEC EDGAR + Finnhub
+<p align="center">
+  <a href="https://kellyc515.github.io/sp500-screener/"><img src="https://img.shields.io/badge/Open_the_live_site-10b981?style=for-the-badge" alt="Open the live site"></a>
+</p>
 
-Keep both in the same folder.
+<p align="center">
+  <a href="https://github.com/kellyc515/sp500-screener/actions/workflows/daily.yml"><img src="https://github.com/kellyc515/sp500-screener/actions/workflows/daily.yml/badge.svg" alt="Daily Refresh status"></a>
+  <img src="https://img.shields.io/badge/Node.js-18%2B-5fa04e?logo=nodedotjs&logoColor=white" alt="Node.js 18 or newer">
+  <img src="https://img.shields.io/badge/data-SEC_EDGAR_%2B_Finnhub-1f6feb" alt="Data from SEC EDGAR and Finnhub">
+</p>
 
-> **Data sources:** SEC EDGAR (fundamentals, no key needed) and Finnhub
-> (prices, valuation metrics, analyst consensus, news — `FINNHUB_API_KEY`
-> required). FMP is optional and only powers the congressional-trades
-> display; it has no effect on any score.
+<p align="center">
+  <a href="#what-you-can-do-with-it">Features</a> ·
+  <a href="#how-the-scoring-works">Scoring</a> ·
+  <a href="#run-it-yourself">Run it yourself</a> ·
+  <a href="#how-its-built">How it's built</a> ·
+  <a href="#backtest">Backtest</a>
+</p>
 
----
+A low price can mean a bargain, or it can mean something is wrong. This screener scores the S&P 500 on both questions, gives each company a plain-English label, and publishes the results as a website every weekday morning.
 
-## First: just see it work (no keys needed)
+<a href="https://kellyc515.github.io/sp500-screener/"><img src="docs/images/dashboard.png" alt="The Morning Brief: what changed since the last run, the top opportunities, and the traps to watch" width="100%"></a>
 
-In Terminal:
+> [!NOTE]
+> This ranks candidates to research. It is not investment advice. The screenshots show data from December 29, 2026.
 
-```
-cd ~/Downloads/Screener        # <- wherever this folder lives
+## What you can do with it
+
+### See the whole index ranked
+
+Search all 503 stocks, sort by any metric, and filter by label.
+
+<img src="docs/images/ranked-table.png" alt="Ranked table of stocks with classification labels, scores, and key metrics" width="100%">
+
+### Open any stock for the full picture
+
+Every metric can be clicked for an explanation of what it means and how to read it.
+
+<img src="docs/images/stock-detail.png" alt="Detail view for one stock, with all its metrics, recent news, and where its score sits among all 503 companies" width="100%">
+
+### Follow Congress and practice trading
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/images/political-trades.png" alt="Political Trades tab with the most traded tickers and most active members"></td>
+    <td width="50%"><img src="docs/images/paper-trading.png" alt="Paper Trading tab with a simulated portfolio"></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Political Trades</b><br>Stock trades disclosed by members of Congress. These never affect a score.</td>
+    <td valign="top"><b>Paper Trading</b><br>Buy and sell with simulated money. Your portfolio is saved in your own browser.</td>
+  </tr>
+</table>
+
+## How the scoring works
+
+Each stock gets an overall score from 0 to 100, built from six parts. Valuation, quality, and growth are compared with companies in the same sector, so a bank is measured against other banks.
+
+<img src="docs/images/score-weights.png" alt="Score weights: Valuation 35%, Quality 30%, Growth 10%, Sentiment 10%, Risk 10%, Momentum 5%" width="100%">
+
+Two more scores then ask whether a stock looks cheap and healthy (**Value Opportunity**) or cheap for a reason (**Value Trap Risk**).
+
+<img src="docs/images/opportunity-vs-trap.png" alt="Scatter chart of S&P 500 stocks by Value Opportunity and Value Trap Risk. Stocks labeled undervalued sit at the right with lower trap risk, and possible traps sit near the top." width="100%">
+
+<sub>Each mark is one company, using December 29, 2026 data. The 34 companies without enough data for both scores are not shown.</sub>
+
+<details>
+<summary><b>What each label means</b></summary>
+<br>
+
+| Label | In plain English |
+|---|---|
+| 🟢 Undervalued Quality | Cheap, healthy, low risk flags |
+| 🟢 Undervalued / High Risk | Cheap, with real risk present |
+| 🔴 Possible Value Trap | Cheap, with loud risk flags |
+| 🔴 Distressed | Not cheap and healthy, with severe risk flags |
+| 🟣 Expensive Quality | Strong business, rich price |
+| 🟠 Quality at Fair Value | Strong business, fair price |
+| 🔵 Turnaround Candidate | Was struggling, now improving |
+| 🟢 Growth at Reasonable Price | Real growth without overpaying for it |
+| 🔵 Momentum Leader | Strong recent returns and a decent overall score |
+| ⚪ Mixed | No clean pattern, which does not mean bad |
+
+</details>
+
+## Run it yourself
+
+You need [Node.js](https://nodejs.org) 18 or newer. There is nothing else to install.
+
+### Try it with sample data
+
+No API keys needed.
+
+```bash
+git clone https://github.com/kellyc515/sp500-screener.git
+cd sp500-screener
 node screener.js
 ```
 
-This runs on built-in sample data. It prints a ranked list and creates
-**screener-report.html** in the same folder. Double-click that file to
-open the scoreboard in your browser.
+This creates `screener-report.html`. Open it in your browser.
 
----
+### Use real stocks
 
-## Then: feed it real stocks
+**1. Get a free [Finnhub API key](https://finnhub.io/).** An [FMP key](https://site.financialmodelingprep.com/) is optional and only adds the congressional trades.
 
-1. Get a free Finnhub API key: https://finnhub.io/ (required).
-   Optionally, a free FMP key from https://site.financialmodelingprep.com/
-   — only needed if you want the congressional-trades display.
+**2. Copy `.env.example` to `.env` and fill it in.** The SEC needs no key, but its fair-use policy requires a real contact.
 
-2. Copy `.env.example` to `.env` and fill it in:
+```bash
+FINNHUB_API_KEY=your_finnhub_key_here
+SEC_USER_AGENT="Your Name your@email.com"
+FMP_API_KEY=
+```
 
-   ```
-   FINNHUB_API_KEY=your_finnhub_key_here
-   SEC_USER_AGENT="Your Name your@email.com"
-   FMP_API_KEY=                     # optional - leave blank to skip congressional trades
-   ```
+**3. Build the stock list, download the data, and score it.**
 
-   SEC needs no key, but its fair-use policy requires a real contact in
-   `SEC_USER_AGENT`. The scripts read `.env` automatically.
+```bash
+node buildUniverse.js   # the list of S&P 500 companies, needed once
+node fetchData.js       # downloads the data
+node screener.js        # scores it and updates the report
+```
 
-3. Build the stock list. `universe.json` (the S&P 500 constituent list) is
-   no longer tracked in the repo — it's rebuilt each weekday by the
-   automated run and stored on the `state` branch. A fresh clone won't
-   have it, so do **one** of these first:
+After that, the everyday routine is just the last two commands.
 
-   ```
-   node buildUniverse.js                                  # build it fresh
-   # or, to get everything the automated run has cached:
-   git fetch origin state && git checkout origin/state -- .
-   ```
+> [!TIP]
+> The first download takes around an hour for all 503 stocks. Later runs only refetch what is out of date. To skip the wait, start from the data the automated run already saved:
+> ```bash
+> git fetch origin state && git checkout origin/state -- .
+> ```
 
-   `fetchData.js` exits immediately with "universe.json not found" until
-   one of these has been done.
+**Want different priorities?** Edit `BUCKET_WEIGHTS` at the top of `screener.js`. The weights must add up to 1.
 
-4. Pull the data, then grade it:
+## How it's built
 
-   ```
-   node fetchData.js     # makes companies.json
-   node screener.js      # grades the real data, updates the report
-   ```
-
-Once set up, the everyday routine is just those two commands.
-
----
-
-## Change what it screens
-
-- **Which stocks:** the S&P 500, from `universe.json` (see setup step 3)
-- **What matters most:** edit `BUCKET_WEIGHTS` at the top of `screener.js`
-  (Valuation / Quality / Growth / Sentiment / Risk / Momentum — must add up to 1)
-
----
-
-## Heads up
-
-- Needs Node 18 or newer. Check with `node -v`.
-- Data is cached with a refresh schedule per type (fundamentals weekly or
-  when a new SEC filing is due, prices daily, analyst/news every ~3.5 days),
-  so a first run on an empty cache takes around an hour for all 503 stocks;
-  later runs only refetch what's stale.
-- This ranks *candidates to research* — it is not investment advice.
-
----
-
-## Architecture
+There is no server and no database. GitHub Actions does the work each weekday morning, and the site is one static page with no API keys in it.
 
 ```mermaid
 flowchart TD
@@ -121,9 +165,28 @@ flowchart TD
     STATE --> HYD --> FETCH --> RESEARCH --> SCORE --> GUARD
     GUARD --> PAGES --> USER
     GUARD -->|"save updated cache"| STATE
+
+    classDef source fill:#1e3a5f,stroke:#79b8ff,color:#e6edf3
+    classDef step fill:#0f3d30,stroke:#10b981,color:#e6edf3
+    classDef store fill:#4a3416,stroke:#f0a868,color:#e6edf3
+    classDef out fill:#3b2a5c,stroke:#a78bfa,color:#e6edf3
+    class SEC,FH,FMP source
+    class HYD,FETCH,RESEARCH,SCORE,GUARD step
+    class UNI,STATE store
+    class PAGES,USER out
 ```
 
-### How the data pipeline works
+| File | What it does |
+|---|---|
+| `buildUniverse.js` | Builds the list of S&P 500 companies |
+| `fetchData.js` | Downloads data from SEC EDGAR, Finnhub, and FMP |
+| `screener.js` | Scores and ranks the stocks, then builds the report |
+| `research.js` | Pulls extracts from a company's SEC filings |
+| `scripts/` | Backtest tools |
+
+<details>
+<summary><b>How the data pipeline works</b></summary>
+<br>
 
 Three providers feed the pipeline: SEC EDGAR supplies fundamentals (ROE,
 debt/equity, growth, margins), Finnhub supplies live quotes, valuation
@@ -145,7 +208,11 @@ from it before fetching and pushes updates back afterward. The published
 report itself is a single static HTML file with all data baked in at
 generation time — no API keys or backend are ever exposed to the browser.
 
-### Researching a company's filings
+</details>
+
+<details>
+<summary><b>Researching a company's filings</b></summary>
+<br>
 
 `research.js` downloads a company's latest 10-Q, latest 10-K, and major 8-Ks
 from the last 180 days, and saves the extracts with their SEC links to
@@ -164,9 +231,19 @@ and 8 PM in summer. So merge finished notes, and start manual runs, only
 while a refresh is running, can block that day's refresh; later can make the
 next day's refresh skip.
 
----
+</details>
 
 ## Backtest
+
+Would buying the top 20 stocks each month have beaten the index? Not on return: it finished slightly behind SPY, with a smaller worst drop along the way.
+
+<img src="docs/images/backtest.png" alt="Backtest after costs. Total return: screener 29.03%, SPY 30.30%. Worst drop from a peak: screener -4.93%, SPY -6.57%." width="100%">
+
+Read this with care. It covers only 20 months, uses today's index members, and rebuilds 80% of the scoring weight.
+
+<details>
+<summary><b>Method and full results</b></summary>
+<br>
 
 `scripts/reconstructScores.js` rebuilds what the composite score would have
 been on each monthly rebalance date since 2024-10-01, using only data that
@@ -186,7 +263,11 @@ without transaction costs and with a 10 bps round-trip cost assumption.
 | Strategy (10 bps) | 29.03% | -4.93% | 55% (11/20 months) | 3.9 / 20 holdings per rebalance |
 | SPY (benchmark) | 30.30% | -6.57% | — | — |
 
-### Limitations
+</details>
+
+<details>
+<summary><b>Limitations</b></summary>
+<br>
 
 - **Survivorship bias.** The universe is today's 503 S&P 500 constituents —
   companies that were removed from the index at any point during the
@@ -209,3 +290,5 @@ without transaction costs and with a 10 bps round-trip cost assumption.
   conclusion, and it covers a single market environment — there's no
   guarantee these results would hold across a recession, a rate-cut cycle,
   or a different sector-leadership regime.
+
+</details>
