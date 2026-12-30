@@ -7,11 +7,12 @@ const { deriveFundamentals } = require('../providers/sec');
 
 const NOW = Date.parse('2026-12-01');
 const row = (val, end = '2026-09-30', accn = 'q3') => ({ val, end, accn, form: '10-Q', fp: 'Q3', filed: '2026-10-25' });
-const debtEquity = (tags) => {
+const derive = (tags) => {
   const gaap = { Assets: [row(1000)], StockholdersEquity: [row(100)], ...tags };
   const usGaap = Object.fromEntries(Object.entries(gaap).map(([k, rows]) => [k, { units: { USD: rows } }]));
-  return deriveFundamentals({ sic: '4841' }, { facts: { 'us-gaap': usGaap } }, { asOfMs: NOW }).debtEquity;
+  return deriveFundamentals({ sic: '4841' }, { facts: { 'us-gaap': usGaap } }, { asOfMs: NOW });
 };
+const debtEquity = (tags) => derive(tags).debtEquity;
 
 test('uses the consolidated total, not just the small current piece', () => {
   assert.equal(debtEquity({ DebtAndCapitalLeaseObligations: [row(95)], DebtCurrent: [row(4)] }), 0.95);
@@ -39,4 +40,14 @@ test('debt free when the last reported debt is zero, blank when there are no deb
 });
 test('reads convertible notes', () => {
   assert.equal(debtEquity({ ConvertibleLongTermNotesPayable: [row(20)], ConvertibleNotesPayableCurrent: [row(5)] }), 0.25);
+});
+test('ROE ignores equity and income tags the company stopped using', () => {
+  const year = (val, y) => ({ val, start: y + '-01-01', end: y + '-12-31', accn: 'k' + y, form: '10-K', fp: 'FY', filed: (y + 1) + '-02-10' });
+  const { roe } = derive({
+    StockholdersEquity: [row(10, '2018-12-31', 'old')],
+    StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest: [row(200)],
+    NetIncomeLoss: [year(5, 2018)],
+    ProfitLoss: [year(30, 2025)],
+  });
+  assert.equal(roe, 15);
 });

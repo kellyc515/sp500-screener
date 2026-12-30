@@ -875,14 +875,38 @@ function reportsNoDebt(usGaap, asOfMs) {
   return latest.filter((row) => row.end === lastDate).every((row) => num(row.val) === 0);
 }
 
+function shareholderEquityAt(usGaap, { date, accession }, asOfMs) {
+  return firstInstantFactAt(usGaap, [
+    'StockholdersEquity',
+    'StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest',
+  ], date, accession, asOfMs);
+}
+
+// Shareholder equity from the newest balance sheet that reports it.
+function latestEquity(usGaap, balanceCandidates, asOfMs) {
+  for (const candidate of balanceCandidates) {
+    const equity = shareholderEquityAt(usGaap, candidate, asOfMs);
+    if (equity) return equity.value;
+  }
+  return null;
+}
+
+// Full-year value from whichever tag has the most recent fiscal year; earlier
+// tags in the list win ties.
+function freshestAnnual(usGaap, tagNames, asOfMs) {
+  let best = null;
+  for (const tagName of tagNames) {
+    const latest = annualSeries(usGaap[tagName], 'USD', asOfMs)[0];
+    if (latest && (!best || latest.end > best.end)) best = latest;
+  }
+  return best ? best.value : null;
+}
+
 function scoringDebtEquity(usGaap, balanceCandidates, asOfMs) {
   const blank = (reason) => ({ value: null, audit: { reason } });
   if (!balanceCandidates.length) return blank('no recent balance sheet');
   const newestMs = new Date(balanceCandidates[0].date).getTime();
-  const equityAt = ({ date, accession }) => firstInstantFactAt(usGaap, [
-    'StockholdersEquity',
-    'StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest',
-  ], date, accession, asOfMs);
+  const equityAt = (candidate) => shareholderEquityAt(usGaap, candidate, asOfMs);
   const ratio = (debt, equity, date) => {
     const audit = { reason: null, date, debt: debt.value, equity: equity.value, method: debt.method };
     // Not meaningful for scoring when equity is zero or negative.
@@ -1058,12 +1082,11 @@ function deriveFundamentals(submissions, facts, options = {}) {
     basicShareChange = shareChangeResult.value;
     basicShareChangeAudit = shareChangeResult.audit;
     netDebtBalanceCandidates = recentNetDebtBalanceCandidates(usGaap, nowMs, asOfMs);
-    const netIncome = firstAvailable(usGaap, ['NetIncomeLoss', 'ProfitLoss'], (tag) => latestAnnual(tag, 'USD', asOfMs));
-    const equity = firstAvailable(
-      usGaap,
-      ['StockholdersEquity', 'StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest'],
-      (tag) => latestInstant(tag, 'USD', asOfMs)
-    );
+    // Companies switch tags over the years and SEC keeps the old values, so
+    // "first tag that exists" can return a figure from long ago (Qualcomm's
+    // ROE read 278% against a real ~45%). Take whichever tag is current.
+    const netIncome = freshestAnnual(usGaap, ['NetIncomeLoss', 'ProfitLoss'], asOfMs);
+    const equity = latestEquity(usGaap, netDebtBalanceCandidates, asOfMs);
     // ROE and Debt/Equity are not economically meaningful for this scoring
     // model when shareholder equity is zero or negative. Keep them null rather
     // than allowing negative equity to create misleading profitability or
