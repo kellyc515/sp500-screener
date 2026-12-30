@@ -1,0 +1,4 @@
+# Windows needs CRLF line endings here and Mac needs LF, whatever the settings
+# of the computer that commits them.
+*.bat -text
+*.command text eol=lf
