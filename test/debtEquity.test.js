@@ -1,4 +1,4 @@
-// Run: node --test test/
+// Run: node --test
 const test = require('node:test');
 const assert = require('node:assert');
 // sec.js requires this at load time; these tests make no network requests.
