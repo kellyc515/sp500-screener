@@ -22,7 +22,7 @@
 
 A low price can mean a bargain, or it can mean something is wrong. This screener scores the S&P 500 on both questions, gives each company a plain-English label, and publishes the results as a website every weekday morning.
 
-<a href="https://kellyc515.github.io/sp500-screener/"><img src="docs/images/dashboard.png" alt="The Morning Brief: what changed since the last run, the top opportunities, and the traps to watch" width="100%"></a>
+<a href="https://kellyc515.github.io/sp500-screener/"><img src="docs/images/dashboard.png" alt="The dashboard: top opportunities, value traps to watch, and the best and worst sectors" width="100%"></a>
 
 > [!NOTE]
 > This ranks candidates to research. It is not investment advice. The screenshots show data from December 29, 2026.
@@ -64,7 +64,7 @@ Two more scores then ask whether a stock looks cheap and healthy (**Value Opport
 
 <img src="docs/images/opportunity-vs-trap.png" alt="Scatter chart of S&P 500 stocks by Value Opportunity and Value Trap Risk. Stocks labeled undervalued sit at the right with lower trap risk, and possible traps sit near the top." width="100%">
 
-<sub>Each mark is one company, using December 29, 2026 data. The 34 companies without enough data for both scores are not shown.</sub>
+<sub>Each mark is one company, using December 29, 2026 data. The 36 companies without enough data for both scores are not shown.</sub>
 
 <details>
 <summary><b>What each label means</b></summary>
@@ -242,6 +242,9 @@ Would buying the top 20 stocks each month have beaten the index? Not on return: 
 <img src="docs/images/backtest.png" alt="Backtest after costs. Total return: screener 29.03%, SPY 30.30%. Worst drop from a peak: screener -4.93%, SPY -6.57%." width="100%">
 
 Read this with care. It covers only 20 months, uses today's index members, and rebuilds 80% of the scoring weight.
+
+> [!WARNING]
+> These results were calculated before a December 2026 fix to the Debt/Equity and ROE data. They need a rerun and may change.
 
 <details>
 <summary><b>Method and full results</b></summary>
