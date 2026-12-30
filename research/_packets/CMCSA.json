@@ -2,118 +2,118 @@
   "ticker": "CMCSA",
   "entityName": "COMCAST CORP",
   "cik": "0001166691",
-  "generatedAt": "2026-08-12T01:37:26.111Z",
+  "generatedAt": "2026-12-30T18:06:31.559Z",
   "filings": {
     "10-Q": {
       "meta": {
         "form": "10-Q",
-        "filingDate": "2026-07-23",
-        "reportDate": "2026-06-30",
-        "accessionNumber": "0001628280-26-049360",
-        "primaryDocument": "cmcsa-20260630.htm",
-        "url": "https://www.sec.gov/Archives/edgar/data/1166691/000162828026049360/cmcsa-20260630.htm",
-        "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1166691/000162828026049360/"
+        "filingDate": "2026-10-22",
+        "reportDate": "2026-09-30",
+        "accessionNumber": "0001628280-26-066863",
+        "primaryDocument": "cmcsa-20260930.htm",
+        "url": "https://www.sec.gov/Archives/edgar/data/1166691/000162828026066863/cmcsa-20260930.htm",
+        "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1166691/000162828026066863/"
       },
-      "textLength": 160369,
+      "textLength": 167347,
       "mda": {
         "located": true,
         "label": "MD&A",
         "matchedHeading": "MANAGEMENT'S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
-        "text": "Management's Discussion and Analysis of Financial Condition and Results of Operations in our 2025 Annual Report on Form 10-K. 35 Table of Contents ITEM 3: QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK We have evaluated the information required under this item that was disclosed in our 2025 Annual Report on Form 10-K and there have been no material changes to this information. ITEM 4: CONTROLS AND PROCEDURES Conclusions regarding disclosure controls and procedures Our principal executive and principal financial officers, after evaluating the effectiveness of our disclosure controls and procedures (as defined in Exchange Act Rules 13a-15(e) and 15d-15(e)) as of the end of the period covered by this report, have concluded that, based on the evaluation of these controls and procedures required by paragraph (b) of Exchange Act Rules 13a-15 or 15d-15, such disclosure controls and procedures were effective. Changes in internal control over financial reporting There were no changes in internal control over financial reporting identified in connection with the evaluation required by paragraph (d) of Exchange Act Rules 13a-15 or 15d-15 that occurred during the last fiscal quarter that have materially affected, or are reasonably likely to materially affect, our internal control over financial reporting. 36 Table of Contents PART II: OTHER INFORMATION ITEM 1:",
+        "text": "Management's Discussion and Analysis of Financial Condition and Results of Operations in our 2025 Annual Report on Form 10-K. ITEM 3: QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK We have evaluated the information required under this item that was disclosed in our 2025 Annual Report on Form 10-K and there have been no material changes to this information. ITEM 4: CONTROLS AND PROCEDURES Conclusions regarding disclosure controls and procedures Our principal executive and principal financial officers, after evaluating the effectiveness of our disclosure controls and procedures (as defined in Exchange Act Rules 13a-15(e) and 15d-15(e)) as of the end of the period covered by this report, have concluded that, based on the evaluation of these controls and procedures required by paragraph (b) of Exchange Act Rules 13a-15 or 15d-15, such disclosure controls and procedures were effective. Changes in internal control over financial reporting There were no changes in internal control over financial reporting identified in connection with the evaluation required by paragraph (d) of Exchange Act Rules 13a-15 or 15d-15 that occurred during the last fiscal quarter that have materially affected, or are reasonably likely to materially affect, our internal control over financial reporting. 37 Table of Contents PART II: OTHER INFORMATION ITEM 1:",
         "charRange": [
-          154093,
-          155476
+          161145,
+          162507
         ]
       },
       "riskFactors": {
         "located": true,
         "label": "Risk Factors",
         "matchedHeading": "RISK FACTORS",
-        "text": "RISK FACTORS We are subject to risks related to our intention to separate into two independent publicly traded companies through a tax-free spin-off of NBCUniversal and Sky. In June 2026, we announced our intention to separate into two independent publicly traded companies through a tax-free spin-off of NBCUniversal and Sky to better position each company to pursue its own strategic priorities, invest for growth and create long-term shareholder value as independent entities. The NBCUniversal Spin-off will be subject to the satisfaction of customary conditions, including obtaining final approval by our Board of Directors, receipt of tax opinions and regulatory approvals, and completion of financing arrangements. The failure to satisfy all of the required conditions, as well as additional factors such as conditions in the equity and debt markets and other external conditions, could delay completion of the NBCUniversal Spin-off relative to our expected timeline or prevent it from occurring at all. There is no guarantee that the NBCUniversal Spin-off, if completed, will be successful in meeting its objectives or achieving its intended benefits. Because completion of the NBCUniversal Spin-off will result in two companies that are smaller, each company will incur separate ongoing costs that may be shared today and may become more vulnerable to changing market conditions, which could adversely affect their respective businesses, financial condition and results of operations. In addition, we cannot predict whether the market value of our Class A common stock and the Class A common stock of NBCUniversal after the NBCUniversal Spin-off will be, in the aggregate, less than, equal to or greater than the market value of our Class A common stock prior to the NBCUniversal Spin-off. In addition, although we intend for the NBCUniversal Spin-off to be tax-free to our shareholders for U.S. federal income tax purposes, there can be no assurance that the NBCUniversal Spin-off will qualify as tax-free and, if the NBCUniversal Spin-off is ultimately determined to be taxable, we and/or holders of our common stock could be subject to substantial U.S. and/or applicable non-U.S. taxes as a result, and we could incur significant liabilities under applicable law. ITEM 2:",
+        "text": "RISK FACTORS Except as presented below, there have been no material changes from the risk factors previously disclosed in Item 1A of our 2025 Annual Report on Form 10-K. We are subject to risks related to our intention to separate into two independent publicly traded companies through a tax-free spin-off of NBCUniversal and Sky. In June 2026, we announced our intention to separate into two independent publicly traded companies through a tax-free spin-off of NBCUniversal and Sky to better position each company to pursue its own strategic priorities, invest for growth and create long-term shareholder value as independent entities. The NBCUniversal Spin-off will be subject to the satisfaction of customary conditions, including obtaining final approval by our Board of Directors, receipt of tax opinions and regulatory approvals, and completion of financing arrangements. The failure to satisfy all of the required conditions, as well as additional factors such as conditions in the equity and debt markets and other external conditions, could delay completion of the NBCUniversal Spin-off relative to our expected timeline or prevent it from occurring at all. There is no guarantee that the NBCUniversal Spin-off, if completed, will be successful in meeting its objectives or achieving its intended benefits. Because completion of the NBCUniversal Spin-off will result in two companies that are smaller, each company will incur separate ongoing costs that may be shared today and may become more vulnerable to changing market conditions, which could adversely affect their respective businesses, financial condition and results of operations. In addition, we cannot predict whether the market value of our Class A common stock and the Class A common stock of NBCUniversal after the NBCUniversal Spin-off will be, in the aggregate, less than, equal to or greater than the market value of our Class A common stock prior to the NBCUniversal Spin-off. In addition, although we intend for the NBCUniversal Spin-off to be tax-free to our shareholders for U.S. federal income tax purposes, there can be no assurance that the NBCUniversal Spin-off will qualify as tax-free and, if the NBCUniversal Spin-off is ultimately determined to be taxable, we and/or holders of our common stock could be subject to substantial U.S. and/or applicable non-U.S. taxes as a result, and we could incur significant liabilities under applicable law. ITEM 2:",
         "charRange": [
-          155601,
-          157884
+          162632,
+          165072
         ]
       },
       "keywordScan": {
         "litigation": [
           {
-            "charIndex": 32601,
+            "charIndex": 33090,
             "context": "ge calculations may exist due to rounding. CAUTION CONCERNING FORWARD-LOOKING STATEMENTS This Quarterly Report on Form 10-Q includes statements that may constitute &#8220;forward-looking statements&#8221; within the meaning of the Private Securities Litigation Reform Act of 1995, Section 27A of the Securities Act of 1933, and Section 21E of the Securities Exchange Act of 1934. Forward-looking statements are not historical facts or statements of current conditions, but instead represent only our beliefs regarding future events, many of which, by their nature, are inherently uncertain and outsid"
           },
           {
-            "charIndex": 37256,
+            "charIndex": 37745,
             "context": "/or holders of our common stock could be subject to significant tax liability &#8226; we are subject to regulation by federal, state, local and foreign authorities, which impose additional costs and restrictions on our businesses &#8226; unfavorable litigation or governmental investigation results could require us to pay significant amounts or lead to onerous operating procedures &#8226; our Class B common stock has substantial voting rights and separate approval rights over several potentially material transactions, and our Chairman and Co-CEO has considerable influence over our company throu"
           }
         ],
         "guidance": [
           {
-            "charIndex": 50482,
-            "context": "of segment operating results. See Note 3 for a discussion of the changes in our presentation of disaggregated revenue. Recent Accounting Pronouncements Disaggregation of Income Statement Expenses In November 2024, the FASB issued updated accounting guidance related to disclosures about certain costs and expenses. The updated accounting guidance, among other things, requires quantitative disclosures for employee compensation, selling expenses and purchases of inventory. The updated guidance is effective beginning with our Annual Report on Form 10-K for the year ending December 31, 2027. We are"
+            "charIndex": 51095,
+            "context": "ssion of the changes in our presentation of disaggregated revenue. Recent Accounting Pronouncements Disaggregation of Income Statement Expenses In November 2024, the Financial Accounting Standards Board (&#8220;FASB&#8221;) issued updated accounting guidance related to disclosures about certain costs and expenses. The updated accounting guidance, among other things, requires quantitative disclosures for employee compensation, selling expenses and purchases of inventory. The updated guidance is effective for us beginning with our Annual Report on Form 10-K for the year ending December 31, 2027."
           },
           {
-            "charIndex": 50571,
-            "context": "tion of disaggregated revenue. Recent Accounting Pronouncements Disaggregation of Income Statement Expenses In November 2024, the FASB issued updated accounting guidance related to disclosures about certain costs and expenses. The updated accounting guidance, among other things, requires quantitative disclosures for employee compensation, selling expenses and purchases of inventory. The updated guidance is effective beginning with our Annual Report on Form 10-K for the year ending December 31, 2027. We are currently evaluating the impact the adoption of the new accounting guidance will have on"
+            "charIndex": 51184,
+            "context": "ouncements Disaggregation of Income Statement Expenses In November 2024, the Financial Accounting Standards Board (&#8220;FASB&#8221;) issued updated accounting guidance related to disclosures about certain costs and expenses. The updated accounting guidance, among other things, requires quantitative disclosures for employee compensation, selling expenses and purchases of inventory. The updated guidance is effective for us beginning with our Annual Report on Form 10-K for the year ending December 31, 2027. We are currently evaluating the impact the adoption of the new accounting guidance will"
           },
           {
-            "charIndex": 50719,
-            "context": "d accounting guidance related to disclosures about certain costs and expenses. The updated accounting guidance, among other things, requires quantitative disclosures for employee compensation, selling expenses and purchases of inventory. The updated guidance is effective beginning with our Annual Report on Form 10-K for the year ending December 31, 2027. We are currently evaluating the impact the adoption of the new accounting guidance will have on our disclosures. Internal-Use Software In September 2025, the FASB updated the accounting guidance related to internal-use software. The updated gu"
+            "charIndex": 51332,
+            "context": "d accounting guidance related to disclosures about certain costs and expenses. The updated accounting guidance, among other things, requires quantitative disclosures for employee compensation, selling expenses and purchases of inventory. The updated guidance is effective for us beginning with our Annual Report on Form 10-K for the year ending December 31, 2027. We are currently evaluating the impact the adoption of the new accounting guidance will have on our disclosures. Internal-Use Software In September 2025, the FASB updated the accounting guidance related to internal-use software. The upd"
           }
         ],
         "impairment": [
           {
-            "charIndex": 74973,
-            "context": "June 30, 2026 are presented in the table below. (in billions) Residential Connectivity & Platforms Business Services Connectivity Media Studios Theme Parks Total Balance, December 31, 2025 Goodwill $ 36.0 $ 3.4 $ 22.4 $ 3.7 $ 5.0 $ 70.6 Accumulated impairment losses ( 6.7 ) — ( 2.4 ) — — ( 9.0 ) $ 29.3 $ 3.4 $ 20.1 $ 3.7 $ 5.0 $ 61.5 Versant Separation (see Note 6) — — ( 7.7 ) — — ( 7.7 ) Foreign currency translation and other ( 0.4 ) — ( 0.1 ) — ( 0.1 ) ( 0.7 ) Balance, June 30, 2026 Goodwill $ 35.4 $ 3.4 $ 13.7 $ 3.7 $ 4.9 $ 61.0 Accumulated impairment losses ( 6.5 ) — ( 1.4 ) — — ( 7.9 ) $"
+            "charIndex": 76688,
+            "context": "ember 30, 2026 are presented in the table below. (in billions) Residential Connectivity & Platforms Business Services Connectivity Media Studios Theme Parks Total Balance, December 31, 2025 Goodwill $ 36.0 $ 3.4 $ 22.4 $ 3.7 $ 5.0 $ 70.6 Accumulated impairment losses ( 6.7 ) — ( 2.4 ) — — ( 9.0 ) $ 29.3 $ 3.4 $ 20.1 $ 3.7 $ 5.0 $ 61.5 Versant Separation (see Note 6) — — ( 7.7 ) — — ( 7.7 ) Foreign currency translation and other ( 0.4 ) — ( 0.1 ) — — ( 0.5 ) Balance, September 30, 2026 Goodwill $ 35.5 $ 3.4 $ 13.7 $ 3.7 $ 5.0 $ 61.2 Accumulated impairment losses ( 6.5 ) — ( 1.4 ) — — ( 7.9 ) $"
           },
           {
-            "charIndex": 75274,
-            "context": "9.3 $ 3.4 $ 20.1 $ 3.7 $ 5.0 $ 61.5 Versant Separation (see Note 6) — — ( 7.7 ) — — ( 7.7 ) Foreign currency translation and other ( 0.4 ) — ( 0.1 ) — ( 0.1 ) ( 0.7 ) Balance, June 30, 2026 Goodwill $ 35.4 $ 3.4 $ 13.7 $ 3.7 $ 4.9 $ 61.0 Accumulated impairment losses ( 6.5 ) — ( 1.4 ) — — ( 7.9 ) $ 28.9 $ 3.4 $ 12.2 $ 3.7 $ 4.9 $ 53.1 Intangible Assets In connection with the Versant Separation, customer relationships decreased by a gross carrying amount of $ 9.0 billion and related accumulated amortization of $ 7.9 billion and other agreements and rights decreased by a gross carrying amount of"
+            "charIndex": 76988,
+            "context": "29.3 $ 3.4 $ 20.1 $ 3.7 $ 5.0 $ 61.5 Versant Separation (see Note 6) — — ( 7.7 ) — — ( 7.7 ) Foreign currency translation and other ( 0.4 ) — ( 0.1 ) — — ( 0.5 ) Balance, September 30, 2026 Goodwill $ 35.5 $ 3.4 $ 13.7 $ 3.7 $ 5.0 $ 61.2 Accumulated impairment losses ( 6.5 ) — ( 1.4 ) — — ( 7.9 ) $ 28.9 $ 3.4 $ 12.3 $ 3.7 $ 5.0 $ 53.2 Intangible Assets In connection with the Versant Separation, customer relationships decreased by a gross carrying amount of $ 9.0 billion and related accumulated amortization of $ 7.9 billion and other agreements and rights decreased by a gross carrying amount of"
           },
           {
-            "charIndex": 87296,
-            "context": "iation and amortization expense decreased for the three months ended June 30, 2026 compared to the same period in 2025 primarily due to lower amortization of customer relationships and other agreements and rights due to the Versant Separation and an impairment of certain long-lived assets in the prior year period. 18 Table of Contents Consolidated depreciation and amortization expense decreased for the six months ended June 30, 2026 compared to the same period in 2025 primarily due to lower amortization of customer relationships and other agreements and rights due to the Versant Separation, pa"
+            "charIndex": 89837,
+            "context": "same period in 2025 primarily due to lower amortization of customer relationships and other agreements and rights due to the Versant Separation, partially offset by increased depreciation due to the opening of Epic Universe in May 2025 and increased impairments of certain long-lived assets in the current year period compared to the prior year period. Amortization expense from acquisition-related intangible assets totaled $524 million and $1.6 billion for the three and nine months ended September 30, 2026, respectively, and $824 million and $2.4 billion for the three and nine months ended Septe"
           }
         ],
         "regulatory": [
           {
-            "charIndex": 48589,
-            "context": "forms and Business Services segments. The NBCUniversal Spin-off is expected to be completed in mid-2027, subject to the satisfaction of customary conditions, including obtaining final approval from our Board of Directors, receipt of tax opinions and regulatory approvals, and completion of financing arrangements. We expect to retain an ownership interest of up to 19.9 % in the NBCUniversal Spin-off entities for up to one year after the completion of the spin-off, which we intend to monetize in a tax-efficient manner over time. There can be no assurance that a separation transaction will occur,"
+            "charIndex": 49143,
+            "context": "iness Services Connectivity segments. The NBCUniversal Spin-off is expected to be completed in mid-2027, subject to the satisfaction of customary conditions, including obtaining final approval from our Board of Directors, receipt of tax opinions and regulatory approvals, and completion of financing arrangements. We expect to retain an ownership interest of up to 19.9 % in the NBCUniversal Spin-off entities for up to one year after the completion of the spin-off, which we intend to monetize in a tax-efficient manner over time. There can be no assurance that a separation transaction will occur,"
           },
           {
-            "charIndex": 60723,
+            "charIndex": 61550,
             "context": "includes: Residential Connectivity & Platforms and Business Services Connectivity: technical and support expenses; direct product costs; marketing and promotion expenses; customer service expenses; administrative personnel costs; franchise and other regulatory fees; fees paid to third parties where we are acting as the principal in the advertising representation arrangement; bad debt; and other business, headquarters and support costs, including building and office expenses, taxes and billing costs necessary to operate the Residential Connectivity & Platforms and Business Services Connectivity"
           },
           {
-            "charIndex": 99442,
+            "charIndex": 102914,
             "context": "offerings. (e) Customer service expenses primarily consist of the personnel and other costs associated with customer service and certain selling activities. (f) Other expenses primarily consist of administrative personnel costs; franchise and other regulatory fees; fees paid to third parties where we are acting as the principal in the advertising representation arrangement; bad debt; building and office expenses, taxes and billing costs; and other business, headquarters and support costs necessary to operate the Connectivity & Platforms business. (g) Constant currency is a non-GAAP financial"
           }
         ],
         "settlement": [
           {
-            "charIndex": 129824,
-            "context": "rges related to fixed and intangible assets and gains or losses on the sale of long-lived assets), if any. From time to time, we may exclude from Adjusted EBITDA the impact of certain events, gains, losses or other charges (such as significant legal settlements) that affect the period-to-period comparability of our operating performance. We reconcile consolidated Adjusted EBITDA to net income attributable to Comcast Corporation. This measure should not be considered a substitute for operating income (loss), net income (loss), net income (loss) attributable to Comcast Corporation, or net cash p"
+            "charIndex": 135227,
+            "context": "rges related to fixed and intangible assets and gains or losses on the sale of long-lived assets), if any. From time to time, we may exclude from Adjusted EBITDA the impact of certain events, gains, losses or other charges (such as significant legal settlements) that affect the period-to-period comparability of our operating performance. 30 Table of Contents We reconcile consolidated Adjusted EBITDA to net income attributable to Comcast Corporation. This measure should not be considered a substitute for operating income (loss), net income (loss), net income (loss) attributable to Comcast Corpo"
           },
           {
-            "charIndex": 132007,
-            "context": "re excluded from Adjusted EBITDA. The three and six months ended June 30, 2026 include certain share-based compensation expenses and costs related to our investment portfolio. The six months ended June 30, 2026 also include a gain related to a legal settlement. The three and six months ended June 30, 2025 include costs related to our investment portfolio. Constant Currency Constant currency and constant currency growth rates are non-GAAP financial measures that present our results of operations excluding the estimated effects of foreign currency exchange rate fluctuations. Certain of our busin"
+            "charIndex": 138242,
+            "context": "from Adjusted EBITDA. The three and nine months ended September 30, 2026 include certain share-based compensation expenses and costs related to our investment portfolio. The nine months ended September 30, 2026 also include a gain related to a legal settlement. The three and nine months ended September 30, 2025 include costs related to our investment portfolio. Constant Currency Constant currency and constant currency growth rates are non-GAAP financial measures that present our results of operations excluding the estimated effects of foreign currency exchange rate fluctuations. Certain of our"
           },
           {
-            "charIndex": 139999,
-            "context": "ears, with variability across the years, primarily due to additional depreciation deductions. Proceeds from investments and other decreased for the six months ended June 30, 2026 compared to the same period in 2025 primarily due to a gain on a legal settlement in the current year period, with the related proceeds included in investing activities. Investing Activities Net cash used in investing activities decreased for the six months ended June 30, 2026 compared to the same period in 2025 primarily due to the acquisition of Nitel in 2025, the purchase of an equity method investment in the prior"
+            "charIndex": 146415,
+            "context": "with variability across the years, primarily due to additional depreciation deductions. Proceeds from investments and other decreased for the nine months ended September 30, 2026 compared to the same period in 2025 primarily due to a gain on a legal settlement in the current year period, with the related proceeds included in investing activities. Investing Activities Net cash used in investing activities decreased for the nine months ended September 30, 2026 compared to the same period in 2025 primarily due to the acquisition of Nitel in 2025, the purchase of an equity method investment in the"
           }
         ],
         "liability": [
           {
-            "charIndex": 37074,
+            "charIndex": 37563,
             "context": "involving employees or sports organizations, may disrupt our operations and adversely affect our businesses &#8226; if the Versant Separation does not qualify as non-taxable, we and/or holders of our common stock could be subject to significant tax liability &#8226; we are subject to regulation by federal, state, local and foreign authorities, which impose additional costs and restrictions on our businesses &#8226; unfavorable litigation or governmental investigation results could require us to pay significant amounts or lead to onerous operating procedures &#8226; our Class B common stock ha"
           },
           {
-            "charIndex": 79491,
-            "context": "the purchase of third-party transferable tax credits. Noncash Activities During the six months ended June 30, 2026: &#8226; we acquired $ 2.1 billion of property and equipment and intangible assets that were accrued but unpaid &#8226; we recorded a liability of $ 1.2 billion for a quarterly cash dividend of $ 0.33 per common share paid in July 2026 During the six months ended June 30, 2025: &#8226; we acquired $ 2.0 billion of property and equipment and intangible assets that were accrued but unpaid &#8226; we recorded a liability of $ 1.2 billion for a quarterly cash dividend of $ 0.33 per c"
+            "charIndex": 81306,
+            "context": "urchase of third-party transferable tax credits. Noncash Activities During the nine months ended September 30, 2026: &#8226; we acquired $ 2.2 billion of property and equipment and intangible assets that were accrued but unpaid &#8226; we recorded a liability of $ 1.2 billion for a quarterly cash dividend of $ 0.33 per common share to be paid in October 2026 During the nine months ended September 30, 2025: &#8226; we acquired $ 2.1 billion of property and equipment and intangible assets that were accrued but unpaid &#8226; we recorded a liability of $ 1.2 billion for a quarterly cash dividend"
           },
           {
-            "charIndex": 79769,
-            "context": "or a quarterly cash dividend of $ 0.33 per common share paid in July 2026 During the six months ended June 30, 2025: &#8226; we acquired $ 2.0 billion of property and equipment and intangible assets that were accrued but unpaid &#8226; we recorded a liability of $ 1.2 billion for a quarterly cash dividend of $ 0.33 per common share paid in July 2025 15 Table of Contents Comcast Corporation Cash, Cash Equivalents and Restricted Cash The following table provides a reconciliation of cash, cash equivalents and restricted cash reported in the condensed consolidated balance sheets to the total of th"
+            "charIndex": 81599,
+            "context": "cash dividend of $ 0.33 per common share to be paid in October 2026 During the nine months ended September 30, 2025: &#8226; we acquired $ 2.1 billion of property and equipment and intangible assets that were accrued but unpaid &#8226; we recorded a liability of $ 1.2 billion for a quarterly cash dividend of $ 0.33 per common share paid in October 2025 Cash, Cash Equivalents and Restricted Cash The following table provides a reconciliation of cash, cash equivalents and restricted cash reported in the condensed consolidated balance sheets to the total of the amounts reported in our condensed co"
           }
         ]
       }
@@ -241,6 +241,84 @@
           }
         ]
       }
+    },
+    "8-K": {
+      "windowDays": 180,
+      "since": "2026-07-03",
+      "downloaded": [
+        {
+          "form": "8-K",
+          "filingDate": "2026-10-22",
+          "reportDate": "2026-10-22",
+          "accessionNumber": "0001628280-26-066783",
+          "items": [
+            "2.02",
+            "9.01"
+          ],
+          "majorItems": [
+            "2.02 Earnings results"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/1166691/000162828026066783/cmcsa-20261022.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1166691/000162828026066783/0001628280-26-066783-index.htm",
+          "textLength": 1725,
+          "truncated": false,
+          "text": "Item 2.02. Results of Operations and Financial Condition On October 22, 2026, Comcast Corporation (&#8220;Comcast&#8221;) issued a press release reporting the results of its operations for the three and nine months ended September 30, 2026. The press release is attached hereto as Exhibit 99.1. Exhibit 99.2 sets forth the reasons Comcast believes that presentation of the non-GAAP financial measures contained in the press release provides useful information to investors regarding Comcast's results of operations and financial condition. To the extent material, Exhibit 99.2 also discloses the additional purposes, if any, for which Comcast's management uses these non-GAAP financial measures. A reconciliation of these non-GAAP financial measures with the most directly comparable GAAP financial measures is included in the press release itself. Comcast does not intend for this Item 2.02 or Exhibit 99.1 or Exhibit 99.2 to be treated as \"filed\" under the Securities Exchange Act of 1934, as amended, or incorporated by reference into its filings under the Securities Act of 1933, as amended. Item 9.01. Exhibits Exhibit Number Description 99.1 Comcast Corporation press release dated October 2 2 , 2026. 99.2 Explanation of Non-GAAP and Other Financial Measures. 104 Cover Page Interactive Data File (embedded within the Inline XBRL document) SIGNATURES Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. COMCAST CORPORATION Date: October 22, 2026 By: /s/ Daniel C. Murdock Daniel C. Murdock Executive Vice President, Chief Accounting Officer and Controller (Principal Accounting Officer)",
+          "exhibits": [
+            {
+              "type": "EX-99.1",
+              "url": "https://www.sec.gov/Archives/edgar/data/1166691/000162828026066783/ex991-9302026.htm",
+              "textLength": 49854,
+              "truncated": true,
+              "text": "EX-99.1\n2\nex991-9302026.htm\nEX-99.1\n\n\n\n\nDocument PRESS RELEASE COMCAST REPORTS 3rd QUARTER 2026 RESULTS PHILADELPHIA - October 22, 2026&#8230; Comcast Corporation (NASDAQ&#58; CMCSA) today reported results for the quarter ended September 30, 2026. &#8220; We are taking decisive steps to strengthen our businesses and unlock the full potential of their structural advantages, &#34; said Brian L. Roberts and Mike Cavanagh, co-CEOs of Comcast Corporation. &#34; In Connectivity &#38; Platforms, our near-term financial results reflect the investments we're making to navigate an increasingly dynamic environment. We're encouraged by improving customer satisfaction, strong conversion of free wireless lines to paid relationships, growing adoption of premium wireless plans across our 10.6 million total wireless lines and healthy growth in Business Services, led by Enterprise, where there is substantial opportunity ahead. At the same time, we're transforming our operations to move faster, improve efficiency and fully capitalize on the strength of our businesses. In Content &#38; Experiences, Peacock delivered its second consecutive profitable quarter, generating $261 million in Adjusted EBITDA on $1.8 billion in revenue, driven by strong growth in distribution, while Universal surpassed $5 billion at the global box office, led by the record-breaking success of The Odyssey, now Universal's highest-grossing film of all time. Despite near-term cyclical headwinds in Theme Parks, we remain confident in the business's long-term growth potential. We generated $4.2 billion in free cash flow and are making meaningful progress on the separation of NBCUniversal and Sky, which remains on track to create two independent companies with the financial strength and flexibility to pursue their respective growth strategies. &#34; ($ in millions, except per share data) 3rd Quarter Consolidated Results 2026 2025 Change Revenue $29,298 $31,198 (6.1 %) Pro Forma Revenue 1 $29,298 $29,151 0.5 % Net Income Attributable to Comcast $3,448 $3,332 3.5 % Adjusted Net Income 2 $3,824 $4,125 (7.3 %) Adjusted EBITDA 3 $9,106 $9,669 (5.8 %) Pro Forma Adjusted EBITDA 1 $9,106 $9,038 0.8 % Earnings per Share 4 $0.97 $0.90 7.2 % Adjusted Earnings per Share 2 $1.07 $1.12 (4.0 %) Net Cash Provided by Operating Activities $7,902 $8,693 (9.1 %) Free Cash Flow 5 $4,211 $4,945 (14.8 %) For additional detail on segment revenue and expenses, customer metrics, capital expenditures, and free cash flow, please refer to the trending schedule on Comcast's Investor Relations website at www.cmcsa.com. 3rd Quarter 2026 Highlights&#58; &#8226; Generated Consolidated Adjusted EBITDA of $9.1 Billion, Adjusted EPS of $1.07 and Free Cash Flow of $4.2 Billion &#8226; Paid $1.2 Billion in Dividend Payments to Shareholders &#8226; Domestic Wireless Customer Line Net Additions Were 368,000 and 1.6 Million Over the Last 12 Months&#59; Total Wireless Lines Increased to 10.6 Million, Reaching Nearly 18% Penetration of Our Domestic Residential Broadband Customers and 7% of Total Addressable Wireless Lines in Our Footprint &#8226; Continued to Drive Adoption of Higher-Value Products&#59; Nearly 45% of Our Broadband Customers Are Now on Gig-Plus Speed Tiers, Up Nearly 10 Percentage Points Year-over-Year, and Premium Unlimited Plans Represented Approximately 40% of Postpaid Phone Connects &#8226; Launched Xfinity Shield, a First-of-its-Kind Platform That Transforms Xfinity Wi-Fi into an Always-On Layer of Cybersecurity, Home and Family Protection &#8226; Business Services Connectivity Revenue Increased 2.7% to $2.6 Billion, EBITDA Increased 1.7% to $1.5 Billion and EBITDA Margin Was 55.9% &#8226; Peacock Delivered EBITDA of $261 Million, Increasing $478 Million Year-over-Year&#59; Paid Subscribers Increased 17% Year-over-Year to 48 Million 1 &#8226; The Odyssey Premiered in July and Became Universal's Highest Grossing Film of All Time with Nearly $1.8 Billion in Worldwide Box Office Year-to-Date&#59; Universal Became the First Studio to Reach $5 Billion at the Global Box Office in 2026&#59; Studios EBITDA Increased 18.6% to $402 Million &#8226; Opened Fast &#38; Furious&#58; Hollywood Drift at Universal Studios Hollywood, the Park's First-Ever High-Speed Outdoor Roller Coaster and the Fastest Roller Coaster in the Universal Destinations &#38; Experiences Portfolio 3rd Quarter Consolidated Financial Results &#92; Revenue decreased 6.1% compared to the prior year period. Net Income Attributable to Comcast increased 3.5%. Adjusted Net Income decreased 7.3%. Adjusted EBITDA decreased 5.8%. On a pro forma basis to reflect the Versant separation, which was completed on January 2, 2026, and the sale of our Sky operations in Germany, which was completed on May 31, 2026, revenue and Adjusted EBITDA were consistent with the prior year period. Earnings per Share (EPS) increased 7.2% to $0.97. Adjusted EPS decreased 4.0% to $1.07 . Capital Expenditures were consistent at $3.1 billion . Connectivity &#38; Platforms' capital expenditures increased 3.6% to $2.4 billion , primarily reflecting higher spending on customer premise equipment. Content &#38; Experiences' capital expenditures decreased 10.6% to $639 million. Net Cash Provided by Operating Activities was $7.9 billion. Free Cash Flow was $4.2 billion. Dividends. Comcast paid dividends totaling $1.2 billion. As previously announced, Comcast suspended its share repurchase program beginning in the third quarter and expects the pause to remain in place through the proposed separation of its businesses into two independent publicly traded companies. Connectivity &#38; Platforms ($ in millions) Constant Currency Change 7 3rd Quarter 2026 2025 6 Change Connectivity &#38; Platforms Revenue Residential Connectivity &#38; Platforms $17,018 $17,636 (3.5 %) (3.4 %) Business Services Connectivity 2,645 2,576 2.7 % 2.7 % Total Connectivity &#38; Platforms Revenue $19,663 $20,212 (2.7 %) (2.6 %) Connectivity &#38; Platforms Adjusted EBITDA Residential Connectivity &#38; Platforms $6,110 $6,484 (5.8 %) (5.8 %) Business Services Connectivity 1,478 1,454 1.7 % 1.7 % Total Connectivity &#38; Platforms Adjusted EBITDA $7,588 $7,938 (4.4 %) (4.4 %) Connectivity &#38; Platforms Adjusted EBITDA Margin Residential Connectivity &#38; Platforms 35.9 % 36.8 % (90) bps (90) bps Business Services Connectivity 55.9 % 56.4 % (50) bps (50) bps Total Connectivity &#38; Platforms Adjusted EBITDA Margin 38.6 % 39.3 % (70) bps (70) bps Change percentages represent year&#47;year growth rates. The changes in Adjusted EBITDA margins are presented as year&#47;year basis point changes in the rounded Adjusted EBITDA margins. Revenue for Connectivity &#38; Platforms decreased compared to the prior year period. Adjusted EBITDA decreased due to a decline in Residential Connectivity &#38; Platforms, partially offset by growth in Business Services Connectivity. Residential Connectivity &#38; Platforms revenue and Adjusted EBITDA performance reflect the investment in our go-to-market strategy. Adjusted EBITDA margin was 38.6%. 2 (in thousands) Net Additions &#47; (Losses) 3rd Quarter 3Q26 3Q25 2026 2025 Residential Connectivity &#38; Platforms Customer Relationships Domestic Residential Connectivity &#38; Platforms Customer Relationships 30,040 30,642 (139) (103) International Residential Connectivity &#38; Platforms Customer Relationships 8 17,712 17,477 173 (95) Total Residential Connectivity &#38; Platforms Customer Relationships 8 47,751 48,120 33 (199) Total Domestic Broadband Residential Customers 28,343 28,897 (144) (91) Total Domestic Wireless Lines 10,555 8,941 368 414 Total Domestic Video Customers 10,394 11,515 (274) (257) Total Customer Relationships for Residential Connectivity &#38; Platforms increased by 33,000 to 47.8 million, reflecting an increase in international residential customer relationships, partially offset by a decrease in domestic residential customer relationships. Total domestic broadband residential customer net losses were 144,000, total domestic wireless line net additions were 368,000 and total domestic video customer net losses were 274,000. Residential Connectivity &#38; Platforms ($ in millions) Constant Currency Change 7 3rd Quarter 2026 2025 6, 9 Change Revenue Domestic Broadband $6,241 $6,550 (4.7 %) (4.7 %) Domestic Wireless Service 1,050 915 14.7 % 14.7 % Domestic Convergence Revenue 7,292 7,466 (2.3 %) (2.3 %) Domestic Wireless Equipment 475 331 43.6 % 43.6 % International Connectivity 1,314 1,275 3.1 % 3.5 % Total Residential Connectivity 9,081 9,071 0.1 % 0.2 % Video 5,910 6,475 (8.7 %) (8.5 %) Advertising 918 893 2.9 % 3.1 % Other 1,109 1,197 (7.3 %) (7.2 %) Total Revenue $17,018 $17,636 (3.5 %) (3.4 %) Operating Expenses Programming $3,624 $3,952 (8.3 %) (8.1 %) Non-Programming 7,284 7,200 1.2 % 1.4 % Total Operating Expenses $10,908 $11,152 (2.2 %) (2.0 %) Adjusted EBITDA $6,110 $6,484 (5.8 %) (5.8 %) Adjusted EBITDA Margin 35.9 % 36.8 % (90) bps (90) bps Change percentages represent year&#47;year growth rates. The changes in Adjusted EBITDA margins are presented as year&#47;year basis point changes in the rounded Adjusted EBITDA margins. Revenue for Residential Connectivity &#38; Platforms decreased compared to the prior year period, primarily reflecting lower video and domestic broadband revenue, partially offset by higher domestic wireless equipment, domestic wireless service, international connectivity and advertising revenue. Domestic broadband revenue decreased due to lower average rates and a decline in the number of domestic broadband customers. Domestic wireless service revenue increased, reflecting growth in the customer base and the conversion of promotional free lines to paid service. Domestic wireless equipment revenue increased, driven by higher device sales. International connectivity revenue increased due to higher wireless revenue, primarily reflecting higher equipment revenue. Video revenue decreased primarily due to a decline in the number of video customers. Advertising revenue increased primarily due to higher domestic political advertising and higher revenue from our advanced advertising business, partially offset by lower international advertising and lower domestic nonpolitical advertising. Other revenue decreased primarily due to lower residential wireline voice revenue, driven by a decline in the number of customers. 3 Adjusted EBITDA for Residential Connectivity &#38; Platforms decreased due to lower revenue, partially offset by lower operating expenses. Programming expenses decreased primarily due to a decline in the number of domestic video customers. Non-programming expenses increased primarily reflecting an increase in direct product costs, mainly due to growth in our domestic wireless business, partially offset by lower technical and support costs. Adjusted EBITDA margin was 35.9%. Business Services Connectivity ($ in millions) Constant Currency Change 7 3rd Quarter 2026 2025 Change Revenue $2,645 $2,576 2.7 % 2.7 % Operating Expenses 1,167 1,122 4.0 % 4.0 % Adjusted EBITDA $1,478 $1,454 1.7 % 1.7 % Adjusted EBITDA Margin 55.9 % 56.4 % (50) bps (50) bps Change percentages represent year&#47;year growth rates. The changes in Adjusted EBITDA margins are presented as year&#47;year basis point changes in the rounded Adjusted EBITDA margins. Revenue for Business Services Connectivity increased primarily due to an increase in revenue from enterprise solutions offerings. Adjusted EBITDA for Business Services Connectivity increased due to higher revenue, partially offset by higher operating expenses. The increase in operating expenses was primarily due to increases in direct product costs and marketing and promotion expenses. Adjusted EBITDA margin was 55.9%. 4 Content &#38; Experiences ($ in millions) 3rd Quarter 2026 2025 6 Change Content &#38; Experiences Revenue Media $5,359 $4,744 13.0 % Excluding FIFA World Cup 10 5,136 4,744 8.3 % Studios 2,967 3,000 (1.1 %) Theme Parks 2,597 2,717 (4.4 %) Headquarters &#38; Other 14 15 (8.8 %) Eliminations (400) (579) 30.9 % Total Content &#38; Experiences Revenue $10,537 $9,898 6.5 % Content &#38; Experiences Adjusted EBITDA Media $769 $247 NM Studios 402 339 18.6% Theme Parks 780 940 (17.1 %) Headquarters &#38; Other (191) (204) 6.2 % Eliminations 40 69 42.2 % Total Content &#38; Experiences Adjusted EBITDA $1,800 $1,392 29.3 % NM&#61;comparison not meaningful. Revenue for Content &#38; Experiences increased compared to the prior year period primarily driven by Media, which included $224 million of incremental revenue from the FIFA World Cup. Adjusted EBITDA for Content &#38; Experiences increased primarily due to growth in Media and Studios, partially offset by a decline in Theme Parks. Media ($ in millions) 3rd Quarter 2026 2025 6 Change Revenue Domestic Advertising $1,783 $1,556 14.6 % Excluding FIFA World Cup 10 1,560 1,556 0.3 % Domestic Distribution 2,069 1,690 22.4 % International Networks 1,270 1,239 2.5 % Other 236 259 (8.9 %) Total Revenue $5,359 $4,744 13.0 % Excluding FIFA World Cup 10 5,136 4,744 8.3 % Operating Expenses 4,590 4,497 2.1 % Adjusted EBITDA $769 $247 NM NM&#61;comparison not meaningful. Revenue for Media increased primarily due to higher domestic distribution and domestic advertising revenue. Excluding $224 million of incremental revenue from the FIFA World Cup, Media revenue increased 8.3%. Domestic advertising revenue increased primarily due to the impact of the FIFA World Cup. Excluding the incremental revenue associated with this event, domestic advertising revenue was consistent primarily reflecting higher revenue at Peacock, offset by lower revenue at our networks. Domestic distribution revenue increased primarily due to higher revenue at Peacock, driven by higher average rates and an increase in paid subscribers compared to the prior year period. 5 Adjusted EBITDA for Media increased due to higher revenue partially offset by higher operating expenses. The increase in operating expenses was primarily driven by higher other expenses, partially offset by lower programming and production costs. Other expenses increased primarily due to costs related to Peacock. Programming and production costs decreased primarily due to lower programming costs at Peacock and our international networks, partially offset by costs associated with the FIFA World Cup. Media results include $1.8 billion of revenue and Adjusted EBITDA 11 of $261 million related to Peacock, which includes amounts attributable to the FIFA World Cup, compared to $1.4 billion of revenue and an Adjusted EBITDA 11 loss of $217 million in the prior year period. Studios ($ in millions) 3rd Quarter 2026 2025 6 Change Revenue Content Licensing $1,553 $2,035 (23.7 %) Theatrical 1,129 639 76.6% Other 285 326 (12.7 %) Total Revenue $2,967 $3,000 (1.1 %) Operating Expenses 2,565 2,661 (3.6 %) Adjusted EBITDA $402 $339 18.6% Revenue for Studios decreased primarily due to lower content licensing revenue, partially offset by higher theatrical revenue. Content licensing revenue decreased primarily due to the timing of when content was made available by our television studios. Theatrical revenue increased primarily due to the successful performance of recent releases, including The Odyssey and Minions &#38; Monsters , as well as the carryover benefit of Obsession . Adjusted EBITDA for Studios increased due to lower operating expenses, which more than offset lower revenue. The decrease in operating expenses was primarily driven by lower programming and production expenses, mainly due to lower content licensing sales at our television studios, partially offset by higher film costs, as well as lower marketing and promotion expenses due to the timing of spending on recent and upcoming theatrical film releases. Theme Parks ($ in millions) 3rd Quarter 2026 2025 6 Change Revenue $2,597 $2,717 (4.4 %) Operating Expenses 1,817 1,777 2.3 % Adjusted EBITDA $780 $940 (17.1 %) Revenue for Theme Parks decreased primarily due to lower revenue from park admissions, including from the impact of increased promotional activity. Adjusted EBITDA for Theme Parks decreased reflecting lower revenue and higher operating expenses. The increase in operating expenses was primarily due to operating costs associated with our domestic parks, partially offset by a decrease in operating costs at our international parks. Headquarters &#38; Other Content &#38; Experiences Headquarters &#38; Other includes overhead, personnel costs and costs associated with corporate initiatives. Headquarters &#38; Other Adjusted EBITDA loss in the third quarter was $191 million, compared to a loss of $204 million in the prior year period. Eliminations Amounts represent eliminations of transactions between our Content &#38; Experiences segments, the most significant being content licensing between the Studios and Media segments, which are affected by the timing of recognition of content licenses. Revenue eliminations were $400 million, compared to $579 6 million in the prior year period, and Adjusted EBITDA eliminations were a benefit of $40 million, compared to a benefit of $69 million in the prior year period. Corporate, Other and Eliminations ($ in millions) 3rd Quarter 2026 2025 6 Change Corporate &#38; Other Revenue $341 $315 8.2 % Operating Expenses 640 587 8.9 % Adjusted EBITDA ($299) ($272) (9.7 %) Eliminations Revenue ($1,242) ($1,273) (2.5 %) Operating Expenses (1,260) (1,254) 0.5 % Adjusted EBITDA $18 ($19) NM NM&#61;comparison not meaningful. Amounts for 2025 exclude the impacts of Versant and our Sky operations in Germany. Amounts for 2026 exclude the impacts of our Sky operations in Germany through the date of sale. See Table 8 for the reconciliation to consolidated results. Corporate &#38; Other Corporate &#38; Other primarily includes overhead and personnel costs&#59; our regional sports networks&#59; and Comcast Spectacor, which owns the Philadelphia Flyers and the Xfinity Mobile Arena in Philadelphia, Pennsylvania. Corporate &#38; Other Adjusted EBITDA decreased primarily reflecting lower revenue associated with our regional sports networks. Eliminations Amounts represent eliminations of transactions between Connectivity &#38; Platforms, Content &#38; Experiences and other businesses, the most significant being distribution of television network programming between the Media and Residential Connectivity &#38; Platforms segments. Revenue eliminations were $1.2 billion, compared to $1.3 billion in the prior year period, and Adjusted EBITDA eliminations were a benefit of $18 million compared to a loss of $19 million in the prior year period. 7 Notes&#58; 1 Certain financial information is presented on a pro forma basis in connection with the separation of Versant, which was completed on January 2, 2026 (the &#8220;Versant Separation&#8221;), and the sale of our Sky operations in Germany, which was completed on May 31, 2026 (the &#34;Sale&#34;). The pro forma financial measures are non-GAAP financial measures and are presented as if the Versant Separation and the Sale had both occurred on January 1, 2024. The pro forma information is primarily based on historical results of operations and includes pro forma adjustments in accordance with Article 11 of Regulation S-X that are directly attributable to the Versant Separation and the Sale. For the Versant Separation, this includes adjustments related to the commercial services agreement for the sale and use of Versant's advertising and promotional inventory. This pro forma information is not necessarily indicative of future results. See Table 8 for reconciliations of non-GAAP financial measures. 2 We define Adjusted Net Income and Adjusted EPS as net income attributable to Comcast Corporation and diluted earnings per common share attributable to Comcast Corporation shareholders, respectively, adjusted to exclude the effects of the amortization of acquisition-related intangible assets, investments that inv"
+            },
+            {
+              "type": "EX-99.2",
+              "url": "https://www.sec.gov/Archives/edgar/data/1166691/000162828026066783/ex992-9302026.htm",
+              "textLength": 9769,
+              "truncated": false,
+              "text": "EX-99.2\n3\nex992-9302026.htm\nEX-99.2\n\n\n\n\nDocument Exhibit 99.2 Exhibit 99.2 - Explanation of Non-GAAP and Other Financial Measures This Exhibit 99.2 to the accompanying Current Report on Form 8-K for Comcast Corporation (&#8220;we&#8221;, &#8220;us&#8221; or &#8220;our&#8221;) sets forth the reasons we believe that presentation of financial measures not in accordance with generally accepted accounting principles in the United States (GAAP) contained in the earnings press release filed as Exhibit 99.1 to the Current Report on Form 8-K provides useful information to investors regarding our results of operations and financial condition. To the extent material, this Exhibit also discloses the additional purposes, if any, for which our management uses these non-GAAP financial measures. Reconciliations between these non-GAAP financial measures and their most directly comparable GAAP financial measures are included in the earnings press release itself. Non-GAAP financial information should be considered in addition to, but not as a substitute for, operating income, net income, net income attributable to Comcast Corporation, earnings per common share attributable to Comcast Corporation shareholders, net cash provided by operating activities or other measures of performance or liquidity reported in accordance with GAAP. Adjusted EBITDA Adjusted EBITDA is a non-GAAP financial measure and is the primary basis used to measure the operational strength and performance of our businesses as well as to assist in the evaluation of underlying trends in our businesses. This measure eliminates the significant level of noncash depreciation and amortization expense that results from the capital-intensive nature of certain of our businesses and from intangible assets recognized in business combinations. It is also unaffected by our capital and tax structures, and by our investment activities, including the results of entities that we do not consolidate, as our management excludes these results when evaluating our operating performance. Our management and Board of Directors use this financial measure to evaluate our consolidated operating performance and the operating performance of our operating segments and to allocate resources and capital to our operating segments. It is also a significant performance measure in our annual incentive compensation programs. Additionally, we believe that Adjusted EBITDA is useful to investors because it is one of the bases for comparing our operating performance with that of other companies in our industries, although our measure of Adjusted EBITDA may not be directly comparable to similar measures used by other companies. We define Adjusted EBITDA as net income attributable to Comcast Corporation before net income (loss) attributable to noncontrolling interests, income tax expense, investment and other income (loss), net, interest expense, depreciation and amortization expense, and other operating gains and losses (such as impairment charges related to fixed and intangible assets and gains or losses on the sale of long-lived assets), if any. From time to time, we may exclude from Adjusted EBITDA the impact of certain events, gains, losses or other charges (such as significant legal settlements) that affect the period-to-period comparability of our operating performance. We also use Adjusted EBITDA as the measure of profit or loss for our segments. Our measure of Adjusted EBITDA for our segments is not a non-GAAP financial measure under rules promulgated by the Securities and Exchange Commission. Adjusted Net Income and Adjusted EPS Adjusted Net Income and Adjusted EPS are non-GAAP financial measures presenting the earnings generated by our ongoing operations that we believe is useful to investors in making meaningful comparisons to other companies, although these measures may not be directly comparable to similar measures used by other companies, and period-over-period comparisons. Adjusted Net Income and Adjusted EPS are defined as net income attributable to Comcast Corporation and diluted earnings per common share attributable to Comcast Corporation shareholders, respectively, adjusted to exclude the effects of the amortization of acquisition-related intangible assets, investments that investors may want to evaluate separately (such as based on fair value) and the impact of certain events, gains, losses or other charges that affect period-over-period comparisons. Acquisition-related intangible assets are recognized as a result of the application of Accounting Standards Codification Topic (&#8220;ASC&#8221;) 805, Business Combinations (such as customer relationships), and their amortization is significantly affected by the size and timing of our acquisitions. Amortization of intangible assets not resulting from business combinations (such as software and acquired intellectual property rights used in our theme parks) is included in Adjusted Net Income and Adjusted EPS. Investments that investors may want to evaluate separately include all equity securities accounted for under ASC Topic 321, Investments-Equity Securities , as well as certain investments accounted for under ASC 323, Investments-Equity Method and Joint Ventures. Exhibit 99.2 - Explanation of Non-GAAP and Other Financial Measures, cont'd Free Cash Flow Free Cash Flow is a non-GAAP financial measure that we believe provides a meaningful measure of liquidity and a useful basis for assessing our ability to repay debt, make strategic acquisitions and investments, and return capital to investors through stock repurchases and dividends. It is also a significant performance measure in our annual incentive compensation programs. Additionally, we believe Free Cash Flow is useful to investors as a basis for comparing our performance and coverage ratios with other companies in our industries, although our measure of Free Cash Flow may not be directly comparable to similar measures used by other companies. Free Cash Flow has certain limitations, including that it does not represent the residual cash flow available for discretionary expenditures since other non-discretionary payments, such as mandatory debt repayments, are not deducted from the measure. Free Cash Flow is defined as net cash provided by operating activities (as stated in our Consolidated Statements of Cash Flows) reduced by capital expenditures and cash paid for intangible assets. From time to time, we may exclude from Free Cash Flow the impact of certain cash receipts or payments (such as significant legal settlements) that affect period-to-period comparability. Cash payments related to certain capital or intangible assets, such as the construction of Universal Beijing Resort, are presented separately in our Consolidated Statements of Cash Flows and are therefore excluded from capital expenditures and cash paid for intangible assets for Free Cash Flow. Constant Currency Constant currency and constant currency growth rates are non-GAAP financial measures that present our results of operations excluding the estimated effects of foreign currency exchange rate fluctuations. Certain of our businesses, including Connectivity &#38; Platforms, have operations outside the United States that are conducted in local currencies. As a result, the comparability of the financial results reported in U.S. dollars is affected by changes in foreign currency exchange rates. In our Connectivity &#38; Platforms business, we use constant currency and constant currency growth rates to evaluate the underlying performance of the businesses, and we believe they are helpful for investors because such measures present operating results on a comparable basis year over year to allow the evaluation of their underlying performance. Constant currency and constant currency growth rates are calculated by comparing the results for each comparable prior year period adjusted to reflect the average exchange rates from each current year period presented rather than the actual exchange rates that were in effect during the respective periods. Other Adjustments We also present adjusted information (e.g., Adjusted Revenues), to exclude the impact of certain events, gains, losses or other charges. This adjusted information is a non-GAAP financial measure. We believe, among other things, that the adjusted information may help investors evaluate our ongoing operations and can assist in making meaningful period-over-period comparisons. Pro Forma Information Related to the Versant Separation and the Sale of Sky operations in Germany Pro forma financial measures presented related to the separation of Versant Media Group, Inc. (&#8220;Versant&#8221;), which was completed on January 2, 2026, resulting in Versant becoming an independent, publicly traded company (the &#8220;Versant Separation&#8221;), and to the sale of Sky operations in Germany, which was completed on May 31, 2026 (the &#34;Sale&#34;), are non-GAAP financial measures and are presented as if the Versant Separation and the Sale had both occurred on January 1, 2024. We believe this pro forma information is useful to investors as it enhances comparability of financial information between periods and provides useful information for assessing trends in our ongoing operations. The pro forma information is primarily based on historical results of operations and includes pro forma adjustments in accordance with Article 11 of Regulation S-X that are directly attributable to the Versant Separation and the Sale. For the Versant Separation, this includes adjustments related to the commercial services agreement for the sale and use of Versant's advertising and promotional inventory. This pro forma information is not necessarily indicative of future results."
+            }
+          ],
+          "problems": []
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-07-23",
+          "reportDate": "2026-07-23",
+          "accessionNumber": "0001628280-26-049274",
+          "items": [
+            "2.02",
+            "9.01"
+          ],
+          "majorItems": [
+            "2.02 Earnings results"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/1166691/000162828026049274/cmcsa-20260723.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1166691/000162828026049274/0001628280-26-049274-index.htm",
+          "textLength": 1709,
+          "truncated": false,
+          "text": "Item 2.02. Results of Operations and Financial Condition On July 23, 2026, Comcast Corporation (&#8220;Comcast&#8221;) issued a press release reporting the results of its operations for the three and six months ended June 30, 2026. The press release is attached hereto as Exhibit 99.1. Exhibit 99.2 sets forth the reasons Comcast believes that presentation of the non-GAAP financial measures contained in the press release provides useful information to investors regarding Comcast's results of operations and financial condition. To the extent material, Exhibit 99.2 also discloses the additional purposes, if any, for which Comcast's management uses these non-GAAP financial measures. A reconciliation of these non-GAAP financial measures with the most directly comparable GAAP financial measures is included in the press release itself. Comcast does not intend for this Item 2.02 or Exhibit 99.1 or Exhibit 99.2 to be treated as \"filed\" under the Securities Exchange Act of 1934, as amended, or incorporated by reference into its filings under the Securities Act of 1933, as amended. Item 9.01. Exhibits Exhibit Number Description 99.1 Comcast Corporation press release dated Ju ly 23, 2026. 99.2 Explanation of Non-GAAP and Other Financial Measures. 104 Cover Page Interactive Data File (embedded within the Inline XBRL document) SIGNATURES Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. COMCAST CORPORATION Date: July 23, 2026 By: /s/ Daniel C. Murdock Daniel C. Murdock Executive Vice President, Chief Accounting Officer and Controller (Principal Accounting Officer)",
+          "exhibits": [
+            {
+              "type": "EX-99.1",
+              "url": "https://www.sec.gov/Archives/edgar/data/1166691/000162828026049274/ex991-6302026.htm",
+              "textLength": 47810,
+              "truncated": true,
+              "text": "EX-99.1\n2\nex991-6302026.htm\nEX-99.1\n\n\n\n\nDocument PRESS RELEASE COMCAST REPORTS 2nd QUARTER 2026 RESULTS PHILADELPHIA - July 23, 2026&#8230; Comcast Corporation (NASDAQ&#58; CMCSA) today reported results for the quarter ended June 30, 2026. &#8220; Second quarter results show continued progress against our strategic priorities, &#34; said Brian L. Roberts and Mike Cavanagh, co-CEOs of Comcast Corporation. &#34; In Connectivity &#38; Platforms, our strategic pivot in broadband is gaining traction, and we are seeing that progress extend across the broader connectivity portfolio. We delivered our best wireless quarter ever, surpassing 10 million total lines, while penetration remains below 7% of addressable wireless lines in our footprint - giving us substantial runway to deepen convergence and grow customer relationships. Business Services also continued its industry-leading growth, reinforcing the strength and breadth of our portfolio. Within Content &#38; Experiences, Media delivered mid-single digit EBITDA growth and Peacock reached profitability for the first time, supported by a broad slate of sports, entertainment and major live events that drove strong engagement across our platforms. Our Studios continued to perform at a high level across franchises, animation, originals and specialty titles, capped by the recent success of The Odyssey. While we are seeing some near-term softness in Theme Parks, we remain confident in the long-term opportunity, supported by our world-class brands, attractive locations and proven ability to create attractions and experiences that drive real consumer demand. Across the company, we generated $4.6 billion of free cash flow, returned $2.1 billion to shareholders and announced our intention to separate NBCUniversal and Sky - an important step toward creating two focused companies with the financial strength and flexibility to pursue their respective growth strategies .&#34; ($ in millions, except per share data) 2nd Quarter Consolidated Results 2026 2025 Change Revenue $29,940 $30,313 (1.2 %) Pro Forma Revenue 1 $29,568 $28,249 4.7 % Net Income Attributable to Comcast $3,526 $11,123 (68.3 %) Adjusted Net Income 2 $3,710 $4,653 (20.3 %) Adjusted EBITDA 3 $8,902 $10,283 (13.4 %) Pro Forma Adjusted EBITDA 1 $8,923 $9,423 (5.3 %) Earnings per Share 4 $0.99 $2.98 (66.9 %) Adjusted Earnings per Share 2 $1.04 $1.25 (16.7 %) Net Cash Provided by Operating Activities $8,092 $7,815 3.5 % Free Cash Flow 5 $4,604 $4,501 2.3 % For additional detail on segment revenue and expenses, customer metrics, capital expenditures, and free cash flow, please refer to the trending schedule on Comcast's Investor Relations website at www.cmcsa.com. 2nd Quarter 2026 Highlights&#58; &#8226; Generated Consolidated Adjusted EBITDA of $8.9 Billion, Adjusted EPS of $1.04 and Free Cash Flow of $4.6 Billion &#8226; Returned $2.1 Billion to Shareholders Through a Combination of $1.2 Billion in Dividend Payments and $900 Million in Share Repurchases &#8226; Continued to Gain Traction with Our New Go-to-Market Strategy Reflected by Domestic Residential Broadband Customer Net Losses Improving by 34,000 Year-over-Year, and Domestic Wireless Customer Line Net Additions of 448,000 - Our Best Quarterly Result on Record&#59; Total Wireless Lines Increased to 10.2 Million, with Penetration at 7% of Total Addressable Wireless Lines in Our Footprint &#8226; Business Services Connectivity Revenue Increased 3.7% to $2.7 Billion, EBITDA Increased 5.0% to $1.5 Billion and EBITDA Margin Was 56.7% &#8226; Peacock Achieved Quarterly Profitability for the First Time Ever with EBITDA of $189 Million, Increasing $290 Million Year-over-Year&#59; Paid Subscribers Increased by 2 Million Net Additions in the Quarter to 48 Million, Driven by NBA Playoffs, FIFA World Cup and Love Island USA 1 &#8226; Studios EBITDA Increased $141 Million Year-over-Year Driven by the Successful Theatrical Performances of The Super Mario Galaxy Movie , Obsession and the International Distribution of Michael &#59; The Super Mario Galaxy Movie Grossed Over $1 Billion in Worldwide Box Office Year-to-Date, Pushing the Franchise's Cumulative Total Past $2 Billion&#59; Obsession Grossed Over $400 Million in Worldwide Box Office Year-to-Date, Becoming Focus Features' Highest-Grossing Film in History &#8226; FIFA World Cup 2026 Drove Record-Breaking Engagement Across Telemundo and Peacock, with the Top Ten Most-Watched Matches in Spanish Language History &#8226; Announced the Intention to Separate into Two Publicly Traded Companies Through a Tax-Free Spin-off of NBCUniversal and Sky 2nd Quarter Consolidated Financial Results &#92; Revenue decreased 1.2% compared to the prior year period. Net Income Attributable to Comcast was $3.5 billion, compared to $11.1 billion in the prior year period, which included a $9.4 billion gain from the sale of our interest in Hulu. Adjusted Net Income decreased 20.3%. Adjusted EBITDA decreased 13.4%. On a pro forma basis to reflect the Versant separation, which was completed on January 2, 2026, and the sale of our Sky operations in Germany, which was completed on May 31, 2026, revenue increased 4.7% and Adjusted EBITDA decreased 5.3%. Earnings per Share (EPS) decreased 66.9% to $0.99. Adjusted EPS decreased 16.7% to $1.04 . Capital Expenditures increased 8.3% to $2.9 billion . Connectivity &#38; Platforms' capital expenditures increased 19.9% to $2.3 billion , primarily reflecting higher spending on scalable infrastructure and customer premise equipment. Content &#38; Experiences' capital expenditures decreased 20.4% to $584 million, primarily reflecting the opening of Epic Universe in May 2025. Net Cash Provided by Operating Activities was $8.1 billion. Free Cash Flow was $4.6 billion. Dividends and Share Repurchases. Comcast paid dividends totaling $1.2 billion and repurchased 33.8 million of its shares for $900 million, resulting in a total return of capital to shareholders of $2.1 billion. On June 29, 2026, Comcast announced it would pause its share repurchase program as it works through the separation of its businesses into two independent publicly traded companies. Connectivity &#38; Platforms ($ in millions) Constant Currency Change 7 2nd Quarter 2026 2025 6 Change Connectivity &#38; Platforms Revenue Residential Connectivity &#38; Platforms $17,124 $17,839 (4.0 %) (4.3 %) Business Services Connectivity 2,671 2,575 3.7 % 3.7 % Total Connectivity &#38; Platforms Revenue $19,795 $20,414 (3.0 %) (3.2 %) Connectivity &#38; Platforms Adjusted EBITDA Residential Connectivity &#38; Platforms $6,448 $7,006 (8.0 %) (8.0 %) Business Services Connectivity 1,516 1,444 5.0 % 5.0 % Total Connectivity &#38; Platforms Adjusted EBITDA $7,964 $8,450 (5.7 %) (5.8 %) Connectivity &#38; Platforms Adjusted EBITDA Margin Residential Connectivity &#38; Platforms 37.7 % 39.3 % (160) bps (150) bps Business Services Connectivity 56.7 % 56.1 % 60 bps 60 bps Total Connectivity &#38; Platforms Adjusted EBITDA Margin 40.2 % 41.4 % (120) bps (110) bps Change percentages represent year&#47;year growth rates. The changes in Adjusted EBITDA margins are presented as year&#47;year basis point changes in the rounded Adjusted EBITDA margins. Revenue for Connectivity &#38; Platforms decreased compared to the prior year period. Adjusted EBITDA decreased due to a decline in Residential Connectivity &#38; Platforms, partially offset by growth in Business 2 Services Connectivity. Residential Connectivity &#38; Platforms revenue and Adjusted EBITDA reflect the investment in our new go-to-market strategy. Adjusted EBITDA margin was 40.2%. (in thousands) Net Additions &#47; (Losses) 2nd Quarter 2Q26 2Q25 2026 2025 Residential Connectivity &#38; Platforms Customer Relationships Domestic Residential Connectivity &#38; Platforms Customer Relationships 30,179 30,746 (166) (223) International Residential Connectivity &#38; Platforms Customer Relationships 8 17,539 17,573 (64) (102) Total Residential Connectivity &#38; Platforms Customer Relationships 8 47,718 48,318 (230) (325) Total Domestic Broadband Residential Customers 28,486 28,989 (167) (201) Total Domestic Wireless Lines 10,187 8,527 448 378 Total Domestic Video Customers 10,668 11,771 (280) (325) Total Customer Relationships for Residential Connectivity &#38; Platforms decreased by 230,000 to 47.7 million, reflecting a decrease in domestic and international residential customer relationships. Total domestic broadband residential customer net losses were 167,000, total domestic wireless line net additions were 448,000 and total domestic video customer net losses were 280,000. Residential Connectivity &#38; Platforms ($ in millions) Constant Currency Change 7 2nd Quarter 2026 2025 6, 9 Change Revenue Domestic Broadband $6,280 $6,649 (5.5 %) (5.5 %) Domestic Wireless Service 1,007 882 14.2 % 14.2 % Domestic Convergence Revenue 7,287 7,530 (3.2 %) (3.2 %) Domestic Wireless Equipment 404 313 28.8 % 28.8 % International Connectivity 1,246 1,219 2.2 % 1.3 % Total Residential Connectivity 8,937 9,063 (1.4 %) (1.5 %) Video 6,092 6,605 (7.8 %) (8.2 %) Advertising 962 951 1.1 % 0.7 % Other 1,133 1,219 (7.0 %) (7.2 %) Total Revenue $17,124 $17,839 (4.0 %) (4.3 %) Operating Expenses Programming $3,698 $3,998 (7.5 %) (7.9 %) Non-Programming 6,977 6,835 2.1 % 1.7 % Total Operating Expenses $10,676 $10,834 (1.5 %) (1.8 %) Adjusted EBITDA $6,448 $7,006 (8.0 %) (8.0 %) Adjusted EBITDA Margin 37.7 % 39.3 % (160) bps (150) bps Change percentages represent year&#47;year growth rates. The changes in Adjusted EBITDA margins are presented as year&#47;year basis point changes in the rounded Adjusted EBITDA margins. Revenue for Residential Connectivity &#38; Platforms decreased compared to the prior year period, reflecting decreases in video, domestic broadband and other revenue, partially offset by increases in domestic wireless service, domestic wireless equipment, international connectivity and advertising revenue. Domestic broadband revenue decreased due to lower average rates and a decline in the number of domestic broadband customers. Domestic wireless service revenue increased due to an increase in the number of customer lines. Domestic wireless equipment revenue increased due to an increase in device sales. International connectivity revenue increased primarily due to an increase in wireless revenue, reflecting higher equipment and services revenue, as well as the positive impact of foreign currency. Video revenue decreased primarily due to a decline in the number of video customers. Advertising revenue increased primarily due to higher domestic political advertising and higher revenue from our advanced advertising business, partially offset by lower domestic nonpolitical advertising and lower 3 international advertising. Other revenue decreased primarily due to lower residential wireline voice revenue, driven by a decline in the number of customers. Adjusted EBITDA for Residential Connectivity &#38; Platforms decreased due to lower revenue, partially offset by lower operating expenses. Programming expenses decreased primarily due to a decline in the number of domestic video customers. Non-programming expenses increased primarily reflecting an increase in direct product costs, mainly due to growth in our domestic wireless business, higher marketing and promotion costs and the impact of foreign currency. Adjusted EBITDA margin was 37.7%. Business Services Connectivity ($ in millions) Constant Currency Change 7 2nd Quarter 2026 2025 Change Revenue $2,671 $2,575 3.7 % 3.7 % Operating Expenses 1,155 1,131 2.1 % 2.1 % Adjusted EBITDA $1,516 $1,444 5.0 % 5.0 % Adjusted EBITDA Margin 56.7 % 56.1 % 60 bps 60 bps Change percentages represent year&#47;year growth rates. The changes in Adjusted EBITDA margins are presented as year&#47;year basis point changes in the rounded Adjusted EBITDA margins. Revenue for Business Services Connectivity increased primarily due to an increase in revenue from enterprise solutions offerings. Adjusted EBITDA for Business Services Connectivity increased due to higher revenue, partially offset by higher operating expenses. The increase in operating expenses was primarily due to increases in marketing and promotion expenses and direct product costs. Adjusted EBITDA margin was 56.7%. 4 Content &#38; Experiences ($ in millions) 2nd Quarter 2026 2025 6 Change Content &#38; Experiences Revenue Media $5,691 $4,543 25.3 % Excluding FIFA World Cup 10 5,250 4,543 15.6 % Studios 3,040 2,432 25.0 % Theme Parks 2,413 2,349 2.7 % Headquarters &#38; Other 18 9 112.4 % Eliminations (435) (604) 27.9 % Total Content &#38; Experiences Revenue $10,728 $8,730 22.9 % Content &#38; Experiences Adjusted EBITDA Media $708 $683 3.7 % Studios 202 61 NM Theme Parks 609 641 (5.1 %) Headquarters &#38; Other (214) (201) (6.7 %) Eliminations 25 56 55.0 % Total Content &#38; Experiences Adjusted EBITDA $1,329 $1,241 7.1 % NM&#61;comparison not meaningful. Revenue for Content &#38; Experiences increased compared to the prior year period driven by Media, which included $440 million of incremental revenue from the FIFA World Cup, and Studios. Adjusted EBITDA for Content &#38; Experiences increased primarily due to growth in Studios and Media, partially offset by a decline in Theme Parks. Media ($ in millions) 2nd Quarter 2026 2025 6 Change Revenue Domestic Advertising $2,163 $1,395 55.0 % Excluding FIFA World Cup 10 1,723 1,395 23.5 % Domestic Distribution 1,993 1,632 22.1 % International Networks 1,330 1,254 6.1 % Other 204 261 (21.9 %) Total Revenue $5,691 $4,543 25.3 % Excluding FIFA World Cup 10 5,250 4,543 15.6 % Operating Expenses 4,983 3,860 29.1 % Adjusted EBITDA $708 $683 3.7% Revenue for Media increased primarily due to higher domestic advertising and domestic distribution revenue. Excluding $440 million of incremental revenue from the FIFA World Cup, Media revenue increased 15.6%. Domestic advertising revenue increased, including the impact of the FIFA World Cup. Excluding the incremental revenue associated with this event, domestic advertising revenue increased reflecting the positive impact of the NBA this quarter and higher revenue at Peacock. Domestic distribution revenue increased primarily due to higher revenue at Peacock, driven by higher average rates and an increase in paid subscribers compared to the prior year period. Adjusted EBITDA for Media increased due to higher revenue partially offset by higher operating expenses. The increase in operating expenses primarily reflects higher programming costs associated with NBA rights and the FIFA World Cup in the current year period. Media results include $1.9 billion of revenue and Adjusted EBITDA 11 of $189 million related to Peacock, which includes amounts attributable to the FIFA World Cup, compared to $1.2 billion of revenue and an Adjusted EBITDA 11 loss of $101 million in the prior year period. 5 Studios ($ in millions) 2nd Quarter 2026 2025 6 Change Revenue Content Licensing $1,799 $1,805 (0.3 %) Theatrical 972 284 NM Other 269 343 (21.5 %) Total Revenue $3,040 $2,432 25.0 % Operating Expenses 2,839 2,372 19.7 % Adjusted EBITDA $202 $61 NM NM&#61;comparison not meaningful. Revenue for Studios increased due to higher theatrical revenue, driven by the successful performance of recent releases, including The Super Mario Galaxy Movie , Obsession and the international distribution of Michael . Content licensing revenue was consistent as lower content licensing revenue at our film studios was offset by higher content licensing revenue at our television studios. Adjusted EBITDA for Studios increased due to higher revenue, which more than offset higher operating expenses. The higher operating expenses reflected higher programming and production expenses, primarily due to higher costs associated with theatrical releases, as well as higher marketing and promotion expenses primarily due to increased spending on recent and upcoming theatrical releases. Theme Parks ($ in millions) 2nd Quarter 2026 2025 6 Change Revenue $2,413 $2,349 2.7 % Operating Expenses 1,805 1,708 5.7 % Adjusted EBITDA $609 $641 (5.1 %) Revenue for Theme Parks increased primarily due to higher revenue at our theme parks in Orlando driven by the successful opening of Epic Universe in May 2025, partially offset by lower revenue at our international parks. Adjusted EBITDA for Theme Parks decreased, reflecting higher operating expenses, which more than offset higher revenue. The increase in operating expenses was primarily due to operating costs associated with our domestic parks. Headquarters &#38; Other Content &#38; Experiences Headquarters &#38; Other includes overhead, personnel costs and costs associated with corporate initiatives. Headquarters &#38; Other Adjusted EBITDA loss in the second quarter was $214 million, compared to a loss of $201 million in the prior year period. Eliminations Amounts represent eliminations of transactions between our Content &#38; Experiences segments, the most significant being content licensing between the Studios and Media segments, which are affected by the timing of recognition of content licenses. Revenue eliminations were $435 million, compared to $604 million in the prior year period, and Adjusted EBITDA eliminations were a benefit of $25 million, compared to a benefit of $56 million in the prior year period. 6 Corporate, Other and Eliminations ($ in millions) 2nd Quarter 2026 2025 6 Change Corporate &#38; Other Revenue $368 $322 14.5 % Operating Expenses 742 609 21.9 % Adjusted EBITDA ($374) ($287) (30.2 %) Eliminations Revenue ($1,324) ($1,217) 8.8 % Operating Expenses (1,327) (1,237) 7.3 % Adjusted EBITDA $3 $20 (83.4 %) Amounts for 2025 exclude the impacts of Versant and our Sky operations in Germany. Amounts for 2026 exclude the impacts of our Sky operations in Germany through the date of sale. See Table 8 for the reconciliation to consolidated results. Corporate &#38; Other Corporate &#38; Other primarily includes overhead and personnel costs&#59; our regional sports networks&#59; and Comcast Spectacor, which owns the Philadelphia Flyers and the Xfinity Mobile Arena in Philadelphia, Pennsylvania. Corporate &#38; Other Adjusted EBITDA decreased primarily reflecting higher costs related to corporate functions and lower revenue associated with our regional sports networks. Eliminations Amounts represent eliminations of transactions between Connectivity &#38; Platforms, Content &#38; Experiences and other businesses, the most significant being distribution of television network programming between the Media and Residential Connectivity &#38; Platforms segments. Revenue eliminations were $1.3 billion, compared to $1.2 billion in the prior year period, and Adjusted EBITDA eliminations were a benefit of $3 million compared to a benefit of $20 million in the prior year period. 7 Notes&#58; 1 Certain financial information is presented on a pro forma basis in connection with the separation of Versant, which was completed on January 2, 2026 (the &#8220;Versant Separation&#8221;), and the sale of our Sky operations in Germany, which was completed on May 31, 2026 (the &#34;Sale&#34;). The pro forma financial measures are non-GAAP financial measures and are presented as if the Versant Separation and the Sale had both occurred on January 1, 2024. The pro forma information is primarily based on historical results of operations and includes pro forma adjustments in accordance with Article 11 of Regulation S-X that are directly attributable to the Versant Separation and the Sale. For the Versant Separation, this includes adjustments related to the commercial services agreement for the sale and use of Versant's advertising and promotional inventory. This pro forma information is not necessarily indicative of future results. See Table 8 for reconciliations of non-GAAP financial measures. 2 We define Adjusted Net Income and Adjusted EPS as net income attributable to Comcast Corporation and diluted ear"
+            },
+            {
+              "type": "EX-99.2",
+              "url": "https://www.sec.gov/Archives/edgar/data/1166691/000162828026049274/ex992-6302026.htm",
+              "textLength": 9769,
+              "truncated": false,
+              "text": "EX-99.2\n3\nex992-6302026.htm\nEX-99.2\n\n\n\n\nDocument Exhibit 99.2 Exhibit 99.2 - Explanation of Non-GAAP and Other Financial Measures This Exhibit 99.2 to the accompanying Current Report on Form 8-K for Comcast Corporation (&#8220;we&#8221;, &#8220;us&#8221; or &#8220;our&#8221;) sets forth the reasons we believe that presentation of financial measures not in accordance with generally accepted accounting principles in the United States (GAAP) contained in the earnings press release filed as Exhibit 99.1 to the Current Report on Form 8-K provides useful information to investors regarding our results of operations and financial condition. To the extent material, this Exhibit also discloses the additional purposes, if any, for which our management uses these non-GAAP financial measures. Reconciliations between these non-GAAP financial measures and their most directly comparable GAAP financial measures are included in the earnings press release itself. Non-GAAP financial information should be considered in addition to, but not as a substitute for, operating income, net income, net income attributable to Comcast Corporation, earnings per common share attributable to Comcast Corporation shareholders, net cash provided by operating activities or other measures of performance or liquidity reported in accordance with GAAP. Adjusted EBITDA Adjusted EBITDA is a non-GAAP financial measure and is the primary basis used to measure the operational strength and performance of our businesses as well as to assist in the evaluation of underlying trends in our businesses. This measure eliminates the significant level of noncash depreciation and amortization expense that results from the capital-intensive nature of certain of our businesses and from intangible assets recognized in business combinations. It is also unaffected by our capital and tax structures, and by our investment activities, including the results of entities that we do not consolidate, as our management excludes these results when evaluating our operating performance. Our management and Board of Directors use this financial measure to evaluate our consolidated operating performance and the operating performance of our operating segments and to allocate resources and capital to our operating segments. It is also a significant performance measure in our annual incentive compensation programs. Additionally, we believe that Adjusted EBITDA is useful to investors because it is one of the bases for comparing our operating performance with that of other companies in our industries, although our measure of Adjusted EBITDA may not be directly comparable to similar measures used by other companies. We define Adjusted EBITDA as net income attributable to Comcast Corporation before net income (loss) attributable to noncontrolling interests, income tax expense, investment and other income (loss), net, interest expense, depreciation and amortization expense, and other operating gains and losses (such as impairment charges related to fixed and intangible assets and gains or losses on the sale of long-lived assets), if any. From time to time, we may exclude from Adjusted EBITDA the impact of certain events, gains, losses or other charges (such as significant legal settlements) that affect the period-to-period comparability of our operating performance. We also use Adjusted EBITDA as the measure of profit or loss for our segments. Our measure of Adjusted EBITDA for our segments is not a non-GAAP financial measure under rules promulgated by the Securities and Exchange Commission. Adjusted Net Income and Adjusted EPS Adjusted Net Income and Adjusted EPS are non-GAAP financial measures presenting the earnings generated by our ongoing operations that we believe is useful to investors in making meaningful comparisons to other companies, although these measures may not be directly comparable to similar measures used by other companies, and period-over-period comparisons. Adjusted Net Income and Adjusted EPS are defined as net income attributable to Comcast Corporation and diluted earnings per common share attributable to Comcast Corporation shareholders, respectively, adjusted to exclude the effects of the amortization of acquisition-related intangible assets, investments that investors may want to evaluate separately (such as based on fair value) and the impact of certain events, gains, losses or other charges that affect period-over-period comparisons. Acquisition-related intangible assets are recognized as a result of the application of Accounting Standards Codification Topic (&#8220;ASC&#8221;) 805, Business Combinations (such as customer relationships), and their amortization is significantly affected by the size and timing of our acquisitions. Amortization of intangible assets not resulting from business combinations (such as software and acquired intellectual property rights used in our theme parks) is included in Adjusted Net Income and Adjusted EPS. Investments that investors may want to evaluate separately include all equity securities accounted for under ASC Topic 321, Investments-Equity Securities , as well as certain investments accounted for under ASC 323, Investments-Equity Method and Joint Ventures. Exhibit 99.2 - Explanation of Non-GAAP and Other Financial Measures, cont'd Free Cash Flow Free Cash Flow is a non-GAAP financial measure that we believe provides a meaningful measure of liquidity and a useful basis for assessing our ability to repay debt, make strategic acquisitions and investments, and return capital to investors through stock repurchases and dividends. It is also a significant performance measure in our annual incentive compensation programs. Additionally, we believe Free Cash Flow is useful to investors as a basis for comparing our performance and coverage ratios with other companies in our industries, although our measure of Free Cash Flow may not be directly comparable to similar measures used by other companies. Free Cash Flow has certain limitations, including that it does not represent the residual cash flow available for discretionary expenditures since other non-discretionary payments, such as mandatory debt repayments, are not deducted from the measure. Free Cash Flow is defined as net cash provided by operating activities (as stated in our Consolidated Statements of Cash Flows) reduced by capital expenditures and cash paid for intangible assets. From time to time, we may exclude from Free Cash Flow the impact of certain cash receipts or payments (such as significant legal settlements) that affect period-to-period comparability. Cash payments related to certain capital or intangible assets, such as the construction of Universal Beijing Resort, are presented separately in our Consolidated Statements of Cash Flows and are therefore excluded from capital expenditures and cash paid for intangible assets for Free Cash Flow. Constant Currency Constant currency and constant currency growth rates are non-GAAP financial measures that present our results of operations excluding the estimated effects of foreign currency exchange rate fluctuations. Certain of our businesses, including Connectivity &#38; Platforms, have operations outside the United States that are conducted in local currencies. As a result, the comparability of the financial results reported in U.S. dollars is affected by changes in foreign currency exchange rates. In our Connectivity &#38; Platforms business, we use constant currency and constant currency growth rates to evaluate the underlying performance of the businesses, and we believe they are helpful for investors because such measures present operating results on a comparable basis year over year to allow the evaluation of their underlying performance. Constant currency and constant currency growth rates are calculated by comparing the results for each comparable prior year period adjusted to reflect the average exchange rates from each current year period presented rather than the actual exchange rates that were in effect during the respective periods. Other Adjustments We also present adjusted information (e.g., Adjusted Revenues), to exclude the impact of certain events, gains, losses or other charges. This adjusted information is a non-GAAP financial measure. We believe, among other things, that the adjusted information may help investors evaluate our ongoing operations and can assist in making meaningful period-over-period comparisons. Pro Forma Information Related to the Versant Separation and the Sale of Sky operations in Germany Pro forma financial measures presented related to the separation of Versant Media Group, Inc. (&#8220;Versant&#8221;), which was completed on January 2, 2026, resulting in Versant becoming an independent, publicly traded company (the &#8220;Versant Separation&#8221;), and to the sale of Sky operations in Germany, which was completed on May 31, 2026 (the &#34;Sale&#34;), are non-GAAP financial measures and are presented as if the Versant Separation and the Sale had both occurred on January 1, 2024. We believe this pro forma information is useful to investors as it enhances comparability of financial information between periods and provides useful information for assessing trends in our ongoing operations. The pro forma information is primarily based on historical results of operations and includes pro forma adjustments in accordance with Article 11 of Regulation S-X that are directly attributable to the Versant Separation and the Sale. For the Versant Separation, this includes adjustments related to the commercial services agreement for the sale and use of Versant's advertising and promotional inventory. This pro forma information is not necessarily indicative of future results."
+            }
+          ],
+          "problems": []
+        }
+      ],
+      "failed": [],
+      "skipped": []
     }
   },
   "xbrlTrend": {
@@ -338,6 +416,27 @@
       "tag": "EarningsPerShareDiluted",
       "points": [
         {
+          "start": "2026-07-01",
+          "end": "2026-09-30",
+          "val": 0.97,
+          "accn": "0001628280-26-066863",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "frame": "CY2026Q3"
+        },
+        {
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "val": 2.55,
+          "accn": "0001628280-26-066863",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-10-22"
+        },
+        {
           "start": "2026-04-01",
           "end": "2026-06-30",
           "val": 0.99,
@@ -384,49 +483,49 @@
           "start": "2025-07-01",
           "end": "2025-09-30",
           "val": 0.9,
-          "accn": "0001166691-25-000054",
-          "fy": 2025,
+          "accn": "0001628280-26-066863",
+          "fy": 2026,
           "fp": "Q3",
           "form": "10-Q",
-          "filed": "2025-10-30",
+          "filed": "2026-10-22",
           "frame": "CY2025Q3"
         },
         {
-          "start": "2025-01-01",
+          "start": "2025-07-01",
           "end": "2025-09-30",
-          "val": 4.78,
+          "val": 0.9,
           "accn": "0001166691-25-000054",
           "fy": 2025,
           "fp": "Q3",
           "form": "10-Q",
           "filed": "2025-10-30"
-        },
-        {
-          "start": "2025-04-01",
-          "end": "2025-06-30",
-          "val": 2.98,
-          "accn": "0001628280-26-049360",
-          "fy": 2026,
-          "fp": "Q2",
-          "form": "10-Q",
-          "filed": "2026-07-23",
-          "frame": "CY2025Q2"
-        },
-        {
-          "start": "2025-04-01",
-          "end": "2025-06-30",
-          "val": 2.98,
-          "accn": "0001166691-25-000036",
-          "fy": 2025,
-          "fp": "Q2",
-          "form": "10-Q",
-          "filed": "2025-07-31"
         }
       ]
     },
     "netIncome": {
       "tag": "NetIncomeLoss",
       "points": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-09-30",
+          "val": 3448000000,
+          "accn": "0001628280-26-066863",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "frame": "CY2026Q3"
+        },
+        {
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "val": 9148000000,
+          "accn": "0001628280-26-066863",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-10-22"
+        },
         {
           "start": "2026-04-01",
           "end": "2026-06-30",
@@ -474,49 +573,49 @@
           "start": "2025-07-01",
           "end": "2025-09-30",
           "val": 3332000000,
-          "accn": "0001166691-25-000054",
-          "fy": 2025,
+          "accn": "0001628280-26-066863",
+          "fy": 2026,
           "fp": "Q3",
           "form": "10-Q",
-          "filed": "2025-10-30",
+          "filed": "2026-10-22",
           "frame": "CY2025Q3"
         },
         {
-          "start": "2025-01-01",
+          "start": "2025-07-01",
           "end": "2025-09-30",
-          "val": 17830000000,
+          "val": 3332000000,
           "accn": "0001166691-25-000054",
           "fy": 2025,
           "fp": "Q3",
           "form": "10-Q",
           "filed": "2025-10-30"
-        },
-        {
-          "start": "2025-04-01",
-          "end": "2025-06-30",
-          "val": 11123000000,
-          "accn": "0001628280-26-049360",
-          "fy": 2026,
-          "fp": "Q2",
-          "form": "10-Q",
-          "filed": "2026-07-23",
-          "frame": "CY2025Q2"
-        },
-        {
-          "start": "2025-04-01",
-          "end": "2025-06-30",
-          "val": 11123000000,
-          "accn": "0001166691-25-000036",
-          "fy": 2025,
-          "fp": "Q2",
-          "form": "10-Q",
-          "filed": "2025-07-31"
         }
       ]
     },
     "operatingIncome": {
       "tag": "OperatingIncomeLoss",
       "points": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-09-30",
+          "val": 5320000000,
+          "accn": "0001628280-26-066863",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "frame": "CY2026Q3"
+        },
+        {
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "val": 14616000000,
+          "accn": "0001628280-26-066863",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-10-22"
+        },
         {
           "start": "2026-04-01",
           "end": "2026-06-30",
@@ -564,43 +663,22 @@
           "start": "2025-07-01",
           "end": "2025-09-30",
           "val": 5534000000,
-          "accn": "0001166691-25-000054",
-          "fy": 2025,
+          "accn": "0001628280-26-066863",
+          "fy": 2026,
           "fp": "Q3",
           "form": "10-Q",
-          "filed": "2025-10-30",
+          "filed": "2026-10-22",
           "frame": "CY2025Q3"
         },
         {
-          "start": "2025-01-01",
+          "start": "2025-07-01",
           "end": "2025-09-30",
-          "val": 17184000000,
+          "val": 5534000000,
           "accn": "0001166691-25-000054",
           "fy": 2025,
           "fp": "Q3",
           "form": "10-Q",
           "filed": "2025-10-30"
-        },
-        {
-          "start": "2025-04-01",
-          "end": "2025-06-30",
-          "val": 5992000000,
-          "accn": "0001628280-26-049360",
-          "fy": 2026,
-          "fp": "Q2",
-          "form": "10-Q",
-          "filed": "2026-07-23",
-          "frame": "CY2025Q2"
-        },
-        {
-          "start": "2025-04-01",
-          "end": "2025-06-30",
-          "val": 5992000000,
-          "accn": "0001166691-25-000036",
-          "fy": 2025,
-          "fp": "Q2",
-          "form": "10-Q",
-          "filed": "2025-07-31"
         }
       ]
     }
@@ -609,60 +687,69 @@
     "ticker": "CMCSA",
     "name": "COMCAST CORP",
     "sector": "Cable & Other Pay Television Services",
-    "pe": 8.16,
-    "pb": 1,
-    "ret3m": -3.9634,
-    "ret6m": -15.3226,
-    "roe": 22.28,
-    "debtEquity": 0.068,
+    "pe": 8.68,
+    "pb": 1.05,
+    "ret3m": 25.6504,
+    "ret6m": 21.5989,
+    "ret1y": -0.9712,
+    "pctBelow52wHigh": 16.71,
+    "evEbitda": 5.2924,
+    "fcfYield": null,
+    "netDebtEbitda": 2.3791,
+    "peg": 0.288,
+    "roe": 21.61,
+    "debtEquity": 0.945,
+    "roic": 8.6574,
+    "fcfConversion": 109.4759,
+    "basicShareChange": -4.7876,
     "revenueGrowth": -0.02,
     "epsGrowth": 30.19,
     "fcfGrowth": 41.32,
     "operatingMargin": 16.71,
     "marginTrend": -2.12,
-    "sentiment": 0.542,
-    "analyst": 61.3,
-    "beta": 0.65485626
+    "sentiment": 0.304,
+    "analyst": 62.1,
+    "beta": 0.70134294
   },
   "cachedNews": {
     "headlines": [
       {
-        "title": "NFLX Stock: Where Compounding Could Take The Price",
-        "url": "https://finnhub.io/api/news?id=d49c7892030a71fe336467151252cffdeb15ee6b65a538fdd13da98b62e6bcbb",
+        "title": "Netflix Fell 31% Because They “Just Don’t Have the Shows,” per Josh Brown. Time to Buy?",
+        "url": "https://finnhub.io/api/news?id=5b9f24368ab66b5fbf1cd38c40d901d7a86dcd0c2ecbefa029df35f0e0d85760",
         "source": "Yahoo",
-        "date": "2026-08-10"
+        "date": "2026-12-29"
       },
       {
-        "title": "Nasdaq Announces the Board of Directors of its U.S. Exchanges",
-        "url": "https://finnhub.io/api/news?id=22047d862923d616c483c67a05d4bc946677f96531dfca3d71fa1adfabe2fe1b",
+        "title": "Bill Ackman Dumped Netflix at $22.62 in 2022. It’s $64.60 Now, and Cheap Again",
+        "url": "https://finnhub.io/api/news?id=2242ca70f70ac5d8d86d792c5cc699a717a6567da4f8eedb42b91ad5a27e541f",
         "source": "Yahoo",
-        "date": "2026-08-10"
+        "date": "2026-12-29"
       },
       {
-        "title": "Xfinity and Comcast Business High-Speed Internet Now Available to More Than 2,400 Homes and Businesses in Putnam County, Florida",
-        "url": "https://finnhub.io/api/news?id=5deed8e4312d31b7ba01756f554b9a35d152c0ac074974983277b64dffb39061",
+        "title": "Netflix’s Missing TV Hits Are “Champagne Challenges.” Its Next Price Hike Matters More",
+        "url": "https://finnhub.io/api/news?id=ff793f7b3d588297e1943f8751ef6ae7391a1511c492344c7cbe94140101f70d",
         "source": "Yahoo",
-        "date": "2026-08-10"
+        "date": "2026-12-29"
       },
       {
-        "title": "Comcast (CMCSA) Pushes Private Wireless Into The Office Market",
-        "url": "https://finnhub.io/api/news?id=7b367543de7e1e05eb82becfb070056112c6bcb88a3fee6752281a57cd0ba36c",
-        "source": "Yahoo",
-        "date": "2026-08-09"
-      },
-      {
-        "title": "August Buys: 4 IDEAL S&P 500 'Safer' Dividend Dogs",
-        "url": "https://finnhub.io/api/news?id=5e19bb7ec61a2c63221ca66b3c6ec9c1d8a643a902564ef3e7b3e1b695a027fc",
+        "title": "Nexstar Media: You Win If The TEGNA Deal Goes Through And You Win If It Doesn't",
+        "url": "https://finnhub.io/api/news?id=78071ebf1ff4c96b7c3f6ec206585f2d44a0c0c8b00b78f8d6b874f1b8b68f0f",
         "source": "SeekingAlpha",
-        "date": "2026-08-08"
+        "date": "2026-12-29"
       },
       {
-        "title": "Arlo Technologies Q2 Earnings Call Highlights",
-        "url": "https://finnhub.io/api/news?id=9df6bf1f1f83d99954f20a4268a874a42c65ed6ef69a4c58cb2617d05e8419cd",
-        "source": "Yahoo",
-        "date": "2026-08-07"
+        "title": "Where To Find Outperformance In 2027",
+        "url": "https://finnhub.io/api/news?id=0d6783985c7fb11017c97dba0c9c34cd9c03f18d6901b76234c1842c559c2c5c",
+        "source": "SeekingAlpha",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "Michael Burry Warns Netflix Could Be Headed for a ‘Big Dumb Deal’",
+        "url": "https://finnhub.io/api/news?id=2643d3ee7f540cc6dfe96f2ece17ca67f04a1d6e75994e39b3ea14943fdf945f",
+        "source": "Benzinga",
+        "date": "2026-12-28"
       }
     ],
-    "cachedAt": "2026-08-11T05:47:02.603Z"
+    "cachedAt": "2026-12-29T18:05:26.455Z"
   }
 }

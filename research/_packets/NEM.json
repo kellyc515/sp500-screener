@@ -1,0 +1,759 @@
+{
+  "ticker": "NEM",
+  "entityName": "NEWMONT Corp /DE/",
+  "cik": "0001164727",
+  "generatedAt": "2026-12-30T18:07:16.835Z",
+  "filings": {
+    "10-Q": {
+      "meta": {
+        "form": "10-Q",
+        "filingDate": "2026-10-22",
+        "reportDate": "2026-09-30",
+        "accessionNumber": "0001164727-26-000043",
+        "primaryDocument": "nem-20260930.htm",
+        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000043/nem-20260930.htm",
+        "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000043/"
+      },
+      "textLength": 348698,
+      "mda": {
+        "located": true,
+        "label": "MD&A",
+        "matchedHeading": "MANAGEMENT'S DISCUSSION AND ANALYSIS",
+        "text": "Management's Discussion and Analysis of Accounting Developments and Critical Accounting Estimates included in Part II, Item 7 of our Annual Report on Form 10-K for the year ended December 31, 2025 for additional information on our critical accounting policies and estimates. Safe Harbor Statement Certain statements contained in this report (including information incorporated by reference herein) are &#8220;forward-looking statements&#8221; within the meaning of Section 27A of the Securities Act of 1933, as amended (the &#8220;Securities Act&#8221;), and Section 21E of the Securities Exchange Act of 1934, as amended (the &#8220;Exchange Act&#8221;), and are intended to be covered by the safe harbor provided for under these sections. Words such as &#8220;expect(s),&#8221; &#8220;feel(s),&#8221; &#8220;believe(s),&#8221; &#8220;will,&#8221; &#8220;may,&#8221; &#8220;anticipate(s),&#8221; &#8220;estimate(s),&#8221; &#8220;should,&#8221; &#8220;intend(s),&#8221; \"target(s),\" \"plan(s),\" \"potential,\" and similar expressions are intended to identify forward-looking statements. Our forward-looking statements may include, without limitation: &#8226; estimates regarding future earnings and the sensitivity of earnings to gold, copper, silver, lead, zinc and other metal prices; &#8226; estimates of future mineral production and sales; &#8226; estimates of future production costs, other expenses and taxes for specific operations and on a consolidated basis, including estimates of future costs applicable to sales and all-in sustaining costs; &#8226; estimates of future cash flows and the sensitivity of cash flows to gold, copper, silver, lead, zinc and other metal prices; &#8226; estimates of future capital expenditures, including development and sustaining capital, as well as construction or closure activities and other cash needs, for specific operations and on a consolidated basis, and expectations as to the funding or timing thereof; &#8226; estimates as to the projected development of certain ore deposits or projects, such as the Tanami Expansion 2, Cerro Negro District Expansion 1, Cadia Panel Caves, Lihir Nearshore Barrier, Red Chris Block Cave and Wafi-Golpu, including without limitation expectations for the production, milling, costs applicable to sales, all-in sustaining costs, mine-life extension, the costs of such development and other capital costs, financing plans for these deposits and expected production commencement dates, construction completion dates and other timelines; &#8226; estimates of reserves and resources statements regarding future exploration results and reserve and resource replacement and the sensitivity of reserves to metal price changes; &#8226; statements regarding the availability of, and terms and costs related to, future borrowing or financing and expectations regarding future share repurchase transactions, debt repayments or debt tender transactions; &#8226; statements regarding future cash flows and returns to stockholders, including with respect to future dividends and expected payout levels; &#8226; estimates regarding future exploration expenditures and discoveries; &#8226; statements regarding fluctuations in financial and currency markets; &#8226; estimates regarding potential cost savings, productivity, operating performance and ownership and cost structures; &#8226; expectations regarding statements on future or recently completed transactions and expectations regarding potential future transactions; including the timing and completion of the contributions of Fourmile, Fiberline and Mike to NGM, the related payment to Barrick, and the expected accounting treatment and financial impacts of the transaction, including recognition of a gain; &#8226; estimates of future cost reductions, synergies, including pre-tax synergies, savings and efficiencies, and future cash flow enhancements through portfolio optimization, restructurings and cost savings initiatives; &#8226; expectations of future equity and enterprise value; &#8226; expectations regarding the start-up time, design, mine life, production and costs applicable to sales and exploration potential of our projects; 60 Table of Contents &#8226; statements regarding future hedge and derivative positions or modifications thereto; &#8226; statements regarding local, community, political, economic or governmental conditions and environments; &#8226; statements and expectations regarding the impacts of health and safety conditions; &#8226; statements regarding the impacts of changes in the legal and regulatory environment in which we operate, including, without limitation, relating to regional, national, domestic and foreign laws; &#8226; statements regarding expected changes in the tax regimes in which we operate, including, without limitation, estimates of future tax rates and estimates of the impacts to income tax expense, valuation of deferred tax assets and liabilities, and other financial impacts; &#8226; estimates of income taxes and expectations relating to tax contingencies or tax audits; &#8226; estimates of future costs, accruals for reclamation costs and other liabilities for certain environmental matters, including without limitation, in connection with water treatment, such as the Yanacocha water treatment plants, and tailings management; &#8226; statements relating to potential impairments, revisions or write-offs, including without limitation, the result of fluctuation in metal prices, unexpected production or capital costs, or unrealized reserve potential; &#8226; estimates of pension and other post-retirement costs; &#8226; statements regarding estimates of timing of adoption of recent accounting pronouncements and expectations regarding future impacts to the financial statements resulting from accounting pronouncements; and &#8226; estimates of future cost reductions, savings and efficiencies in connection with programs and cost saving initiatives. Where we express an expectation or belief as to future events or results, such expectation or belief is expressed in good faith and believed to have a reasonable basis. However, our forward-looking statements are subject to risks, uncertainties and other factors, which could cause actual results to differ materially from future results expressed, projected or implied by those forward-looking statements. Such risks include, but are not limited to: &#8226; there being no significant change to current geotechnical, metallurgical, hydrogeological and other physical conditions; &#8226; the price of gold, copper, silver, lead, zinc and other metal prices and commodities; &#8226; the cost of operations and prices for key supplies; &#8226; currency fluctuations, including exchange rate assumptions; &#8226; other macroeconomic events impacting inflation, interest rates, supply chain, and capital markets; &#8226; operating performance of equipment, processes and facilities; &#8226; environmental impacts and geotechnical challenges including in connection with climate-related and other catastrophic events; &#8226; labor relations; &#8226; health and safety impacts including in connection with global events, pandemics, and epidemics; &#8226; timing of receipt of necessary governmental and regulatory permits or approvals; &#8226; domestic and foreign laws or regulations, particularly relating to the environment, mining and processing; &#8226; changes in tax laws; &#8226; geopolitical and global financial and economic developments, including in connection with developments in Middle East conflicts and other ongoing or escalating geopolitical tensions and military activity; &#8226; political developments in any jurisdiction in which Newmont operates being consistent with its current expectations; &#8226; our ability to obtain or maintain necessary financing; and &#8226; other risks and hazards associated with mining operations. More detailed information regarding these factors is included in the section titled Item 1, Business; Item 1A, Risk Factors in Part I of the Annual Report on Form 10-K for the year ended December 31, 2025, as well as elsewhere throughout this report. Many of these factors are beyond our ability to control or predict. Given these uncertainties, readers are cautioned not to place undue reliance on our forward-looking statements. 61 Table of Contents All subsequent written and oral forward-looking statements attributable to Newmont or to persons acting on its behalf are expressly qualified in their entirety by these cautionary statements. We disclaim any intention or obligation to update publicly any forward-looking statements, whether as a result of new information, future events or otherwise, except as may be required under applicable securities laws. ITEM 3.",
+        "charRange": [
+          314906,
+          323677
+        ]
+      },
+      "riskFactors": {
+        "located": true,
+        "label": "Risk Factors",
+        "matchedHeading": "RISK FACTORS",
+        "text": "Risk Factors of our Annual Report on Form 10-K for the fiscal year ended December 31, 2025 and Part II, Item 1A, Risk Factors of our Quarterly Reports on Form 10-Q for the periods ended March 31, 2026 and June 30, 2026. The risks described therein are not the only risks facing us. Additional risks and uncertainties not presently known to us or that we currently deem immaterial also may impair our business, financial condition, results of operations and cash flows. ITEM 2. UNREGISTERED SALES OF EQUITY SECURITIES AND USE OF PROCEEDS. (in millions, except share and per share data) (a) (b) (c) (d) Period Total Number of Shares Purchased (1) Average Price Paid Per Share (1) Total Number of Shares Purchased as Part of Publicly Announced Plans or Programs (2) Maximum Dollar Value of Shares that may yet be Purchased under the Plans or Programs (2) July 1, 2026 through July 31, 2026 7,290,388 $ 93.95 7,280,711 $ 4,305 August 1, 2026 through August 31, 2026 4,137,708 $ 120.89 4,137,100 $ 3,805 September 1, 2026 through September 30, 2026 4,804,676 $ 123.85 4,804,100 $ 3,210 ____________________________ (1) The total number of shares purchased (and the average price paid per share) reflects: (i) shares purchased pursuant to the repurchase programs described in (2) below; and (ii) shares delivered to the Company from stock awards held by employees upon vesting for the purpose of covering the recipients' tax withholding obligations, totaling 9,677 shares, 608 shares, and 576 shares for the fiscal months of July, August, and September 2026, respectively. Subsequent to the end of the covered period, the Company repurchased 3.9 million additional shares at an average price of $116 per share pursuant to a Rule 10b5-1 plan for a total amount of $9,241 repurchased as of the date of filing under the stock repurchase programs described in (2) below. (2) The Company completed its previously announced share repurchase program during the second quarter of 2026. In April 2026, the Board of Directors authorized an additional $6,000 stock repurchase program to repurchase shares of outstanding common stock. The program will be executed at the Company's discretion. The repurchase program has no expiration date, may be discontinued at any time, and the program does not obligate the Company to acquire any specific number of shares of its common stock or to repurchase the full authorized amount. Consequently, the Board of Directors may revise or terminate such share repurchase authorization in the future. ITEM 3. DEFAULTS UPON SENIOR SECURITIES. None. ITEM 4. MINE SAFETY DISCLOSURES. Not applicable. ITEM 5. OTHER INFORMATION. Rule 10b5-1 Trading Plans Our directors and executive officers may purchase or sell shares of our common stock in the market from time to time, including pursuant to equity trading plans adopted in accordance with Rule 10b5-1 under the Exchange Act and in compliance with guidelines specified by the Company's stock trading standard, which is filed as Exhibit 19 to this quarterly report on Form 10-Q for the period ended September 30, 2026. In accordance with Rule 10b5-1 and the Company's stock trading standard, directors, officers and certain employees who, at such time, are not in possession of material nonpublic information about the Company are permitted to enter into written plans that pre-establish the amounts, prices and dates, or formulas for determining the amounts, prices and dates, of future purchases or sales of the Company's common stock, including shares acquired pursuant to the Company's employee and director equity plans. Under the Company's stock trading standard, the first trade made pursuant to a Rule 10b5-1 trading plan may take place no earlier than 90 days after adoption of the trading plan. Under a Rule 10b5-1 trading plan, a broker executes trades pursuant to parameters established by the director or executive officer when entering into the plan, without further direction from the director or executive officer. Our directors and executive officers 65 Table of Contents also may buy or sell additional shares outside of a Rule 10b5-1 trading plan when they are not in possession of material nonpublic information, subject to compliance with SEC rules, the terms of our stock trading standard and applicable holding requirements. The use of these pre-established trading plans provides a structured and disciplined process through which executive officers may realize a portion of their earned equity compensation over time for purposes that may include tax obligations, personal financial planning and portfolio diversification, while maintaining meaningful stock ownership and alignment with stockholders. The plans are subject to the Company's stock ownership and retention requirements and established approval and oversight processes. As disclosed in our Annual Proxy Statement, the Company maintains stock ownership guidelines requiring executive officers to hold Newmont common stock with a value equal to a specified multiple of base salary (six times base salary for the Chief Executive Officer and three times base salary for other Executive Leadership Team executive officers), which generally must be achieved within five years of appointment as an executive officer. Based on current holdings and the assumptions used in the Company's ownership-guideline analysis, following execution of the trading plans disclosed below, all members of the Executive Leadership Team are expected to continue to satisfy the applicable stock ownership guideline. During the three months ended September 30, 2026, the following directors and executive officers adopted Rule 10b5-1 trading plans intended to satisfy the affirmative defense conditions of Rule 10b5-1(c). Each trading plan was adopted during an open insider trading window and in accordance with the Company's standards on insider trading. Date of Adoption Name Title Scheduled Outside Termination Date (1) Maximum Shares Subject to Sale (2) August 24, 2026 Peter Wexler Executive Vice President and Chief Legal Officer May 3, 2028 13,378 September 2, 2026 Brian C. Tabolt Executive Vice President and Chief Financial Officer June 30, 2027 14,328 September 3, 2026 Mark Rodgers Executive Vice President and Chief Operating Officer December 31, 2027 27,169 September 24, 2026 Peter Toth Executive Vice President and Chief Sustainability and Development Officer February 29, 2028 23,196 September 25, 2026 David Thornton Executive Vice President and Chief Technical Officer February 29, 2028 10,480 September 28, 2026 Natascha Viljoen President, Chief Executive Officer, and Director February 29, 2028 60,000 September 29, 2026 David Fry Executive Vice President, Project Development February 29, 2028 10,200 ____________________________ (1) Each trading plan is subject to earlier termination in accordance with its terms. (2) The amounts presented represent the maximum number of shares of common stock that may be sold pursuant to the terms of the applicable Rule 10b5-1 trading plan. During the three months ended September 30, 2026, no director or executive officer terminated an existing Rule 10b5-1 trading arrangement or adopted or terminated a non-Rule 10b5-1 trading arrangement, as each term is defined in Item 408 of Regulation S-K. 66 Table of Contents ITEM 6.",
+        "charRange": [
+          339402,
+          346716
+        ]
+      },
+      "keywordScan": {
+        "litigation": [
+          {
+            "charIndex": 82575,
+            "context": "rippleCreekAndVictorMineMember 2022-12-31 0001164727 nem:NewmontCorporationNewmontCanadaCorporationAndNewmontCanadaFNHoldingsULCMember 2026-09-30 0001164727 nem:HoltOptionMember us-gaap:UseRightsMember 2020-08-01 2020-08-31 0001164727 us-gaap:PendingLitigationMember nem:KirklandRoyaltyMatterMember 2021-08-16 2021-08-16 0001164727 nem:NewmontGhanaGoldLimitedAndNewmontGoldenRidgeLimitedMember 2026-09-30 0001164727 nem:GhanaParliamentCasesMember 2018-12-24 2018-12-24 0001164727 nem:GhanaParliamentCasesMember 2019-01-16 2019-01-16 0001164727 nem:NewmontCapitalLimitedAndNewmontCanadaFNHoldingsULCMe"
+          },
+          {
+            "charIndex": 195570,
+            "context": "3;n Tributaria, or \"SAT\") affecting pre-closing tax years or periods of Desarrollos Mineros San Luis, S.A. de C.V. (\"DMSL\"), an entity sold as part of the transaction. In June 2022, Leagold and certain affiliates (the \"Leagold Plaintiffs\") commenced litigation in the Supreme Court of British Columbia against Newmont Corporation and certain Goldcorp entities (the \"Newmont Defendants\") relating to, among other things, the treatment of certain tax attributes and the parties' respective rights and obligations under the TAA. In December 2025, Equinox Gold Corp. (\"Equinox\"), as successor to Leagold,"
+          }
+        ],
+        "class action": [
+          {
+            "charIndex": 175794,
+            "context": "cannot be predicted with certainty. Cadia Holdings Pty Ltd. - 100 % Newmont Owned Cadia Holdings Pty Ltd. (&#8220;Cadia Holdings&#8221;) is a wholly-owned subsidiary of Newcrest, which was acquired by Newmont in November 2023. On February 2, 2026, a class action proceeding was commenced in the Supreme Court of New South Wales against Cadia Holdings. The proceeding has been brought on behalf of the named plaintiffs and other persons who fall within a defined class of persons who owned, leased, or occupied land located within a specified area surrounding the Cadia mine during the period from Feb"
+          },
+          {
+            "charIndex": 188576,
+            "context": "pective component of the proposed legislation was not, however, passed by the Australian Parliament. The Company cannot reasonably predict the outcome of this matter. Newmont Corporation Karas v. Newmont Corp., et al. On January 31, 2025, a putative class action lawsuit was filed against Newmont and Newmont's, at the time, Chief Executive Officer, Chief Operating Officer, and Chief Financial Officer in the United States District Court for the District of Colorado. The action was brought on behalf of an alleged class of Newmont stockholders who owned stock between February 22, 2024 and October"
+          }
+        ],
+        "guidance": [
+          {
+            "charIndex": 117957,
+            "context": "atement Expenses In November 2024, ASU 2024-03 was issued, requiring additional disclosures in the notes to the financial statements on the nature of certain expense captions presented on the face of the Consolidated Statement of Operations. The new guidance is effective for annual reporting periods beginning after December 15, 2026 and interim reporting periods beginning after December 15, 2027, with early adoption permitted. The new guidance only impacts disclosures and is not expected to have an impact on the Company's financial condition and results of operations. The Company is currently"
+          },
+          {
+            "charIndex": 118146,
+            "context": "he face of the Consolidated Statement of Operations. The new guidance is effective for annual reporting periods beginning after December 15, 2026 and interim reporting periods beginning after December 15, 2027, with early adoption permitted. The new guidance only impacts disclosures and is not expected to have an impact on the Company's financial condition and results of operations. The Company is currently evaluating the impacts of the guidance on its disclosures. NOTE 3 DIVESTITURES The Company completed the sale of certain non-core assets which included the Telfer reportable segment in the"
+          },
+          {
+            "charIndex": 118337,
+            "context": "December 15, 2027, with early adoption permitted. The new guidance only impacts disclosures and is not expected to have an impact on the Company's financial condition and results of operations. The Company is currently evaluating the impacts of the guidance on its disclosures. NOTE 3 DIVESTITURES The Company completed the sale of certain non-core assets which included the Telfer reportable segment in the fourth quarter of 2024, the sale of the CC&V, Musselwhite, and &#201;l&#233;onore reportable segments in the first quarter of 2025, the sale of the Porcupine and Akyem reportable segments in"
+          }
+        ],
+        "outlook": [
+          {
+            "charIndex": 115228,
+            "context": "roperty, plant and mine development, net ; Inventories ; Stockpiles and ore on leach pads ; Investments ; Deferred income tax assets ; and Goodwill are particularly sensitive to commodity price assumptions. A decline in the Company's commodity price outlook could result in material impairment charges related to these assets. The Company's global operations expose it to risks arising from public health crises, macroeconomic conditions, including inflationary pressures and related monetary policy actions, and geopolitical developments. Geopolitical tensions and military activity, including milit"
+          },
+          {
+            "charIndex": 202859,
+            "context": "n, Ukraine, and Venezuela, as well as the potential for additional conflicts, war, or civil unrest, inflationary pressures, effects of certain countermeasures taken by central banks, and supply chain disruptions, with particular consideration on the outlook for increased costs specific to labor, materials, consumables and fuel and energy on operations, as well as impacts on the timing and cost of capital expenditures and the risk of potential impairment to certain assets. Refer to discussion of Risk and Uncertainties within Note 2 to the Condensed Consolidated Financial Statements and Part II,"
+          }
+        ],
+        "impairment": [
+          {
+            "charIndex": 115261,
+            "context": "nt, net ; Inventories ; Stockpiles and ore on leach pads ; Investments ; Deferred income tax assets ; and Goodwill are particularly sensitive to commodity price assumptions. A decline in the Company's commodity price outlook could result in material impairment charges related to these assets. The Company's global operations expose it to risks arising from public health crises, macroeconomic conditions, including inflationary pressures and related monetary policy actions, and geopolitical developments. Geopolitical tensions and military activity, including military operations in Iran, Ukraine,"
+          },
+          {
+            "charIndex": 144032,
+            "context": "e revised. Refer to Note 17 for further discussion of reclamation and remediation matters. NOTE 7 OTHER EXPENSE, NET Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 Restructuring and severance $ 7 $ 87 $ 25 $ 111 Impairment charges 2 39 13 63 Settlement costs 1 ( 2 ) 1 1 Newcrest transaction and integration costs — 2 — ( 4 ) Other (1) 8 13 62 59 Other expense, net $ 18 $ 139 $ 101 $ 230 ____________________________ (1) Includes $ 28 of incremental and non-productive direct operating costs for the nine months ended September 30, 2026 incurred during the temp"
+          },
+          {
+            "charIndex": 150723,
+            "context": "rivative assets: Hedging instruments $ 162 Income approach Forward power prices A$ 37 - A$ 703 7.00 % Contingent consideration assets $ 40 Income approach Forward gold prices $ 4,254 — % ____________________________ (1) Comprised of the nonrecurring impairment charge incurred on the Yanacocha Sulfides project equipment for the year ended December 31, 2025. The significant input to the fair value measurement included an estimated recoverability percentage of the original purchase order value of the equipment expected to be realized upon sale, which was based on completed sales up to December 31"
+          }
+        ],
+        "regulatory": [
+          {
+            "charIndex": 120233,
+            "context": "on completed sales $ 2 $ 19 $ 172 $ 28 $ 683 $ 904 CC&V. Sale of the CC&V reportable segment to SSR Mining Inc. (\"SSR\") closed on February 28, 2025. The deferred consideration consisted of $ 175 receivable in two installments of $ 87.5 upon certain regulatory approvals. In the first quarter of 2026, the Company received the first deferred payment of $ 87.5 . The second deferred payment, contingent on certain regulatory approvals, is considered to be a financial asset and is included in Other current assets. The indemnification consists of a guarantee in which the Company will indemnify SSR fo"
+          },
+          {
+            "charIndex": 120396,
+            "context": "consideration consisted of $ 175 receivable in two installments of $ 87.5 upon certain regulatory approvals. In the first quarter of 2026, the Company received the first deferred payment of $ 87.5 . The second deferred payment, contingent on certain regulatory approvals, is considered to be a financial asset and is included in Other current assets. The indemnification consists of a guarantee in which the Company will indemnify SSR for 90 % of certain closure costs over $ 500 related to the Company's historical mining activities with no limitation to the maximum potential future payments. The C"
+          },
+          {
+            "charIndex": 140791,
+            "context": ", and expects to make in the future, expenditures to comply with such laws and regulations, but cannot predict the full amount of such future expenditures. Estimated future reclamation and remediation costs are based principally on current legal and regulatory requirements. The Company's Reclamation and remediation expense consisted of: Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 Reclamation adjustments and other $ 3 $ 17 $ 6 $ 19 Reclamation accretion 73 73 219 236 Reclamation expense 76 90 225 255 Remediation adjustments and other 121 32 128 39 Remedi"
+          }
+        ],
+        "settlement": [
+          {
+            "charIndex": 144062,
+            "context": "r further discussion of reclamation and remediation matters. NOTE 7 OTHER EXPENSE, NET Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 Restructuring and severance $ 7 $ 87 $ 25 $ 111 Impairment charges 2 39 13 63 Settlement costs 1 ( 2 ) 1 1 Newcrest transaction and integration costs — 2 — ( 4 ) Other (1) 8 13 62 59 Other expense, net $ 18 $ 139 $ 101 $ 230 ____________________________ (1) Includes $ 28 of incremental and non-productive direct operating costs for the nine months ended September 30, 2026 incurred during the temporary suspension of undergroun"
+          },
+          {
+            "charIndex": 151368,
+            "context": "ary of changes in the fair value of the Company's recurring Level 3 financial assets and liabilities: Derivative Assets Derivative Liabilities Fair value at December 31, 2025 $ 202 $ — Fair value changes in Other comprehensive income (loss) ( 29 ) 3 Settlements (1) ( 20 ) — Fair value at September 30, 2026 $ 153 $ 3 24 Table of Contents NEWMONT CORPORATION NOTES TO CONDENSED CONSOLIDATED FINANCIAL STATEMENTS (unaudited, dollars in millions, except per share, per ounce and per pound amounts) Derivative Assets Derivative Liabilities Fair value at December 31, 2024 $ 142 $ 6 Acquired through dive"
+          },
+          {
+            "charIndex": 177856,
+            "context": "and associated cost estimates remain under development and are subject to further study and regulatory review and approval. Due to the uncertainty associated with the timing and amount of future closure costs, the ultimate cash payment under either settlement alternative may be greater than the liability accrued on Newmont's balance sheet in Other non-current liabilities . The Carlton Tunnel was a historic tunnel completed in 1941 with the purpose of draining the southern portion of the mining district, subsequently consolidated by CC&V. CC&V has held discharge permits for the Carlton Tunnel"
+          }
+        ],
+        "liability": [
+          {
+            "charIndex": 136261,
+            "context": "mpany declared commercial production at its Ahafo North project in Ghana resulting in classification as a reportable segment. (2) Silver sales from concentrate includes $ 32 and $ 24 related to non-cash amortization of the silver streaming agreement liability for the three months ended September 30, 2026 and 2025, respectively. (3) The Company purchases its proportionate share of gold dor&#233; from NGM for resale to third parties. Gold dor&#233; purchases from NGM totaled $ 1,016 and $ 854 for the three months ended September 30, 2026 and 2025, respectively. 19 Table of Contents NEWMONT CORPO"
+          },
+          {
+            "charIndex": 138401,
+            "context": "mpany declared commercial production at its Ahafo North project in Ghana resulting in classification as a reportable segment. (2) Silver sales from concentrate includes $ 80 and $ 63 related to non-cash amortization of the silver streaming agreement liability for the nine months ended September 30, 2026 and 2025, respectively. (3) The Company purchases its proportionate share of gold dor&#233; from NGM for resale to third parties. Gold dor&#233; purchases from NGM totaled $ 3,146 and $ 2,186 for the nine months ended September 30, 2026 and 2025, respectively. (4) Refer to Note 3 for informatio"
+          },
+          {
+            "charIndex": 150159,
+            "context": "e approach Forward gold prices $ 4,360 — % Derivative liabilities (1) $ 3 Income approach Forward power prices A$ 35 - A$ 474 7.17 % ____________________________ (1) Consists of the Cadia power purchase agreement (\"Cadia PPA\") which was in a current liability and a non-current asset position at September 30, 2026; refer to Note 11 for further information. Description At December 31, 2025 Valuation Technique Significant Input Range, Point Estimate or Average Weighted Average Discount Rate Long-lived assets $ 78 Market-based approach Various (1) Various (1) Derivative assets: Hedging instruments"
+          }
+        ]
+      }
+    },
+    "10-K": {
+      "meta": {
+        "form": "10-K",
+        "filingDate": "2026-02-19",
+        "reportDate": "2025-12-31",
+        "accessionNumber": "0001164727-26-000010",
+        "primaryDocument": "nem-20251231.htm",
+        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+        "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/"
+      },
+      "textLength": 1025624,
+      "mda": {
+        "located": true,
+        "label": "MD&A",
+        "matchedHeading": "MANAGEMENT'S DISCUSSION AND ANALYSIS",
+        "text": "Management's Discussion and Analysis of Consolidated Financial Condition and Results of Operations, of the Company's Annual Report on Form 10-K , filed with the Securities and Exchange Commission on February 21, 2025. Overview Newmont is the world's leading gold company and is the only gold company included in the S&P 500 Index and the Fortune 500 list of companies. We have been included in the Dow Jones Sustainability Index-World since 2007 and have adopted the World Gold Council's Conflict-Free Gold Policy. Since 2015, Newmont has been ranked as the mining and metal sector's top gold miner by the S&P Global Corporate Sustainability Assessment. Newmont has been ranked the top miner in 3BL Media's 100 Best Corporate Citizens list which ranks the 1,000 largest publicly traded U.S. companies on ESG transparency and performance since 2020. We are primarily engaged in the exploration for and acquisition of gold properties, some of which may contain copper, silver, lead, zinc or other metals. We have significant operations and/or assets in the United States, Papua New Guinea, Australia, Ghana, Suriname, Argentina, Dominican Republic, Chile, Peru, Ecuador, Mexico, and Canada. Our goal is to create value and improve lives through sustainable and responsible mining. Refer to the Consolidated Financial Results, Results of Consolidated Operations, Liquidity and Capital Resources and Non-GAAP Financial Measures for information about the continued impacts from inflationary pressures, effects of certain countermeasures taken by central banks, and supply chain disruptions, with particular consideration on the outlook for increased costs specific to labor, materials, consumables and fuel and energy on operations, as well as impacts on the timing and cost of capital expenditures and the risk of potential impairment to certain assets. Refer to discussion of Risk and Uncertainties within Note 2 to the Consolidated Financial Statements for further information. Reportable Segments In October 2025, the Company declared commercial production at its Ahafo North project in Ghana resulting in classification as a reportable segment. Prior to declaration of commercial production, Ahafo North was classified as a development project and all activity was included in the Ahafo South reportable segment up to the date of commercial production. Although not a reportable segment until the fourth quarter of 2025, the amounts related to Ahafo North have been reported separately for comparability purposes. Refer to Note 4 to the Consolidated Financial Statements for further information. One of our reportable segments, NGM, is a joint venture that combined our and Barrick Mining Corporation's (&#8220;Barrick&#8221;) respective Nevada operations, pursuant to the operating agreement entered into on July 1, 2019 between Barrick, Newmont and their wholly-owned subsidiaries party thereto (the &#8220;Nevada JV Agreement&#8221;). Barrick operates NGM with overall management responsibility and is subject to the supervision and direction of NGM's Board of Managers, which is comprised of three managers appointed by Barrick and two managers appointed by Newmont. On January 26, 2026, we informed Barrick and the NGM Board of Managers that we had identified evidence of mismanagement at NGM, including diversion of resources from NGM to the benefit of Barrick's wholly-owned property Fourmile and Barrick, and that we were exercising our contractual inspection and audit rights. On February 3, 2026, we sent Barrick a notice of default under the Nevada JV Agreement related to this conduct. Although we continue to work with Barrick to improve the performance of NGM and will take appropriate steps to address this matter, any such disagreements could have a material adverse effect on NGM and the Company. Refer to Item 1A, Risk Factors, for a discussion of risk factors related to our joint ventures. Divestiture of Non-Core Assets Based on a comprehensive review of the Company's portfolio of assets following the Newcrest acquisition, the Company's Board of Directors approved a portfolio optimization program to divest six non-core assets and a development project in February 2024. The non-core assets to be divested included Akyem, CC&V, &#201;l&#233;onore, Porcupine, Musselwhite, Telfer, and the Coffee development project in Canada. In February 2024, the Company concluded that these non-core assets and the development project met the accounting requirements to be presented as held for sale in the first quarter of 2024. The Company completed the sale the assets of the Telfer reportable segment in the fourth quarter 2024, the sale of the CC&V, Musselwhite, and &#201;l&#233;onore reportable segments in the first quarter of 2025, the sale of the Akyem and Porcupine reportable segments in the second quarter of 2025, and the sale of the Coffee development project in the fourth quarter of 2025. 89 Table of Contents Assets classified as held for sale are recorded at the lower of the carrying value or fair value, less costs to sell and are periodically valued until sale occurs with any resulting gain or loss recognized in (Gain) loss on sale of assets held for sale . Additionally, gains or losses recognized on the completion of the sale are recognized in (Gain) loss on sale of assets held for sale . As a result, for the year ended December 31, 2025 a gain of $1,066 was recognized within (Gain) loss on sale of assets held for sale , primarily resulting from the completed sales. For the year ended December 31, 2024, a loss of $1,114 was recognized within (Gain) loss on sale of assets held for sale , primarily consisting of write-downs on assets held for sale. Refer to Note 3 to the Consolidated Financial Statements for further information on divestitures. Newcrest Acquisition On November 6, 2023, the Company completed its business combination transaction with Newcrest Mining Limited, a public Australian mining company limited by shares (\"Newcrest\"), whereby Newmont, through Newmont Overseas Holdings Pty Ltd, an Australian proprietary company limited by shares (&#8220;Newmont Sub&#8221;), acquired all of the ordinary shares of Newcrest in a fully stock transaction for total non-cash consideration of $13,549. Newcrest became a direct wholly owned subsidiary of Newmont Sub and an indirect wholly owned subsidiary of Newmont (such acquisition, the &#8220;Newcrest transaction&#8221;). The combined company continues to be traded on the New York Stock Exchange under the ticker NEM. The combined company is also listed on the Australian Securities Exchange under the ticker NEM and on the Papua New Guinea Securities Exchange under the ticker NEM. Refer to Note 3 to the Consolidated Financial Statements for further information. Ghanaian Stability Agreement and Royalty The Revised Investment Agreement, under which Newmont previously operated in Ghana, expired on December 31, 2025. As a result, the previous maximum corporate income tax rate of 32.5% is now subject to a maximum corporate income tax rate of 35% and customs duties on imported goods used in mining operations ranging from 5% to 20% of the value of such items. Additionally, royalties were previously paid to the Government of Ghana under a sliding&#8209;scale system, based on average monthly gold prices and ranging up to 5% of revenues, plus an additional 0.6% on any production from forest reserve areas. The sliding-scale royalty regime also expired on December 31, 2025. Effective January 1, 2026, royalties transitioned to a fixed 5% rate on gold production, with the additional 0.6% forest reserve royalty continuing to apply where applicable. The Government of Ghana is also entitled to receive 10% of a project's net cash flow after reaching specific production milestones by receiving 1/9th of the total amount paid as dividends to Newmont parent. When the average quoted gold price exceeds $1,300 per ounce within a calendar year, an advance payment on these amounts of 0.6% of total revenues is required. Upon the expiration of the tax extension regime on December 31, 2025, dividends paid in addition to the carried interest will become subject to an 8% withholding tax. Also as a result of the agreement's expiration, Newmont is subject to a Growth and Sustainability Levy of 3% on gross revenue. As a result, the Company will also be exposed to future changes in fiscal, tax, and other related regulatory regimes in Ghana as they may be enacted from time to time. For instance, the Government of Ghana has announced plans to amend the country's mineral royalty regime by replacing the flat 5% royalty rate, which became effective on January 1, 2026, with a sliding scale ranging from 5% to 12%, linked to prevailing gold prices. The proposed amendment was submitted to the Ghanaian Parliament on December 19, 2025, and is expected to be considered when parliamentary sessions resume in early February 2026. If enacted, the revised royalty framework could increase the Company's operating costs at its Ghanaian operations, particularly during periods of higher gold prices. The timing, final structure, and implementation mechanisms of the proposed regime currently remain uncertain. Consolidated Financial Results The details of our Net income (loss) from continuing operations attributable to Newmont stockholders are set forth below: Year Ended December 31, Increase (decrease) 2025 2024 2023 2025 vs. 2024 2024 vs. 2023 Net income (loss) from continuing operations attributable to Newmont stockholders $ 7,085 $ 3,280 $ (2,521) $ 3,805 $ 5,801 Net income (loss) from continuing operations attributable to Newmont stockholders per common share, diluted $ 6.39 $ 2.86 $ (3.00) $ 3.53 $ 5.86 Net income (loss) from continuing operations attributable to Newmont stockholders increased during the year ended December 31, 2025, compared to the same period in 2024, primarily due to (i) a net increase in Sales largely due to higher average realized gold prices partially offset by the impact from divestitures, (ii) a net gain on completed divestments, compared to prior year write-downs from assets held for sale, recognized in (Gain) loss on sale of assets held for sale, and (iii) a net decrease in costs applicable to sales, recognized in Costs applicable to sales, primarily resulting from divested sites. This increase was partially offset by the increase in Income and mining tax benefit (expense) and Impairment charges, primarily at Yanacocha. Refer below for further information on the change in Costs applicable to sales and Depreciation and amortization. 90 Table of Contents The details and analyses of our Sales for all periods presented are set forth below. Refer to Note 5 to the Consolidated Financial Statements for additional information. Year Ended December 31, Increase (decrease) 2025 2024 2023 2025 vs. 2024 2024 vs. 2023 Gold $ 19,304 $ 15,746 $ 10,593 $ 3,558 $ 5,153 Copper 1,438 1,327 575 111 752 Silver 1,080 792 335 288 457 Lead 183 195 96 (12) 99 Zinc 664 622 213 42 409 $ 22,669 $ 18,682 $ 11,812 $ 3,987 $ 6,870 Year Ended December 31, 2025 Gold Copper Silver Lead Zinc (ounces) (pounds) (ounces) (pounds) (pounds) Consolidated sales: Gross before provisional pricing and streaming impact $ 19,067 $ 1,320 $ 846 $ 188 $ 699 Provisional pricing mark-to-market 274 119 177 (1) 3 Silver streaming amortization — — 84 — — Gross after provisional pricing and streaming impact 19,341 1,439 1,107 187 702 Treatment and refining charges (37) (1) (27) (4) (38) Net $ 19,304 $ 1,438 $ 1,080 $ 183 $ 664 Consolidated ounces/pounds sold (1)(2) 5,519 294 28 209 542 Average realized price (per ounce/pound): (3) Gross before provisional pricing and streaming impact $ 3,455 $ 4.49 $ 30.49 $ 0.89 $ 1.30 Provisional pricing mark-to-market 50 0.40 6.37 — — Silver streaming amortization — — 3.03 — — Gross after provisional pricing and streaming impact 3,505 4.89 39.89 0.89 1.30 Treatment and refining charges (7) — (0.97) (0.02) (0.07) Net $ 3,498 $ 4.89 $ 38.92 $ 0.87 $ 1.23 ____________________________ (1) Amounts reported in millions except gold ounces, which are reported in thousands. (2) The Company sold 134 thousand tonnes of copper, 95 thousand tonnes of lead, and 246 thousand tonnes of zinc. (3) Per ounce/pound measures may not recalculate due to rounding. Year Ended December 31, 2024 Gold Copper Silver Lead Zinc (ounces) (pounds) (ounces) (pounds) (pounds) Consolidated sales: Gross before provisional pricing and streaming impact $ 15,701 $ 1,377 $ 724 $ 200 $ 691 Provisional pricing mark-to-market 105 — 14 (2) 8 Silver streaming amortization — — 91 — — Gross after provisional pricing and streaming impact 15,806 1,377 829 198 699 Treatment and refining charges (60) (50) (37) (3) (77) Net $ 15,746 $ 1,327 $ 792 $ 195 $ 622 Consolidated ounces/pounds sold (1)(2) 6,539 332 33 213 545 Average realized price (per ounce/pound): (3) Gross before provisional pricing and streaming impact $ 2,401 $ 4.15 $ 22.05 $ 0.94 $ 1.27 Provisional pricing mark-to-market 16 — 0.42 (0.01) 0.02 Silver streaming amortization — — 2.79 — — Gross after provisional pricing and streaming impact 2,417 4.15 25.26 0.93 1.29 Treatment and refining charges (9) (0.15) (1.13) (0.02) (0.15) Net $ 2,408 $ 4.00 $ 24.13 $ 0.91 $ 1.14 ____________________________ (1) Amounts reported in millions except gold ounces, which are reported in thousands. 91 Table of Contents (2) The Company sold 150 thousand tonnes of copper, 97 thousand tonnes of lead, and 247 thousand tonnes of zinc. (3) Per ounce/pounds measures may not recalculate due to rounding. Year Ended December 31, 2023 Gold Copper Silver Lead Zinc (ounces) (pounds) (ounces) (pounds) (pounds) Consolidated sales: Gross before provisional pricing and streaming impact $ 10,605 $ 601 $ 312 $ 103 $ 281 Provisional pricing mark-to-market 34 15 7 (4) (15) Silver streaming amortization — — 42 — — Gross after provisional pricing and streaming impact 10,639 616 361 99 266 Treatment and refining charges (46) (41) (26) (3) (53) Net $ 10,593 $ 575 $ 335 $ 96 $ 213 Consolidated ounces/pounds sold (1)(2) 5,420 155 17 107 222 Average realized price (per ounce/pound): (3) Gross before provisional pricing and streaming impact $ 1,957 $ 3.87 $ 18.53 $ 0.96 $ 1.27 Provisional pricing mark-to-market 6 0.10 0.44 (0.03) (0.07) Silver streaming amortization — — 2.56 — — Gross after provisional pricing and streaming impact 1,963 3.97 21.53 0.93 1.20 Treatment and refining charges (9) (0.26) (1.56) (0.03) (0.24) Net $ 1,954 $ 3.71 $ 19.97 $ 0.90 $ 0.96 ____________________________ (1) Amounts reported in millions except gold ounces, which are reported in thousands. (2) The Company sold 71 thousand tonnes of copper, 49 thousand tonnes of lead, and 101 thousand tonnes of zinc. (3) Per ounce/pound measures may not recalculate due to rounding. The change in consolidated Sales is due to: Year Ended December 31, 2025 vs. 2024 (1) Gold Copper Silver Lead Zinc (ounces) (pounds) (ounces) (pounds) (pounds) Increase (",
+        "charRange": [
+          553890,
+          568890
+        ]
+      },
+      "riskFactors": {
+        "located": true,
+        "label": "Risk Factors",
+        "matchedHeading": "RISK FACTORS",
+        "text": "risk factors that could impact the Company's ability to realize the deferred tax assets. Tax Loss Carryforwards, Foreign Tax Credits, and Canadian Tax Credits At December 31, 2025 and 2024, the Company had (i) $ 1,524 and $ 2,005 of net operating loss carry forwards, respectively; and (ii) $ 563 and $ 414 of tax credit carry forwards, respectively. At December 31, 2025 and 2024, $ 429 and $ 760 , respectively, of net operating loss carry forwards are attributable to the U.S., Australia, and France for which current tax law provides no expiration period. The net operating loss carry forward in Canada of $ 577 will expire by 2044. The net operating loss carryforward in Mexico of $ 187 will expire by 2034. The net operating loss carry forward in other countries is $ 331 . The U.S. tax credit carry forwards for 2025 and 2024, were $ 369 and $ 337 , respectively. The foreign tax credits will substantially all expire at the end of 2035, and the solar tax credit for 2024 of $ 28 will expire by 2046. Canadian tax credits for 2025 and 2024 of $ 194 and $ 77 , respectively, consist of investment tax credits and minimum mining tax credits. Canadian investment tax credits for 2025 consisted of $ 93 which will substantially expire by 2044. 163 Table of Contents NEWMONT CORPORATION NOTES TO CONSOLIDATED",
+        "charRange": [
+          876560,
+          877871
+        ]
+      },
+      "keywordScan": {
+        "wildfire": [
+          {
+            "charIndex": 243890,
+            "context": "dams; &#8226; Seismic activity; &#8226; Surface or underground fires or floods, inundation or inrush of water and other materials; and &#8226; Other natural phenomena, such as lightning, cyclonic or tropical storms, drought, avalanches, landslides, wildfires, tsunami, floods, or other inclement weather conditions, including those impacting operations or the ability to access and supply sites. The occurrence of one or more of these events in connection with our exploration activities, development and production and closure of mining operations may result in the death of, or personal injury to,"
+          },
+          {
+            "charIndex": 290383,
+            "context": "to extreme weather events such as extreme precipitation, flooding, longer wet or dry seasons, flooding and drought conditions, increased temperatures, sea level rise, landslides, mine flooding, tsunami, geysers and outbursts, avalanches, landslides, wildfires or brushfires, or more severe storms may have financial implications for the business. In particular, the effects of 33 Table of Contents changes in rainfall and intensities, water shortages and changing storm patterns have from time to time adversely impacted, and may in the future adversely impact, our costs, production levels and finan"
+          },
+          {
+            "charIndex": 291856,
+            "context": "imited pit access and caused materials handling issues at the mine crusher. This followed prolonged drought conditions across the province of New Ireland in PNG, where Lihir is located, which resulted in limited raw water supply to Lihir. Floods and wildfires have also occurred near Cadia and Red Chris in recent years. In late 2025, a bushfire that began in mid&#8209;December affected the area surrounding our Boddington operations in Western Australia, resulting in a temporary suspension of operations. While major infrastructure remained secure and undamaged due to established bushfire prepare"
+          }
+        ],
+        "litigation": [
+          {
+            "charIndex": 107610,
+            "context": "-31 0001164727 nem:CrippleCreekAndVictorMineMember 2022-12-31 0001164727 nem:NewmontGhanaGoldLimitedAndNewmontGoldenRidgeLimitedMember 2025-12-31 0001164727 us-gaap:UseRightsMember nem:HoltOptionMember 2020-08-01 2020-08-31 0001164727 us-gaap:PendingLitigationMember nem:KirklandRoyaltyMatterMember 2021-08-16 2021-08-16 0001164727 nem:GhanaParliamentCasesMember 2018-12-24 2018-12-24 0001164727 nem:GhanaParliamentCasesMember 2025-01-01 2025-12-31 0001164727 nem:NewmontCapitalLimitedAndNewmontCanadaFNHoldingsULCMember 2025-12-31 0001164727 us-gaap:AustralianTaxationOfficeMember 2017-10-01 2017-12"
+          },
+          {
+            "charIndex": 171672,
+            "context": "the U.S. Foreign Corrupt Practices Act, and other related anti-bribery laws and regulations. A breach or violation of these rules and regulations could lead to substantial sanctions and civil and criminal prosecution, as well as fines and penalties, litigation, loss of licenses or permits and other collateral consequences and reputational harm. &#8226; Newmont's global operations create exposure to U.S. and international trade, sanctions, and export control risks. As a U.S.-headquartered company, Newmont must comply with U.S. trade laws worldwide, as well as applicable local regulations. These"
+          },
+          {
+            "charIndex": 172373,
+            "context": ", often involving third 14 Table of Contents parties. Trade compliance failures may result in legal exposure, financial penalties, operational disruption, reputational damage, and restricted access financial systems or markets. &#8226; Unanticipated litigation or negative developments in pending litigation or with respect to other contingencies may adversely affect our financial condition and results of operations. &#8226; Title to some of our properties may be insufficient, defective, or challenged. &#8226; The price of our common stock may be volatile, which may make it difficult for you to"
+          }
+        ],
+        "class action": [
+          {
+            "charIndex": 389047,
+            "context": "d by the COVID-19 pandemic and global conflicts, and could in the future be impacted by geopolitical and other macroeconomic factors. These broad market fluctuations may adversely affect the trading price of our common stock. In addition, securities class action litigation is sometimes brought against companies after periods of volatility in the market price of their securities, such as the putative securities class action filed in January 2025 initially asserting, among other things, that statements we made from February 2024 to October 2024 in conjunction with our financial outlook were fals"
+          },
+          {
+            "charIndex": 389211,
+            "context": "s may adversely affect the trading price of our common stock. In addition, securities class action litigation is sometimes brought against companies after periods of volatility in the market price of their securities, such as the putative securities class action filed in January 2025 initially asserting, among other things, that statements we made from February 2024 to October 2024 in conjunction with our financial outlook were false or misleading, or failed to include material information (see Note 24 - Commitments and Contingencies of Notes to Consolidated Financial Statements in Part II, It"
+          },
+          {
+            "charIndex": 389652,
+            "context": "misleading, or failed to include material information (see Note 24 - Commitments and Contingencies of Notes to Consolidated Financial Statements in Part II, Item 8 of this Annual Report on Form 10-K for additional information regarding this putative class action law suit). We may in the future be the target of similar litigation which could result in substantial costs and divert management's attention and resources. Newmont CHESS depositary interest (\"CDIs\") are quoted and trade on the ASX in Australian dollars, whereas Newmont common stock is quoted and trade on NYSE in US dollars. While Newm"
+          }
+        ],
+        "guidance": [
+          {
+            "charIndex": 125288,
+            "context": "al Project Pipeline Newmont's project pipeline supports stable production with improving margins and mine life. Near-term development capital projects are presented below. Additional projects represent incremental improvements to production and cost guidance. We manage our wider project portfolio to maintain flexibility to address the development risks associated with our projects including permitting, local community and government support, engineering and procurement availability, technical issues, escalating costs and other associated risks that could adversely impact the timing and costs o"
+          },
+          {
+            "charIndex": 161458,
+            "context": "ief Executive Officer, overall female representation on the Board increased to 42%. Four core Board committees, Audit, Corporate Governance and Nominating, Leadership Development and Compensation, and Safety and Sustainability, provide oversight and guidance in these key areas. Each committee assists the Board of Directors in carrying out responsibilities such as assessing major risks, ensuring high standards of ethical business conduct, succession planning and talent management, and approving and providing oversight of the sustainability strategy, which includes commitments to the adoption of"
+          },
+          {
+            "charIndex": 257292,
+            "context": ", and for such communities to share in joint decision making with government regulators on various permitting efforts. Newmont has over many years developed and continues to evolve a robust system of ESG management that includes policies, standards, guidance, assurance, participation in international organizations focused on improved performance and outcomes for host communities and the environment. In Ghana, for instance, in response to resettlement-related complaints, Newmont worked with national and local government authorities, traditional leaders, impacted farmers/landowners and other con"
+          }
+        ],
+        "outlook": [
+          {
+            "charIndex": 198915,
+            "context": "ental obligations, favorable changes in legislation and/or our political or economic environment, and other favorable events occur. As a result of these uncertainties, actual results may be less favorable than estimated returns and initial financial outlook. Increased operating and capital costs could affect our profitability. Costs at any particular mining location are subject to variation due to a number of factors, such as variable ore grade, changing metallurgy and revisions to mine plans in response to the physical shape and location of the ore body, as well as the age and utilization rat"
+          },
+          {
+            "charIndex": 236582,
+            "context": "ncertainties, our operating results may be significantly impacted from both the impairment and the underlying trends in the business that triggered the impairment, and actual results may be less favorable than estimated returns and initial financial outlook. For additional information regarding goodwill, refer to Note 19 to our Consolidated Financial Statements. Our ability to recognize the benefits of deferred tax assets is dependent on future cash flows and taxable income. We recognize the expected future tax benefit from deferred tax assets when the tax benefit is considered to be more like"
+          },
+          {
+            "charIndex": 239230,
+            "context": "ur business prospects or financial results deteriorate, our ratings could be downgraded by the rating agencies. The Company's credit ratings have been subject to change over the years. We currently maintain a Standard & Poor's rating of BBB+ (stable outlook), Moody's Investors Service rating of A3 (stable outlook), and a Fitch Ratings rating of A- (stable outlook). We cannot make assurances regarding how long these ratings will remain unchanged or regarding the outcome of the rating agencies future reviews (including following any planned or future business combinations). A downgrade by the ra"
+          }
+        ],
+        "impairment": [
+          {
+            "charIndex": 123614,
+            "context": "held for sale, and (iii) a net decrease in costs applicable to sales, recognized in Costs applicable to sales, primarily resulting from divested sites. This increase was partially offset by the increase in Income and mining tax benefit (expense) and Impairment charges, primarily at Yanacocha . &#8226; Adjusted net income: Reported Adjusted net income (loss) of $7,634 or $6.89 per diluted share, an increase of $3.41 per diluted share from the prior year (refer to Non-GAAP Financial Measures within Part II, Item 7, MD&A). &#8226; Adjusted EBITDA: Reported $13,480 in Adjusted EBITDA, an increase"
+          },
+          {
+            "charIndex": 178504,
+            "context": "lamation costs and other liabilities for certain environmental matters, including without limitation, in connection with water treatment, such as the Yanacocha water treatment plants, and tailings management; &#8226; statements relating to potential impairments, revisions or write-offs, including without limitation, the result of fluctuation in metal prices, unexpected production or capital costs, or unrealized reserve potential; &#8226; estimates of pension and other post-retirement costs; &#8226; statements regarding estimates of timing of adoption of recent accounting pronouncements and exp"
+          },
+          {
+            "charIndex": 198371,
+            "context": "recovery, commodity price or a combination of these and other factors. Additionally, we review our operations for events and circumstances that could indicate that the carrying value of our long-lived assets may not be recoverable. If indicators of impairment are determined to exist at our mine operations, and an impairment charge is incurred, such charges are not reversible at a later date even when favorable modifications to our proven and probable reserves and measured, indicated and inferred resources, favorable revisions to environmental obligations, favorable changes in legislation and/"
+          }
+        ],
+        "regulatory": [
+          {
+            "charIndex": 149721,
+            "context": "hould not be projected or relied upon. Refer to Forward-Looking Statements, below, and Item 1A, Risk Factors of this report under the heading \" Our operations and projects are subject to a range of risks related to transitioning the business to meet regulatory, societal and investor expectations for operating in a low-carbon economy. \" Our most significant opportunities to reduce emissions exist in building or deploying cleaner energy solutions at our mine sites, as well as the greening of the electrical grid that supplies energy to our operations. Since announcing our 2030 climate targets, we"
+          },
+          {
+            "charIndex": 152715,
+            "context": "ection of the environment. These laws and regulations are continually changing. Our Environmental Reclamation and Remediation Commitments. Each operating mine has a reclamation plan in place that meets, in all material respects, applicable legal and regulatory requirements. We are also involved in several matters concerning environmental obligations associated with former, primarily historical, mining activities. Generally, these matters concern developing and implementing remediation plans at the various sites. The reclamation and remediation stage is a multifaceted process with complex risks"
+          },
+          {
+            "charIndex": 154019,
+            "context": "and may continue to result in further increases to our estimated closure costs. For a discussion of the most significant reclamation and remediation activities, refer to Note 6 and Note 24 to the Consolidated Financial Statements. For discussion of regulatory, tailings storage facilities, water, climate and other environmental risks, refer to Item 1A, Risk Factors, for additional information. Social Practices Our People. At Newmont, one of the strategic pillars is people. The success of our business comes from the accomplishments and well-being of our employees and contractors. That is why we"
+          }
+        ],
+        "settlement": [
+          {
+            "charIndex": 257486,
+            "context": "em of ESG management that includes policies, standards, guidance, assurance, participation in international organizations focused on improved performance and outcomes for host communities and the environment. In Ghana, for instance, in response to resettlement-related complaints, Newmont worked with national and local government authorities, traditional leaders, impacted farmers/landowners and other concerned stakeholders to analyze impacts, extend programs to support vulnerable households and provide enhanced and/or alternative livelihood support. Despite the Company's commitment to on-going"
+          },
+          {
+            "charIndex": 350902,
+            "context": "tion for a restart of operations at Porgera under new commercial terms. The restart occurred in December 2023. The PNG Government has stated that the decision not to renew the Porgera SML is specifically related to environmental damages claims and resettlement at the Porgera mine and has no bearing on any other operations, including Lihir, or advanced exploration projects, including Wafi-Golpu. 42 Table of Contents In 2020, the PNG government prepared and submitted to the National Parliament of PNG (the &#8220;PNG Parliament&#8221;) a proposed new organic law to introduce a production sharing"
+          },
+          {
+            "charIndex": 356806,
+            "context": "not be determinable until the exact nature of historical use, occupancy and rights to such property have been clarified, whether by a decision of the Canadian courts or definition in a treaty or otherwise. First Nations throughout Canada are seeking settlements with respect to these claims, including compensation from governments, and are seeking rights to regulate activities by companies within their traditional territories. The effect of these claims cannot be estimated at this time. The federal and provincial governments in Canada have been seeking to negotiate settlements with respective g"
+          }
+        ],
+        "liability": [
+          {
+            "charIndex": 87002,
+            "context": "ember 2024-12-31 0001164727 nem:CadiaPowerPurchaseAgreementMember us-gaap:DesignatedAsHedgingInstrumentMember us-gaap:CashFlowHedgingMember 2024-12-31 0001164727 nem:ContingentConsiderationAssetMember 2023-12-31 0001164727 nem:ContingentConsiderationLiabilityMember 2023-12-31 0001164727 nem:ContingentConsiderationAssetMember 2024-01-01 2024-12-31 0001164727 nem:ContingentConsiderationLiabilityMember 2024-01-01 2024-12-31 0001164727 nem:ContingentConsiderationAssetMember 2024-12-31 0001164727 nem:ContingentConsiderationLiabilityMember 2024-12-31 0001164727 nem:ContingentConsiderationAssetMember"
+          },
+          {
+            "charIndex": 87139,
+            "context": "er 2024-12-31 0001164727 nem:ContingentConsiderationAssetMember 2023-12-31 0001164727 nem:ContingentConsiderationLiabilityMember 2023-12-31 0001164727 nem:ContingentConsiderationAssetMember 2024-01-01 2024-12-31 0001164727 nem:ContingentConsiderationLiabilityMember 2024-01-01 2024-12-31 0001164727 nem:ContingentConsiderationAssetMember 2024-12-31 0001164727 nem:ContingentConsiderationLiabilityMember 2024-12-31 0001164727 nem:ContingentConsiderationAssetMember 2025-01-01 2025-12-31 0001164727 nem:ContingentConsiderationLiabilityMember 2025-01-01 2025-12-31 0001164727 nem:ContingentConsideration"
+          },
+          {
+            "charIndex": 87276,
+            "context": "31 0001164727 nem:ContingentConsiderationAssetMember 2024-01-01 2024-12-31 0001164727 nem:ContingentConsiderationLiabilityMember 2024-01-01 2024-12-31 0001164727 nem:ContingentConsiderationAssetMember 2024-12-31 0001164727 nem:ContingentConsiderationLiabilityMember 2024-12-31 0001164727 nem:ContingentConsiderationAssetMember 2025-01-01 2025-12-31 0001164727 nem:ContingentConsiderationLiabilityMember 2025-01-01 2025-12-31 0001164727 nem:ContingentConsiderationAssetMember 2025-12-31 0001164727 nem:ContingentConsiderationLiabilityMember 2025-12-31 0001164727 nem:LundinGoldIncMember 2025-12-31 000"
+          }
+        ]
+      }
+    },
+    "8-K": {
+      "windowDays": 180,
+      "since": "2026-07-03",
+      "downloaded": [
+        {
+          "form": "8-K",
+          "filingDate": "2026-10-22",
+          "reportDate": "2026-10-22",
+          "accessionNumber": "0001164727-26-000041",
+          "items": [
+            "2.02",
+            "9.01"
+          ],
+          "majorItems": [
+            "2.02 Earnings results"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/nem-20261022.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/0001164727-26-000041-index.htm",
+          "textLength": 1459,
+          "truncated": false,
+          "text": "ITEM 2.02. RESULTS OF OPERATIONS AND FINANCIAL CONDITION. On October 22, 2026, Newmont Corporation, a Delaware corporation, issued a news release announcing its results and related information for its third quarter ended September 30, 2026. A copy of the news release is attached hereto as Exhibit 99.1 and is incorporated by reference in its entirety into this Item 2.02. The information furnished in this Item 2.02 shall not be deemed &#8220;filed&#8221; for purposes of Section 18 of the Securities Exchange Act of 1934, as amended, or otherwise subject to the liabilities of that section, nor shall such information be deemed incorporated by reference in any filing under the Securities Act of 1933, as amended, except as shall be expressly set forth by specific reference in such filing. ITEM 9.01. FINANCIAL STATEMENTS AND EXHIBITS. (d) Exhibits Exhibit Number Description of Exhibit 99.1 News Release, dated October 22, 2026, related to the Company's results and related information for the third quarter ended September 30, 2026 104 Cover Page Interactive Data File (embedded within the Inline XBRL document) SIGNATURE Pursuant to the requirements of the Securities and Exchange Act of 1934, as amended, the Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. NEWMONT CORPORATION Date: October 22, 2026 By: /s/ Brian C. Tabolt Brian C. Tabolt Executive Vice President, Chief Financial Officer",
+          "exhibits": [
+            {
+              "type": "EX-99.1",
+              "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+              "textLength": 126761,
+              "truncated": true,
+              "text": "EX-99.1\n2\nnewmontq32026earningsrelea.htm\nEX-99.1\n\n\n\n\nDocument NYSE&#58; NEM, ASX&#58; NEM, PNGX&#58; NEM EXHIBIT 99.1 Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income&#59; Positioned to Achieve Full-Year Guidance&#59; Provides Update on Red Chris Block Cave Project DENVER, October 22, 2026 &#8211; Newmont Corporation (NYSE&#58; NEM, ASX&#58; NEM, PNGX&#58; NEM) (Newmont or the Company) today announced third quarter 2026 results and declared a dividend of $0.26 1 per share. &#34;Newmont remains on track to achieve our full-year 2026 production guidance and improved full-year cost outlook, supported by disciplined operational execution in the third quarter, demonstrating the strength and resilience of our world-class portfolio,&#34; said Natascha Viljoen, Newmont's President and Chief Executive Officer. &#34;We produced approximately 1.3 million attributable gold ounces, and generated $1.9 billion of free cash flow. Since our last earnings call, we have returned $1.9 billion to shareholders through quarterly dividends and share repurchases, contributing to an approximate 10% reduction in our total share count since February 2024, reflecting our commitment to creating long-term value for our shareholders on a per-share basis.&#8221; Q3 2026 Results &#9642; On track to meet Newmont's full-year 2026 production guidance 2 of 5.3 million attributable gold ounces&#59; produced 1.3 million attributable gold ounces, as well as 11 million ounces of silver and 23 thousand tonnes of copper, primarily from Newmont's managed operations &#9642; Gold by-product Costs Applicable to Sales (CAS) was $832 per ounce and All-In Sustaining Costs (AISC) was $1,454 per ounce 3 &#59; improved full-year cost guidance to $925 and $1,520 per ounce, respectively 2 &#9642; Reported Net Income of $2.5 billion, Adjusted Net Income (ANI) 3 of $2.3 billion or $2.20 per diluted share, and Adjusted EBITDA 3 of $4.0 billion &#9642; Generated $2.8 billion of cash from operating activities, net of working capital impacts of $565 million&#59; reported third quarter Free Cash Flow 3 of $1.9 billion &#9642; Delivered $1.9 billion of shareholder returns through share repurchases and dividend payments since the last earnings call 4 &#59; declared a dividend of $0.26 per share of common stock for the third quarter of 2026 &#9642; Through the date of filing, Newmont has repurchased $1.6 billion of common stock since the last earnings call 4 &#59; $2.8 billion remains under the current authorized program of $6.0 billion 5 &#9642; Since February 2024, Newmont has reduced its share count by over 115 million shares, or approximately 10 percent of shares outstanding, increasing shareholders' exposure to the free cash flow generated by its portfolio and creating a pathway for per-share dividend growth over time &#9642; Ended the quarter with $8.8 billion of cash and $12.8 billion in total liquidity 6 , with a net cash position of $3.2 billion 3 &#9642; Announced an amended agreement for the Nevada Gold Mines Joint Venture (NGM) to include the contribution of previously excluded assets including Barrick's Fourmile and Newmont's Fiberline and Mike &#9642; Advancing the Red Chris Block Cave towards a full-funds investment decision in early 2027&#59; finalizing feasibility study, subject to review and governance oversight&#59; provided update on key project metrics and timeline 7 &#9642; Completed shaft construction at Tanami Expansion 2&#59; advancing project ahead of schedule, with commercial production now expected in the first half of 2027 7 1 Newmont's Board of Directors declared a dividend of $0.26 per share of common stock for the third quarter of 2026, payable on December 21, 2026 to holders of record at the close of business on November 25, 2026. 2 For further details see the '2026 Guidance Expectations' section below, as well as the discussion of guidance and cautionary statement at the end of this release regarding forward-looking statements. 3 Non-GAAP metrics&#59; see reconciliations at the end of this release. 4 Includes $1.6 billion of share repurchases since July 23, 2026, including approximately $451 million of share repurchases in October 2026. 5 The share repurchase program will be executed at the Company's discretion. The share repurchase program permits shares to be repurchased in a variety of methods, has no time limit and may be suspended or discontinued at any time. See cautionary statement regarding forward-looking statements at end of this release. 6 Total liquidity as of September 30, 2026 includes $4.0 billion available on a revolving credit facility. 7 For further details see the 'Projects Update' section below, as well as the cautionary statement at the end of this release regarding forward-looking statements. NEWMONT THIRD QUARTER 2026 RESULTS &#124; NEWS RELEASE 1 Delivering on Newmont's Consistent Capital Allocation Framework Newmont's consistent capital allocation framework is designed to be sustainable through the commodity and investment cycles while maximizing total return of capital to shareholders, maintaining a flexible and resilient balance sheet, and focusing on high-return capital investments for long-term value creation. The capital allocation uses below are presented in order of priority. 1 Newmont is consistently delivering on these priorities, supported by the robust free cash flow generated to date in 2026. Ongoing Sustaining Capital Investment in World-Class Portfolio Newmont expects to spend $1.95 billion in 2026 in sustaining capital through targeted investments in critical infrastructure, including tailings solutions, as detailed in the '2026 Guidance Expectations' section below. As of the end of the third quarter, Newmont has invested $1.33 billion of sustaining capital in 2026, with full-year 2026 guidance remaining unchanged. 2 Sustainable Through the Cycle Cash Dividend Newmont is committed to returning capital to shareholders through a sustainable cash dividend of $1.1 billion per year. Central to this framework is a dividend structured to grow on a per-share basis without increasing Newmont's financial commitment, as share repurchases executed through the cycle permanently lower the outstanding share count. The annual total per share dividend target will be calculated annually in February based on the current number of shares issued and outstanding. The dividend payment will be divided into four equal payments rounded up to the nearest $0.01, to be paid out on a quarterly basis, subject to quarterly approval by Newmont's Board of Directors 1 . In line with this commitment, a dividend of $0.26 per share for the third quarter of 2026 has been declared payable on December 21, 2026, to holders of record of such common stock at the close of business on November 25, 2026. This equates to an indicated total annualized dividend of $1.04 per share, with continued per-share dividend increases expected as share repurchases continue. Disciplined Approach to Development Capital Reinvestment Newmont expects to invest $1.4 billion of development capital in 2026 as it advances the highest-return free cash flow generative projects, while continuing to study, evaluate and define the future growth profile of its portfolio. As of the end of the third quarter, Newmont has invested $878 million in its current development projects in 2026, with full-year 2026 guidance remaining unchanged. 2 Maintaining an Optimized Capital Structure Through the Cycle Newmont is focused on maintaining a resilient balance sheet, anchored by a $1 billion net cash target 3 , with flexibility of plus or minus $2 billion depending on market conditions. During strong commodity price environments, Newmont intends to further optimize its balance sheet by actively managing gross debt, while maintaining a minimum cash balance of $5 billion through the cycle. Newmont ended the third quarter of 2026 with a cash balance of $8.8 billion and a net cash balance of $3.2 billion 3 , before the planned payment of $1.95 billion to Barrick under the terms of the amended NGM agreement, which is expected to be paid in the fourth quarter. Ratable Share Repurchase Program Since the last earnings call, Newmont executed $1.6 billion of share repurchases, with $2.8 billion remaining under the current repurchase authorization of $6.0 billion. Newmont intends to request additional approval from its Board of Directors as the current authorization approaches completion, consistent with the Company's disciplined and repeatable approach to returning excess cash to shareholders. 1 See cautionary statement at the end of this release. The Capital Allocation Framework is provided for illustrative purposes and remains non-binding. Guidance expectations, including capital allocation uses, future dividends, debt management and share repurchases, are forward-looking statements. An annualized dividend has not been declared by the Board of Directors. 2 Capital expenditures are shown on an attributable basis, exclusive of capitalized interest, and therefore will not directly agree to Additions to property plant and mine development from the Condensed Consolidated Statements of Cash Flows. 3 Net cash balance is Cash and cash equivalents less Debt and Lease and other financing obligations as presented on the Consolidated Balance Sheets. Net cash balance will change based on Net cash provided by operating activities , Additions to property, plant and mine development , dividends paid to common shareholders, repayment of debt principal, and other investing and financing activities. Refer to the Net Debt reconciliation below in the Non-GAAP Financial Measures schedules in this release. NEWMONT THIRD QUARTER 2026 RESULTS &#124; NEWS RELEASE 2 Summary of Results 2025 2026 Q1 Q2 Q3 Q4 FY Q1 Q2 Q3 YTD Average realized gold price ($&#47;oz) $ 2,944 $ 3,320 $ 3,539 $ 4,216 $ 3,498 $ 4,900 $ 4,414 $ 4,317 $ 4,546 Attributable gold production (Moz) (1) 1.54 1.48 1.42 1.45 5.89 1.30 1.29 1.30 3.90 Total CAS ($M) (2) $ 2,106 $ 2,001 $ 1,951 $ 2,027 $ 8,085 $ 1,937 $ 2,088 $ 2,143 $ 6,168 Gold By-Product CAS ($&#47;oz) (2)(3) $ 930 $ 917 $ 831 $ 738 $ 855 $ 541 $ 1,043 $ 832 $ 803 Gold Co-Product CAS ($&#47;oz) (2)(3) $ 1,227 $ 1,215 $ 1,185 $ 1,166 $ 1,199 $ 1,307 $ 1,463 $ 1,449 $ 1,406 Gold By-Product AISC ($&#47;oz) (3) $ 1,447 $ 1,375 $ 1,303 $ 1,302 $ 1,358 $ 1,029 $ 1,621 $ 1,454 $ 1,365 Gold Co-Product AISC ($&#47;oz) (3) $ 1,651 $ 1,593 $ 1,566 $ 1,620 $ 1,609 $ 1,709 $ 1,938 $ 1,963 $ 1,869 Net income (loss) attributable to Newmont stockholders ($M) $ 1,891 $ 2,061 $ 1,832 $ 1,301 $ 7,085 $ 3,262 $ 2,202 $ 2,475 $ 7,939 Net income (loss) attributable to Newmont stockholders per share ($&#47;diluted share) $ 1.68 $ 1.85 $ 1.67 $ 1.19 $ 6.39 $ 3.00 $ 2.06 $ 2.35 $ 7.43 Adjusted net income ($M) (4) $ 1,404 $ 1,594 $ 1,883 $ 2,753 $ 7,634 $ 3,156 $ 2,246 $ 2,309 $ 7,711 Adjusted net income per share ($&#47;diluted share) (4) $ 1.25 $ 1.43 $ 1.71 $ 2.52 $ 6.89 $ 2.90 $ 2.10 $ 2.20 $ 7.22 Adjusted EBITDA ($M) (4) $ 2,629 $ 2,997 $ 3,309 $ 4,545 $ 13,480 $ 5,154 $ 3,757 $ 3,951 $ 12,862 Cash from operations before working capital ($M) (5) $ 2,172 $ 2,228 $ 2,584 $ 3,560 $ 10,544 $ 3,987 $ 3,014 $ 3,333 $ 10,334 Net cash from operating activities ($M) $ 2,031 $ 2,384 $ 2,298 $ 3,621 $ 10,334 $ 3,785 $ 2,924 $ 2,768 $ 9,477 Sustaining capital expenditures ($M) (6) $ 446 $ 370 $ 380 $ 509 $ 1,705 $ 376 $ 432 $ 525 $ 1,333 Development capital expenditures ($M) (6) $ 299 $ 307 $ 308 $ 287 $ 1,201 $ 239 $ 285 $ 354 $ 878 Total capital expenditures ($M) (6) $ 745 $ 677 $ 688 $ 796 $ 2,906 $ 615 $ 717 $ 879 $ 2,211 Free cash flow ($M) (7) $ 1,205 $ 1,710 $ 1,571 $ 2,813 $ 7,299 $ 3,144 $ 2,205 $ 1,912 $ 7,261 Third Quarter 2026 Production and Financial Summary Attr ibutable gold produ ction 1 increased slightly by 1 percent to 1,302 thousand ounces from the prior quarter, driven by higher production at Cadia after the recovery from the seismic event in the second quarter, higher production at Brucejack due to ongoing productivity improvements and increased development rates, and higher throughput, grades and recovery rates at Pe&#241;asquito. These benefits were largely offset by lower production at Lihir and Boddington due to planned mine maintenance and at Yanacocha due to mine plan sequencing. Consolidated gold sales were 1,211 thousand ounces for the quarter. Copper production increased 35 percent to 23 thousand tonnes compared to the prior quarter, driven by higher production at Cadia after the recovery from the seismic event in the second quarter. Silver production increased 57 percent to 11 million ounces, lead production increased 22 percent to 22 thousand tonnes and zinc production increased 68 percent to 67 thousand tonnes compared to the prior quarter, driven by higher co-product grades at Pe&#241;asquito. Average realized gold price was $4,317 per ounce, a decrease of $97 per ounce from the prior quarter. Average realized gold price includes a gross sales price of $4,291 per ounce and a favorable mark-to-market adjustment of $26 per ounce on provisionally-priced sales. NEWMONT THIRD QUARTER 2026 RESULTS &#124; NEWS RELEASE 3 Costs Applicable to Sales (CAS) 2 allocated to gold totaled $1.8 billion for the quarter, with an additional $389 million allocated to co-product metals. Gold by-product CAS per ounce 3 decreased 20 percent to $832 for the quarter primarily driven by higher gold and co-product volumes, as well as higher realized copper pricing. These decreases were partially offset by lower silver pricing and higher diesel prices. Gold co-product CAS per ounce 3 was $1,449. Gold by-product AISC per ounce 3 decreased 10 percent to $1,454 for the quarter. Building from CAS per ounce, the decrease was primarily due to lower other expense, primarily related to incremental costs incurred at Cadia in the second quarter, partially offset by higher sustaining capital spend. Gold co-product AISC per ounce 3 was $1,963. Net income attributable to Newmont stockholders was $2.5 billion or $2.35 per diluted share, an increase of $0.3 billion from the prior quarter. This increase was primarily driven by higher revenue due to higher gold sales volumes and higher realized copper prices, as well as a decrease of $113 million in income and mining tax expense. Adjusted net income 4 for the quarter was $2.3 billion or $2.20 per diluted share, an increase of 3 percent from the prior quarter. Primary adjustments to third quarter net income include reclamation and remediation charges of $116 million and a gain on asset and investment sales of $40 million primarily related to a historical mining site that was in the closure phase. Consolidated cash from operations before working capital 5 increased 11 percent from the prior quarter to $3.3 billion primarily due to higher revenue from higher gold sales volumes and higher realized copper prices, partially offset by lower realized gold and silver prices and slightly higher CAS. Consolidated net cash from operating activities decreased 5 percent from the prior quarter to $2.8 billion primarily due to an unfavorable change in working capital of $475 million. Working capital was a net use of cash of $565 million in the third quarter, reflecting an unfavorable accounts receivable movement of $318 million, continued cash spend for previously accrued reclamation activities of $256 million and normal course inventory and stockpile builds of $172 million. These impacts were partially offset by a favorable change in other accrued liabilities of $165 million primarily related to the timing of employee profit sharing payments in Mexico and Peru, and accrued tax liabilities of $29 million. Income and mining cash tax paid decreased 21 percent from the prior quarter to $858 million due to the timing of annual tax payments accrued in 2025. Free cash flow 7 decreased 13 percent from the prior quarter to $1.9 billion primarily due to a decrease in net cash provided by operating activities and higher capital investment. Balance sheet and liquidity remained strong in the third quarter, ending with $8.8 billion of cash and cash equivalents, with $12.8 billion of total liquidity&#59; ended the quarter in a net cash position of $3.2 billion . 8 The balances as of the end of the third quarter are before the planned payment of $1.95 billion to Barrick under the terms of the amended NGM agreement, which is expected to be paid in the fourth quarter of 2026. Non-Managed Joint Venture and Equity Method Investments 9 Nevada Gold Mines (NGM) attributable gold production increased 5 percent to 251 thousand ounces, with a 5 percent decrease in CAS per ounce to $1,392 per ounce. 3 AISC per ounce decreased 2 percent from the prior quarter to $1,760 per ounce. 3 Pueblo Viejo attributable gold production decreased 12 percent to 65 thousand ounces compared to the prior quarter. Cash distributions received for the Company's equity method investment in Pueblo Viejo totaled $95 million in the third quarter. Capital contributions of $24 million were made during the quarter related to the expansion project at Pueblo Viejo. Fruta del Norte attributable gold production is reported on a quarter lag. Production reported in the third quarter of 2026 of 38 thousand ounces was consistent with the prior quarter. Cash distributions received from the Company's equity method investment in Fruta del Norte were $83 million for the third quarter. 1 Attributable gold production includes ounces from the Company's equity method investment in Pueblo Viejo (40%) and in Lundin Gold (32%). 2 Consolidated Costs applicable to sales (CAS) excludes Depreciation and amortization and Reclamation and remediation . 3 Non-GAAP measure. See end of this release for reconciliation to Costs applicable to sales . 4 Non-GAAP measure. See end of this release for reconciliation to Net income (loss) attributable to Newmont stockholders . 5 Cash from operations before working capital is a non-GAAP metric with the most directly comparable GAAP financial measure being Net cash provided by (used in) operating activities , as shown reconciled in the Condensed Consolidated Statements of Cash Flows. 6 Capital expenditures are shown on an attributable basis, exclusive of capitalized interest, and therefore will not directly agree to Additions to property plant and mine development from the Condensed Consolidated Statements of Cash Flows. 7 Non-GAAP measure. See end of this release for reconciliation to Net cash provided by operating activities . 8 Non-GAAP measure. See end of this release for reconciliation. 9 Newmont has a 38.5% interest in Nevada Gold Mines, which is accounted for using the proportionate consolidation method. In addition, Newmont has a 40% interest in Pueblo Viejo, which is accounted for as an equity method investment, as well as a 32% interest in Lundin Gold, which wholly owns and operates the Fruta del Norte mine, which is accounted for as an equity method investment on a quarter lag. NEWMONT THIRD QUARTER 2026 RESULTS &#124; NEWS RELEASE 4 2026 Guidance Expectations (+&#47;-5%) Newmont remains on track to meet its previously published 2026 production and capital guidance. Based on performance year to date, Newmont is improving its 2026 guidance for unit cost metrics. The improvement in unit costs is largely driven by Newmont's continued cost discipline and higher realized co-product pricing compared to guided assumptions. Please see the cautionary statement and footnotes for additional information. Guidance Metric (+&#47;-5%) (1) 2026E Q4 2026E Attributable Gold Production (Koz) 5,260 1,365 Gold By-Product CAS ($&#47;oz) (2) $925 $1,250 Gold By-Product AISC ($&#47;oz) (2) $1,520 $1,900 Sustaining Capital ($M) (3) $1,950 $600 Development Capital ($M) (3) $1,400 $520 Newmont expects total attributable gold production in the fourth quarter of 2026 to be the strongest quarter of the year, driven by several of"
+            }
+          ],
+          "problems": []
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-08-20",
+          "reportDate": "2026-08-20",
+          "accessionNumber": "0001104659-26-099237",
+          "items": [
+            "5.02"
+          ],
+          "majorItems": [
+            "5.02 Executive or director change"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/1164727/000110465926099237/tm2623668d1_8k.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1164727/000110465926099237/0001104659-26-099237-index.htm",
+          "textLength": 3186,
+          "truncated": false,
+          "text": "Item 5.02 &#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers.\n\n\n\n\n\nThe Board of Directors (&#8220;the Board&#8221;) of Newmont Corporation\n(the &#8220;Company&#8221;) has appointed Peter David Beaven to serve as an independent director, effective September 1, 2026. Mr. Beaven\nwill also be appointed to serve on the Audit Committee of the Board, effective as of the same date.\n\n\n\nMr. Beaven, age 59, has extensive global mining and finance experience.\nMr. Beaven served as Group Chief Financial Officer of BHP from 2015 to 2021, where he was responsible for strategy, mergers, acquisitions\nand divestments and the global finance function, including finance business partnering, treasury, financial reporting, tax, risk management\nand investor relations. Prior to serving as BHP's Chief Financial Officer, he held a number of senior operational and executive\nleadership roles at BHP, including President, Copper; President, Base Metals; President, Manganese; and Vice President and Chief Development\nOfficer, Carbon Steel Materials. Before joining BHP's executive leadership team, Mr. Beaven held corporate finance and investment\nbanking positions with UBS and Dresdner Kleinwort Benson in London and Australia and began his career with PricewaterhouseCoopers in South\nAfrica. Mr. Beaven holds a Bachelor of Accountancy from the University of Natal (now the University of KwaZulu-Natal) and qualified\nas a Chartered Accountant (South Africa).\n\n\n\nMr. Beaven currently serves as Chair of Renewable Metals Pty Ltd.,\nan Australian battery recycling and critical minerals recovery company (&#8220;Renewable Metals&#8221;). As of August 7, 2026, Mr. Beaven\ntemporarily assumed the role of Chief Executive Officer while Renewable Metal undertakes a search for a permanent Chief Executive Officer.\nMr. Beaven also acts as a Senior Adviser to Global Infrastructure Partners, a leading global infrastructure investment firm. He previously\nserved as Non-Executive Chair of the International Copper Association.\n\n\n\nIn connection with Mr. Beaven's appointment to the Board,\nMr. Beaven will receive compensation as a non-employee director in accordance with the Company's director compensation program as\ndescribed in its 2026 Proxy Statement, dated May 12, 2026. There are no arrangements or understandings between Mr. Beaven and\nany other person in connection with his appointment as a director of the Company. Mr. Beaven is not related to any officer or director\nof the Company, and there are no transactions or relationships between Mr. Beaven and the Company and its subsidiaries that are reportable\nunder Item 404(a) of Regulation S-K.\n\n\n\n\n\n\n\n\n\n\n\n\nSIGNATURE\n\n\n\nPursuant to the requirements of the Securities\nand Exchange Act of 1934, as amended, the Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto\nduly authorized.\n\n\n\n\nBy: /s/ Logan Hennessey\n\nName: Logan Hennessey\n\nTitle: Senior Vice President, Deputy General Counsel and Corporate Secretary\n\n\n\nDated: August 20, 2026\n\n\n\n\n\n\n2",
+          "exhibits": [],
+          "problems": []
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-08-13",
+          "reportDate": "2026-08-10",
+          "accessionNumber": "0001104659-26-095968",
+          "items": [
+            "1.01",
+            "7.01",
+            "9.01"
+          ],
+          "majorItems": [
+            "1.01 Material agreement signed",
+            "7.01 Regulation FD disclosure"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/1164727/000110465926095968/tm2623048d1_8k.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1164727/000110465926095968/0001104659-26-095968-index.htm",
+          "textLength": 8722,
+          "truncated": false,
+          "text": "Item 1.01. Entry into a Material Definitive Agreement.\n\n\n\nOn August 10, 2026, Newmont Corporation, a Delaware corporation (&#8220;Newmont&#8221;),\nNewmont USA Limited, a Delaware corporation and wholly owned subsidiary of Newmont (&#8220;Newmont Member&#8221;), Barrick Mining Corporation,\na British Columbia corporation (&#8220;Barrick&#8221;), Barrick Nevada Holding LLC, a Delaware limited liability company (&#8220;Barrick\nMember&#8221; and, each of Newmont Member and Barrick Member, a &#8220;Member&#8221;) and Nevada Gold Mines LLC, a Delaware limited liability\ncompany (&#8220;Nevada JV&#8221;) entered into a Second Amended and Restated Limited Liability Company Agreement of Nevada Gold Mines\nLLC (the &#8220;Second LLC Agreement&#8221;), amending and restating the Amended and Restated Limited Liability Company Agreement of Nevada\nJV, which was filed as Exhibit 10.1 to Newmont's Current Report on Form 8-K filed on July 5, 2019.\n\n\n\nPursuant to the Second LLC Agreement, Barrick's Fourmile project\nand Newmont's Fiberline and Mike projects (collectively, the &#8220;Projects&#8221;) will be contributed to Nevada JV simultaneously\nas soon as reasonably practicable. Within 30 days following the contribution of the Fourmile project, Newmont Member will pay Barrick\nMember $1.95 billion in cash. In addition, effective as of the date of the contribution of the Projects, (i) Newmont Member will be deemed\nto have made a capital contribution in the amount of $1.95 billion to Nevada JV, and (ii) Barrick Member will be deemed to have made a\ncapital contribution in the amount of approximately $3.11 billion to Nevada JV. Upon completion of the contribution of the Projects, Nevada\nJV will assume all liabilities associated with the Projects.\n\n\n\nThe Second LLC Agreement also modifies the procedures for valuing future\ncontributions of development and exploration properties and calculating dilution of the non-contributing Member's proportionate\ninterest if the non-contributing Member does not elect to pay its proportionate share of the applicable contribution value. In addition,\nthe Second LLC Agreement amends certain governance approval rights relating to Nevada JV's senior leadership.\n\n\n\nThe foregoing description of the Second LLC Agreement and the transactions\ncontemplated thereby does not purport to be a complete description of all the parties' rights and obligations under the Second LLC\nAgreement and is qualified in its entirety by reference to the Second LLC Agreement, a copy of which is filed as Exhibit 10.1 hereto and\nis incorporated herein by reference.\n\n\n\nItem 7.01. Regulation FD Disclosure.\n\n\n\nConcurrently with entering into the Second LLC Agreement, Newmont,\nBarrick and certain of their affiliates entered into a confidential settlement agreement (the &#8220;Settlement Agreement&#8221;) resolving\nall outstanding disputes related to Nevada JV between the parties to the Settlement Agreement. On August 10, 2026, Newmont and Barrick\nissued a joint press release announcing the matters described in this Current Report on Form 8-K. A copy of the press release is furnished\nas Exhibit 99.1 and is incorporated into this Item 7.01 by reference.\n\n\n\nThe information contained in this Item 7.01, including Exhibit 99.1\nattached hereto, is being furnished and shall not be deemed &#8220;filed&#8221; for purposes of Section 18 of the Securities Exchange\nAct of 1934, as amended, or otherwise subject to the liabilities of that section. The information in this Current Report on Form 8-K shall\nnot be incorporated by reference into any registration statement or other document pursuant to the Securities Act, except as otherwise\nstated in such filings. Similarly, the information on Newmont's website shall not be deemed &#8220;filed&#8221; for purposes of\nSection 18 of the Securities Exchange Act of 1934, as amended, or otherwise subject to the liabilities of that section.\n\n\n\n\n\n\n\n\n\n\n\n\nCautionary Statement Regarding Forward-Looking Statements\n\n\n\nCertain information contained in this Current Report on Form 8-K constitutes\n&#8220;forward-looking statements&#8221; and &#8220;forward-looking information&#8221; within the meaning of Section 27A of the Securities\nAct of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended, which are intended to be covered by the safe\nharbor created by such sections and other applicable laws. Where a forward-looking statement expresses or implies an expectation or belief\nas to future events, such expectation or belief is expressed in good faith and believed to have a reasonable basis. However, such statements\nare subject to risks, uncertainties and other factors, which could cause actual events to differ materially from future events expressed,\nprojected or implied by the forward-looking statements. Forward-looking statements often address our expected future business and often\ncontain words such as &#8220;anticipate,&#8221; &#8220;intend,&#8221; &#8220;plan,&#8221; &#8220;will,&#8221; &#8220;would,&#8221; &#8220;estimate,&#8221;\n&#8220;expect,&#8221; &#8220;believe,&#8221; &#8220;target,&#8221; &#8220;indicative,&#8221; &#8220;preliminary,&#8221; or &#8220;potential.&#8221;\nForward-looking statements include, without limitation, statements regarding the expected contribution of Barrick's Fourmile and\nNewmont's Fiberline and Mike developments into the Nevada Gold Mines joint venture; the consideration to be provided by Newmont\nto Barrick; the amended joint venture agreement and related governance provisions; and the resolution of outstanding disputes. Forward-looking\nstatements are based on estimates and assumptions that are inherently subject to business, economic, legal, regulatory and other risks\nand uncertainties. These include risks relating to the completion and timing of the contemplated property contributions; required approvals,\nconsents and conditions; the realization of anticipated benefits from the amended joint venture agreement, enhanced governance, dispute\nresolution and property contributions; changes in the value, development prospects or performance of the contributed properties; risks\nassociated with jointly controlled assets and joint venture partners; mining operations, permitting, environmental, health and safety\nmatters, community and stakeholder relations; the proposed IPO, including timing, structure, market conditions, approvals and listing\nrequirements; transaction costs; commodity prices, exchange rates, inflation, interest rates, capital markets and broader macroeconomic,\ngeopolitical, legal, tax and regulatory conditions. Actual results may differ materially from those expressed or implied in forward-looking\nstatements. Readers should not place undue reliance on such statements, which are not guarantees of future performance and are qualified\nby these cautionary statements. Reference is made to Newmont's most recent annual and other reports filed with the SEC for a more\ndetailed discussion of relevant risks. For a more detailed discussion of risks and other factors that might impact forward-looking statements,\nsee Newmont's 2025 Annual Report on Form 10-K, filed with the SEC, as well as Newmont's other SEC filings, available on the\nSEC website or www.newmont.com. Newmont does not undertake any obligation to release publicly revisions to any &#8220;forward-looking\nstatement,&#8221; including, without limitation, outlook, to reflect events or circumstances after the date of this Current Report on\nForm 8-K, or to reflect the occurrence of unanticipated events, except as may be required under applicable securities laws. Investors\nshould not assume that any lack of update to a previously issued &#8220;forward-looking statement&#8221; constitutes a reaffirmation of\nthat statement. Continued reliance on &#8220;forward-looking statements&#8221; is at investors' own risk.\n\n\n\nItem 9.01. Financial Statements and Exhibits.\n\n\n\n(d) Exhibits.\n\n\n\n\n\nExhibit No.\n\nDescription\n\n\n\n\n\n10.1\n\nSecond Amended and Restated Limited Liability Company Agreement of Nevada Gold Mines LLC, dated August 10, 2026, among Barrick Mining Corporation, Barrick Nevada Holding LLC, Newmont Corporation, Newmont USA Limited and Nevada Gold Mines LLC.\n\n\n\n\n\n99.1\n\nPress release, dated August 10, 2026.\n\n\n\n\n\n104\n\nCover Page Interactive\nData File (embedded within the Inline XBRL document)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSIGNATURE\n\n\n\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf\nby the undersigned hereunto duly authorized.\n\n\n\n\n\n\nNewmont Corporation\n\n\n\n\nDate: August 13, 2026\nBy:\n/s/\nLogan Hennessey\n\n\n\nLogan Hennessey\n\n\n\nSenior Vice President, Deputy General Counsel &\nCorporate Secretary",
+          "exhibits": [
+            {
+              "type": "EX-99.1",
+              "url": "https://www.sec.gov/Archives/edgar/data/1164727/000110465926095968/tm2623048d1_ex99-1.htm",
+              "textLength": 5716,
+              "truncated": false,
+              "text": "EX-99.1\n3\ntm2623048d1_ex99-1.htm\nEXHIBIT 99.1\n\n\n\n\n\n\n\nExhibit 99.1\n\n\n\n\n\nNewmont\nand Barrick Reach Agreement Regarding Nevada Gold\n\nMines\nJoint Venture\n\n\n\nAmended\nJV Agreement Includes Contribution of Excluded Properties and Concludes All Outstanding Disputes Between Parties\n\n\n\nNewmont\nHas Provided Its Consent to Barrick's Proposed North American IPO\n\n\n\nAgreement\nPositions Both Companies to Maximize Value of the Joint Venture\n\n\n\nDENVER and TORONTO &ndash; August\n10, 2026 &ndash; Newmont Corporation (NYSE: NEM, ASX: NEM, PNGX: NEM) (&ldquo;Newmont&rdquo;) and Barrick Mining Corporation (TSX: ABX,\nNYSE: B) (&ldquo;Barrick&rdquo;) have reached an agreement under which excluded properties, including Barrick's Fourmile and Newmont's\nFiberline and Mike developments, will be contributed into the Nevada Gold Mines (NGM) joint venture. The agreement concludes all outstanding\ndisputes between the parties related to the NGM joint venture.\n\n\n\nWith the resolution of all\noutstanding disputes and contribution of excluded properties, Newmont has provided its consent to Barrick's proposed IPO of its\nNorth American gold assets.\n\n\n\nThe agreement\nincludes enhanced governance provisions under a modernized joint venture agreement and provides for consideration of $1.95 billion from\nNewmont to Barrick to reflect the contribution of excluded properties into the joint venture.\n\n\n\nThis agreement positions both\nparties to maximize the value of the joint venture. Newmont and Barrick will continue working together to improve NGM's safety and performance,\nunlock the full value these assets are capable of delivering, and ensure the long-term success of the joint venture for the benefit of\nall stakeholders.\n\n\n\n###\n\n\n\nAbout Newmont\n\n\n\nNewmont is the world's\nleading gold company and a producer of copper, zinc, lead, silver and molybdenum, providing the metals the world needs for today and\ntomorrow. Founded in 1921 and publicly traded since 1925, Newmont is the only gold producer listed in the S&P 500 Index and is widely\nrecognized for its principled environmental, social, and governance practices. At Newmont, our purpose is to unearth value sustainably\nto advance lives. To learn more, visit www.newmont.com .\n\n\n\nAbout Barrick Mining Corporation\n\n\n\nBarrick is a leading global\nmining, exploration, and development company. With one of the largest portfolios of world-class and long-life gold and copper assets\nin the industry, Barrick's operations and projects span 17 countries and five continents. Barrick is also the largest gold producer\nin the United States. We create real, long-term value for all stakeholders through responsible mining, strong partnerships, and a disciplined\napproach to growth. Barrick shares trade on the New York Stock Exchange under the symbol &lsquo;B' and on the Toronto Stock Exchange\nunder the symbol &lsquo;ABX'.\n\n\n\nNewmont Contacts\n\n\n\nInvestor Contact &ndash; Global\n\nNeil Backhouse\n\ninvestor.relations@newmont.com\n\n\n\n\n\n\nPage 1 of 2\n\n\n\n\n\n\n\nMedia Contact &ndash; Global\n\nShannon Brushe\n\nglobalcommunications@newmont.com\n\n\n\nBarrick Contacts\n\n\n\nInvestor Relations Contact\n\nEmily Chieng\n\ninvestor@barrick.com\n\n\n\nMedia Contact\n\nDan Wilner\n\nmedia@barrick.com\n\n\n\nCautionary Statement Regarding\nForward-Looking Statements:\n\n\n\nCertain information\ncontained in this press release constitutes &ldquo;forward-looking statements&rdquo; and &ldquo;forward-looking information&rdquo;\nwithin the meaning of applicable U.S. and Canadian securities laws. Forward-looking statements include, without limitation,\nstatements regarding the expected contribution of Barrick's Fourmile and Newmont's Fiberline and Mike\ndevelopments into the Nevada Gold Mines joint venture; the consideration to be provided by Newmont to Barrick; the amended joint\nventure agreement and related governance provisions; the resolution of outstanding disputes; Newmont's consent to\nBarrick's proposed IPO of its North American gold assets; and the parties' ability to maximize value, improve safety and\nperformance, and support the long-term success of the joint venture.\n\n\n\nForward-looking statements are based\non estimates and assumptions that are inherently subject to business, economic, legal, regulatory and other risks and uncertainties.\nThese include risks relating to the completion and timing of the contemplated property contributions; required approvals, consents and\nconditions; the realization of anticipated benefits from the amended joint venture agreement, enhanced governance, dispute resolution\nand property contributions; changes in the value, development prospects or performance of the contributed properties; risks associated\nwith jointly controlled assets and joint venture partners; mining operations, permitting, environmental, health and safety matters, community\nand stakeholder relations; the proposed IPO, including timing, structure, market conditions, approvals and listing requirements; transaction\ncosts; commodity prices, exchange rates, inflation, interest rates, capital markets and broader macroeconomic, geopolitical, legal, tax\nand regulatory conditions.\n\n\n\nActual results may differ materially\nfrom those expressed or implied in forward-looking statements. Readers should not place undue reliance on such statements, which are\nnot guarantees of future performance and are qualified by these cautionary statements. Reference is made to Barrick's and Newmont's\nmost recent annual and other reports filed with the SEC and applicable Canadian or other securities regulatory authorities for a more\ndetailed discussion of relevant risks.\n\n\n\nBarrick and Newmont disclaim\nany obligation to update or revise forward-looking statements, except as required by applicable law.\n\n\n\n\n\n\nPage 2 of 2"
+            }
+          ],
+          "problems": []
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-07-23",
+          "reportDate": "2026-07-23",
+          "accessionNumber": "0001164727-26-000034",
+          "items": [
+            "2.02",
+            "9.01"
+          ],
+          "majorItems": [
+            "2.02 Earnings results"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000034/nem-20260723.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000034/0001164727-26-000034-index.htm",
+          "textLength": 1441,
+          "truncated": false,
+          "text": "ITEM 2.02. RESULTS OF OPERATIONS AND FINANCIAL CONDITION. On July 23, 2026, Newmont Corporation, a Delaware corporation, issued a news release announcing its results and related information for its second quarter ended June 30, 2026. A copy of the news release is attached hereto as Exhibit 99.1 and is incorporated by reference in its entirety into this Item 2.02. The information furnished in this Item 2.02 shall not be deemed &#8220;filed&#8221; for purposes of Section 18 of the Securities Exchange Act of 1934, as amended, or otherwise subject to the liabilities of that section, nor shall such information be deemed incorporated by reference in any filing under the Securities Act of 1933, as amended, except as shall be expressly set forth by specific reference in such filing. ITEM 9.01. FINANCIAL STATEMENTS AND EXHIBITS. (d) Exhibits Exhibit Number Description of Exhibit 99.1 News Release, dated July 23, 2026, related to the Company's results and related information for the first quarter ended June 30, 2026 104 Cover Page Interactive Data File (embedded within the Inline XBRL document) SIGNATURE Pursuant to the requirements of the Securities and Exchange Act of 1934, as amended, the Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. NEWMONT CORPORATION Date: July 23, 2026 By: /s/ Brian C. Tabolt Brian C. Tabolt Executive Vice President, Chief Financial Officer",
+          "exhibits": [
+            {
+              "type": "EX-99.1",
+              "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000034/newmontq22026earningsrelea.htm",
+              "textLength": 108852,
+              "truncated": true,
+              "text": "EX-99.1\n2\nnewmontq22026earningsrelea.htm\nEX-99.1\n\n\n\n\nDocument Exhibit 99.1 NYSE&#58; NEM, ASX&#58; NEM, PNGX&#58; NEM Newmont Reports Robust Second Quarter 2026 Results&#59; Remains on Track to Achieve Full Year Guidance DENVER, July 23, 2026 &#8211; Newmont Corporation (NYSE&#58; NEM, ASX&#58; NEM, PNGX&#58; NEM) (Newmont or the Company) today announced second quarter 2026 results and declared a dividend of $0.26 1 per share. &#34;Newmont delivered another quarter of strong operational and financial performance, producing approximately 1.3 million attributable gold ounces and generating record second quarter free cash flow of $2.2 billion, while remaining on track to achieve our full-year 2026 guidance,&#8221; said Natascha Viljoen, Newmont's President and Chief Executive Officer. &#8220;Supported by our strong balance sheet and consistent capital allocation framework, we returned $1.9 billion to shareholders through quarterly dividends and ongoing share repurchases executed since our last earnings call, while continuing to invest in the long-term strength of our business.&#8221; Q2 2026 Results &#9642; On track to meet Newmont's full year 2026 production guidance 2 of 5.3 million attributable gold ounces&#59; produced 1.3 million attributable gold ounces, as well as 7 million ounces of silver and 17 thousand tonnes of copper, primarily from Newmont's managed operations &#9642; Gold by-product Costs Applicable to Sales (CAS) was $1,043 per ounce and All-In Sustaining Costs (AISC) was $1,621 per ounce 3 , with year-to-date costs tracking well below Newmont's full year cost guidance 2 &#9642; Reported Net Income of $2.2 billion, Adjusted Net Income (ANI) 3 of $2.2 billion or $2.10 per diluted share, and Adjusted EBITDA 3 of $3.8 billion &#9642; Generated $2.9 billion of cash from operating activities, net of working capital impacts of $90 million&#59; reported record second quarter Free Cash Flow 3 of $2.2 billion &#9642; Delivered $1.9 billion of shareholder returns through share repurchases and dividend payments since the last earnings call 4 &#59; declared a dividend of $0.26 per share of common stock for the second quarter of 2026 &#9642; Through the date of filing, Newmont has repurchased $1.7 billion of common stock since the last earnings call 4 &#59; $4.3 billion remains under the current authorized program of $6 billion 5 &#9642; Since February 2024, Newmont has reduced its share count by more than 100 million shares, or approximately 9 percent of shares outstanding, increasing shareholders' exposure to the free cash flow generated by its portfolio and creating a pathway for per-share dividend growth over time &#9642; Ended the quarter with $9.0 billion of cash and $13.0 billion in total liquidity 6 , with a net cash position of $3.4 billion 3 &#9642; Announced key executive appointments from Newmont's internal talent pipeline, positioning for the next phase of delivery and creation of long-term shareholder value &#9642; Received key regulatory approvals from the Province of British Columbia for the Red Chris Block Cave project, including an amended Environmental Assessment Certificate achieved through a consent-based process with the Tahltan Nation, as well as an amended Mines Act permit, marking a significant milestone in stage-gating as the project advances toward a final investment decision &#9642; Published 22 nd Annual Sustainability Report and 5 th Annual Taxes &#38; Royalties Contribution Report, outlining Newmont's sustainability performance and socio-economic contributions in 2025 1 Newmont's Board of Directors declared a dividend of $0.26 per share of common stock for the second quarter of 2026, payable on September 28, 2026 to holders of record at the close of business on September 3, 2026. 2 See discussion of guidance and cautionary statement at the end of this release regarding forward-looking statements. 3 Non-GAAP metrics&#59; see reconciliations at the end of this release. 4 Includes $1.7 billion of share repurchases since April 23, 2026, including over $600 million of share repurchases in July 2026. 5 The share repurchase program will be executed at the Company's discretion. The share repurchase program permits shares to be repurchased in a variety of methods, has no time limit and may be suspended or discontinued at any time. See cautionary statement regarding forward-looking statements at end of this release. 6 Total liquidity as of June 30, 2026 includes $4.0 billion available on a revolving credit facility. NEWMONT SECOND QUARTER 2026 RESULTS &#124; NEWS RELEASE 1 Delivering on Newmont's Consistent Capital Allocation Framework Newmont's consistent capital allocation framework is designed to be sustainable through the commodity and investment cycles while maximizing total return of capital to shareholders, maintaining a flexible and resilient balance sheet, and focusing on high-return capital investments for long-term value creation. The capital allocation uses below are presented in order of priority. 1 Newmont is consistently delivering on these priorities, supported by the robust free cash flow generated to date in 2026. Ongoing Sustaining Capital Investment in World-Class Portfolio Newmont expects to spend $1.95 billion in 2026 in sustaining capital through targeted investments in critical infrastructure, including tailings solutions, as detailed in the '2026 Guidance Expectations' section below. In the first half of 2026, Newmont has invested $819 million of sustaining capital, with full-year 2026 guidance remaining unchanged. 2 Sustainable Through the Cycle Cash Dividend Newmont is committed to returning capital to shareholders through a sustainable cash dividend of $1.1 billion per year. Central to this framework is a dividend structured to grow on a per share basis without increasing Newmont's financial commitment, as share repurchases executed through the cycle permanently lower the outstanding share count. The annual total per share dividend target will be calculated annually in February based on the current number of shares issued and outstanding. The dividend payment will be divided into four equal payments rounded up to the nearest $0.01, to be paid out on a quarterly basis, subject to quarterly approval by Newmont's Board of Directors 1 . In line with this commitment, a dividend of $0.26 per share for the second quarter of 2026 has been declared payable on September 28, 2026, to holders of record of such common stock at the close of business on September 3, 2026. This equates to an indicated total annualized dividend of $1.04 per share, with continued per share dividend increases expected as share repurchases continue. Disciplined Approach to Development Capital Reinvestment Newmont expects to invest $1.4 billion of development capital in 2026 as it advances the highest-return free cash flow generative projects, while continuing to study, evaluate and define the future growth profile of its portfolio. In the first half of 2026, Newmont invested $524 million in its current development projects, with full-year 2026 guidance remaining unchanged. 2 Maintaining an Optimized Capital Structure Through the Cycle Newmont is focused on maintaining a resilient balance sheet, anchored by a $1 billion net cash target 3 , with flexibility of plus or minus $2 billion depending on market conditions. During strong commodity price environments, Newmont intends to further optimize its balance sheet by actively managing gross debt, while maintaining a minimum cash balance of $5 billion through the cycle. Newmont ended the second quarter of 2026 with a cash balance of $9 billion and a net cash balance of $3.4 billion 3 . Ratable Share Repurchase Program Since the last earnings call, Newmont executed $1.7 billion of share repurchases under the current repurchase authorization of $6.0 billion. Newmont intends to request additional approval from its Board of Directors as the current authorization approaches completion, consistent with the Company's disciplined and repeatable approach to returning excess cash to shareholders. 1 See cautionary statement at the end of this release. The Capital Allocation Framework is provided for illustrative purposes and remains non-binding. Guidance expectations, including capital allocation uses, future dividends, debt management and share repurchases, are forward-looking statements. An annualized dividend has not been declared by the Board of Directors. 2 Sustaining and development capital guidance and spend to date excludes capitalized interest. 3 Net cash balance is Cash and cash equivalents less Debt and Lease and other financing obligations as presented on the Consolidated Balance Sheets. Net cash balance will change based on Net cash provided by operating activities , Additions to property, plant and mine development , dividends paid to common shareholders, repayment of debt principal, and other investing and financing activities. Refer to the Net Debt reconciliation below in the Non-GAAP Financial Measures schedules in this release. NEWMONT SECOND QUARTER 2026 RESULTS &#124; NEWS RELEASE 2 Summary of Results 2025 2026 Q1 Q2 Q3 Q4 FY Q1 Q2 YTD Average realized gold price ($&#47;oz) $ 2,944 $ 3,320 $ 3,539 $ 4,216 $ 3,498 $ 4,900 $ 4,414 $ 4,661 Attributable gold production (Moz) (1) 1.54 1.48 1.42 1.45 5.89 1.30 1.29 2.59 Total CAS ($M) (2) $ 2,106 $ 2,001 $ 1,951 $ 2,027 $ 8,085 $ 1,937 $ 2,088 $ 4,025 Gold By-Product CAS ($&#47;oz) (2)(3) $ 930 $ 917 $ 831 $ 738 $ 855 $ 541 $ 1,043 $ 788 Gold Co-Product CAS ($&#47;oz) (2)(3) $ 1,227 $ 1,215 $ 1,185 $ 1,166 $ 1,199 $ 1,307 $ 1,463 $ 1,384 Gold By-Product AISC ($&#47;oz) (3) $ 1,447 $ 1,375 $ 1,303 $ 1,302 $ 1,358 $ 1,029 $ 1,621 $ 1,321 Gold Co-Product AISC ($&#47;oz) (3) $ 1,651 $ 1,593 $ 1,566 $ 1,620 $ 1,609 $ 1,709 $ 1,938 $ 1,822 Net income (loss) attributable to Newmont stockholders ($M) $ 1,891 $ 2,061 $ 1,832 $ 1,301 $ 7,085 $ 3,262 $ 2,202 $ 5,464 Net income (loss) attributable to Newmont stockholders per share ($&#47;diluted share) $ 1.68 $ 1.85 $ 1.67 $ 1.19 $ 6.39 $ 3.00 $ 2.06 $ 5.07 Adjusted net income ($M) (4) $ 1,404 $ 1,594 $ 1,883 $ 2,753 $ 7,634 $ 3,156 $ 2,246 $ 5,402 Adjusted net income per share ($&#47;diluted share) (4) $ 1.25 $ 1.43 $ 1.71 $ 2.52 $ 6.89 $ 2.90 $ 2.10 $ 5.01 Adjusted EBITDA ($M) (4) $ 2,629 $ 2,997 $ 3,309 $ 4,545 $ 13,480 $ 5,154 $ 3,757 $ 8,911 Cash from operations before working capital ($M) (5) $ 2,172 $ 2,228 $ 2,584 $ 3,560 $ 10,544 $ 3,987 $ 3,014 $ 7,001 Net cash from operating activities ($M) $ 2,031 $ 2,384 $ 2,298 $ 3,621 $ 10,334 $ 3,785 $ 2,924 $ 6,709 Capital expenditures ($M) (6) $ 826 $ 674 $ 727 $ 808 $ 3,035 $ 641 $ 719 $ 1,360 Free cash flow ($M) (7) $ 1,205 $ 1,710 $ 1,571 $ 2,813 $ 7,299 $ 3,144 $ 2,205 $ 5,349 Second Quarter 2026 Production and Financial Summary Attr ibutable gold produ ction 1 decreased 1 percent to 1,293 thousand ounces from the prior quarter, driven by lower production at Cadia as a result of the impact of the seismic events during the quarter and lower production at Ahafo South, Pe&#241;asquito and Yanacocha as a result of lower grade from planned mine sequencing. These decreases were partially offset by increased production at Lihir and Boddington, as well as ounces delivered from the Pueblo Viejo joint venture. Operations at Cadia returned to normal levels as of mid-June after recovery from the seismic events. Consolidated gold sales were 1,195 thousand ounces for the quarter. Copper production decreased 43 percent to 17 thousand tonnes compared to the prior quarter, driven by the impact of the seismic events at Cadia. Silver production decreased 22 percent to 7 million ounces, lead production decreased 33 percent to 18 thousand tonnes and zinc production decreased 35 percent to 40 thousand tonnes compared to the prior quarter, driven by lower co-product grade at Pe&#241;asquito. Average realized gold price was $4,414 per ounce, a decrease of $486 per ounce from the prior quarter. Average realized gold price includes $4,468 per ounce of gross price received, an unfavorable impact of $51 per ounce of mark-to-market on provisionally-priced sales and reductions of $3 per ounce for treatment and refining charges. Costs Applicable to Sales (CAS) 2 allocated to gold totaled $1.7 billion for the quarter, with an additional $339 million allocated to co-product metals. Gold by-product CAS per ounce 3 increased 93 percent to $1,043 for the quarter primarily driven by lower gold and co-product volumes, as well as lower silver pricing. CAS was also impacted by a full quarter of the increased royalties in Ghana and higher diesel prices. These increases were partially offset by higher copper pricing. Gold co-product CAS per ounce 3 was $1,463. NEWMONT SECOND QUARTER 2026 RESULTS &#124; NEWS RELEASE 3 Gold by-product AISC per ounce 3 increased 58 percent to $1,621 for the quarter. Building from CAS per ounce, the increase was primarily due to higher sustaining capital and other expense, primarily related to incremental costs incurred at Cadia during the downtime after the seismic event in April. Gold co-product AISC per ounce 3 was $1,938. Net income attributable to Newmont stockholders was $2.2 billion or $2.06 per diluted share, a decrease of $1.1 billion from the prior quarter. This decrease was primarily driven by lower revenue due to lower realized gold and silver prices, partially offset by a decrease of $452 million in income and mining tax expense. Adjusted net income 4 for the quarter was $2.2 billion or $2.10 per diluted share, compared to $3.2 billion or $2.90 per diluted share in the prior quarter. Primary adjustments to second quarter net income include a net loss on the fair value of investments and options of $111 million and restructuring and severance charges of $12 million. Consolidated cash from operations before working capital 5 decreased 24 percent from the prior quarter to $3.0 billion primarily due to lower revenue from lower realized gold and silver prices and slightly higher CAS. Consolidated net cash from operating activities decreased 23 percent from the prior quarter to $2.9 billion primarily due to lower consolidated cash from operations before working capital. Working capital was a net use of cash of $90 million in the second quarter, reflecting continued cash spend for previously accrued reclamation activities of $249 million, normal course inventory and stockpile builds of $131 million, and a change in accrued tax liabilities of $116 million. These impacts were partially offset by favorable accounts receivable movements of $461 million, primarily at Pe&#241;asquito and Cadia, and an $84 million beneficial change to accounts payable. Income and mining cash tax paid decreased 15 percent from the prior quarter to $1.1 billion due to lower net income attributable to Newmont shareholders and the timing of annual tax payments accrued in 2025. Free cash flow 7 decreased 30 percent from the prior quarter to $2.2 billion primarily due to a decrease in net cash provided by operating activities and higher capital investment, partially offset by a lower net unfavorable working capital impact in the current quarter. Balance sheet and liquidity remained strong in the second quarter, ending with $9.0 billion of cash and cash equivalents, with $13.0 billion of total liquidity&#59; ended the quarter in a net cash position of $3.4 billion . 8 Non-Managed Joint Venture and Equity Method Investments 9 Nevada Gold Mines (NGM) attributable gold production increased 2 percent to 240 thousand ounces, with a 15 percent increase in CAS per ounce to $1,473 per ounce. 3 AISC per ounce increased 13 percent from the prior quarter to $1,805 per ounce. 3 Pueblo Viejo attributable gold production increased 37 percent to 74 thousand ounces compared to the prior quarter. Cash distributions received for the Company's equity method investment in Pueblo Viejo totaled $100 million in the second quarter. Capital contributions of $32 million were made during the quarter related to the expansion project at Pueblo Viejo. Fruta del Norte attributable gold production is reported on a quarter lag. Production reported in the second quarter of 2026 of 38 thousand ounces was consistent with the prior quarter. Cash distributions received from the Company's equity method investment in Fruta del Norte were $93 million for the second quarter. 1 Attributable gold production includes ounces from the Company's equity method investment in Pueblo Viejo (40%) and in Lundin Gold (32%). 2 Consolidated Costs applicable to sales (CAS) excludes Depreciation and amortization and Reclamation and remediation . 3 Non-GAAP measure. See end of this release for reconciliation to Costs applicable to sales . 4 Non-GAAP measure. See end of this release for reconciliation to Net income (loss) attributable to Newmont stockholders . 5 Cash from operations before working capital is a non-GAAP metric with the most directly comparable GAAP financial metric being to Net cash provided by (used in) operating activities , as shown reconciled in the Condensed Consolidated Statements of Cash Flows. 6 Capital expenditures refers to Additions to property plant and mine development from the Condensed Consolidated Statements of Cash Flows, inclusive of capitalized interest. 7 Non-GAAP measure. See end of this release for reconciliation to Net cash provided by operating activities . 8 Non-GAAP measure. See end of this release for reconciliation. 9 Newmont has a 38.5% interest in Nevada Gold Mines, which is accounted for using the proportionate consolidation method. In addition, Newmont has a 40% interest in Pueblo Viejo, which is accounted for as an equity method investment, as well as a 32% interest in Lundin Gold, who wholly owns and operates the Fruta del Norte mine, which is accounted for as an equity method investment on a quarter lag. NEWMONT SECOND QUARTER 2026 RESULTS &#124; NEWS RELEASE 4 2026 Guidance Expectations (+&#47;-5%) Newmont remains on track to meet its previously published 2026 guidance. For more details, refer to the Company's Fourth Quarter 2025 Earnings and 2026 Guidance press release, issued on February 19, 2026, and available on Newmont.com. Please see the cautionary statement and footnotes for additional information. Guidance Metric (+&#47;-5%) (1) 2026E Attributable Gold Production (koz) Total Newmont Attributable Gold Production 5,260 Gold By-Product CAS ($&#47;oz) (2) Total Newmont Gold By-Product CAS ($&#47;oz) (2) $1,055 Gold By-Product AISC ($&#47;oz) (2) Total Newmont Gold By-Product AISC ($&#47;oz) (2) $1,680 Sustaining Capital ($M) Total Newmont Sustaining Capital (3) $1,950 Development Capital ($M) Total Newmont Development Capital (3) $1,400 Co-Product Production Copper Production (ktonne) 102 Silver Production (Moz) 32 Lead Production (ktonne) 90 Zinc Production (ktonne) 220 Consolidated Expenses Exploration &#38; Advanced Projects ($M) $525 General &#38; Administrative ($M) $375 Interest Expense ($M) (4) $175 Depreciation &#38; Amortization ($M) $2,815 Reclamation and Remediation Accretion ($M) $385 Adjusted Tax Rate (5) 33% Capitalized Interest ($M) $175 1 2026 guidance projections are considered forward-looking statements and represent management's good faith estimates or expectations of future production results as of February 19, 2026. Guidance is based upon certain assumptions, including, but not limited to, metal prices, oil prices, certain exchange rates and other assumptions. Production, CAS, AISC and capital estimates exclude projects that have not yet been approved. The potential impact on inventory valuation as a result of lower prices, input costs, and project decisions are not included as part of this Guidance. Assumptions used for purposes of Guidance may prove to be incorrect and actual results may differ from those anticipated, including variation beyond a +&#47;-5% range. See cautionary statement at the end of this release. 2 Presented o"
+            }
+          ],
+          "problems": []
+        }
+      ],
+      "failed": [],
+      "skipped": []
+    }
+  },
+  "xbrlTrend": {
+    "revenue": {
+      "tag": "Revenues",
+      "points": [
+        {
+          "start": "2016-01-01",
+          "end": "2016-12-31",
+          "val": 6711000000,
+          "accn": "0001558370-17-000729",
+          "fy": 2016,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2017-02-21",
+          "frame": "CY2016"
+        },
+        {
+          "start": "2015-01-01",
+          "end": "2015-12-31",
+          "val": 6085000000,
+          "accn": "0001558370-17-000729",
+          "fy": 2016,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2017-02-21",
+          "frame": "CY2015"
+        },
+        {
+          "start": "2015-01-01",
+          "end": "2015-12-31",
+          "val": 7729000000,
+          "accn": "0001558370-16-003258",
+          "fy": 2015,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2016-02-17"
+        },
+        {
+          "start": "2014-01-01",
+          "end": "2014-12-31",
+          "val": 6819000000,
+          "accn": "0001558370-17-000729",
+          "fy": 2016,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2017-02-21",
+          "frame": "CY2014"
+        },
+        {
+          "start": "2014-01-01",
+          "end": "2014-12-31",
+          "val": 7292000000,
+          "accn": "0001558370-16-003258",
+          "fy": 2015,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2016-02-17"
+        },
+        {
+          "start": "2014-01-01",
+          "end": "2014-12-31",
+          "val": 7292000000,
+          "accn": "0001564590-15-000777",
+          "fy": 2014,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2015-02-20"
+        },
+        {
+          "start": "2013-01-01",
+          "end": "2013-12-31",
+          "val": 8414000000,
+          "accn": "0001558370-16-003258",
+          "fy": 2015,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2016-02-17",
+          "frame": "CY2013"
+        },
+        {
+          "start": "2013-01-01",
+          "end": "2013-12-31",
+          "val": 8414000000,
+          "accn": "0001564590-15-000777",
+          "fy": 2014,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2015-02-20"
+        }
+      ]
+    },
+    "eps": {
+      "tag": "EarningsPerShareDiluted",
+      "points": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-09-30",
+          "val": 2.35,
+          "accn": "0001164727-26-000043",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "frame": "CY2026Q3"
+        },
+        {
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "val": 7.43,
+          "accn": "0001164727-26-000043",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-10-22"
+        },
+        {
+          "start": "2026-04-01",
+          "end": "2026-06-30",
+          "val": 2.06,
+          "accn": "0001164727-26-000036",
+          "fy": 2026,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-07-23",
+          "frame": "CY2026Q2"
+        },
+        {
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "val": 5.07,
+          "accn": "0001164727-26-000036",
+          "fy": 2026,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-07-23"
+        },
+        {
+          "start": "2026-01-01",
+          "end": "2026-03-31",
+          "val": 3,
+          "accn": "0001164727-26-000019",
+          "fy": 2026,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2026-04-23",
+          "frame": "CY2026Q1"
+        },
+        {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "val": 6.39,
+          "accn": "0001164727-26-000010",
+          "fy": 2025,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-02-19",
+          "frame": "CY2025"
+        },
+        {
+          "start": "2025-07-01",
+          "end": "2025-09-30",
+          "val": 1.67,
+          "accn": "0001164727-26-000043",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "frame": "CY2025Q3"
+        },
+        {
+          "start": "2025-07-01",
+          "end": "2025-09-30",
+          "val": 1.67,
+          "accn": "0001164727-25-000046",
+          "fy": 2025,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2025-10-23"
+        }
+      ]
+    },
+    "netIncome": {
+      "tag": "NetIncomeLoss",
+      "points": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-09-30",
+          "val": 2475000000,
+          "accn": "0001164727-26-000043",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "frame": "CY2026Q3"
+        },
+        {
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "val": 7939000000,
+          "accn": "0001164727-26-000043",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-10-22"
+        },
+        {
+          "start": "2026-04-01",
+          "end": "2026-06-30",
+          "val": 2202000000,
+          "accn": "0001164727-26-000036",
+          "fy": 2026,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-07-23",
+          "frame": "CY2026Q2"
+        },
+        {
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "val": 5464000000,
+          "accn": "0001164727-26-000036",
+          "fy": 2026,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-07-23"
+        },
+        {
+          "start": "2026-01-01",
+          "end": "2026-03-31",
+          "val": 3262000000,
+          "accn": "0001164727-26-000019",
+          "fy": 2026,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2026-04-23",
+          "frame": "CY2026Q1"
+        },
+        {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "val": 7085000000,
+          "accn": "0001164727-26-000010",
+          "fy": 2025,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-02-19",
+          "frame": "CY2025"
+        },
+        {
+          "start": "2025-07-01",
+          "end": "2025-09-30",
+          "val": 1832000000,
+          "accn": "0001164727-26-000043",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "frame": "CY2025Q3"
+        },
+        {
+          "start": "2025-07-01",
+          "end": "2025-09-30",
+          "val": 1832000000,
+          "accn": "0001164727-25-000046",
+          "fy": 2025,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2025-10-23"
+        }
+      ]
+    },
+    "operatingIncome": {
+      "tag": null,
+      "points": []
+    }
+  },
+  "companyMetrics": {
+    "ticker": "NEM",
+    "name": "NEWMONT Corp /DE/",
+    "sector": "Gold and Silver Ores",
+    "pe": 12.19,
+    "pb": 3.07,
+    "ret3m": -11.0763,
+    "ret6m": 14.8235,
+    "ret1y": 2.0798,
+    "pctBelow52wHigh": 22.42,
+    "evEbitda": 6.6746,
+    "fcfYield": null,
+    "netDebtEbitda": null,
+    "peg": 0.103,
+    "roe": 19.86,
+    "debtEquity": 0.143,
+    "roic": null,
+    "fcfConversion": null,
+    "basicShareChange": -3.4904,
+    "revenueGrowth": 21.34,
+    "epsGrowth": 118.84,
+    "fcfGrowth": null,
+    "operatingMargin": null,
+    "marginTrend": null,
+    "sentiment": 0.571,
+    "analyst": 78,
+    "beta": 0.5444091
+  },
+  "cachedNews": {
+    "headlines": [
+      {
+        "title": "Can Seabee Fuel SSR Mining's Production Upside in the Quarters Ahead?",
+        "url": "https://finnhub.io/api/news?id=04ceb1869d31647789769121693b18cc2246e2e9d772aa7738914531ae98093e",
+        "source": "Yahoo",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "Gold's Worst Year Since 2013: What History Says Happens When the Fed Stops Hiking",
+        "url": "https://finnhub.io/api/news?id=791ac89d049f5bd4820c4059670f9b6b8f0314963f423e5a6187a37b81d302da",
+        "source": "Benzinga",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "Stanley Druckenmiller and 3 Other Big Funds Bought Barrick Mining. It’s 35% Below Its High. Bargain or Trap?",
+        "url": "https://finnhub.io/api/news?id=883ad354933f5b26bc0d2f01c70f886296da2e2d0323830d1953a342d230b718",
+        "source": "Yahoo",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "Gold Prices Today: What Investors Need to Know About Gold’s Latest Move",
+        "url": "https://finnhub.io/api/news?id=79c8b3acfcb3d02bfd8bdbf4b1ec6f78bdc66a420465a2afe520bc32ee5af5b4",
+        "source": "Yahoo",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "Gold Hit a Record Near $5,600 in January and Has Fallen by About a Third Since. These 2 ETFs Let a Retiree Own a Little Without a Safe",
+        "url": "https://finnhub.io/api/news?id=9cb6987e8151c73630e88fae8ce3a650874fd584fa6fe9ac00da497b0cd74086",
+        "source": "Yahoo",
+        "date": "2026-12-27"
+      },
+      {
+        "title": "Newmont (NEM) Could Be 63% Overvalued On Gold Price Rebound And Margin Debate",
+        "url": "https://finnhub.io/api/news?id=ea22082a75fca43b7bbe7fd4e5430ba86e9d84d96a247c594baab9eadc013631",
+        "source": "Yahoo",
+        "date": "2026-12-25"
+      }
+    ],
+    "cachedAt": "2026-12-29T18:24:31.514Z"
+  }
+}

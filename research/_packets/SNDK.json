@@ -1,0 +1,811 @@
+{
+  "ticker": "SNDK",
+  "entityName": "Sandisk Corp",
+  "cik": "0002023554",
+  "generatedAt": "2026-12-30T18:07:40.190Z",
+  "filings": {
+    "10-Q": {
+      "meta": {
+        "form": "10-Q",
+        "filingDate": "2026-10-30",
+        "reportDate": "2026-10-02",
+        "accessionNumber": "0001628280-26-068601",
+        "primaryDocument": "sndk-20261002.htm",
+        "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm",
+        "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/"
+      },
+      "textLength": 159666,
+      "mda": {
+        "located": true,
+        "label": "MD&A",
+        "matchedHeading": "MANAGEMENT'S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+        "text": "Management's Discussion and Analysis of Financial Condition and Results of Operations The following discussion and analysis contains forward-looking statements within the meaning of the federal securities laws and should be read in conjunction with the disclosures we make concerning risks and other factors that may affect our business and operating results. You should read this information in conjunction with the unaudited Condensed Consolidated Financial Statements and the notes thereto included in this Quarterly Report on Form 10-Q and the audited Consolidated Financial Statements and notes thereto for the fiscal year ended July 3, 2026, included in our Annual Report on Form 10-K. See also &#8220;Forward-Looking Statements&#8221; immediately prior to Part I, Item 1 in this Quarterly Report on Form 10-Q. Unless otherwise indicated or the context requires, references herein to specific years and quarters are to our fiscal years and fiscal quarters. As used herein, the terms &#8220;we,&#8221; &#8220;us,&#8221; &#8220;our,&#8221; and the &#8220;Company&#8221; refer to Sandisk Corporation and its subsidiaries. Our Business Sandisk is a leading global semiconductor memory company with more than 30 years of innovation in NAND flash technology. We are a vertically integrated solutions provider with ownership of chip-level design and IP, front and back-end manufacturing, as well as systems engineering and design. With a differentiated innovation engine driving advancements in storage and semiconductor technologies, our broad and ever-expanding portfolio delivers powerful flash storage solutions for artificial intelligence (&#8220;AI&#8221;) workloads in datacenters, edge devices, and consumer applications. Our technologies enable everyone from students, gamers, and home offices to the largest enterprises and public clouds to produce, analyze, and store data. Our solutions include a broad range of solid-state drives, embedded products, removable cards, universal serial bus drives and wafers and components. Our broad portfolio of technology and products addresses multiple end markets of &#8220;Datacenter&#8221;, &#8220;Edge&#8221;, and &#8220;Consumer.&#8221; Datacenter represents a large and growing end market comprised primarily of products for public or private cloud environments and enterprise customers. Through the Edge end market, we provide our original equipment manufacturers (&#8220;OEMs&#8221;) and channel customers a broad array of high-performance flash solutions across personal computer, mobile, gaming, automotive, physical AI, at-home entertainment, and industrial spaces. The Consumer end market is highlighted by our broad range of retail and other end-user products, which capitalize on the strength of our product brand recognition and vast presence around the world. The Company's fiscal year ends on the Friday nearest to June 30 and typically consists of 52 weeks. Approximately every five to six years, we report a 53-week fiscal year to align the fiscal year with the foregoing policy. Fiscal year 2026, which ended on July 3, 2026 was comprised of 53 weeks, with the first fiscal quarter consisting of 14 weeks. Fiscal year 2027 will be comprised of 52 weeks and will end on July 2, 2027, with each fiscal quarter consisting of 13 weeks. Unless otherwise indicated or the context requires, references herein to specific years and quarters are to fiscal years and fiscal quarters, and references to financial information are on a condensed consolidated basis. The Separation On October 30, 2023, Western Digital Corporation (&#8220;WDC&#8221;) announced that its board of directors (the &#8220;WDC Board of Directors&#8221;) authorized WDC management to pursue a plan to separate the Company into an independent public company (the &#8220;separation&#8221; or the &#8220;spin-off&#8221;). The separation received final approval by the WDC Board of Directors and was completed on February 21, 2025. Prior to February 21, 2025, the Company was wholly owned by WDC. On February 21, 2025, WDC executed the spin-off of the Company through WDC's pro rata distribution of 116,035,464, or 80.1%, of the Company's outstanding shares of common stock to holders of WDC's common stock. Following the distribution, the Company became an independent publicly listed company, and on February 24, 2025, the Company began trading under the stock symbol &#8220;SNDK&#8221; on Nasdaq. Each WDC stockholder received one-third (1/3) of one share of the Company's common stock for each share of WDC's common stock held by such WDC stockholder as of February 12, 2025, the record date of the distribution, and WDC retained ownership of 19.9%, of the outstanding shares of the Company's common stock. As of July 3, 2026, WDC has sold or exchanged all of such shares of the Company's common stock. Financing Activities As discussed in Part I, Item 1, Note 8, Debt of the Notes to the Condensed Consolidated Financial Statements included in this Quarterly Report on Form 10-Q, on February 21, 2025 , the Company entered into a loan agreement comprised of a seven-year Term Loan B facility in an aggregate principal amount of $2.0 billion (the &#8220;Term Loan Facility&#8221;) and a five-year revolving credit facility (the &#8220;Revolving Credit Facility&#8221;) in an aggregate principal amount of $1.5 billion, including up to $150 million for letters of credit. 32 Table of Contents On February 21, 2025 , the Company borrowed $2.0 billion under its Term Loan Facility. The Company used a portion of the proceeds of the borrowing to make a net distribution payment of $1.5 billion to WDC , with the remainder to be used for general corporate purposes of the Company. The proceeds of the Revolving Credit Facility may be used by the Company for working capital and general corpor ate purposes. On March 4, 2026, the Company settled in full the remaining outstanding principal amounts of the Term Loan Facility, plus accrued interest, using cash on hand. In connection with the early settlement of the Term Loan Facility, the Company recognized a loss on debt extinguishment resulting from the write-off of the remaining unamortized issuance costs. On September 9, 2026 , the Company entered into Amendment No. 1 (&#8220;Amendment No. 1&#8221;) to its Revolving Credit Facility, originally dated February 21, 2025. Amendment No. 1 modifies certain interest rate provisions and extends the maturity date from February 21, 2030 to September 9, 2031. Borrowings under the Revolving Credit Facility, for U.S. dollar borrowings, will bear interest, at the Company's option, at (x) the Adjusted Term Secured Overnight Financing Rate (&#8220;SOFR&#8221;) or Adjusted Daily Simple SOFR (as defined in the Loan Agreement), plus an interest rate margin of 1.375% per annum (subject to step-ups and step-downs based on the Company's Net Leverage Ratio (as defined in the Loan Agreement) or the corporate family ratings of the Company), or (y) a base rate plus an interest rate margin of 0.375% per annum (subject to step-ups and step-downs based on the Company's Net Leverage Ratio (as defined in the Loan Agreement) or the corporate family ratings of the Company). The Company will pay a commitment fee of 0.175% per annum (subject to step-ups and step-downs based on the Company's Net Leverage Ratio (as defined in the Loan Agreement) or the corporate family ratings of the Company) on undrawn revolving commitments under the Revolving Credit Facility. The Revolving Credit Facility will also provide for borrowings in Euros, Yen and additional currencies agreed to by the lenders under the Revolving Credit Facility. At the maturity of the Revolving Credit Facility the commitments thereunder shall be terminated and will not have any amortization. As of October 2, 2026, there were no amounts outstanding under the Revolving Credit Facility. Operational Update In the first quarter, we continued to observe that the rapid growth of AI infrastructure is driving demand for high-performance storage products, and AI adoption is driving the need for NAND storage to support these workloads, leading to increased revenues when compared to prior periods. The current environment and market demand have led to pricing and product mix shifts, including strategic decisions about how we allocate products to customers across the end markets we serve. These shifts have positively impacted our business, and we expect these favorable pricing trends and product mix shifts to have a positive impact on our revenue and cash flows from operations. We expect AI-driven demand to persist through calendar year 2027 and beyond. Accordingly, we expect to invest in, and allocate resources to, high-value opportunities for both the short-term and long-term benefit of our customers and us. Commencing in the second half of fiscal year 2026, we entered into long-term agreements, which we also refer to as New Business Models, or &#8220;NBMs,&#8221; with several Datacenter and Edge customers. These agreements generally commit us to deliver, and our customers to purchase, a stated volume of products, mostly over multi-year periods. The agreements include pricing mechanisms consisting of fixed and variable components and are supported by financial guarantees that are intended to provide additional protection in the event a customer does not satisfy their contractual purchase obligations. As NBMs are expected to become our predominant way of doing business, we believe that this business model will contribute to greater predictability of revenue, support production planning, and enhance supply assurance for our customers. While these agreements do not eliminate the risks associated with customer demand, market conditions, or operational execution, we believe they reduce certain elements of industry cyclicality and support our long-term strategic and financial objectives. There are pending and ongoing investigations initiated by the United States under Section 232 of the Trade Expansion Act of 1962 and Section 301 of the Trade Act of 1974 that may impact tariff rates for our products. Currently, the majority of our products sold in the U.S. are exempt from tariffs, but additional tariff increases, or the loss of applicable exemptions, would increase the cost of goods sold for our products sold in the U.S., which could negatively impact our margins and financial performance. Increases in the price of our products in response to increased costs may adversely impact demand for those products in the U.S., which could also negatively impact our performance and financial results. Future trade policies and regulations in the U.S. and other countries, the terms of any trade arrangements that may be negotiated between the U.S. and other countries, the scope, amount, or duration of tariffs that may be imposed by any country, and the impact of these factors on our business are uncertain and may contribute to increased costs and reduced demand for our products, each of which could harm our financial performance. We will continue to actively monitor developments impacting our business and may take additional responsive actions that we determine to be in the best interest of our business and stakeholders. 33 Table of Contents Basis of Presentation On February 21, 2025, the Company became a standalone publicly traded company, and its financial statements are now presented on a condensed consolidated basis. Prior to the separation, the Company's historical condensed consolidated financial information was derived from WDC's condensed consolidated financial statements and accounting records and prepared as if the Company existed on a standalone basis. The financial statements for all periods presented, including the historical results of the Company prior to February 21, 2025, are now referred to as &#8220;Condensed Consolidated Financial Statements&#8221; and have been prepared in accordance with U.S. generally accepted accounting principles (&#8220;GAAP&#8221;) and the policies and practices that are generally accepted in the industry in which it operates. The following discussion reflects the Company's financial condition and results of operations as set forth in the unaudited Condensed Consolidated Financial Statements included in this Quarterly Report on Form 10-Q. 34 Table of Contents Results of Operations Overview The following table sets forth, for the periods presented, selected summary information from our Condensed Consolidated Statements of Operations by U.S. dollars and percentage of net revenue (1) : Three Months Ended October 2, 2026 October 3, 2025 $ Change % Change (in millions, except percentages) Revenue, net $ 11,031 100.0 % $ 2,308 100.0 % $ 8,723 378 % Cost of revenue 1,653 15.0 1,621 70.2 32 2 Gross profit 9,378 85.0 687 29.8 8,691 1265 Operating expenses: Research and development 384 3.5 316 13.7 68 22 Selling, general and administrative 214 1.9 179 7.8 35 20 Business separation costs — — 9 0.4 (9) (100) Employee termination and other — — (3) (0.1) 3 (100) Loss on business divestiture — — 10 0.4 (10) (100) Total operating expenses 598 5.4 511 22.2 87 17 Operating income 8,780 79.6 176 7.6 8,604 4889 Interest and other income (expense), net: Gain on equity securities, net 513 4.7 — — 513 100 Interest income 51 0.5 16 0.7 35 219 Interest expense (2) — (40) (1.7) 38 (95) Other income (expense), net (23) (0.2) (28) (1.2) 5 (18) Total interest and other income (expense), net 539 4.9 (52) (2.2) 591 (1137) Income before taxes 9,319 84.5 124 5.4 9,195 7415 Income tax expense 1,218 11.0 12 0.5 1,206 10050 Net income $ 8,101 73.5 $ 112 4.9 $ 7,989 7133 (1) Percentage may not total due to rounding. The following table sets forth, for the periods presented, summary information regarding our disaggregated revenue: Three Months Ended October 2, 2026 October 3, 2025 (in millions) Revenue by end market: Datacenter $ 4,802 $ 269 Edge 5,832 1,387 Consumer 397 652 Total revenue $ 11,031 $ 2,308 Revenue by geography: Asia $ 7,216 $ 1,515 Americas 3,257 406 Europe, Middle East and Africa 558 387 Total revenue $ 11,031 $ 2,308 35 Table of Contents Net Revenue Net revenue increased 378%, or $8.7 billion, in the three months ended October 2, 2026 compared to the three months ended October 3, 2025, primarily due to a 1,685% increase in Datacenter revenue and a 320% increase in Edge revenue, which was partially offset by a 39% decrease in Consumer revenue. Total products sold increased by almost 10% on an exabyte basis. Datacenter revenue increased by 1,685% , or $4.5 billion , in the three months ended October 2, 2026 compared to the three months ended October 3, 2025 , primarily due to higher sales and higher pricing. Total products sold increased by almost 330% on an exabyte basis. Revenue per gigabyte increased by almost 320%. Edge revenue increased 320% , or $4.4 billion , in the three months ended October 2, 2026 compared to the three months ended October 3, 2025 , primarily due to higher",
+        "charRange": [
+          108053,
+          123053
+        ]
+      },
+      "riskFactors": {
+        "located": true,
+        "label": "Risk Factors",
+        "matchedHeading": "RISK FACTORS",
+        "text": "risk factors previously described in our Annual Report on Form 10-K for the year ended July 3, 2026. These risks and uncertainties are not the only risks facing us. Additional risks and uncertainties not presently known to us or that we currently deem not material may also adversely affect our business, financial condition, results of operations or the market price of our common stock. Item 2. Unregistered Sales of Equity Securities and Use of Proceeds Repurchases of Equity Securities The following table provides information about repurchases by us of our common stock during the quarter ended October 2, 2026: Total Number of Shares Purchased Average Price Paid per Share (1) Total Number of Shares Purchased As Part of Publicly Announced Program (2) Maximum Approximate Value of Shares that May Yet be Purchased Under the Program (2)(3) (in millions) Jul. 4, 2026 &#8211; Jul. 31, 2026 — $ — — $ — Aug. 1, 2026 &#8211; Aug. 28, 2026 1,851,864 $ 1,551.37 1,851,864 $ 12,627 Aug. 29, 2026 &#8211; Oct. 2, 2026 1,298,505 $ 1,638.10 1,298,505 $ 10,500 Total for quarter ended Oct. 2, 2026 3,150,369 3,150,369 (1) Represents the average price paid per share, calculated as the total cash paid (including directly attributable commissions and fees but excluding excise tax payments) divided by the total number of shares repurchased during the period. (2) On April 30, 2026, we announced that our Board of Directors approved a share repurchase program for the repurchase of up to $6.0 billion (exclusive of fees and commissions) of our common stock and on August 5, 2026, we announced that our Board of Directors approved an additional share repurchase program for the repurchase of up to $14.0 billion (exclusive of fees and commissions) of our common stock (collectively, the &#8220;Repurchase Programs&#8221;). There is no expiration date for the Repurchase Programs. Repurchases under the Repurchase Programs may be made in the open market (including under a plan adopted pursuant to Rule 10b5-1 promulgated under the Securities Exchange Act of 1934), through privately negotiated transactions, or by other methods of acquiring shares. The amount and timing of share repurchases will depend on market conditions and other relevant factors. We expect share repurchases to be funded by operating cash flows. We may suspend or discontinue the Repurchase Programs at any time. (3) Represents the approximate remaining dollar value of shares that may yet be purchased under the Repurchase Programs. The authorized amounts under these programs are stated exclusive of directly attributable commissions and certain taxes. Accordingly, the remaining repurchase capacity shown in this column may not equal the difference between the total dollar authorization and cumulative amounts reported in the Average Price Paid per Share column. Item 5. Other Information Insider Trading Arrangements During the three months ended October 2, 2026, none of our officers (as defined in Rule 16a-1(f) of the Exchange Act) or directors adopted or terminated any trading arrangements for the purchase or sale of securities of Sandisk Corporation that are intended to satisfy the affirmative defense conditions of Rule 10b5-1(c) of the Exchange Act (&#8220;Rule 10b5-1 Plan&#8221;), other than as set forth below: &#8226; The Sandra Eng-Caulfield Revocable Trust , a revocable trust of the spouse of director Thomas Caulfield, adopted a 10b5-1 Plan on August 27, 2026 . The maximum amount of shares that may be sold before the plan expires on August 31, 2027 is up to an aggregate of 4,000 shares of the Company's common stock. 43 Table of Contents Item 6. Exhibits The exhibits listed in the Exhibit Index below are filed or furnished with, or incorporated by reference in, this Quarterly Report on Form 10-Q, as specified in the Exhibit List, including from exhibits previously filed with the Securities and Exchange Commission. EXHIBIT INDEX Exhibit Number Description 2.1 Separation and Distribution Agreement, dated as of February 21, 2025, by and between Western Digital Corporation and Sandisk Corporation (Filed as Exhibit 2.1 to the Company's Current Report on Form 8-K with the Securities and Exchange Commission on February 24, 2025)# 3.1 Amended and Restated Certificate of Incorporation of Sandisk Corporation dated as of January 28, 2025 (Filed as Exhibit 3.1 to the Company's Current Report on Form 8-K with the Securities and Exchange Commission on February 24, 2025) 3.2 Amended and Restated Bylaws of the Company (Filed as Exhibit 3.1 to the Company's Current Report on Form 8-K with the Securities and Exchange Commission on February 14, 2025) 10.1 Amendment No. 1 dated as of September 9, 2026 by and among Sandisk Corporation, Sandisk Technologies, Inc., each lender party thereto, and JPMorgan Chase Bank, N.A., as administrative agent (Filed as Exhibit 10.1 to the Company's Current Report on Form 8-K with the Securities and Exchange Commission on September 11, 2026)# 10.2 FY27 Form of Performance Stock Unit Award Agreement+&#8224; 31.1 Certification of Principal Executive Officer Pursuant to Section 302 of the Sarbanes-Oxley Act of 2002&#8224; 31.2 Certification of Principal Financial Officer Pursuant to Section 302 of the Sarbanes-Oxley Act of 2002&#8224; 32.1 Certification of Chief Executive Officer Pursuant to 18 U.S.C. Section 1350, as adopted pursuant to Section 906 of the Sarbanes-Oxley Act of 2002** 32.2 Certification of Chief Financial Officer Pursuant to 18 U.S.C. Section 1350, as adopted pursuant to Section 906 of the Sarbanes-Oxley Act of 2002** 101.INS XBRL Instance Document - the instance document does not appear in the Interactive Data File because its XBRL tags are embedded within the Inline XBRL document** 101.SCH XBRL Taxonomy Extension Schema Document** 101.CAL XBRL Taxonomy Extension Calculation Linkbase Document** 101.LAB XBRL Taxonomy Extension Label Linkbase Document** 101.PRE XBRL Taxonomy Extension Presentation Linkbase Document** 101.DEF XBRL Taxonomy Extension Definition Linkbase Document** 104 Cover Page Interactive Data File - formatted in Inline XBRL and contained in Exhibit 101** &#8224; Filed with this report. ** Furnished with this report. + This document has been identified as a management contract or compensatory plan or arrangement. # Schedules and exhibits have been omitted pursuant to Item 601(a)(5) of Regulation S-K. 44 Table of Contents",
+        "charRange": [
+          152868,
+          159278
+        ]
+      },
+      "keywordScan": {
+        "litigation": [
+          {
+            "charIndex": 152213,
+            "context": "ly affected, or are reasonably likely to materially affect, our internal control over financial reporting. 42 Table of Contents PART II. OTHER INFORMATION Item 1. Legal Proceedings There are no material legal proceedings, other than ordinary routine litigation incidental to the Company's business, to which we or any of our subsidiaries is a party or of which any of our or our subsidiaries' property is subject. Item 1A. Risk Factors We have described under the heading &#8220;Risk Factors&#8221; included in our Annual Report on Form 10-K filed with the Securities and Exchange Commission on Augus"
+          }
+        ],
+        "guidance": [
+          {
+            "charIndex": 46234,
+            "context": "ants Received by Business Entities,&#8221; which is intended to clarify the accounting treatment for government grants received by business entities. This ASU establishes the accounting for a government grant received by a business entity, including guidance for a grant related to an asset and a grant related to income. This ASU also provides guidance on recognition, measurement and presentation of government grants received by a business entity. This ASU is effective for annual reporting periods beginning after December 15, 2028, and interim reporting periods within those annual reporting per"
+          },
+          {
+            "charIndex": 46329,
+            "context": "t for government grants received by business entities. This ASU establishes the accounting for a government grant received by a business entity, including guidance for a grant related to an asset and a grant related to income. This ASU also provides guidance on recognition, measurement and presentation of government grants received by a business entity. This ASU is effective for annual reporting periods beginning after December 15, 2028, and interim reporting periods within those annual reporting periods. The Company is currently assessing the impact of this ASU in the Company's financial stat"
+          },
+          {
+            "charIndex": 46994,
+            "context": "inancial statements for the year ending June 28, 2030. In December 2025, the FASB issued ASU 2025-11, &#8220;Interim Reporting (Topic 270): Narrow-scope Improvements.&#8221; This ASU makes targeted, narrow-scope improvements to the interim reporting guidance to clarify application and to improve consistency in practice. The amendments do not change the underlying principles of interim reporting. This ASU is effective for interim reporting periods within annual reporting periods beginning after December 15, 2027, with early adoption permitted. The Company is currently assessing the impact of th"
+          }
+        ],
+        "impairment": [
+          {
+            "charIndex": 53316,
+            "context": "$ 5.0 billion, with an immaterial movement solely relating to foreign currency translation adjustment. The Company determined that its single operating segment was also its single reporting unit. Goodwill is not amortized. Instead, it is tested for impairment annually as of the beginning of the Company's fourth quarter or more frequently if events or changes in circumstances indicate that goodwill may be impaired. For the three months ended October 2, 2026 and October 3, 2025, there were no goodwill impairment charges. 14 Table of Contents SANDISK CORPORATION NOTES TO CONDENSED CONSOLIDATED F"
+          },
+          {
+            "charIndex": 53572,
+            "context": "ment annually as of the beginning of the Company's fourth quarter or more frequently if events or changes in circumstances indicate that goodwill may be impaired. For the three months ended October 2, 2026 and October 3, 2025, there were no goodwill impairment charges. 14 Table of Contents SANDISK CORPORATION NOTES TO CONDENSED CONSOLIDATED FINANCIAL STATEMENTS (Unaudited) Accounts receivable, net As of October 2, 2026 and July 3, 2026, the Company had total accounts receivable, net of $ 6.6 billion and $ 4.7 billion, respectively. Additionally, for the periods ended October 2, 2026 and July 3"
+          },
+          {
+            "charIndex": 71783,
+            "context": "ggregates its Flash Ventures' notes receivable into one class of financing receivables due to the similar ownership interest and common structure in each Flash Ventures entity. For all reporting periods presented, no loans were past due, and no loan impairments were recorded. The Company's notes receivable from each Flash Ventures entity, denominated in Japanese yen, are secured by equipment owned by that Flash Ventures entity. As of October 2, 2026 and July 3, 2026, the Company had accounts payable balances due to Flash Ventures of $ 392 million and $ 318 million, respectively. The Company's"
+          }
+        ],
+        "regulatory": [
+          {
+            "charIndex": 25261,
+            "context": "ther data system security risks; &#8226; our reliance on intellectual property; &#8226; fluctuations in currency exchange rates; &#8226; actions by competitors; and 3 Table of Contents &#8226; risks associated with compliance with changing legal and regulatory requirements. You are urged to carefully review our disclosures concerning these risks and the additional disclosures we make concerning material risks and other factors that may affect the outcome of our forward-looking statements and our business and operating results, including those made in our Annual Report on Form 10-K for the year"
+          }
+        ],
+        "settlement": [
+          {
+            "charIndex": 114074,
+            "context": "Company for working capital and general corpor ate purposes. On March 4, 2026, the Company settled in full the remaining outstanding principal amounts of the Term Loan Facility, plus accrued interest, using cash on hand. In connection with the early settlement of the Term Loan Facility, the Company recognized a loss on debt extinguishment resulting from the write-off of the remaining unamortized issuance costs. On September 9, 2026 , the Company entered into Amendment No. 1 (&#8220;Amendment No. 1&#8221;) to its Revolving Credit Facility, originally dated February 21, 2025. Amendment No. 1 mod"
+          },
+          {
+            "charIndex": 138931,
+            "context": "d certain legal entities of WDC associated with the Company. On March 4, 2026, the Company settled in full the remaining outstanding principal amounts of the Term Loan Facility, plus accrued interest, using cash on hand. In connection with the early settlement of the Term Loan Facility, the Company recognized a loss on debt extinguishment resulting from the write-off of the remaining unamortized issuance costs. On September 9, 2026 , the Company entered into Amendment No. 1 (&#8220;Amendment No. 1&#8221;) to its Revolving Credit Facility, originally dated February 21, 2025. Amendment No. 1 mod"
+          }
+        ],
+        "liability": [
+          {
+            "charIndex": 30620,
+            "context": "operating activities, net 4 ( 6 ) Changes in: Accounts receivable, net ( 1,877 ) ( 125 ) Inventories ( 318 ) 172 Accounts payable 197 30 Accounts payable to related parties 89 86 Accrued expenses ( 24 ) ( 65 ) Accrued compensation ( 215 ) 35 Refund liability 97 25 Contract liabilities 287 ( 3 ) Income taxes payable 403 ( 40 ) Other assets and liabilities, net 14 135 Net cash provided by operating activities 6,363 488 Cash flows from investing activities Purchases of short-term investments ( 70 ) — Purchases of property, plant and equipment ( 54 ) ( 50 ) Proceeds from dispositions of business"
+          },
+          {
+            "charIndex": 55082,
+            "context": "r equipment and software 183 176 Furniture and fixtures 19 18 Construction-in-process 53 46 Property, plant and equipment, gross 2,265 2,210 Accumulated depreciation ( 1,560 ) ( 1,536 ) Property, plant and equipment, net $ 705 $ 674 Product warranty liability Changes in the warranty accrual were as follows: October 2, 2026 (in millions) Warranty accrual, beginning of period $ 48 Charges to operations 7 Utilization ( 4 ) Changes in estimate related to pre-existing warranties ( 11 ) Warranty accrual, end of period $ 40 15 Table of Contents SANDISK CORPORATION NOTES TO CONDENSED CONSOLIDATED FINA"
+          },
+          {
+            "charIndex": 55860,
+            "context": "below: October 2, 2026 July 3, 2026 (in millions) Warranty accrual: Current portion $ 19 $ 23 Long-term portion 21 25 Total warranty accrual $ 40 $ 48 Other liabilities October 2, 2026 July 3, 2026 (in millions) Other liabilities: Non-current lease liability $ 178 $ 177 Tax indemnification liability 132 128 Other non-current liabilities 71 73 Total other liabilities $ 381 $ 378 Upon separation, the Company recognized a tax indemnification liability pursuant to the Tax Matters Agreement with WDC relating to certain tax positions associated with the Company's business before the spin-off. The l"
+          }
+        ]
+      }
+    },
+    "10-K": {
+      "meta": {
+        "form": "10-K",
+        "filingDate": "2026-08-17",
+        "reportDate": "2026-07-03",
+        "accessionNumber": "0001628280-26-057406",
+        "primaryDocument": "sndk-20260703.htm",
+        "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026057406/sndk-20260703.htm",
+        "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026057406/"
+      },
+      "textLength": 447248,
+      "mda": {
+        "located": true,
+        "label": "MD&A",
+        "matchedHeading": "MANAGEMENT'S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+        "text": "Management's Discussion and Analysis of Financial Condition and Results of Operations,&#8221; included in our 2025 Annual Report on Form 10-K, filed with the U.S. Securities and Exchange Commission (&#8220;SEC&#8221;) on August 21, 2025. Off-Balance Sheet Arrangements Other than the Flash Ventures, SDSS and Nanya-related commitments incurred in the normal course of business and certain indemnification provisions (see &#8220;Short-and-Long-term Liquidity — Purchase Obligations and Other Commitments&#8221; below), we do not have any other material off-balance sheet financing arrangements or liabilities, guarantee contracts, retained or contingent interests in transferred assets, or any other obligations arising out of a material variable interest in an unconsolidated entity. We do not have any majority-owned subsidiaries that are not included in the Consolidated Financial Statements. Additionally, with the exception of Flash Ventures, the SDSS Venture and the Unis Venture, we do not have an interest in, or relationships with, any variable interest entities. For additional information regarding our off-balance sheet arrangements, see Part II, Item 8., Note 10, Related Parties and Related Commitments and Contingencies of the Notes to Consolidated Financial Statements included in this Annual Report on Form 10-K. 50 Table of Contents Short-and-Long-term Liquidity Material Cash Requirements The following is a summary of our known material cash requirements, including those for capital expenditures, as of July 3, 2026. In addition, see the discussions further below related to unrecognized tax benefits, foreign exchange contracts, indemnifications, long term agreements and share repurchase authorization. Total 1 year (2027) 2-3 Years (2028 - 2029) 4-5 Years (2030 - 2031) More than 5 Years (Beyond 2031) (in millions) Flash Ventures related commitments (1) $ 6,559 $ 2,627 $ 2,577 $ 1,318 $ 37 Purchase obligations and other commitments 4,902 726 2,993 1,111 72 Operating leases 299 38 55 44 162 Total $ 11,760 $ 3,391 $ 5,625 $ 2,473 $ 271 (1) Includes Flash Ventures depreciation reimbursement and lease payments on owned and committed equipment, funding commitments for loans and equity investments and payments for other committed expenses, including research and development and building depreciation and payments made directly to Kioxia in consideration for the manufacturing services and continued availability of supply. Funding commitments assume no additional operating lease guarantees. Additional operating lease guarantees can reduce funding commitments. Debt In connection with the separation, on February 21, 2025, we entered into the Loan Agreement, comprised of the $1.5 billion Revolving Credit Facility, on which no amounts have been drawn, and the $2.0 billion Term Loan Facility which was due in 2032. The Company used a portion of the proceeds received from the Term Loan Facility, as well as cash on hand, to make a net distribution payment of $1.5 billion t o WDC in exchange for assets, liabilities and certain legal entities of WDC associated with the Company. On March 4, 2026, the Company settled in full the remaining outstanding principal amounts of the Term Loan Facility, plus accrued interest, using cash on hand. In connection with the early settlement of the Term Loan Facility, the Company recognized a loss on debt extinguishment of $46 million resulting from the write-off of the remaining unamortized issuance costs. As of July 3, 2026 , we were in compliance with the Loan Agreement financial covenant that prohibits us from exceeding a maximum Leverage Ratio. Additi onal information regarding our indebtedness, including information about availability under our revolving credit facility and the principal repayment terms, interest rates, covenants, collateral and other key terms of our outstanding indebtedness, is included in Part II, Item 8., Note 8, Debt of the Notes to Consolidated Financial Statements included in this Annual Report on Form 10-K. Flash Ventures Flash Ventures sells to, and leases back from, a consortium of financial institutions a portion of its tools and has entered into equipment lease agreements, of which we guarantee half of all of the outstanding obligations under each lease agreement. The leases are subject to customary covenants and cancellation events that relate to Flash Ventures and each of the guarantors. The occurrence of a cancellation event could result in an acceleration of the lease obligations and a call on our guarantees. As of July 3, 2026, and as of June 27, 2025, we were in compliance with all covenants under these Japanese lease facilities. See Part II, Item 8., Note 10, Related Parties and Related Commitments and Contingencies of the Notes to Consolidated Financial Statements included in this Annual Report on Form 10-K for information regarding Flash Ventures. Purchase Obligations and Other Commitments In the normal course of business, we enter into purchase orders with suppliers for the purchase of components used to manufacture our products. These purchase orders generally cover forecasted component supplies needed for production during the next quarter, are recorded as a liability upon receipt of the components, and generally may be changed or canceled at any time prior to shipment of the components. We also enter into long-term agreements with suppliers that contain fixed future commitments, which are contingent on certain conditions such as performance, quality and technology of the vendor's components. These arrangements are included under &#8220;Purchase obligations and other commitments&#8221; in the table above. 51 Table of Contents Unrecognized Tax Benefits As of July 3, 2026, our liability for unrecognized tax benefits (excluding accrued interest and penalties) was approximately $323 million. Accrued interest and penalties included in the Company's liability related to unrecognized tax benefits as of July 3, 2026 and June 27, 2025 was $16 million and $11 million, respectively. Of these amounts, approximately $259 million could result in potential cash payments. Foreign Exchange Contracts We purchase foreign exchange contracts to hedge the impact of foreign currency fluctuations on certain underlying assets, liabilities and commitments for operating expenses and product costs denominated in foreign currencies. See Part II, Item 7A., Quantitative and Qualitative Disclosures About Market Risk included in this Annual Report on Form 10-K for additional disclosures. Indemnifications Concurrent with the separation, we and WDC entered into a Tax Matters Agreement under which we and WDC agreed to indemnify each other for certain tax positions. As a result of this agreement, we recorded a tax indemnification liability of $112 million on February 21, 2025 , which was recognized as an adjustment to the Net investment from Western Digital Corporation. The remaining tax indemnification liability of $128 million is classified as Other liabilities in the Consolidated Balance Sheets as of July 3, 2026 . In the ordinary course of business, we may provide indemnifications of varying scope and terms to customers, vendors, lessors, business partners, and other parties with respect to certain matters, including, but not limited to, losses arising out of our breach of agreements, products or services to be provided by us, environmental compliance, or intellectual property infringement claims made by third parties. In addition, we have entered into indemnification agreements with our directors and certain of our officers that will require us, among other things, to indemnify them against certain liabilities that may arise by reason of their status or service as directors or officers. We maintain director and officer insurance, which may cover certain liabilities arising from our obligation to indemnify our directors and officers in certain circumstances. It is not possible to determine the maximum potential amount under these indemnification agreements due to the limited history of prior indemnification claims and the unique facts and circumstances involved in each particular agreement. Such indemnification agreements may not be subject to maximum loss clauses. Historically, we have not incurred material costs as a result of obligations under these agreements. Long-Term Agreements In connection with entering into long-term agreements with certain customers, we received customer advances that increased our available cash and cash equivalents. We record these customer payments as contract liabilities in advance of performance under such contract. As of July 3, 2026, our contract liabilities were $1,242 million , which primarily relate to the remaining performance obligations under these long-term agreements. Our long-term agreements may also require customers to maintain refundable security deposits with the Company or establish and maintain collateral with third-party financial institutions during the contract term. Security deposits are recorded as refund liabilities within the Consolidated Balance Sheets. As of July 3, 2026, our refund liabilities were $1,500 million . See Part II, Item 8., Note 4, Revenue of the Notes to Consolidated Financial Statements included in this Annual Report on Form 10-K for information regarding our contract liabilities. Share Repurchase Authorization On April 30, 2026, we announced that our Board of Directors had approved a $6.0 billion (exclusive of fees and commissions) share repurchase program (the &#8220;Initial Repurchase Program&#8221;). On August 5, 2026, we announced that our Board of Directors had approved an additional $14.0 billion share repurchase program (exclusive of fees and commissions) (each of the share repurchase programs, collectively and separately, the &#8220;Repurchase Program&#8221;). The acquisition of shares under the Repurchase Program may be effected from time to time through open market purchases (including under a plan adopted pursuant to Rule 10b5-1 promulgated under the Securities Exchange Act of 1934) or other methods of acquiring shares, in each case on such terms and at such times as shall be permitted by applicable securities laws and determined by our management. We expect shares repurchased under the Repurchase Program to be funded by operating cash flows. The amount and timing of share repurchases will depend on market conditions and other relevant factors. We may suspend or discontinue the Repurchase Program at any time. The approval of the Repurchase Program does not obligate us to repurchase any common shares. During the year ended July 3, 2026, we repurchased 3 million shares of our common stock for an aggregate purchase price of $4.5 billion, and $1.5 billion remained available for future repurchases under the Repurchase Program as of July 3, 2026. 52 Table of Contents Recent Accounting Pronouncements For a description of recently issued and adopted accounting pronouncements, including the respective dates of adoption and expected effects on our results of operations and financial condition, see Part II, Item 8., Note 2, Recent Accounting Pronouncements of the Notes to Consolidated Financial Statements included in this Annual Report on Form 10-K. Critical Accounting Estimates We have prepared the accompanying Consolidated Financial Statements in accordance with accounting principles generally accepted in the United States. The preparation of the financial statements requires the use of judgments and estimates that affect the reported amounts of revenues, expenses, assets, and liabilities. We have adopted accounting policies and practices that are generally accepted in the industry in which we operate. If these estimates differ significantly from actual results, the impact to the Consolidated Financial Statements may be material. Our accounting policies are fully described in Part II, Item 8., Note 1, Organization, Basis of Presentation and Summary of Significant Accounting Policies of the Notes to Consolidated Financial Statements included in this Annual Report on Form 10-K. Revenue We provide distributors and retailers (collectively referred to as &#8220;resellers&#8221;) with limited price protection for inventories held by resellers at the time of published list price reductions. We also provide resellers and OEMs with other sales incentive programs. We record estimates of variable consideration related to these items as a reduction of revenue at the time of revenue recognition. We use judgment in our assessment of variable consideration in contracts to be included in the transaction price. We use the expected value method to arrive at the amount of variable consideration. We constrain variable consideration until the likelihood of a significant revenue reversal is not probable and believe that the expected value method is the appropriate estimate of the amount of variable consideration based on the fact that we have a large number of contracts with similar characteristics. For sales to OEMs, the methodology for estimating variable consideration is based on the amount of consideration expected to be earned based on the OEMs' volume of purchases under agreed-upon sales incentive programs. For sales to resellers, the methodology for estimating variable consideration is based on the amount of consideration expected to be earned from sell-through activity under agreed-upon sales incentive programs. The amount of consideration expected to be earned by the reseller is based on historical pricing information, current pricing trends and channel inventory levels. Estimating the impact of these factors requires judgment and differences between estimated and actual amounts of variable consideration can occur. Inventories We value inventories at the lower of cost or net realizable value, or &#8220;NRV,&#8221; with cost determined on a first-in, first-out basis. We record inventory write-downs of our inventory to the lower of cost or net realizable value or for obsolete or excess inventory based on assumptions, which requires significant judgment. The determination of NRV involves estimating the average selling prices less any selling expenses of inventory based on market conditions and customer demand. To estimate the average selling prices and selling expenses of inventory, we review historical sales, future demand, economic conditions, contract prices and other information. We periodically perform an excess and obsolete analysis of our inventory based on assumptions, which includes changes in business and economic conditions, changes in technology and projected demand of our products. If in any period we anticipate a change in those assumptions to be less favorable than our previous estimates, additional inventory write-downs may be required and could materially and negatively impact our gross margin. If in any period, we can sell inventories that had been written down to a level below the realized selling price in the p",
+        "charRange": [
+          234075,
+          249075
+        ]
+      },
+      "riskFactors": {
+        "located": true,
+        "label": "Risk Factors",
+        "matchedHeading": "RISK FACTORS",
+        "text": "Risk Factors&#8221; and elsewhere in this annual report on Form 10-K. Stock markets in general have experienced volatility that has often been unrelated to the operating performance of a particular company. Broad market and industry factors may materially harm the market price of our common stock, regardless of our operating performance. In the past, following periods of volatility in the market price of a company's securities, shareholder derivative lawsuits and/or securities class action litigation has often been instituted against such company. Such litigation, if instituted against us, could result in substantial costs and a diversion of management's attention and resources. Provisions of Delaware law, our certificate of incorporation and our bylaws may prevent or delay an acquisition of our company, which could decrease the market price of our common stock. Delaware law, our certificate of incorporation and our bylaws each contain provisions that are intended to deter coercive takeover practices and inadequate takeover bids by making such practices or bids unacceptably expensive to the bidder and to encourage prospective acquirers to negotiate with our Board rather than to attempt a hostile takeover. These provisions may also prevent or discourage attempts to remove and replace incumbent directors. These provisions include, among others: &#8226; our Board has the sole power to set the number of directors and to fill any vacancies on our Board, whether such vacancy occurs as a result of an increase in the number of directors or otherwise&#894; &#8226; no cumulative voting&#894; &#8226; the inability of our stockholders to act by written consent, which requires all stockholder actions to be taken at a meeting of our stockholders&#894; &#8226; our Board has the authority to designate a series of preferred stock, determine its rights and preferences and fix the number of shares constituting any such series&#894; &#8226; advance notice requirements applicable to stockholders for director nominations and actions to be taken at annual meetings&#894; and &#8226; only our Board, the Chair of the Board or our Chief Executive Officer may call special meetings of stockholders, and stockholders do not have the authority to call a special meeting of stockholders. These anti-takeover provisions could substantially impede the ability of public stockholders to benefit from a change in control or a change in our management and Board, and public stockholders who might desire to participate in these types of transactions may not have an opportunity to do so, even if the transaction is considered favorable to stockholders, which may adversely affect the market price of our common stock and the ability of stockholders to realize any potential change of control premium. In addition, we are subject to Section 203 of the DGCL, which generally prohibits a publicly held Delaware corporation from engaging in a broad range of business combinations with any stockholder who has acquired 15% or more of its outstanding voting stock for a period of three years following the date on which such stockholder became an interested stockholder, unless the business combination or the transaction in which the stockholder became an interested stockholder is approved in a prescribed manner. This provision may discourage, delay or prevent a change of control of our Company. We believe these provisions protect our stockholders from coercive or otherwise unfair takeover tactics by requiring potential acquirers to negotiate with our Board and by providing our Board with more time to assess any acquisition proposal. 31 Table of Contents These provisions are not intended to make us immune from takeovers. However, these provisions will apply even if any offer may be considered beneficial by some stockholders and could delay or prevent an acquisition that our Board determines is not in the best interests of us and our stockholders. Our certificate of incorporation contains an exclusive forum provision that could limit a stockholder's ability to bring a claim in a judicial forum that the stockholder believes is favorable for such disputes and may discourage lawsuits against us and any of our directors, officers or other employees. Our certificate of incorporation provides that, unless we consent in writing to the selection of an alternative forum, the Court of Chancery of the State of Delaware (or, if such court does not have subject matter jurisdiction, the federal district court of the State of Delaware) is the sole and exclusive forum for (i) any derivative action brought on our behalf, (ii) any action or proceeding asserting a claim of breach of a fiduciary duty owed by any of our current or former directors, officers or other employees to us or our stockholders, (iii) any action asserting a claim arising pursuant to any provision of the DGCL or our certificate of incorporation or bylaws or (iv) any action asserting a claim governed by the internal affairs doctrine (the &#8220;Delaware Exclusive Forum Provision&#8221;). Our certificate of incorporation further provides that the federal district courts of the United States shall be the exclusive forum for resolving any complaint asserting a cause of action arising under the Securities Act (the &#8220;Federal Forum Provision&#8221;). These exclusive forum provisions do not apply to suits brought to enforce any duty or liability created by the Exchange Act or any other claim for which the federal courts have exclusive jurisdiction. The exclusive forum provisions in our certificate of incorporation will not relieve us of our duties to comply with the federal securities laws and the rules and regulations thereunder, and our stockholders are not deemed to have waived our compliance with these laws, rules and regulations. These exclusive forum provisions may limit a stockholder's ability to bring a claim in a judicial forum of its choosing for disputes with the Company or its directors, officers or other employees. In addition, stockholders who do bring a claim in the Court of Chancery of the State of Delaware pursuant to the Delaware Exclusive Forum Provision could face additional litigation costs in pursuing any such claim, particularly if they do not reside in or near Delaware. The court in the designated forum under our exclusive forum provisions may also reach different judgments or results than would other courts, including courts where a stockholder would otherwise choose to bring the action, and such judgments or results may be more favorable to us than to our stockholders. Further, if a court were to find all or any part of our exclusive forum provisions to be inapplicable or unenforceable in an action, we might incur additional costs associated with resolving such action in other jurisdictions. Tax matters may materially affect our financial position and results of operations. Changes in tax laws in the United States, the European Union and around the globe have impacted and will continue to impact our effective worldwide tax rate, which may materially affect our financial position and results of operations. Further, the majority of countries in the G20 and Organization for Economic Cooperation and Development Inclusive Framework on Base Erosion and Profit Shifting have agreed to adopt a two-pillar approach to taxation, which includes the implementation of a global corporate minimum tax rate of 15%, which has become effective in certain jurisdictions and materially increase our tax obligations in these countries. On January 5, 2026, the OECD/G20 inclusive framework released a &#8220;Side-by-Side&#8221; Safe Harbor which exempted U.S. parented companies from the Undertaxed Profit Rule (UTPR) and the Income Inclusion Rule (IIR); however, the Qualified Domestic Minimum Top-Up Taxes (QDMTT) still remain in effect. Additionally, we expect to be subject to Corporate Alternative Minimum Tax (&#8220;CAMT&#8221;) next year. CAMT, which was enacted under the Inflation Reduction Act of 2022, imposes a 15% minimum tax on the adjusted financial statement income. Due to the large scale of our U.S. and international business activities, many of these enacted and proposed changes to the taxation of our activities, including cash movements, could increase our worldwide effective tax rate and harm our business. Depending on our operating results, these changes can materially impact our effective tax rate and our operating cash flows. Additionally, portions of our operations are subject to a reduced tax rate or are free of tax under tax holidays that expire in whole or in part from time to time, or may be terminated if certain conditions are not met. Although these holidays may be extended when certain conditions are met, we may not be able to meet such conditions. If the tax holidays are not extended, or if we fail to satisfy the conditions of the reduced tax rate, then our effective tax rate could increase in the future. Our determination of our tax liability in the U.S. and other jurisdictions is subject to review by applicable domestic and foreign tax authorities. Although we believe our tax positions are properly supported, the final timing and resolution of any tax examinations are subject to significant uncertainty and could result in litigation or the payment of significant amounts to the applicable tax authority in order to resolve examination of our tax positions, which could result in an increase of our current estimate of unrecognized tax benefits and may harm our business. Provisions in our joint venture agreements with Kioxia may deter, prevent or delay an acquisition of us, which could decrease the market price of our common stock and limit our future strategic opportunities. The joint venture agreements with Kioxia contain provisions that may deter, prevent or delay third parties from acquiring us. These provisions include, among others: 32 Table of Contents &#8226; restrictions limiting our ability and the ability of any of our affiliates to manufacture or have a third party fabricate flash memory outside of Flash Ventures' Yokkaichi and Kitakami facilities&#894; &#8226; restrictions limiting our ability and the ability of any of our affiliates to fabricate flash memory beyond our share of Flash Ventures' manufacturing capacity&#894; and &#8226; restrictions limiting our ability to transfer equity in the Flash Ventures entities or their assets, particularly partial transfers. If we nevertheless wanted to pursue a transaction providing for our acquisition by a third party, the provisions in our joint venture agreements with Kioxia could deter, prevent or delay a potential acquiror from pursuing such a transaction, even if the transaction is considered favorable to our stockholders. We may seek a waiver of applicable provisions of the joint venture agreements from Kioxia or Kioxia's consent with respect to such a transaction, but there is no guarantee that we will successfully obtain Kioxia's consent or waiver. The provisions in our joint venture agreements with Kioxia could substantially impede the ability of public stockholders to benefit from future strategic transactions, including an acquisition of Sandisk and, as a result, may adversely affect the market price of our common stock and your ability to realize any potential change of control premium. 33 Table of Contents Item 1B. Unresolved Staff Comments Not applicable. 34 Table of Contents Item 1C. Cybersecurity Risk Management and Strategy At Sandisk, our management team is charged with managing risk and bringing to our Board of Directors' attention all material risk exposures to our company. Our enterprise risk management (&#8220;ERM&#8221;) process is designed to facilitate the identification, assessment, management, reporting and monitoring of material risks our company may face over the short-term and long-term and promote regular communication with our Board of Directors and its committees regarding these risks. Through our ERM process, we have determined that the compromise, damage or interruption of our technology infrastructure, information systems or products by cybersecurity incidents is a key risk to our company that may have a material negative impact on our business. To help mitigate the potential impact of cybersecurity incidents on our business and protect against cybersecurity threats, we have established organizational structures, procedural measures and response plans that define roles and responsibilities related to cybersecurity risk management. Sandisk's Information Security organization addresses cybersecurity risks with a broad spectrum of technologies, controls, and processes that focus on mitigating these risks. Our cybersecurity strategy is designed to be dynamic and adaptive to combat the rapidly-evolving cybersecurity threat landscape and is influenced by commonly leveraged frameworks such as the NIST-CSF (National Institute of Standards and Technology &#8211; Cybersecurity Framework). Our program includes, but is not limited to, endpoint protection and response systems, network security protocols, electronic communications protections, vulnerability management programs, least-privilege access controls, third-party risk management procedures, workforce education and training exercises, and compliance programs. Our dedicated 24x7 Security Operations Center incorporates specialized systems and processes for handling cybersecurity incidents into its regular work and operates a robust, modern security infrastructure with appropriate security sensors and event monitoring capabilities. Upon detection of a cybersecurity incident, the Security Operations Center determines the severity of the incident in accordance with a pre-established incident severity matrix, initiates the appropriate notification and escalation protocols and begins triage. Predefined severity tiers serve as a guide to match our response to each incident's determined severity or risk level. Additionally, we have established a Cybersecurity Incident Response Plan that follows the structure of the Incident Handling Guide published by the U.S. National Institute of Standards and Technology (SP 800-61r3) and that serves as an operational guide for handling cybersecurity incidents at Sandisk. Our Cybersecurity Incident Response Plan provides procedural and strategic guidance that is designed to be flexible enough to apply to a variety of different incidents, but also specific enough to provide guidelines for incident prevention, detection, analysis, escalation and notification, and containment, eradication and recovery. As part of our ongoing information security program, the Company periodically utilizes independent third-party experts to conduct assessments of our program's effectiveness. These experts are also leveraged to design and orchestrate tabletop exercises where multiple business functions and leadership levels navigate incident scenarios based on industr",
+        "charRange": [
+          175150,
+          190150
+        ]
+      },
+      "keywordScan": {
+        "wildfire": [
+          {
+            "charIndex": 89178,
+            "context": "uring challenges, delays in production ramps, and interruptions or inefficiencies in our operations. Climate change has in the past increased and is expected to continue to increase, the incidence and severity of certain natural disasters, including wildfires and adverse weather events. In addition, the geographic concentration of our manufacturing sites could exacerbate the negative impacts resulting from any of these problems. We may incur losses beyond the limits of, or outside the scope of, the coverage of our insurance policies. There can be no assurance that in the future we will be able"
+          }
+        ],
+        "litigation": [
+          {
+            "charIndex": 71837,
+            "context": "ial risk of damage or disruption. &#8226; Our inability to attract, retain and develop highly skilled management and technical talent could negatively impact our business prospects. &#8226; Product defects could subject us to costly warranty claims, litigation, indemnification claims or termination of long-term sales agreements. &#8226; The compromise, damage or interruption of our technology infrastructure, systems or products from cybersecurity incidents, data security breaches or other related problems could have a material negative impact on our business. &#8226; We may be adversely affect"
+          },
+          {
+            "charIndex": 74956,
+            "context": "ness. &#8226; Our aspirations, disclosures and actions related to sustainability and governance matters expose us to risks that could adversely affect our reputation and performance. &#8226; We and certain of our officers may at times be involved in litigation, investigations and governmental proceedings, which may be costly and could result in adverse court rulings, fines or penalties. 13 Table of Contents &#8226; Our industry's and our company's reliance on intellectual property and other proprietary information subjects us to the risk that key components of our business could be copied and"
+          },
+          {
+            "charIndex": 75392,
+            "context": "d our company's reliance on intellectual property and other proprietary information subjects us to the risk that key components of our business could be copied and also subjects us and our suppliers, customers and partners to the risk of significant litigation. RISKS RELATED TO THE SPIN-OFF &#8226; Failure to ensure compliance with Section 404 of the Sarbanes-Oxley Act or ineffective internal control over financial reporting could result in uncertainties regarding our financial statements and lead our stock price to suffer. &#8226; Our historical financial information is not necessarily repres"
+          }
+        ],
+        "class action": [
+          {
+            "charIndex": 151361,
+            "context": "fforts of our key personnel and could result in adverse court rulings, fines or penalties, which could materially harm our business. From time to time, we may be involved in litigation, including antitrust and commercial matters, putative securities class action suits and other actions. We may be the plaintiff in some of these actions and the defendant in others. Some of the actions may seek injunctive relief, including injunctions against the sale of our products, and substantial monetary damages, which if granted or awarded, could materially harm our business. From time to time, we may also"
+          },
+          {
+            "charIndex": 175632,
+            "context": "factors may materially harm the market price of our common stock, regardless of our operating performance. In the past, following periods of volatility in the market price of a company's securities, shareholder derivative lawsuits and/or securities class action litigation has often been instituted against such company. Such litigation, if instituted against us, could result in substantial costs and a diversion of management's attention and resources. Provisions of Delaware law, our certificate of incorporation and our bylaws may prevent or delay an acquisition of our company, which could decr"
+          }
+        ],
+        "guidance": [
+          {
+            "charIndex": 68977,
+            "context": "ur recruiting, professional development and advancement practices, internal communications and employee engagement initiatives. &#8226; We strive to educate our employees at least annually on relevant ethics and compliance topics, publish accessible guidance on ethics and compliance-related issues and available company resources in our Global Code of Conduct and encourage reporting of ethical concerns through any of several global and local reporting channels. &#8226; We use a robust integrated management system, with associated policies and procedures, to evaluate and manage occupational heal"
+          },
+          {
+            "charIndex": 174865,
+            "context": "in its industry&#894; &#8226; actual or anticipated fluctuations in our operating results&#894; &#8226; changes in earnings estimates by securities analysts or our ability to meet those estimates&#894; &#8226; our ability to meet our forward looking guidance&#894; &#8226; the operating and stock price performance of other comparable companies&#894; &#8226; overall market fluctuations and domestic and worldwide economic conditions, including adverse geopolitical conditions&#894; and &#8226; other factors described in these &#8220;Risk Factors&#8221; and elsewhere in this annual report on Form 1"
+          },
+          {
+            "charIndex": 189539,
+            "context": "de published by the U.S. National Institute of Standards and Technology (SP 800-61r3) and that serves as an operational guide for handling cybersecurity incidents at Sandisk. Our Cybersecurity Incident Response Plan provides procedural and strategic guidance that is designed to be flexible enough to apply to a variety of different incidents, but also specific enough to provide guidelines for incident prevention, detection, analysis, escalation and notification, and containment, eradication and recovery. As part of our ongoing information security program, the Company periodically utilizes inde"
+          }
+        ],
+        "outlook": [
+          {
+            "charIndex": 31612,
+            "context": ";approximate,&#8221; &#8220;intend,&#8221; &#8220;target&#8221; and the like, or the use of the future tense of these or similar words. Statements contained herein concerning the Company's expectations related to operating as an independent company, outlook or future economic performance, anticipated profitability, revenues, expenses, dividends, or other financial items, products or service line growth of the Company, and predicted market outcomes, together with other statements that are not historical facts, are forward-looking statements that are estimates reflecting the best judgment of the"
+          }
+        ],
+        "impairment": [
+          {
+            "charIndex": 78540,
+            "context": "products, increase credit and collectability risks, result in revenue reductions, reduce profitability as a result of underutilization of our assets, cause us to change our business practices, increase manufacturing and operating costs or result in impairment charges or other expenses. Public health crises and related government responses, including widespread disease outbreaks, quarantines, travel restrictions or business shutdowns, can also contribute to volatility in the financial markets, tighter credit conditions, reduced consumer and business spending and other adverse macroeconomic fac"
+          },
+          {
+            "charIndex": 105656,
+            "context": "estment by us or our competitors can result in excess supply and lead to significant decreases in 18 Table of Contents our product prices, significant excess, obsolete inventory or inventory write-downs or underutilization charges, and the potential impairment of our investments in Flash Ventures. For example, in 2023, WDC incurred $296 million in charges for unabsorbed manufacturing overhead costs as a result of reduced utilization of its manufacturing capacity and $108 million in charges to write down its inventory as a result of decreases in market pricing. In 2025, we incurred $75 million"
+          },
+          {
+            "charIndex": 124637,
+            "context": "any of the anticipated benefits of the acquisition. In addition, failing to achieve the financial model projections for an acquisition or changes in technology development and related roadmaps following an acquisition may result in the incurrence of impairment charges (including goodwill impairments or other asset write-downs) and other expenses, both of which could negatively impact our results of operations or financial condition. Acquisitions and investments may also result in the issuance of equity securities that may be dilutive to our stockholders as well as earn-out or other contingent"
+          }
+        ],
+        "regulatory": [
+          {
+            "charIndex": 70883,
+            "context": "her information regarding issuers that file electronically with the SEC, including us. 12 Table of Contents Item 1A. Risk Factors Summary of Risk Factors An investment in our common stock is subject to a number of risks, including market, financial, regulatory and operational risks related to our business, our separation from Western Digital Corporation (&#8220;WDC&#8221;) and our common stock. The following is a summary of certain key risk factors for investors in our securities. You should read this summary together with the more detailed description of risks and uncertainties discussed belo"
+          },
+          {
+            "charIndex": 74514,
+            "context": "comply with laws, rules and regulations related to data use and security could subject us to legal proceedings, penalties, significant liability, loss of customers, loss of revenue or reputational harm. &#8226; We are or may be subject to legal and regulatory requirements as well as customer, industry and coalition standards, and compliance with those requirements could increase our operating costs and failure to comply may harm our business. &#8226; Our aspirations, disclosures and actions related to sustainability and governance matters expose us to risks that could adversely affect our rep"
+          },
+          {
+            "charIndex": 79014,
+            "context": "n the financial markets, tighter credit conditions, reduced consumer and business spending and other adverse macroeconomic factors, any of which may negatively impact demand for our products and our financial performance. We are subject to risks and regulatory obligations associated with our global manufacturing operations and global sales efforts, as well as risks and regulatory obligations associated with our utilization of global suppliers, including: &#8226; obtaining governmental approvals and compliance with evolving domestic and foreign regulations&#894; &#8226; the need to comply with"
+          }
+        ],
+        "settlement": [
+          {
+            "charIndex": 155435,
+            "context": "sks we face. Litigation may be expensive, lengthy and disruptive to normal business operations. Moreover, the results of litigation are inherently uncertain and may result in adverse rulings or decisions. We may be subject to injunctions, enter into settlements or be subject to judgments that may harm our business. If we incorporate third-party technology into our products or if claims or actions are asserted against us for alleged infringement of the intellectual property of others, we may be required to obtain a license or cross-license, modify our existing technology or design a new non-inf"
+          },
+          {
+            "charIndex": 156057,
+            "context": "ch licenses or design modifications may be extremely costly. We evaluate notices of alleged patent infringement and notices of patents from patent holders that we receive from time to time. We may decide to settle a claim or action against us, which settlement could be costly. We may also be liable for past infringement. If there is an adverse ruling against us in an infringement lawsuit, an injunction could be issued barring production or sale of any infringing product. It could also result in a damage award equal to a reasonable royalty or lost profits or, if there is a finding of willful in"
+          },
+          {
+            "charIndex": 199573,
+            "context": "es will depend on market conditions and other relevant factors. The Company may suspend or discontinue the share repurchase program at any time. Restricted Stock Unit Share Withholding We withhold shares of our common stock associated with net share settlements to cover tax withholding obligations of restricted stock unit awards under our employee equity incentive program. During fiscal year 2026, we withheld approximately 1.0 million shares for a total value of $0.6 billion through net share settlements. Refer to Part II, Item 8, Note 12, Shareholders' Equity of the Notes to Consolidated Fina"
+          }
+        ],
+        "liability": [
+          {
+            "charIndex": 41799,
+            "context": "cts for mobile phones, tablets, notebook PCs and other portable and wearable devices, automotive applications, Internet of Things, and industrial and connected home applications. Our SSDs are designed for use in devices requiring high performance, reliability and capacity with various attributes such as low cost per gigabyte, quiet acoustics, low power consumption and protection against shocks. We serve the Consumer end market with a portfolio of SSDs and removable flash products, including cards and universal serial bus flash drives, through our retail and channel routes to market. We offer c"
+          },
+          {
+            "charIndex": 42585,
+            "context": "e in consumer devices, such as mobile phones, tablets, imaging systems, gaming devices, cameras and smart video systems. Our universal serial bus flash drives are used in the computing and consumer markets and are designed for high performance and reliability. Competition Our industry is highly competitive. We believe we are well positioned with our leading flash product portfolio, premium consumer brand, differentiated semiconductor innovation engine and leadership in driving cost efficiency. Nevertheless, we face strong competition from other manufacturers of flash in the Datacenter, Edge an"
+          },
+          {
+            "charIndex": 44467,
+            "context": "e leverage our capabilities in firmware, software and systems to deliver compelling and differentiated integrated storage solutions to our customers that offer the best combinations of performance, cost, power consumption, form factor, quality and reliability, while creating new use cases for our solutions in emerging markets. 6 Table of Contents &#8226; Operational Excellence : We are focused on delivering the best value for our customers in Datacenter, Edge and Consumer end markets through a relentless focus on appropriately scaling our operations to efficiently support business growth; achi"
+          }
+        ]
+      }
+    },
+    "8-K": {
+      "windowDays": 180,
+      "since": "2026-07-03",
+      "downloaded": [
+        {
+          "form": "8-K",
+          "filingDate": "2026-10-29",
+          "reportDate": "2026-10-29",
+          "accessionNumber": "0001628280-26-068243",
+          "items": [
+            "2.02",
+            "8.01",
+            "9.01"
+          ],
+          "majorItems": [
+            "2.02 Earnings results",
+            "8.01 Other important event"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068243/sndk-20261029.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068243/0001628280-26-068243-index.htm",
+          "textLength": 3841,
+          "truncated": false,
+          "text": "Item 2.02 Results of Operations and Financial Condition. On October 29, 2026 , Sandisk Corporation (the &#8220;Company&#8221;) announced financial results for the fiscal first quarter ended October 2, 2026. A copy of the press release making this announcement is attached hereto as Exhibit 99.1 and is incorporated herein by reference. In accordance with General Instruction B.2 of Form 8-K, the information in this Item 2.02, including Exhibit 99.1, shall not be deemed to be &#8220;filed&#8221; for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the &#8220;Exchange Act&#8221;), or otherwise subject to the liabilities of that section, and shall not be incorporated by reference into any registration statement or other document filed under the Securities Act of 1933, as amended, or the Exchange Act, except as shall be expressly set forth by specific reference in such filing. Item 8.01 Other Events. On October 29, 2026, Sandisk Corporation (the &#8220;Company&#8221;) announced that its Board of Directors approved an eight-for-one forward stock split (the &#8220;Stock Split&#8221;) of its common stock, par value $0.01 per share (\"Common Stock\"). The Stock Split will be effected through an amendment (the &#8220;Charter Amendment&#8221;) to the Company's Amended and Restated Certificate of Incorporation. The Charter Amendment, when effected, will proportionately increase the number of authorized shares of the Company's Common Stock from 450 million to 3.6 billion. In connection with the Stock Split, each of the Company's stockholders of record as of the close of business on November 9, 2026 will receive seven additional shares for each share held, which will be issued after market close on Thursday, November 19, 2026. The Company's Common Stock is expected to begin trading on a post-split basis at the market open on Friday, November 20, 2026 under the Company's existing trading symbol &#8220;SNDK&#8221;. Item 9.01 Financial Statements and Exhibits. (d) Exhibits 99.1 Press release issued by Sandisk Corporation on October 29, 2026 announcing financial results for the fiscal first quarter ended October 2, 2026. 104 Cover Page Interactive Data File (embedded within the Inline XBRL document). Forward-Looking Statements This Current Report on Form 8-K contains forward-looking statements within the meaning of U.S. federal securities laws, including statements about management's expectations regarding the timing and impact of the Stock Split. These forward-looking statements are based on management's current expectations and are subject to risks and uncertainties that could cause actual results to differ materially from those expressed or implied in the forward looking statements. Key risks and uncertainties that could cause actual results to differ materially from those expressed or implied in the forward-looking statements include the risk that the Stock Split is prevented from taking effect or is delayed due to legal or regulatory constraints; and other risks and uncertainties listed in the Company's filings with the Securities and Exchange Commission (the \"SEC\"), including our Annual Report on Form 10-K filed with the SEC on August 17, 2026, to which your attention is directed. You should not place undue reliance on these forward-looking statements, which speak only as of the date hereof, and the Company undertakes no obligation to update or revise these forward-looking statements to reflect new information or events, except as required by law. SIGNATURE Pursuant to the requirements of the Securities Exchange Act of 1934, the Registrant has duly caused this report to be signed on its behalf by the undersigned, thereunto duly authorized. Sandisk Corporation (Registrant) By: /s/ Bernard Shek Bernard Shek Chief Legal Officer and Secretary Date: October 29, 2026",
+          "exhibits": [
+            {
+              "type": "EX-99.1",
+              "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068243/sndkq1-27ex991xpressrelease.htm",
+              "textLength": 26359,
+              "truncated": true,
+              "text": "EX-99.1\n2\nsndkq1-27ex991xpressrelease.htm\nEX-99.1\n\n\n\n\nDocument Exhibit 99.1 Sandisk Reports Fiscal First Quarter 2027 Financial Results News Summary &#8226; Fiscal first quarter revenue was $11.0 billion, up 23% sequentially, with GAAP net income reported at $8.1 billion ($52.60 diluted net income per share, up 20% sequentially). First quarter Non-GAAP diluted net income per share was $49.51. &#8226; Returned $5.0 billion to stockholders through the repurchase of approximately 3.2 million shares during the quarter. Over the past two fiscal quarters, repurchased 6.0 million shares, representing approximately 4% of total shares outstanding. &#8226; Announced today an eight-for-one forward stock split, effective November 19, 2026, to make stock more accessible, including to employees through its employee stock purchase plan. &#8226; Expect second quarter 2027 revenue to be in the range of $12.2 billion to $12.6 billion, with expected Non-GAAP diluted net income per share on a pre-split basis in the range of $55.00 to $57.00 1 . MILPITAS, Calif. — October 29, 2026 — Sandisk Corporation (Nasdaq&#58; SNDK) today reported fiscal first quarter financial results. &#8220;We have started fiscal year 2027 with another quarter of strong performance, with robust and growing demand for our products driving outpaced growth in our data center business,&#8221; said David Goeckeler, Chairman and Chief Executive Officer of Sandisk. &#8220;We are executing on the strategy that we outlined at Investor Day, delivering growing and durable free cash flow through our technology leadership, deep customer partnerships, and disciplined financial management.&#8221; Sandisk also announced an eight-for-one forward stock split of its common stock to make the stock more accessible, including to employees. The stock split will be effected through an amendment to Sandisk's Amended and Restated Certificate of Incorporation. Each of the Company's stockholders of record as of the close of business on November 9, 2026 will receive seven additional shares for each share held, which will be issued after market close on Thursday, November 19, 2026. Trading is expected to begin on a post-split adjusted basis at the market open on Friday, November 20, 2026. Sandisk's overall market capitalization and stockholder ownership percentages will not be affected by the stock split. Additional information, including FAQs, regarding the stock split can be found at investor.sandisk.com. 1 All per-share information and metrics in this earnings release are presented on a pre-split basis and do not reflect the recently announced 8-for-1 stock split. 1 Q1 2027 Financial Highlights GAAP Non-GAAP ($ in millions, except per share amounts) Q1 2027 Q4 2026 Q&#47;Q Q1 2027 Q4 2026 Q&#47;Q Revenue $11,031 $8,965 up 23% $11,031 $8,965 up 23% Gross Margin 85.0% 84.6% up 0.4 ppt 85.1% 84.6% up 0.5 ppt Operating Expenses $598 $545 up 10% $513 $484 up 6% Operating Income $8,780 $7,037 up 25% $8,871 $7,104 up 25% Net Income $8,101 $6,903 up 17% $7,624 $6,162 up 24% Diluted Net Income Per Share $52.60 $43.97 up 20% $49.51 $39.25 up 26% GAAP Non-GAAP ($ in millions, except per share amounts) Q1 2027 Q1 2026 Y&#47;Y Q1 2027 Q1 2026 Y&#47;Y Revenue $11,031 $2,308 up 378% $11,031 $2,308 up 378% Gross Margin 85.0% 29.8% up 55.2 ppt 85.1% 29.9% up 55.2 ppt Operating Expenses $598 $511 up 17% $513 $446 up 15% Operating Income $8,780 $176 * $8,871 $245 * Net Income $8,101 $112 * $7,624 $181 * Diluted Net Income Per Share $52.60 $0.75 * $49.51 $1.22 * * Not a meaningful figure End Market Summary Revenue ($ in millions) Q1 2027 Q4 2026 Q&#47;Q Q1 2026 Y&#47;Y Datacenter $4,802 $2,977 up 61% $269 * Edge $5,832 $5,432 up 7% $1,387 up 320% Consumer $397 $556 down 29% $652 down 39% Total Revenue $11,031 $8,965 up 23% $2,308 up 378% * Not a meaningful figure Additional details can be found within the Company's earnings presentation, which is accessible online at investor.sandisk.com . 2 Business Outlook for Fiscal Second Quarter of 2027 (in millions, except per share amounts) GAAP Non-GAAP (1) Revenue $12,200 - $12,600 $12,200 - $12,600 Gross Margin 84.4% - 85.4% 84.5% - 85.5% Operating Expenses $677 - $745 $540 - $560 Tax Expense (2) N&#47;A 14.3% Diluted Net Income Per Share N&#47;A $55.00 - $57.00 Diluted Shares Outstanding &#126; 151 &#126; 151 (1) Non-GAAP gross margin guidance excludes stock-based compensation expense, totaling approximately $9 million to $12 million. The Company's Non-GAAP operating expenses guidance excludes stock-based compensation expense, totaling approximately $137 million to $185 million. Non-GAAP diluted net income per share guidance excludes these items totaling $146 million to $197 million. The timing and amount of charges excluded from Non-GAAP gross margin, Non-GAAP operating expenses, and Non-GAAP diluted net income per share cannot be further allocated or quantified with certainty. Additionally, the timing and amount of certain other adjustments included in the Company's Non-GAAP diluted net income per share guidance are dependent on the timing and determination of certain actions or events and cannot be reasonably predicted. Accordingly, full reconciliations of Non-GAAP gross margin, Non-GAAP operating expenses, and Non-GAAP diluted net income per share to the most directly comparable GAAP financial measures (gross margin, operating expenses, and diluted net income per share, respectively) are not available without unreasonable effort. (2) Non-GAAP tax expense is determined based on a Non-GAAP pre-tax income or loss. Our estimated Non-GAAP tax expense may differ from our GAAP tax expense (i) due to differences in the tax treatment of items excluded from our Non-GAAP net income or loss&#59; (ii) due to the fact that our GAAP income tax expense or benefit recorded in any interim period is based on an estimated forecasted GAAP tax expense for the full year, excluding loss jurisdictions&#59; and (iii) because our GAAP taxes recorded in any interim period are dependent on the timing and determination of certain GAAP operating expenses. 3 Investor Communications The investment community conference call to discuss fiscal first quarter results and the Company's business outlook for the fiscal second quarter of 2027 will be broadcast live online today at 1&#58;30 p.m. Pacific&#47;4&#58;30 p.m. Eastern. The live and archived conference call&#47;webcast and the earnings presentation can be accessed online at investor.sandisk.com . About Sandisk Built on more than three decades of innovation, Sandisk is a vertically integrated global semiconductor company dedicated to delivering memory technologies that help people and businesses unlock the potential of their data. From the enterprise SSDs powering AI infrastructure to consumer devices and connected systems at the edge, Sandisk designs and manufactures memory solutions that fuel the modern digital economy. To learn more, visit www.sandisk.com . 4 Forward-Looking Statements This press release contains forward-looking statements within the meaning of U.S. federal securities laws, including statements regarding expectations for&#58; the Company's business outlook and operational and financial performance for the fiscal second quarter of 2027 and beyond&#59; growth and demand trends for the Company's products and business&#59; the benefits of the Company's technology leadership, customer partnerships, and financial management strategy&#59; the Company's ability to execute on its business strategy and deliver growing and durable free cash flow&#59; and the timing and impact of the stock split. These forward-looking statements are based on management's current expectations and are subject to risks and uncertainties that could cause actual results to differ materially from those expressed or implied in the forward looking statements. The financial results for the Company's fiscal first quarter ended October 2, 2026 included in this press release represent the most current information available to management. Actual results when disclosed in the Company's Form 10-Q may differ from these results as a result of the completion of the Company's financial closing procedures&#59; final adjustments&#59; completion of the review by the Company's independent registered accounting firm&#59; and other developments that may arise between now and the filing of the Company's Form 10-Q. Other key risks and uncertainties that could cause actual results to differ materially from those expressed or implied in the forward-looking statements include&#58; adverse changes in global or regional economic conditions, including the impact of evolving trade policies, tariff regimes, and trade wars, and the effects of global health crises&#59; volatility in demand for the Company's products&#59; pricing trends and fluctuations in average selling prices&#59; inflation&#59; changes in interest rates and a potential economic recession&#59; the impact of business and market conditions&#59; the impact of competitive products and pricing&#59; the Company's development and introduction of products based on new technologies and management of technology transitions&#59; risks associated with strategic initiatives, including restructurings, acquisitions, divestitures, cost saving measures and joint ventures&#59; risks related to product defects&#59; difficulties or delays in product ramps, manufacturing or other supply chain disruptions&#59; our reliance on strategic relationships with key partners, including Kioxia Corporation&#59; risks related to our long-term agreements, or New Business Models (&#34;NBMs&#34;)&#59; fluctuation of our operating results, including due to changes in demand, industry cycle and timing of customer deployments, and our ability to accurately forecast demand&#59; the attraction, retention and development of skilled management and technical talent&#59; risks associated with the use of artificial intelligence in our business operations&#59; risks related to the Company's financial guarantees and other financial obligations&#59; risks related to the Company's share repurchase program&#59; changes to the Company's relationships with key customers or consolidation among our customer base&#59; compromise, damage or interruption from cybersecurity incidents or other data system security risks&#59; our reliance on intellectual property&#59; fluctuations in currency exchange rates&#59; actions by competitors&#59; risks associated with compliance with changing legal and regulatory requirements&#59; and other risks and uncertainties listed in the Company's filings with the Securities and Exchange Commission (the &#34;SEC&#34;), including our Annual Report on Form 10-K, as such filings may be amended, supplemented or superseded from time to time by other reports the Company files with the SEC, to which your attention is directed. You should not place undue reliance on these forward-looking statements, which speak only as of the date hereof, and the Company undertakes no obligation to update or revise these forward-looking statements to reflect new information or events, except as required by law. ### Sandisk and the Sandisk logo are registered trademarks or trademarks of Sandisk Corporation or its affiliates in the United States and&#47;or other countries. 5 SANDISK CORPORATION CONDENSED CONSOLIDATED BALANCE SHEETS (in millions&#59; except par value, unaudited) October 2, 2026 July 3, 2026 ASSETS Current assets&#58; Cash and cash equivalents $ 5,136 $ 4,762 Accounts receivable, net 6,585 4,708 Inventories 3,016 2,698 Income tax receivable 41 22 Other current assets 574 590 Total current assets 15,352 12,780 Marketable equity securities 2,289 1,777 Property, plant and equipment, net 705 674 Notes receivable and investments in Flash Ventures 827 678 Goodwill 4,995 4,994 Income tax receivable, non-current 186 169 Deferred tax assets 69 66 Other non-current assets 1,370 1,369 Total assets $ 25,793 $ 22,507 LIABILITIES AND SHAREHOLDERS' EQUITY Current liabilities&#58; Accounts payable $ 736 $ 516 Accounts payable to related parties 549 460 Accrued expenses 329 313 Accrued compensation 447 657 Refund liabilities 1,597 1,500 Contract liabilities 777 849 Income tax payable, current 1,516 1,286 Total current liabilities 5,951 5,581 Non-current contract liabilities 752 393 Deferred tax liabilities 144 161 Income tax payable, non-current 431 258 Other liabilities 381 378 Total liabilities 7,659 6,771 Shareholders' equity&#58; Common stock, $0.01 par value&#59; authorized — 450 shares&#59; issued — 150 shares and outstanding — 144 shares (as of July 3, 2026 issued — 149 shares and outstanding — 146 shares) $ 2 $ 1 Treasury stock (9,581) (4,537) Additional paid-in capital 10,211 10,879 Accumulated other comprehensive loss (248) (256) Retained earnings 17,750 9,649 Total shareholders' equity 18,134 15,736 Total liabilities and shareholders' equity $ 25,793 $ 22,507 6 SANDISK CORPORATION CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS (in millions, except per share amounts&#59; unaudited) Three Months Ended October 2, 2026 October 3, 2025 Revenue, net $ 11,031 $ 2,308 Cost of revenue 1,653 1,621 Gross profit 9,378 687 Operating expenses&#58; Research and development 384 316 Selling, general and administrative 214 179 Business separation costs — 9 Employee termination and other — (3) Loss on business divestiture — 10 Total operating expenses 598 511 Operating income 8,780 176 Interest and other income (expense), net&#58; Gain on equity securities, net 513 — Interest income 51 16 Interest expense (2) (40) Other income (expense), net (23) (28) Total interest and other income (expense), net 539 (52) Income before taxes 9,319 124 Income tax expense 1,218 12 Net income $ 8,101 $ 112 Net income per common share&#58; Basic $ 55.49 $ 0.77 Diluted $ 52.60 $ 0.75 Weighted average shares outstanding&#58; Basic 146 146 Diluted 154 149 7 SANDISK CORPORATION CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS (in millions&#59; unaudited) Three Months Ended October 2, 2026 October 3, 2025 Cash flows from operating activities Net income $ 8,101 $ 112 Adjustments to reconcile net income to net cash provided by operations&#58; Depreciation and amortization 43 36 Stock-based compensation 91 53 Deferred income taxes (20) 3 Gain on equity securities, net (513) — Unrealized foreign exchange (gain) loss (15) 1 Loss on business divestiture — 10 Amortization of debt issuance costs and discounts 1 2 Equity loss in investees, net of dividends received 18 27 Other non-cash operating activities, net 4 (6) Changes in&#58; Accounts receivable, net (1,877) (125) Inventories (318) 172 Accounts payable 197 30 Accounts payable to related parties 89 86 Accrued expenses (24) (65) Accrued compensation (215) 35 Refund liability 97 25 Contract liabilities 287 (3) Income taxes payable 403 (40) Other assets and liabilities, net 14 135 Net cash provided by operating activities 6,363 488 Cash flows from investing activities Purchases of short-term investments (70) — Purchases of property, plant and equipment (54) (50) Proceeds from dispositions of business 34 25 Notes receivable issuances to Flash Ventures (151) (87) Notes receivable proceeds from Flash Ventures 3 97 Net cash used in investing activities (238) (15) Cash flows from financing activities Taxes paid on vested stock awards under employee stock plans (755) (15) Repurchases of common stock (5,000) — Repayment of debt — (500) Net cash used in financing activities (5,755) (515) Effect of exchange rate changes on cash 4 3 Net increase (decrease) in cash and cash equivalents 374 (39) Cash and cash equivalents, beginning of year 4,762 1,481 Cash and cash equivalents, end of period $ 5,136 $ 1,442 8 SANDISK CORPORATION RECONCILIATION OF GAAP TO NON-GAAP FINANCIAL MEASURES (in millions&#59; unaudited) Three Months Ended October 2, 2026 July 3, 2026 October 3, 2025 GAAP gross profit $ 9,378 $ 7,582 $ 687 Stock-based compensation expense 6 6 4 Non-GAAP gross profit $ 9,384 $ 7,588 $ 691 GAAP gross margin (1) 85.0 % 84.6 % 29.8 % Non-GAAP gross margin (1) 85.1 % 84.6 % 29.9 % GAAP operating expenses $ 598 $ 545 $ 511 Stock-based compensation expense (85) (61) (49) Business separation costs — — (9) Employee termination and other — — 3 Loss on business divestiture — — (10) Non-GAAP operating expenses $ 513 $ 484 $ 446 GAAP operating income $ 8,780 $ 7,037 $ 176 Gross profit adjustments 6 6 4 Operating expense adjustments 85 61 65 Non-GAAP operating income $ 8,871 $ 7,104 $ 245 GAAP operating margin (1) 79.6 % 78.5 % 7.6 % Non-GAAP operating margin (1) 80.4 % 79.2 % 10.6 % GAAP interest and other income (expense), net $ 539 $ 812 $ (52) Gain on equity securities, net (513) (804) — Other, net 3 — 10 Non-GAAP interest and other income (expense), net $ 29 $ 8 $ (42) GAAP income tax expense $ 1,218 $ 946 $ 12 Income tax adjustments 58 4 10 Non-GAAP income tax expense $ 1,276 $ 950 $ 22 (1) GAAP and Non-GAAP gross margins are calculated by dividing GAAP and Non-GAAP gross profit, respectively, by Revenue, net. GAAP and Non-GAAP operating margins are calculated by dividing GAAP and Non-GAAP operating income, respectively, by Revenue, net. 9 SANDISK CORPORATION RECONCILIATION OF GAAP TO NON-GAAP FINANCIAL MEASURES (in millions, except per share amounts&#59; unaudited) Three Months Ended October 2, 2026 July 3, 2026 October 3, 2025 GAAP net income $ 8,101 $ 6,903 $ 112 Stock-based compensation expense 91 67 53 Business separation costs — — 9 Employee termination and other — — (3) Loss on business divestiture — — 10 Gain on equity securities, net (513) (804) — Other, net 3 — 10 Income tax adjustments (58) (4) (10) Non-GAAP net income $ 7,624 $ 6,162 $ 181 Diluted net income per share GAAP $ 52.60 $ 43.97 $ 0.75 Non-GAAP $ 49.51 $ 39.25 $ 1.22 Diluted weighted average shares outstanding 154 157 149 Cash flows Cash flow from operating activities $ 6,363 $ 7,126 $ 488 Purchases of property, plant and equipment, net (54) (43) (50) Free cash flow 6,309 7,083 438 Activity related to Flash Ventures, net (148) (110) 10 Impact of NBM prepayments and deposits (465) (1,938) — Adjusted free cash flow $ 5,696 $ 5,035 $ 448 Operating cash flow margin (2) 57.7 % 79.5 % 21.1 % Adjusted free cash flow margin (2) 51.6 % 56.2 % 19.4 % (2) Operating cash flow margin and Adjusted free cash flow margin are calculated by dividing Cash flow from operating activities and Adjusted free cash flow, respectively, by Revenue, net. 10 To supplement the consolidated financial statements presented in accordance with GAAP, the table above sets forth Non-GAAP gross profit&#59; Non-GAAP gross margin&#59; Non-GAAP operating expenses&#59; Non-GAAP operating income&#59; Non-GAAP operating margin&#59; Non-GAAP interest and other income (expense), net&#59; Non-GAAP income tax expense&#59; Non-GAAP net income&#59; Non-GAAP diluted net income per share&#59; Non-GAAP diluted weighted average shares outstanding&#59; Free cash flow&#59; Adjusted free cash flow&#59; Operating cash flow margin&#59; and Adjusted free cash flow margin (collectively, the &#8220;Non-GAAP measures&#8221;). These Non-GAAP measures are not in accordance with, or alternatives for measures prepared in accordance with GAAP and may be different from similarly titled Non-GAAP measures used by other companies. The Company believes the presentation of these Non-GAAP measures, when shown in conjunction with the corresponding GAAP measures, provides useful information to investors for measuring the Company's earnings performance and comparing it against prior periods. Specifically, the Company believes these Non-GAAP measures provide useful information to both management and investors as they exclude certain expenses, gains, and losses that the Company believes are not indicative of its core operating results or because they are consistent with the financial models and estimates published by many analysts who follow the Company and its peers. As discussed f"
+            }
+          ],
+          "problems": []
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-09-16",
+          "reportDate": "2026-09-10",
+          "accessionNumber": "0001628280-26-062267",
+          "items": [
+            "5.02"
+          ],
+          "majorItems": [
+            "5.02 Executive or director change"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026062267/sndk-20260910.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026062267/0001628280-26-062267-index.htm",
+          "textLength": 1892,
+          "truncated": false,
+          "text": "Item 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. On September 10, 2026, following an annual review of the compensation levels of the executive officers of Sandisk Corporation (the &#8220;Company&#8221;), the Compensation and Talent Committee of the Board of Directors of the Company approved compensation adjustments for Alper Ilkbahar, the Company's Chief Technology Officer, and Bernard Shek, the Company's Chief Legal Officer, each effective as of October 1, 2026. The table below sets forth the adjusted annual base salary (if applicable) and adjusted annual short-term incentive (&#8220;STI&#8221;) target percentage amounts as a percentage of annual base salary (if applicable). In addition to compensation adjustments for Messrs. Ilkbahar and Shek, the table below also reflects the current compensation levels for the Company's two other named executives, David Goeckeler, the Company's Chief Executive Officer, and Luis Visoso, the Company's Chief Financial Officer. There were no changes to Mr. Goeckeler's annual base salary or to Messrs. Goeckeler, Visoso, or Ilkbahar's annual STI targets. Name Position Annual Base Salary Annual STI Target % Alper Ilkbahar Executive Vice President and Chief Technology Officer $755,000 100% Bernard Shek Executive Vice President and Chief Legal Officer $618,000 100% David Goeckeler Chairman and Chief Executive Officer $1,300,000 200% Luis Visoso Executive Vice President and Chief Financial Officer $875,000 150% SIGNATURE Pursuant to the requirements of the Securities Exchange Act of 1934, the Registrant has duly caused this report to be signed on its behalf by the undersigned, thereunto duly authorized. Sandisk Corporation (Registrant) By: /s/ Bernard Shek Bernard Shek Chief Legal Officer and Secretary Date: September 16, 2026",
+          "exhibits": [],
+          "problems": []
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-09-11",
+          "reportDate": "2026-09-09",
+          "accessionNumber": "0001193125-26-389293",
+          "items": [
+            "1.01",
+            "9.01"
+          ],
+          "majorItems": [
+            "1.01 Material agreement signed"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/2023554/000119312526389293/d138343d8k.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/2023554/000119312526389293/0001193125-26-389293-index.htm",
+          "textLength": 1022,
+          "truncated": false,
+          "text": "Item 1.01 by reference.\n\n\n\n\n\n\n\n\n\n\n\nItem&#8201;9.01\nFinancial Statements and Exhibits. (d) Exhibits\n\n\n\n\n\n\n\n\n\n\nExhibit No.\n\nDescription\n\n\n\n\n\n\n10.1\n\nAmendment No. 1 dated as of September 9, 2026 by and among Sandisk Corporation, Sandisk Technologies, Inc., each lender party thereto, and JPMorgan Chase Bank, N.A., as administrative agent*\n\n\n\n\n104\n\nCover page interactive data file (embedded within the Inline XBRL document)\n\n\n\n*\nSchedules and exhibits have been omitted pursuant to Item 601(a)(5) of Regulation S-K. The Registrant agrees to furnish supplementally a copy of any omitted schedule or exhibit to the U.S. Securities and Exchange Commission upon request.\n\n\n\n\n\n\n\n\nSIGNATURE Pursuant to the requirements of the Securities Exchange Act of 1934, the Registrant has duly caused this report to be signed on its behalf by the undersigned, thereunto duly authorized.\n\n\n\n\n\n\n\n\n\n\n\n\nSandisk Corporation\n\n\n\n\n\n(Registrant)\n\n\n\n\nBy:\n\n/s/ Bernard Shek\n\n\n\nBernard Shek\n\n\n\nChief Legal Officer and Secretary\nDate: September 11, 2026",
+          "exhibits": [],
+          "problems": []
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-08-05",
+          "reportDate": "2026-08-05",
+          "accessionNumber": "0001628280-26-053346",
+          "items": [
+            "2.02",
+            "8.01",
+            "9.01"
+          ],
+          "majorItems": [
+            "2.02 Earnings results",
+            "8.01 Other important event"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026053346/sndk-20260805.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026053346/0001628280-26-053346-index.htm",
+          "textLength": 2525,
+          "truncated": false,
+          "text": "Item 2.02 Results of Operations and Financial Condition. On August 5, 2026 , Sandisk Corporation (the &#8220;Company&#8221;) announced financial results for the fiscal fourth quarter ended July 3, 2026. A copy of the press release making this announcement is attached hereto as Exhibit 99.1 and is incorporated herein by reference. In accordance with General Instruction B.2 of Form 8-K, the information in this Item 2.02, including Exhibit 99.1, shall not be deemed to be &#8220;filed&#8221; for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the &#8220;Exchange Act&#8221;), or otherwise subject to the liabilities of that section, and shall not be incorporated by reference into any registration statement or other document filed under the Securities Act of 1933, as amended, or the Exchange Act, except as shall be expressly set forth by specific reference in such filing. Item 8.01 Other Events. On August 5, 2026 , the Company announced that its Board of Directors had approved a $14 billion (exclusive of fees and commissions) share repurchase program (the &#8220;Repurchase Program&#8221;). The acquisition of shares under the Repurchase Program may be effected from time to time through open market purchases (including under a plan adopted pursuant to Rule 10b5-1 promulgated under the Securities Exchange Act of 1934) or other methods of acquiring shares, in each case on such terms and at such times as shall be permitted by applicable securities laws and determined by the Company's management. The Company expects shares repurchased under the Repurchase Program to be funded by operating cash flows. The amount and timing of share repurchases will depend on market conditions and other relevant factors. The Company may suspend or discontinue the Repurchase Program at any time. The approval of the Repurchase Program does not obligate the Company to repurchase any common shares. Item 9.01 Financial Statements and Exhibits. (d) Exhibits 99.1 Press release issued by Sandisk Corporation on August 5, 2026 announcing financial results for the fiscal fourth quarter ended July 3, 2026. 104 Cover Page Interactive Data File (embedded within the Inline XBRL document). SIGNATURE Pursuant to the requirements of the Securities Exchange Act of 1934, the Registrant has duly caused this report to be signed on its behalf by the undersigned, thereunto duly authorized. Sandisk Corporation (Registrant) By: /s/ Bernard Shek Bernard Shek Chief Legal Officer and Secretary Date: August 5, 2026",
+          "exhibits": [
+            {
+              "type": "EX-99.1",
+              "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026053346/sndkq4-26ex991xpressrelease.htm",
+              "textLength": 31215,
+              "truncated": true,
+              "text": "EX-99.1\n2\nsndkq4-26ex991xpressrelease.htm\nEX-99.1\n\n\n\n\nDocument Exhibit 99.1 Sandisk Reports Fiscal Fourth Quarter 2026 Financial Results News Summary &#8226; Fiscal fourth quarter revenue was $8.97 billion, up 51% sequentially, with GAAP net income reported at $6.90 billion ($43.97 diluted net income per share). Sequential revenue growth came approximately one-third from higher volumes and two-thirds from higher pricing. Fourth quarter Non-GAAP diluted net income per share was $39.25. &#8226; Fiscal year 2026 revenue was $20.25 billion, up 175% year-over-year, with GAAP net income reported at $11.43 billion ($73.76 diluted net income per share). Revenue outperformance was driven by both our mix shift toward higher-value customers, with Datacenter up 437%, and higher pricing. Fiscal year 2026 Non-GAAP diluted net income per share was $70.88. &#8226; Since announcing five New Business Model (&#8220;NBM&#8221;) agreements during our April earnings call, we have signed five additional agreements, including three NBMs with new customers and two deals expanding on previously signed NBMs. &#8226; Expanded our share repurchase authorization, with Sandisk's Board of Directors approving an additional $14 billion buyback program, bringing total remaining authorization to $15.5 billion. &#8226; Expect first quarter 2027 revenue to be in the range of $10.30 billion to $10.80 billion, with expected Non-GAAP diluted net income per share to be in the range of $44.00 to $46.00. MILPITAS, Calif. — August 5, 2026 — Sandisk Corporation (Nasdaq&#58; SNDK) today reported fiscal fourth quarter financial results. &#34;We closed fiscal 2026 with a leading technology portfolio, established datacenter as a key growth pillar, and deepened our customer partnerships,&#34; said David Goeckeler, Chairman and Chief Executive Officer of Sandisk. &#34;Our technology and products are well positioned to create value for our customers and generate growing and durable free cash flow.&#34; 1 Q4 2026 Financial Highlights GAAP Non-GAAP ($ in millions, except per share amounts) Q4 2026 Q3 2026 Q&#47;Q Q4 2026 Q3 2026 Q&#47;Q Revenue $8,965 $5,950 up 51% $8,965 $5,950 up 51% Gross Margin 84.6% 78.4% up 6.2 ppt 84.6% 78.4% up 6.2 ppt Operating Expenses $545 $551 down 1% $484 $448 up 8% Operating Income $7,037 $4,111 up 71% $7,104 $4,218 up 68% Net Income $6,903 $3,615 up 91% $6,162 $3,675 up 68% Diluted Net Income Per Share $43.97 $23.03 up 91% $39.25 $23.41 up 68% GAAP Non-GAAP ($ in millions, except per share amounts) Q4 2026 Q4 2025 Y&#47;Y Q4 2026 Q4 2025 Y&#47;Y Revenue $8,965 $1,901 up 372% $8,965 $1,901 up 372% Gross Margin 84.6% 26.2% up 58.4 ppt 84.6% 26.4% up 58.2 ppt Operating Expenses $545 $480 up 14% $484 $402 up 20% Operating Income $7,037 $18 * $7,104 $100 * Net Income (Loss) $6,903 $(23) * $6,162 $42 * Diluted Net Income (Loss) Per Share $43.97 $(0.16) * $39.25 $0.29 * * Not a meaningful figure Fiscal Year 2026 Financial Highlights GAAP Non-GAAP ($ in millions, except per share amounts) 2026 2025 Y&#47;Y 2026 2025 Y&#47;Y Revenue $20,248 $7,355 up 175% $20,248 $7,355 up 175% Gross Margin 71.5% 30.1% up 41.4 ppt 71.6% 30.3% up 41.3 ppt Operating Expenses $2,083 $3,589 down 42% $1,791 $1,539 up 16% Operating Income (Loss) $12,389 $(1,377) * $12,700 $689 * Net Income (Loss) $11,433 $(1,641) up 797% $10,987 $440 * Diluted Net Income (Loss) Per Share $73.76 $(11.32) up 752% $70.88 $2.99 * * Not a meaningful figure End Market Summary Revenue ($ in millions) Q4 2026 Q3 2026 Q&#47;Q Q4 2025 Y&#47;Y Datacenter $2,977 $1,467 up 103% $213 * Edge $5,432 $3,663 up 48% $1,103 up 392% Consumer $556 $820 down 32% $585 down 5% Total Revenue $8,965 $5,950 up 51% $1,901 up 372% * Not a meaningful figure Revenue ($ in millions) 2026 2025 Y&#47;Y Datacenter $5,153 $960 up 437% Edge $12,160 $4,127 up 195% Consumer $2,935 $2,268 up 29% Total Revenue $20,248 $7,355 up 175% Additional details can be found within the Company's earnings presentation, which is accessible online at investor.sandisk.com . 2 Business Outlook for Fiscal First Quarter of 2027 (in millions, except per share amounts) GAAP Non-GAAP (1) Revenue $10,300 - $10,800 $10,300 - $10,800 Gross Margin 83.0% - 84.9% 83.0% - 85.0% Operating Expenses $574 - $614 $520 - $540 Tax Expense (2) N&#47;A 15.0% Diluted Net Income Per Share N&#47;A $44.00 - $46.00 Diluted Shares Outstanding &#126; 155 &#126; 155 (1) Non-GAAP gross margin guidance excludes stock-based compensation expense, totaling approximately $5 million to $7 million. The Company's Non-GAAP operating expenses guidance excludes stock-based compensation expense, totaling approximately $54 million to $74 million. Non-GAAP diluted net income per share guidance excludes these items totaling $59 million to $81 million. The timing and amount of these charges excluded from Non-GAAP gross margin, Non-GAAP operating expenses, and Non-GAAP diluted net income per share cannot be further allocated or quantified with certainty. Additionally, the timing and amount of certain other adjustments included in the Company's Non-GAAP diluted net income per share guidance are dependent on the timing and determination of certain actions or events and cannot be reasonably predicted. Accordingly, full reconciliations of Non-GAAP gross margin, Non-GAAP operating expenses, and Non-GAAP diluted net income per share to the most directly comparable GAAP financial measures (gross margin, operating expenses, and diluted net income per share, respectively) are not available without unreasonable effort. (2) Non-GAAP tax expense is determined based on a Non-GAAP pre-tax income or loss. Our estimated Non-GAAP tax expense may differ from our GAAP tax expense (i) due to differences in the tax treatment of items excluded from our Non-GAAP net income or loss&#59; (ii) due to the fact that our GAAP income tax expense or benefit recorded in any interim period is based on an estimated forecasted GAAP tax expense for the full year, excluding loss jurisdictions&#59; and (iii) because our GAAP taxes recorded in any interim period are dependent on the timing and determination of certain GAAP operating expenses. 3 Basis of Presentation On February 21, 2025, Sandisk Corporation (the &#8220;Company&#8221;) completed its separation from Western Digital Corporation (&#8220;WDC&#8221;) and became a standalone publicly traded company. The Company's financial and operating results after the separation are presented on a consolidated basis. For periods prior to the separation, the Company's historical combined financial statements were prepared on a carve-out basis and were derived from WDC's consolidated financial statements and accounting records and prepared as if the Company existed on a standalone basis. The financial statements for all periods presented, including the historical results of the Company prior to February 21, 2025, are now referred to as &#8220;Consolidated Financial Statements&#8221; and have been prepared in accordance with U.S. generally accepted accounting principles (&#8220;GAAP&#8221;). Investor Communications The investment community conference call to discuss these results and the Company's business outlook for the fiscal first quarter of 2027 will be broadcast live online today at 1&#58;30 p.m. Pacific&#47;4&#58;30 p.m. Eastern. The live and archived conference call&#47;webcast and the earnings presentation can be accessed online at investor.sandisk.com . About Sandisk Sandisk is a leading global semiconductor memory company with more than 30 years of innovation in NAND flash technology. We are a vertically integrated solutions provider with ownership of chip-level design and IP, front and back-end manufacturing, as well as systems engineering and design. With a differentiated innovation engine driving advancements in storage and semiconductor technologies, our broad and ever-expanding portfolio delivers powerful flash storage solutions for artificial intelligence workloads in datacenters, edge devices, and consumer applications. Our technologies enable everyone from students, gamers and home offices, to the largest enterprises and public clouds to produce, analyze, and store data. Our solutions include a broad range of solid state drives, embedded products, removable cards, universal serial bus drives, and wafers and components. Learn more about Sandisk at www.sandisk.com . 4 Forward-Looking Statements This press release contains forward-looking statements within the meaning of U.S. federal securities laws, including statements regarding expectations for&#58; the Company's business outlook and operational and financial performance for the fiscal first quarter of 2027 and beyond&#59; the market leadership of the Company's technology&#59; the contribution of the Company's datacenter business to growth generation and the expected benefits of its customer partnerships&#59; and the Company's ability to create value for its customers through technology and generate growing and durable free cash flow. These forward-looking statements are based on management's current expectations and are subject to risks and uncertainties that could cause actual results to differ materially from those expressed or implied in the forward looking statements. The financial results for the Company's fiscal fourth quarter ended July 3, 2026 included in this press release represent the most current information available to management. Actual results when disclosed in the Company's Form 10-K may differ from these results as a result of the completion of the Company's financial closing procedures&#59; final adjustments&#59; completion of the audit by the Company's independent registered accounting firm&#59; and other developments that may arise between now and the filing of the Company's Form 10-K. Other key risks and uncertainties that could cause actual results to differ materially from those expressed or implied in the forward-looking statements include&#58; adverse changes in global or regional economic conditions, including the impact of evolving trade policies, tariff regimes and trade wars&#59; volatility in demand for the Company's products&#59; pricing trends and fluctuations in average selling prices&#59; inflation&#59; changes in interest rates and a potential economic recession&#59; future responses to and effects of global health crises&#59; the impact of business and market conditions&#59; the impact of competitive products and pricing&#59; the Company's development and introduction of products based on new technologies and management of technology transitions&#59; risks associated with strategic initiatives, including restructurings, acquisitions, divestitures, cost saving measures and joint ventures&#59; risks related to product defects&#59; difficulties or delays in product ramps, manufacturing or other supply chain disruptions&#59; our reliance on strategic relationships with key partners, including Kioxia Corporation&#59; risks related to our long-term agreements&#59; fluctuation of our operating results, including due to changes in demand, industry cycle and timing of customer deployments, and our ability to accurately forecast demand&#59; the attraction, retention and development of skilled management and technical talent&#59; risks associated with the use of artificial intelligence in our business operations&#59; changes to the Company's relationships with key customers or consolidation among our customer base&#59; compromise, damage or interruption from cybersecurity incidents or other data system security risks&#59; our reliance on intellectual property&#59; fluctuations in currency exchange rates&#59; actions by competitors&#59; risks related to our share repurchase program&#59; risks associated with compliance with changing legal and regulatory requirements&#59; and other risks and uncertainties listed in the Company's filings with the Securities and Exchange Commission, including our Annual Report on Form 10-K and Quarterly Reports on Form 10-Q, to which your attention is directed. You should not place undue reliance on these forward-looking statements, which speak only as of the date hereof, and the Company undertakes no obligation to update or revise these forward-looking statements to reflect new information or events, except as required by law. ### Sandisk and the Sandisk logo are registered trademarks or trademarks of Sandisk Corporation or its affiliates in the United States and&#47;or other countries. 5 SANDISK CORPORATION CONSOLIDATED BALANCE SHEETS (in millions&#59; except par value, unaudited) July 3, 2026 June 27, 2025 ASSETS Current assets&#58; Cash and cash equivalents $ 4,762 $ 1,481 Accounts receivable, net 4,708 1,068 Inventories 2,698 2,079 Income tax receivable 22 66 Other current assets 590 392 Total current assets 12,780 5,086 Marketable equity securities 1,777 — Property, plant and equipment, net 674 619 Notes receivable and investments in Flash Ventures 678 654 Goodwill 4,994 4,999 Income tax receivable, non-current 169 80 Deferred tax assets 66 58 Other non-current assets 1,369 1,489 Total assets $ 22,507 $ 12,985 LIABILITIES AND SHAREHOLDERS' EQUITY Current liabilities&#58; Accounts payable $ 516 $ 366 Accounts payable to related parties 460 400 Accrued expenses 313 274 Accrued compensation 657 173 Refund liabilities 1,500 126 Contract liabilities 849 25 Income tax payable, current 1,286 43 Current portion of long-term debt — 20 Total current liabilities 5,581 1,427 Deferred tax liabilities 161 17 Income tax payable, non-current 258 131 Long-term debt — 1,829 Non-current contract liabilities 393 — Other liabilities 378 365 Total liabilities 6,771 3,769 Shareholders' equity&#58; Common stock, $0.01 par value&#59; authorized — 450 shares&#59; issued and outstanding — 149 shares and 146 shares, respectively (issued and outstanding as of June 27, 2025 - 146 shares) $ 1 $ 1 Treasury stock (4,537) — Additional paid-in capital 10,879 11,248 Accumulated other comprehensive loss (256) (249) Retained earnings (Accumulated deficit) 9,649 (1,784) Total shareholders' equity 15,736 9,216 Total liabilities and shareholders' equity $ 22,507 $ 12,985 6 SANDISK CORPORATION CONSOLIDATED STATEMENTS OF OPERATIONS (in millions, except per share amounts&#59; unaudited) Three Months Ended Year Ended July 3, 2026 June 27, 2025 July 3, 2026 June 27, 2025 Revenue, net $ 8,965 $ 1,901 $ 20,248 $ 7,355 Cost of revenue 1,383 1,403 5,776 5,143 Gross profit 7,582 498 14,472 2,212 Operating expenses&#58; Research and development 348 285 1,328 1,132 Selling, general and administrative 197 162 676 573 Goodwill impairment — — — 1,830 Loss on debt extinguishment — — 46 — Business separation costs — 17 25 67 Employee termination and other — 16 (2) 21 (Gain) loss on business divestiture — — 10 (34) Total operating expenses 545 480 2,083 3,589 Operating income (loss) 7,037 18 12,389 (1,377) Interest and other income (expense), net&#58; Gain (loss) on equity securities, net 804 (1) 808 (2) Interest income 30 11 70 22 Interest expense (2) (41) (73) (63) Other income (expense), net (20) (5) (177) (59) Total interest and other income (expense), net 812 (36) 628 (102) Income (loss) before taxes 7,849 (18) 13,017 (1,479) Income tax expense 946 5 1,584 162 Net income (loss) $ 6,903 $ (23) $ 11,433 $ (1,641) Net income (loss) per common share&#58; Basic $ 46.96 $ (0.16) $ 77.78 $ (11.32) Diluted $ 43.97 $ (0.16) $ 73.76 $ (11.32) Weighted average shares outstanding&#58; Basic 147 145 147 145 Diluted 157 145 155 145 7 SANDISK CORPORATION CONSOLIDATED STATEMENTS OF CASH FLOWS (in millions&#59; unaudited) Three Months Ended Year Ended July 3, 2026 June 27, 2025 July 3, 2026 June 27, 2025 Cash flows from operating activities Net income (loss) $ 6,903 $ (23) $ 11,433 $ (1,641) Adjustments to reconcile net income (loss) to net cash provided by operations&#58; Depreciation and amortization 37 36 149 163 Stock-based compensation 67 49 232 182 Goodwill impairment — — — 1,830 Deferred income taxes 162 (19) 120 (12) (Gain) loss on disposal of assets 4 — 5 (1) (Gain) loss on equity securities, net (804) 1 (808) 2 Unrealized foreign exchange (gain) loss 47 (19) 86 (25) (Gain) loss on business divestiture — — 10 (34) Loss on debt extinguishment — — 46 — Amortization of debt issuance costs and discounts 1 2 7 3 Equity loss in investees, net of dividends received 102 5 160 73 Settlement of accrued interest on Notes due to Western Digital Corporation — — — (99) Other non-cash operating activities, net (1) 6 19 23 Changes in&#58; Accounts receivable, net (1,982) (89) (3,640) (100) Inventories (460) 81 (619) (160) Accounts payable 73 (6) 109 93 Accounts payable to related parties 25 5 60 (23) Accrued expenses 45 2 10 (1) Accrued compensation 304 59 460 21 Refund liability 1,360 4 1,374 25 Contract liabilities 731 4 1,217 (11) Income taxes payable 730 — 1,370 — Other assets and liabilities, net (218) (4) (129) (224) Net cash provided by operating activities 7,126 94 11,671 84 Cash flows from investing activities Purchase of marketable equity securities (970) — (970) — Purchases of property, plant and equipment (43) (45) (177) (204) Proceeds from dispositions of business — — 25 401 Notes receivable issuances to Flash Ventures (123) (59) (462) (333) Notes receivable proceeds from Flash Ventures 13 87 187 515 Distributions from Flash Ventures — — — 176 Strategic investments and other, net — — 11 1 Net cash provided by (used in) investing activities (1,123) (17) (1,386) 556 Cash flows from financing activities Issuance of stock under employee stock plans 29 5 53 5 Taxes paid on vested stock awards under employee stock plans (481) (7) (630) (13) Repurchases of common stock (4,524) — (4,524) — Proceeds from debt — — — 1,970 Repayment of debt — (100) (1,900) (100) Debt issuance costs — — — (32) Proceeds from borrowings on Notes due to Western Digital Corporation — — — 550 Proceeds from principal repayments on Notes due from Western Digital Corporation — — — 101 Repayments of principal on Notes due to Western Digital Corporation — — — (76) Transfers from (to) Western Digital Corporation — — — (1,887) Net cash provided by (used in) financing activities (4,976) (102) (7,001) 518 Effect of exchange rate changes on cash — (1) (3) (5) Net increase (decrease) in cash and cash equivalents 1,027 (26) 3,281 1,153 Cash and cash equivalents, beginning of year 3,735 1,507 1,481 328 Cash and cash equivalents, end of year $ 4,762 $ 1,481 $ 4,762 $ 1,481 Supplemental disclosure of cash flow information&#58; Cash paid for interest $ 5 $ 37 $ 116 $ 139 Cash received for interest 30 — 70 2 Cash paid for income taxes 29 40 146 50 Non-cash transfers of&#58; Notes due to (from) Western Digital Corporation — — — 1,223 Other assets and liabilities, net, from Western Digital Corporation — — — 105 Contribution of equity interest in Unis Venture from Western Digital Corporation — — — 61 Property, plant and equipment from Western Digital Corporation — — — 27 Tax balances from (to) Western Digital Corporation — — — 8 Tax indemnification liability to Western Digital Corporation — — — (112) 8 SANDISK CORPORATION RECONCILIATION OF GAAP TO NON-GAAP FINANCIAL MEASURES (in millions&#59; unaudited) Three Months Ended Year Ended July 3, 2026 April 3, 2026 June 27, 2025 July 3, 2026 June 27, 2025 GAAP gross profit $ 7,582 $ 4,662 $ 498 $ 14,472 $ 2,212 Stock-based compensation expense 6 4 4 19 16 Non-GAAP gross profit $ 7,588 $ 4,666 $ 502 $ 14,491 $ 2,228 GAAP operating expenses $ 545 $ 551 $ 480 $ 2,083 $ 3,589 Goodwill impairment — — — — (1,830) Stock-based compensation expense (61) (50) (45) (213) (166) Business separation costs — (7) (17) (25) (67) Employee termination and other — — (16) 2 (21) (Loss) gain on business divestiture — — — (10) 34 Loss on debt extinguishment — (46) — (46) — Non-GAAP operating expenses $ 484 $ 448 $ 402 $ 1,791 $ 1,539 GAAP operating income (loss) $ 7,037 $ 4,111 $ 18 $ 12,389 $ (1,377) Gross profit adjustments 6 4 4 19 16 Operatin"
+            }
+          ],
+          "problems": []
+        }
+      ],
+      "failed": [],
+      "skipped": [
+        {
+          "form": "8-K",
+          "filingDate": "2026-11-19",
+          "reportDate": "2026-11-19",
+          "accessionNumber": "0001628280-26-075127",
+          "items": [
+            "5.03",
+            "9.01"
+          ],
+          "majorItems": [],
+          "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026075127/sndk-20261119.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026075127/0001628280-26-075127-index.htm",
+          "reason": "no major item"
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-11-18",
+          "reportDate": "2026-11-17",
+          "accessionNumber": "0001628280-26-074848",
+          "items": [
+            "5.07"
+          ],
+          "majorItems": [],
+          "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026074848/sndk-20261117.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026074848/0001628280-26-074848-index.htm",
+          "reason": "no major item"
+        }
+      ]
+    }
+  },
+  "xbrlTrend": {
+    "revenue": {
+      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "points": [
+        {
+          "start": "2026-07-04",
+          "end": "2026-10-02",
+          "val": 11031000000,
+          "accn": "0001628280-26-068601",
+          "fy": 2027,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2026-10-30",
+          "frame": "CY2026Q3"
+        },
+        {
+          "start": "2025-06-28",
+          "end": "2026-07-03",
+          "val": 20248000000,
+          "accn": "0001628280-26-057406",
+          "fy": 2026,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-08-17",
+          "frame": "CY2026"
+        },
+        {
+          "start": "2026-01-03",
+          "end": "2026-04-03",
+          "val": 5950000000,
+          "accn": "0001628280-26-029401",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-05-01",
+          "frame": "CY2026Q1"
+        },
+        {
+          "start": "2025-06-28",
+          "end": "2026-04-03",
+          "val": 11283000000,
+          "accn": "0001628280-26-029401",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-05-01"
+        },
+        {
+          "start": "2025-10-04",
+          "end": "2026-01-02",
+          "val": 3025000000,
+          "accn": "0001628280-26-004407",
+          "fy": 2026,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-01-30",
+          "frame": "CY2025Q4"
+        },
+        {
+          "start": "2025-06-28",
+          "end": "2026-01-02",
+          "val": 5333000000,
+          "accn": "0001628280-26-004407",
+          "fy": 2026,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-01-30"
+        },
+        {
+          "start": "2025-06-28",
+          "end": "2025-10-03",
+          "val": 2308000000,
+          "accn": "0001628280-26-068601",
+          "fy": 2027,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2026-10-30",
+          "frame": "CY2025Q3"
+        },
+        {
+          "start": "2025-06-28",
+          "end": "2025-10-03",
+          "val": 2308000000,
+          "accn": "0001628280-25-050698",
+          "fy": 2026,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2025-11-07"
+        }
+      ]
+    },
+    "eps": {
+      "tag": "EarningsPerShareDiluted",
+      "points": [
+        {
+          "start": "2026-07-04",
+          "end": "2026-10-02",
+          "val": 52.6,
+          "accn": "0001628280-26-068601",
+          "fy": 2027,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2026-10-30",
+          "frame": "CY2026Q3"
+        },
+        {
+          "start": "2025-06-28",
+          "end": "2026-07-03",
+          "val": 73.76,
+          "accn": "0001628280-26-057406",
+          "fy": 2026,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-08-17",
+          "frame": "CY2026"
+        },
+        {
+          "start": "2026-01-03",
+          "end": "2026-04-03",
+          "val": 23.03,
+          "accn": "0001628280-26-029401",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-05-01",
+          "frame": "CY2026Q1"
+        },
+        {
+          "start": "2025-06-28",
+          "end": "2026-04-03",
+          "val": 29.42,
+          "accn": "0001628280-26-029401",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-05-01"
+        },
+        {
+          "start": "2025-10-04",
+          "end": "2026-01-02",
+          "val": 5.15,
+          "accn": "0001628280-26-004407",
+          "fy": 2026,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-01-30",
+          "frame": "CY2025Q4"
+        },
+        {
+          "start": "2025-06-28",
+          "end": "2026-01-02",
+          "val": 6.02,
+          "accn": "0001628280-26-004407",
+          "fy": 2026,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-01-30"
+        },
+        {
+          "start": "2025-06-28",
+          "end": "2025-10-03",
+          "val": 0.75,
+          "accn": "0001628280-26-068601",
+          "fy": 2027,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2026-10-30",
+          "frame": "CY2025Q3"
+        },
+        {
+          "start": "2025-06-28",
+          "end": "2025-10-03",
+          "val": 0.75,
+          "accn": "0001628280-25-050698",
+          "fy": 2026,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2025-11-07"
+        }
+      ]
+    },
+    "netIncome": {
+      "tag": "NetIncomeLoss",
+      "points": [
+        {
+          "start": "2026-07-04",
+          "end": "2026-10-02",
+          "val": 8101000000,
+          "accn": "0001628280-26-068601",
+          "fy": 2027,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2026-10-30",
+          "frame": "CY2026Q3"
+        },
+        {
+          "start": "2025-06-28",
+          "end": "2026-07-03",
+          "val": 11433000000,
+          "accn": "0001628280-26-057406",
+          "fy": 2026,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-08-17"
+        },
+        {
+          "start": "2026-01-03",
+          "end": "2026-04-03",
+          "val": 3615000000,
+          "accn": "0001628280-26-029401",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-05-01",
+          "frame": "CY2026Q1"
+        },
+        {
+          "start": "2025-06-28",
+          "end": "2026-04-03",
+          "val": 4530000000,
+          "accn": "0001628280-26-029401",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-05-01"
+        },
+        {
+          "start": "2025-10-04",
+          "end": "2026-01-02",
+          "val": 803000000,
+          "accn": "0001628280-26-029401",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-05-01",
+          "frame": "CY2025Q4"
+        },
+        {
+          "start": "2025-10-04",
+          "end": "2026-01-02",
+          "val": 803000000,
+          "accn": "0001628280-26-004407",
+          "fy": 2026,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-01-30"
+        },
+        {
+          "start": "2025-06-28",
+          "end": "2026-01-02",
+          "val": 915000000,
+          "accn": "0001628280-26-004407",
+          "fy": 2026,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-01-30"
+        },
+        {
+          "start": "2025-06-28",
+          "end": "2025-10-03",
+          "val": 112000000,
+          "accn": "0001628280-26-068601",
+          "fy": 2027,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2026-10-30",
+          "frame": "CY2025Q3"
+        }
+      ]
+    },
+    "operatingIncome": {
+      "tag": "OperatingIncomeLoss",
+      "points": [
+        {
+          "start": "2026-07-04",
+          "end": "2026-10-02",
+          "val": 8780000000,
+          "accn": "0001628280-26-068601",
+          "fy": 2027,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2026-10-30",
+          "frame": "CY2026Q3"
+        },
+        {
+          "start": "2025-06-28",
+          "end": "2026-07-03",
+          "val": 12389000000,
+          "accn": "0001628280-26-057406",
+          "fy": 2026,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-08-17",
+          "frame": "CY2026"
+        },
+        {
+          "start": "2026-01-03",
+          "end": "2026-04-03",
+          "val": 4111000000,
+          "accn": "0001628280-26-029401",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-05-01",
+          "frame": "CY2026Q1"
+        },
+        {
+          "start": "2025-06-28",
+          "end": "2026-04-03",
+          "val": 5352000000,
+          "accn": "0001628280-26-029401",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-05-01"
+        },
+        {
+          "start": "2025-10-04",
+          "end": "2026-01-02",
+          "val": 1065000000,
+          "accn": "0001628280-26-004407",
+          "fy": 2026,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-01-30",
+          "frame": "CY2025Q4"
+        },
+        {
+          "start": "2025-06-28",
+          "end": "2026-01-02",
+          "val": 1241000000,
+          "accn": "0001628280-26-004407",
+          "fy": 2026,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-01-30"
+        },
+        {
+          "start": "2025-06-28",
+          "end": "2025-10-03",
+          "val": 176000000,
+          "accn": "0001628280-26-068601",
+          "fy": 2027,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2026-10-30",
+          "frame": "CY2025Q3"
+        },
+        {
+          "start": "2025-06-28",
+          "end": "2025-10-03",
+          "val": 176000000,
+          "accn": "0001628280-25-050698",
+          "fy": 2026,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2025-11-07"
+        }
+      ]
+    }
+  },
+  "companyMetrics": {
+    "ticker": "SNDK",
+    "name": "Sandisk Corp",
+    "sector": "Computer Storage Devices",
+    "pe": 5.51,
+    "pb": 5.45,
+    "ret3m": -60.5346,
+    "ret6m": -63.353,
+    "ret1y": 180.5502,
+    "pctBelow52wHigh": 70.87,
+    "evEbitda": 4.4646,
+    "fcfYield": 10.5381,
+    "netDebtEbitda": null,
+    "peg": null,
+    "roe": 63.05,
+    "debtEquity": 0,
+    "roic": 105.8607,
+    "fcfConversion": 100.5335,
+    "basicShareChange": 1.3793,
+    "revenueGrowth": 175.3,
+    "epsGrowth": null,
+    "fcfGrowth": null,
+    "operatingMargin": 61.19,
+    "marginTrend": 79.91,
+    "sentiment": 0.158,
+    "analyst": 79.3,
+    "beta": 3.3045049
+  },
+  "cachedNews": {
+    "headlines": [
+      {
+        "title": "Cracker Barrel stock survived a logo fight, then ran circles around Nvidia in 2026",
+        "url": "https://finnhub.io/api/news?id=5d857d4c34c19b12deed768358e9d2f82d3da56e56bea25c392725d8605f82d0",
+        "source": "Yahoo",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "SanDisk Has $10.5B Left in Buybacks—Here’s the Contrarian Math",
+        "url": "https://finnhub.io/api/news?id=5cc548daf635e84cc977f6f59dff2b1f57763185ae33c0f753ba528ce29a6e62",
+        "source": "Yahoo",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "Prediction: Sandisk Stock Will Be Worth This Much by Year-end 2027.",
+        "url": "https://finnhub.io/api/news?id=31109dfd505bca60ec66eb1f899cfd5c57763160e2fba048cfe98d38af004290",
+        "source": "Yahoo",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "NAND Prices Could Fall 8% Next Quarter: Why Micron Is Better Positioned Than Sandisk",
+        "url": "https://finnhub.io/api/news?id=4f181d19df52b4c2b8c4ebb7d911b646aff06a396cd4894bb57907ba905309b2",
+        "source": "Yahoo",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "SanDisk Nearly Tripled in 2026. Can It Survive the New Chip Curbs?",
+        "url": "https://finnhub.io/api/news?id=953d6c9d61f41a08305d0355e6c7d7f75a3826af8efd93c7a08a7aeccf6ff088",
+        "source": "Yahoo",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "Micron Made $47 Billion in Just 3 Months. So Why Are Investors Selling the Stock?",
+        "url": "https://finnhub.io/api/news?id=d297e407f8234c2b823d5d32874715c646c5d4658fac0a731ce23b92fcd03125",
+        "source": "Yahoo",
+        "date": "2026-12-29"
+      }
+    ],
+    "cachedAt": "2026-12-29T18:31:33.768Z"
+  }
+}

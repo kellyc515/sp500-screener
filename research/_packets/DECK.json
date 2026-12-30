@@ -2,80 +2,90 @@
   "ticker": "DECK",
   "entityName": "DECKERS OUTDOOR CORP",
   "cik": "0000910521",
-  "generatedAt": "2026-08-12T01:37:19.300Z",
+  "generatedAt": "2026-12-30T18:06:27.154Z",
   "filings": {
     "10-Q": {
       "meta": {
         "form": "10-Q",
-        "filingDate": "2026-07-30",
-        "reportDate": "2026-06-30",
-        "accessionNumber": "0000910521-26-000022",
-        "primaryDocument": "deck-20260630.htm",
-        "url": "https://www.sec.gov/Archives/edgar/data/910521/000091052126000022/deck-20260630.htm",
-        "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/910521/000091052126000022/"
+        "filingDate": "2026-10-29",
+        "reportDate": "2026-09-30",
+        "accessionNumber": "0001628280-26-068116",
+        "primaryDocument": "deck-20260930.htm",
+        "url": "https://www.sec.gov/Archives/edgar/data/910521/000162828026068116/deck-20260930.htm",
+        "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/910521/000162828026068116/"
       },
-      "textLength": 103039,
+      "textLength": 129073,
       "mda": {
         "located": true,
         "label": "MD&A",
         "matchedHeading": "MANAGEMENT'S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
-        "text": "Management's Discussion and Analysis of Financial Condition and Results of Operations,&#8221; and Note 8, &#8220;Stockholders' Equity,&#8221; of our condensed consolidated financial statements in Part I, Item 1 within this Quarterly Report , for further information on our stock repurchase program . Table of Contents 32 ITEM 5. OTHER INFORMATION Director and Officer Trading Plans and Arrangements O ur directors and executive officers may enter trading plans or other arrangements with financial institutions to purchase or sell shares of our common stock. These plans or arrangements may constitute Rule 10b5-1 trading arrangements or non-Rule 10b5-1 trading arrangements, in each case as defined under Item 408(a) of Regulation S-K. D uring the three months ended June 30, 2026 , no Rule 10b5-1 trading arrangements or non-Rule 10b5-1 trading arrangements were adopted , modified, or terminated by our directors or executive officers. Table of Contents 33 ITEM 6.",
+        "text": "Management's Discussion and Analysis of Financial Condition and Results of Operations,&#8221; and Note 10, &#8220;Stockholders' Equity,&#8221; of our condensed consolidated financial statements in Part I, Item 1 within this Quarterly Report , for further information on our stock repurchase program . Table of Contents 39 ITEM 5. OTHER INFORMATION Director and Officer Trading Plans and Arrangements O ur directors and executive officers may enter trading plans or other arrangements with financial institutions to purchase or sell shares of our common stock. These plans or arrangements may constitute Rule 10b5-1 trading arrangements or non-Rule 10b5-1 trading arrangements, in each case as defined under Item 408(a) of Regulation S-K. D uring the three months ended September 30, 2026 , no Rule 10b5-1 trading arrangements or non-Rule 10b5-1 trading arrangements were adopted , modified, or terminated by our directors or executive officers. Table of Contents 40 ITEM 6.",
         "charRange": [
-          100068,
-          101036
+          125625,
+          126599
         ]
       },
       "riskFactors": {
         "located": true,
         "label": "Risk Factors",
         "matchedHeading": "RISK FACTORS",
-        "text": "RISK FACTORS An investment in our common stock involves risks. Before making an investment decision, you should carefully consider all the information within Part I, Item 2, &#8220;Management's Discussion and Analysis of Financial Condition and Results of Operations,&#8221; as well as in our condensed consolidated financial statements and the related notes contained in Part I, Item 1 within this Quarterly Report . In addition, you should carefully consider the risks and uncertainties described in Part I, Item 1A, &#8220;Risk Factors,&#8221; of our 2026 Annual Report , as well as in our other public filings with the SEC . If any of the identified risks are realized, our business, results of operations, financial condition, liquidity, and prospects could be materially and adversely affected. In that case, the trading price of our common stock may decline, and you could lose all or part of your investment. In addition, other risks of which we are currently unaware, or which we do not currently view to be material, could have a material adverse effect on our business, results of operations, financial condition, liquidity, and prospects. During the three months ended June 30, 2026 , there were no material changes to the risks and uncertainties described in Part I, Item 1A, &#8220;Risk Factors,&#8221; of our 2026 Annual Report . Table of Contents 31 ITEM 2.",
+        "text": "RISK FACTORS An investment in our common stock involves risks. Before making an investment decision, you should carefully consider all the information within Part I, Item 2, &#8220;Management's Discussion and Analysis of Financial Condition and Results of Operations,&#8221; as well as in our condensed consolidated financial statements and the related notes included in Part I, Item 1 , &#8220;Financial Statements,&#8221; within this Quarterly Report . In addition, you should carefully consider the risks and uncertainties described in Part I, Item 1A, &#8220;Risk Factors,&#8221; of our 2026 Annual Report , as well as in our other public filings with the SEC . If any of the identified risks are realized, our business, results of operations, financial condition, liquidity, and prospects could be materially and adversely affected. In that case, the trading price of our common stock may decline, and you could lose all or part of your investment. In addition, other risks of which we are currently unaware, or which we do not currently view to be material, could have a material adverse effect on our business, results of operations, financial condition, liquidity, and prospects. During the three months ended September 30, 2026 , there were no material changes to the risks and uncertainties described in Part I, Item 1A, &#8220;Risk Factors,&#8221; of our 2026 Annual Report . Table of Contents 38 ITEM 2.",
         "charRange": [
-          96585,
-          97959
+          122068,
+          123484
         ]
       },
       "keywordScan": {
         "litigation": [
           {
-            "charIndex": 10687,
-            "context": "change Act of 1934, as amended ( Exchange Act ) , which statements are subject to considerable risks and uncertainties. These forward-looking statements are intended to qualify for the safe harbor from liability established by the Private Securities Litigation Reform Act of 1995. Forward-looking statements include all statements other than statements of historical fact contained in, or incorporated by reference within, this Quarterly Report . We have attempted to identify forward-looking statements by using words such as &#8220;anticipate,&#8221; &#8220;believe,&#8221; &#8220;could,&#8221; &#8"
+            "charIndex": 16742,
+            "context": "change Act of 1934, as amended ( Exchange Act ) , which statements are subject to considerable risks and uncertainties. These forward-looking statements are intended to qualify for the safe harbor from liability established by the Private Securities Litigation Reform Act of 1995. Forward-looking statements include all statements other than statements of historical fact contained in, or incorporated by reference within, this Quarterly Report . We have attempted to identify forward- looking statements by using words such as &#8220;anticipate,&#8221; &#8220;believe,&#8221; &#8220;could,&#8221; &#"
           }
         ],
         "class action": [
           {
-            "charIndex": 45972,
-            "context": "ensed consolidated financial statements . The Company continues to closely monitor these developments and assess the potential impact on its condensed consolidated financial statements . The Company was named as a defendant in two purported consumer class actions relating to alleged tariff-related pricing actions and potential governmental tariff reimbursements. The Company intends to defend these matters vigorously. Note 7. Derivative Instruments The Company enters into foreign currency forward or option contracts ( derivative contracts ) to manage foreign currency risk and certain of these d"
+            "charIndex": 57895,
+            "context": "nts in the third fiscal quarter, which, combined with the refunds previously received, total approximately $ 87,900 , plus associated interest for a total of approximately $ 4,700 . The Company has been named as a defendant in two purported consumer class actions relating to alleged tariff- related pricing actions and governmental tariff reimbursements . The Company intends to defend these matters vigorously. Note 8. Stock-based Compensation Stock Incentive Plans. The 2024 S tock Incentive Plan ( 2024 SIP ) provides for the issuance of a variety of stock- based compensation awards, including t"
           }
         ],
         "impairment": [
           {
-            "charIndex": 14641,
-            "context": "audits that may impact our tax liability and effective tax rates; &#8226; our cash repatriation strategy regarding earnings of non-US subsidiaries and the resulting tax impacts; and &#8226; the value of long-lived assets and potential write-downs or impairment charges. Forward-looking statements represent management's current expectations and predictions about trends affecting our business and industry and are based on information available at the time such statements are made. Although we do not make forward-looking statements unless we believe we have a reasonable basis for doing so, we cann"
+            "charIndex": 20992,
+            "context": "udits that may impact our tax liability and effective tax rates; &#8226; our cash repatriation strategy regarding earnings of non- US subsidiaries and the resulting tax impacts; and &#8226; the value of long-lived assets and potential write-downs or impairment charges. Forward-looking statements represent management's current expectations and predictions about trends affecting our business and industry and are based on information available at the time such statements are made. Although we do not make forward-looking statements unless we believe we have a reasonable basis for doing so, we cann"
           },
           {
-            "charIndex": 56507,
-            "context": "222,642 Segment income from operations $ 253,528 $ 53,983 $ 7,753 $ 315,264 Segment operating margin (3) 38.8 % 20.4 % 16.7 % 32.7 % ( 1) Depreciation and other related costs generally include depreciation of property and equipment, amortization and impairment of intangible assets or other long-lived assets, accretion, loss on disposal of assets, and other miscellaneous costs. (2) Other segment items are comprised of other SG&A expenses, which primarily include credit card fees, sales commissions, materials and supplies, travel, certain 3PL service fees, and other miscellaneous expenses . (3 )"
+            "charIndex": 71982,
+            "context": "0,191 Segment income from operations $ 474,825 $ 326,256 $ 10,456 $ 811,537 Segment operating margin (3) 36.9 % 31.8 % 12.5 % 33.9 % ( 1) Depreciation and other related costs generally include depreciation of property and equipment, amortization and impairment of intangible assets or other long-lived assets, accretion, loss on disposal of assets, and other miscellaneous costs. (2) Other segment items are comprised of other SG&A expenses, which primarily include credit card fees, sales commissions, IT expenses, materials and supplies, travel, certain 3PL service fees, and other miscellaneous ex"
+          }
+        ],
+        "regulatory": [
+          {
+            "charIndex": 56260,
+            "context": "ative refund process and is evaluating approximately $ 13,000 in additional claims that may qualify for subsequent phases. The amount and timing of future refunds remain uncertain and subject to changes in CBP 's claims process and further legal and regulatory developments. The Company accounts for potential refunds of previously paid tariffs as gain contingencies under Accounting Standards Codification Topic 450, Contingencies , which recognizes gains in the condensed consolidated financial statements when realized or realizable. As of September 30, 2026 , the Company has not recognized any r"
           }
         ],
         "settlement": [
           {
-            "charIndex": 95257,
+            "charIndex": 113683,
+            "context": "ts payable from timing of receipts of goods and services and related disbursements, including accommodations provided under cost-sharing arrangements with independent manufacturers for IEEPA tariff refunds; and (5) timing of derivative contract cash settlements recorded to prepaid expenses and other current assets. Investing Activities. The decrease in net cash used in investing activities during the six months ended September 30, 2026 , compared to the prior period , was primarily due to lower purchases of property and equipment primarily related to the timing of upgrades to our office facili"
+          },
+          {
+            "charIndex": 120760,
             "context": "rk infringement, patent infringement, trade dress infringement, and trademark dilution. We generally have multiple actions such as these pending at any given point in time. These actions may result in seizure of counterfeit merchandise, out-of-court settlements with defendants, or other outcomes. In addition, from time to time, we are subject to claims in which opposing parties will raise, either as affirmative defenses or as counterclaims, the invalidity or unenforceability of certain of our intellectual property rights, including allegations that the UGG brand trademark registrations and des"
           }
         ],
         "liability": [
           {
-            "charIndex": 10639,
-            "context": "ies Act ) , and Section 21E of the Securities Exchange Act of 1934, as amended ( Exchange Act ) , which statements are subject to considerable risks and uncertainties. These forward-looking statements are intended to qualify for the safe harbor from liability established by the Private Securities Litigation Reform Act of 1995. Forward-looking statements include all statements other than statements of historical fact contained in, or incorporated by reference within, this Quarterly Report . We have attempted to identify forward-looking statements by using words such as &#8220;anticipate,&#8221;"
+            "charIndex": 16694,
+            "context": "ies Act ) , and Section 21E of the Securities Exchange Act of 1934, as amended ( Exchange Act ) , which statements are subject to considerable risks and uncertainties. These forward-looking statements are intended to qualify for the safe harbor from liability established by the Private Securities Litigation Reform Act of 1995. Forward-looking statements include all statements other than statements of historical fact contained in, or incorporated by reference within, this Quarterly Report . We have attempted to identify forward- looking statements by using words such as &#8220;anticipate,&#8221"
           },
           {
-            "charIndex": 12752,
-            "context": "global third-party logistics providers ( 3PL s), and third-party carriers, including those arising from global supply chain disruptions, labor shortages, and logistics constraints; &#8226; availability of materials and manufacturing capacity, the reliability of overseas production and storage, and the geographic concentration of manufacturing operations; &#8226; expansion of our brands, product offerings, and investments in our distribution facilities, e-commerce websites, and retail store footprint; &#8226; our business, operating, investing, capital allocation, marketing, and financing plan"
+            "charIndex": 19047,
+            "context": "arty carriers, including those arising from changes in 3PL s and other distribution network initiatives, global supply chain disruptions, labor shortages, and logistics constraints; &#8226; availability of materials and manufacturing capacity, the reliability of overseas production and storage, and the geographic concentration of manufacturing operations; &#8226; expansion of our brands, product offerings, and investments in our distribution facilities, e-commerce websites, and retail store footprint; &#8226; our business, operating, investing, capital allocation, marketing, and financing plan"
           },
           {
-            "charIndex": 14422,
-            "context": "the outcomes of legal proceedings, including the impact they may have on our business and intellectual property rights; &#8226; our interpretation of applicable global tax regulations and changes in global tax laws and audits that may impact our tax liability and effective tax rates; &#8226; our cash repatriation strategy regarding earnings of non-US subsidiaries and the resulting tax impacts; and &#8226; the value of long-lived assets and potential write-downs or impairment charges. Forward-looking statements represent management's current expectations and predictions about trends affecting o"
+            "charIndex": 20772,
+            "context": "the outcomes of legal proceedings, including the impact they may have on our business and intellectual property rights; &#8226; our interpretation of applicable global tax regulations and changes in global tax laws and audits that may impact our tax liability and effective tax rates; &#8226; our cash repatriation strategy regarding earnings of non- US subsidiaries and the resulting tax impacts; and &#8226; the value of long-lived assets and potential write-downs or impairment charges. Forward-looking statements represent management's current expectations and predictions about trends affecting"
           }
         ]
       }
@@ -203,12 +213,143 @@
           }
         ]
       }
+    },
+    "8-K": {
+      "windowDays": 180,
+      "since": "2026-07-03",
+      "downloaded": [
+        {
+          "form": "8-K",
+          "filingDate": "2026-10-22",
+          "reportDate": "2026-10-20",
+          "accessionNumber": "0000910521-26-000028",
+          "items": [
+            "2.02",
+            "5.02",
+            "7.01",
+            "9.01"
+          ],
+          "majorItems": [
+            "2.02 Earnings results",
+            "5.02 Executive or director change",
+            "7.01 Regulation FD disclosure"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/910521/000091052126000028/deck-20261020.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/910521/000091052126000028/0000910521-26-000028-index.htm",
+          "textLength": 3476,
+          "truncated": false,
+          "text": "Item 2.02 Results of Operations and Financial Condition.* On October 22, 2026, Deckers Outdoor Corporation (the &#8220;Company&#8221;) issued a press release announcing its financial results for the three months ended September 30, 2026, and updating its financial outlook for the fiscal year ending March 31, 2027. The Company intends to hold a conference call regarding its financial results and outlook. A copy of the press release is furnished hereto as Exhibit 99.1. Item 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. The Board of Directors of the Company (the &#8220;Board&#8221;) has appointed Rati Sahi Levesque as a director, effective December 1, 2026. Ms. Levesque was appointed to replace Lauri Shanahan, who will be retiring from the Board after more than a decade of service, effective as of the same date. Ms. Shanahan's retirement is not the result of any disagreement with respect to the Company's operations, policies, or practices. The Company thanks Ms. Shanahan for her dedicated service and contributions to the Board. Ms. Levesque will serve as a member of the Audit & Risk Management Committee of the Board, effective December 1, 2026. In connection with Ms. Shanahan's retirement, Patrick J. Grismer, a current member of the Board, will join the Corporate Responsibility, Sustainability & Governance Committee of the Board, effective December 1, 2026. Ms. Levesque will receive compensation for her roles consistent with the terms of the Company's standard non-employee director compensation policy. There are no arrangements or understandings between Ms. Levesque and any other person pursuant to which she was appointed to serve as a director. There are no relationships involving Ms. Levesque that are required to be reported pursuant to Item 404(a) of Regulation S-K. Item 7.01 Regulation FD Disclosure.* On October 22, 2026, the Company issued a press release announcing the appointment of Ms. Levesque and the retirement of Ms. Shanahan. A copy of the press release is furnished hereto as Exhibit 99.2. Item 9.01 Financial Statements and Exhibits. (d) Exhibits. Exhibit No. Description. 99.1 Press Release, dated October 22, 2026 (Financial Results and Outlook) . 99.2 Press Release, dated October 22, 2026 (Board Refreshment) . 104 Cover Page Interactive Data File (embedded within the Inline XBRL document). *The information provided in Items 2.02 and 7.01 of this Current Report on Form 8-K, including Exhibits 99.1 and 99.2 attached hereto, is being furnished and shall not be deemed &#8220;filed&#8221; for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the &#8220;Exchange Act&#8221;), or otherwise subject to the liabilities of that section. Such information shall not be deemed incorporated by reference into any filing of the Company under the Securities Act of 1933, as amended, or the Exchange Act, whether made before or after the date hereof, regardless of any general incorporation language in such filing, except as otherwise expressly set forth by specific reference in such filing. SIGNATURES Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. Date: October 22, 2026 Deckers Outdoor Corporation /s/ Steven J. Fasching Steven J. Fasching, Chief Financial Officer",
+          "exhibits": [
+            {
+              "type": "EX-99.1",
+              "url": "https://www.sec.gov/Archives/edgar/data/910521/000091052126000028/deckex991pressrelease-9302.htm",
+              "textLength": 15866,
+              "truncated": false,
+              "text": "EX-99.1\n2\ndeckex991pressrelease-9302.htm\nEX-99.1\n\n\n\n\nDocument Exhibit 99.1 DECKERS BRANDS REPORTS SECOND QUARTER FISCAL YEAR 2027 FINANCIAL RESULTS &#8226; SECOND QUARTER FY 2027 REVENUE INCREASED TO A RECORD $1.48 BILLION &#8226; SECOND QUARTER FY 2027 DILUTED EPS INCREASED 27% TO $2.31, INCLUDING A $0.28 BENEFIT RELATED TO IEEPA TARIFF NET REFUNDS RECEIVED IN THE QUARTER (1) &#8226; FULL YEAR FY 2027 DILUTED EPS GUIDANCE RAISED TO RANGE OF $7.80-$7.95, INCLUDING AN APPROXIMATE $0.52 BENEFIT RELATED TO IEEPA TARIFF NET REFUNDS RECEIVED (2) &#8226; COMPANY REPURCHASED $299 MILLION OF SHARES IN SECOND QUARTER FY 2027, BRINGING 1H FY 2027 TOTAL TO $637 MILLION Goleta, California (October 22, 2026) -- Deckers Brands (NYSE&#58; DECK), a global leader in designing, marketing, and distributing innovative footwear, apparel, and accessories, today announced financial results for the second fiscal quarter ended September 30, 2026. The Company also provided an update to its financial outlook for the full fiscal year ending March 31, 2027. &#8220;We delivered earnings above our expectations in the second quarter by maintaining disciplined marketplace management and a focus on expense control in a challenging consumer environment,&#8221; said Stefano Caroti, President and Chief Executive Officer. &#8220;As we move through the back half of fiscal 2027, we are taking deliberate actions to strengthen our connection with consumers, sharpen execution, and concentrate resources behind our greatest opportunities. We remain confident in the significant global opportunities ahead for both HOKA and UGG, and our ability to drive sustainable growth and create long-term shareholder value.&#34; Second Quarter Fiscal 2027 Financial Review (1) (Compared to the Same Period Last Year) &#8226; Net sales increased 3.5% to $1.481 billion compared to $1.431 billion. On a constant currency basis, net sales increased 2.8%. &#9702; Brand &#9642; HOKA&#174; brand net sales increased 6.8% to $677.2 million compared to $634.1 million. &#9642; UGG&#174; brand net sales increased 3.5% to $786.4 million compared to $759.6 million. &#9642; Other brands net sales decreased 54.3% to $17.0 million compared to $37.2 million. &#9702; Channel &#9642; Wholesale net sales increased 5.5% to $1.093 billion compared to $1.036 billion. &#9642; Direct-to-Consumer (DTC) net sales decreased 1.8% to $387.5 million compared to $394.6 million. DTC comparable net sales decreased 6.4%. &#9702; Geography &#9642; Domestic net sales decreased 0.4% to $835.8 million compared to $839.5 million. &#9642; International net sales increased 9.0% to $644.7 million compared to $591.3 million. &#8226; Gross margin (1) was 60.5% compared to 56.2%. &#8226; Selling, General, and Administrative (SG&#38;A) expenses were $505.7 million compared to $477.3 million. &#8226; Operating income (1) was $389.5 million compared to $326.5 million. &#8226; Diluted earnings per share (1) was $2.31 compared to $1.82. (1) During the second quarter of fiscal year 2027, the Company received International Emergency Economic Powers Act (&#34;IEEPA&#34;) tariff net refunds totaling $46.0 million, plus associated interest of $3.0 million, which were recognized as a reduction of cost of sales and an increase to total other income, respectively. The net benefit to both gross margin and operating margin was approximately 310 basis points. Net of tax, this resulted in an approximate $0.28 benefit to second quarter fiscal year 2027 diluted earnings per share. Net sales in the above results for the respective Other brands, Wholesale channel, and Domestic geography include current fiscal year declines related to the phase-out of Koolaburra brand standalone operations. Balance Sheet (September 30, 2026 as compared to September 30, 2025) &#8226; Cash and cash equivalents were $1.210 billion compared to $1.414 billion. &#8226; Inventories were $860.8 million compared to $835.6 million. &#8226; The Company had no outstanding borrowings. Capital Allocation During the second fiscal quarter, the Company repurchased approximately 3.2 million shares of its common stock for a total of $299.3 million at a weighted average price paid per share of $93.65. Fiscal year to date through September 30, 2026, the Company repurchased approximately 6.5 million shares of its common stock for a total of $637.5 million at a weighted average price paid per share of $98.77. As of September 30, 2026, the Company had approximately $4.4 billion remaining under its stock repurchase authorization. Full Fiscal Year 2027 Outlook (2) for the Twelve Month Period Ending March 31, 2027 The Company's outlook is forward-looking in nature, reflecting our expectations as of October 22, 2026, and is subject to significant risks and uncertainties that limit our ability to accurately forecast results. This outlook assumes no meaningful changes to the Company's business prospects or risks and uncertainties identified by management that could impact future results, which include but are not limited to&#58; changes in macroeconomic and geopolitical conditions, including escalating global conflicts, shifts in consumer confidence and discretionary spending, inflationary pressures, and foreign currency exchange rate fluctuations&#59; changes to global trade policy, including tariffs and trade restrictions&#59; and supply chain disruption. This outlook includes the benefit of IEEPA tariff net refunds received through October 8, 2026 (2) , but does not assume any further collection of tariff refunds. &#8226; Net consolidated sales are now expected to be in the range of $5.700 billion to $5.725 billion. &#9702; HOKA is now expected to increase by a high-single-digit percentage versus last year. &#9702; UGG is now expected to increase by a low-single-digit percentage versus last year. &#8226; Gross margin is now expected to be approximately 58.5%. &#8226; SG&#38;A expenses as a percentage of net sales are now expected to be approximately 35.5%. &#8226; Operating margin is now expected to be approximately 23%. &#8226; Effective tax rate is still expected to be approximately 23%. &#8226; Diluted earnings per share is now expected to be in the range of $7.80 to $7.95. &#8226; The earnings per share guidance assumes the repurchase of shares with a value equal to $1.0 billion. (2) Through October 8, 2026, the Company has received IEEPA tariff net refunds totaling $87.9 million, plus associated interest of $4.7 million, which have been factored into our updated outlook as a reduction of cost of sales and an increase to total other income, respectively. The net benefit to both gross margin and operating margin is approximately 150 basis points. Net of tax, this resulted in an approximate $0.52 benefit to the Company's projected full fiscal year 2027 diluted earnings per share. Non-GAAP Financial Measures In certain instances the Company presents financial measures that were not prepared in accordance with generally accepted accounting principles in the United States (non-GAAP financial measures), including constant currency and free cash flow. These non-GAAP financial measures provide information that may assist investors in understanding its financial results and assessing its prospects for future performance. 2 The Company believes constant currency is an important indicator of operating performance because it excludes items that are unrelated to, and may not be indicative of, its core operating results, and believes free cash flow is a useful supplemental measure of its liquidity. The non-GAAP financial measures presented by the Company may not necessarily be comparable to similarly titled measures of other companies and may not be appropriate measures for comparing the performance of other companies relative to Deckers. To calculate constant currency information, the Company calculates the current period financial information using the foreign currency exchange rates that were in effect during the previous comparable period, excluding the effects of foreign currency exchange rate hedges and remeasurements in the condensed consolidated financial statements. Further, the Company reports DTC comparable net sales on a constant currency basis for DTC operations that were open throughout the current and prior reporting periods, and may adjust prior reporting periods to conform to current year reporting methodologies. The Company defines free cash flow as net cash provided by operating activities for a particular period less capital expenditures made during that same period. Accordingly, it reflects the cash generated from operations after investments required to support the strategic growth of the business. The non-GAAP financial measures utilized by the Company are not intended to represent, and should not be considered to be more meaningful measures than, or alternatives to, measures of operating performance or liquidity determined in accordance with GAAP. To the extent the Company utilizes such non-GAAP financial measures in the future, it expects to calculate them using a consistent method from period-to-period. Conference Call Information The Company's conference call to review the results for the second quarter fiscal year 2027 will be broadcast live today, Thursday, October 22, 2026, at 4&#58;30 pm Eastern Time and hosted at ir.deckers.com . You can access the broadcast by clicking &#34;Earnings Webcast&#34; on the page. A replay of the broadcast will be available for at least 30 days following the conference call and can be accessed under the &#8220;Financial Results&#8221; section of the &#8220;Financial Info&#8221; tab at the aforementioned website. About Deckers Brands Deckers Brands is a global leader in designing, marketing, and distributing innovative footwear, apparel, and accessories developed for both everyday casual lifestyle use and high-performance activities. The Company's portfolio of brands includes HOKA&#174;, UGG&#174;, and Teva&#174;. Deckers Brands products are sold in more than 50 countries and territories through select department and specialty stores, Company-owned and operated retail stores, and select online stores, including Company-owned websites. Deckers Brands has over 50 years of history building niche footwear brands into lifestyle market leaders attracting millions of loyal consumers globally. For more information, please visit www.deckers.com . Forward-Looking Statements This press release contains &#8220;forward-looking statements&#8221; within the meaning of the safe harbor provisions of the U.S. Private Securities Litigation Reform Act of 1995, which statements are subject to considerable risks and uncertainties. Forward-looking statements include all statements other than statements of historical fact contained in this press release, including statements regarding our projected financial results, including net sales, gross margin, SG&#38;A expenses, operating margin, inventories, effective tax rate, and diluted earnings per share&#59; the strength of our brands and demand for our products&#59; our ability to drive future growth and profitability&#59; our ability to achieve our financial outlook&#59; our ability to execute on our long-term strategies, objectives, and opportunities&#59; our ability to differentiate our company in a competitive environment&#59; and our ability to return value to our stockholders, including potential 3 repurchase of shares. We have attempted to identify forward-looking statements by using words such as &#8220;anticipate,&#8221; &#8220;believe,&#8221; &#8220;estimate,&#8221; &#8220;intend,&#8221; &#8220;may,&#8221; &#8220;plan,&#8221; &#8220;predict,&#8221; &#8220;project,&#8221; &#8220;should,&#8221; &#8220;will,&#8221; or &#8220;would,&#8221; and similar expressions or the negative of these expressions. Forward-looking statements represent our management's current expectations and predictions about trends affecting our business and industry and are based on information available as of the time such statements are made. Although we do not make forward-looking statements unless we believe we have a reasonable basis for doing so, we cannot guarantee their accuracy or completeness. Forward-looking statements involve numerous known and unknown risks, uncertainties and other factors that may cause our actual results, performance or achievements to be materially different from any future results, performance or achievements predicted, assumed or implied by the forward-looking statements. Some of the risks and uncertainties that may cause our actual results to materially differ from those expressed or implied by these forward-looking statements are described in the section entitled &#8220;Risk Factors&#8221; in our Annual Report on Form 10-K for the fiscal year ended March 31, 2026, as well as in our Quarterly Reports on Form 10-Q and other filings with the Securities and Exchange Commission. Any forward-looking statement made by us in this press release is based only on information currently available to us and speaks only as of the date on which it is made. Except as required by applicable law or the listing rules of the New York Stock Exchange, we expressly disclaim any intent or obligation to update any forward-looking statements, or to update the reasons actual results could differ materially from those expressed or implied by these forward-looking statements, whether to conform such statements to actual results or changes in our expectations, or as a result of the availability of new information. # # # Investor Contact&#58; Erinn Kohler &#124; VP, Investor Relations, Corporate Planning &#38; Business Analytics &#124; Deckers Brands &#124; 805.967.7611 4 DECKERS OUTDOOR CORPORATION AND SUBSIDIARIES CONDENSED CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME (UNAUDITED) (dollar and share data amounts in thousands, except per share data) Three Months Ended September 30, Six Months Ended September 30, 2026 2025 2026 2025 Net sales $ 1,480,554 $ 1,430,840 $ 2,500,085 $ 2,395,378 Cost of sales 585,442 627,018 1,029,810 1,053,650 Gross profit 895,112 803,822 1,470,275 1,341,728 Selling, general, and administrative expenses 505,656 477,301 925,518 849,920 Income from operations 389,456 326,521 544,757 491,808 Total other income, net (13,995) (15,835) (27,744) (33,614) Income before income taxes 403,451 342,356 572,501 525,422 Income tax expense 90,316 74,204 129,394 118,067 Net income 313,135 268,152 443,107 407,355 Total other comprehensive income, net of tax 2,550 8,978 5,837 543 Comprehensive income $ 315,685 $ 277,130 $ 448,944 $ 407,898 Net income per share Basic $ 2.32 $ 1.82 $ 3.24 $ 2.75 Diluted $ 2.31 $ 1.82 $ 3.24 $ 2.74 Weighted-average common shares outstanding Basic 135,044 147,395 136,644 148,364 Diluted 135,300 147,652 136,923 148,638 5 DECKERS OUTDOOR CORPORATION AND SUBSIDIARIES CONDENSED CONSOLIDATED BALANCE SHEETS (UNAUDITED) (dollar amounts in thousands) September 30, 2026 March 31, 2026 ASSETS (AUDITED) Current assets Cash and cash equivalents $ 1,209,722 $ 1,907,249 Trade accounts receivable, net 675,153 318,978 Inventories 860,849 487,018 Other current assets 165,475 137,175 Total current assets 2,911,199 2,850,420 Property and equipment, net 341,986 337,782 Operating lease assets 502,922 335,098 Other noncurrent assets 192,338 164,465 Total assets $ 3,948,445 $ 3,687,765 LIABILITIES AND STOCKHOLDERS' EQUITY Current liabilities Trade accounts payable $ 647,900 $ 384,529 Operating lease liabilities 80,224 83,931 Other current liabilities 340,509 335,614 Total current liabilities 1,068,633 804,074 Long-term operating lease liabilities 459,296 291,263 Other long-term liabilities 99,030 92,790 Total long-term liabilities 558,326 384,053 Total stockholders' equity 2,321,486 2,499,638 Total liabilities and stockholders' equity $ 3,948,445 $ 3,687,765 6"
+            },
+            {
+              "type": "EX-99.2",
+              "url": "https://www.sec.gov/Archives/edgar/data/910521/000091052126000028/deckex992pressrelease-9302.htm",
+              "textLength": 6729,
+              "truncated": false,
+              "text": "EX-99.2\n3\ndeckex992pressrelease-9302.htm\nEX-99.2\n\n\n\n\nDocument Exhibit 99.2 Deckers Brands Appoints Rati Sahi Levesque to Board of Directors Lauri Shanahan to Retire from the Board GOLETA, Calif., October 22, 2026 &#8211; Deckers Brands (NYSE&#58; DECK), a global leader in designing, marketing and distributing innovative footwear, apparel and accessories, today announced the appointment of Rati Sahi Levesque to its Board of Directors (the &#8220;Board&#8221;), effective December 1, 2026. In connection with Ms. Levesque's appointment, Lauri Shanahan will retire from the Board. Ms. Levesque brings more than 15 years of leadership experience in the retail industry, with deep expertise in brand positioning and operational execution. She currently serves as President, Chief Executive Officer and a director of The RealReal (NASDAQ&#58; REAL), where she has accelerated growth through a focus on digital innovation, elevating brands online, consumer engagement and merchandising strategy. Ms. Levesque joined The RealReal as its first employee in 2011 and has been a driving force in building and scaling the business. She earned a B.S. in Economics from the University of California, Santa Cruz. Ms. Levesque will serve as a member of the Audit &#38; Risk Management Committee of the Board. In connection with Ms. Shanahan's retirement, Patrick J. Grismer, who has served as a member of the Board since 2025, will join the Corporate Responsibility, Sustainability &#38; Governance Committee. &#8220;We are pleased to welcome Rati to the Board and look forward to benefiting from her expertise at the intersection of retail and technology,&#8221; said Cindy Davis, Chair of the Board. &#8220;Rati's proven ability to translate consumer insights into differentiated experiences and sustainable growth aligns closely with our strategy to build on the strengths of HOKA and UGG and drive long-term value for shareholders.&#8221; &#8220;HOKA and UGG are exceptional brands with distinct identities, strong consumer loyalty and category-defining innovation,&#8221; said Ms. Levesque. &#8220;What stands out to me is Deckers' ability to balance these qualities with the discipline required to maintain the health and relevance of its brands over time. I look forward to working with the Board and management team to advance Deckers' global growth strategy.&#8221; Ms. Davis continued, &#8220;On behalf of the Board, I also want to thank Lauri for her dedicated service and contributions to Deckers over more than a decade. We are grateful for the insight, judgment and commitment Lauri has brought to the Board throughout her tenure and wish her all the best.&#8221; &#8220;It has been a privilege to serve on the Deckers Board,&#8221; said Ms. Shanahan. &#8220;I am proud of all that we have accomplished in elevating HOKA and UGG to iconic global brands. Deckers is well positioned for the future with a world-class team and an unwavering focus on delivering results, and I look forward to following its continued success.&#8221; About Deckers Brands Deckers Brands is a global leader in designing, marketing, and distributing innovative footwear, apparel, and accessories developed for both everyday casual lifestyle use and high-performance activities. The Company's portfolio of brands includes UGG&#174;, HOKA&#174;, and Teva&#174;. Deckers Brands products are sold in more than 50 countries and territories through select department and specialty stores, Company-owned and operated retail stores, and select online stores, including Company-owned websites. Deckers Brands has over 50 years of history building niche footwear brands into lifestyle market leaders attracting millions of loyal consumers globally. For more information, please visit www.deckers.com. Forward-Looking Statements This press release contains &#8220;forward-looking statements&#8221; within the meaning of the safe harbor provisions of the U.S. Private Securities Litigation Reform Act of 1995, which statements are subject to considerable risks and uncertainties. Forward-looking statements include all statements other than statements of historical fact contained in this press release, including statements regarding the strength and momentum of our brands&#59; our ability to drive future growth and profitability&#59; our ability to execute on our long-term strategies and objectives&#59; and our ability to achieve continued success and deliver value for our stakeholders. We have attempted to identify forward-looking statements by using words such as &#8220;anticipate,&#8221; &#8220;believe,&#8221; &#8220;estimate,&#8221; &#8220;intend,&#8221; &#8220;may,&#8221; &#8220;plan,&#8221; &#8220;predict,&#8221; &#8220;project,&#8221; &#8220;should,&#8221; &#8220;will,&#8221; or &#8220;would,&#8221; and similar expressions or the negative of these expressions. Forward-looking statements represent our management's current expectations and predictions about trends affecting our business and industry and are based on information available as of the time such statements are made. Although we do not make forward-looking statements unless we believe we have a reasonable basis for doing so, we cannot guarantee their accuracy or completeness. Forward-looking statements involve numerous known and unknown risks, uncertainties and other factors that may cause our actual results, performance or achievements to be materially different from any future results, performance or achievements predicted, assumed or implied by the forward-looking statements. Some of the risks and uncertainties that may cause our actual results to materially differ from those expressed or implied by these forward-looking statements are described in the section entitled &#8220;Risk Factors&#8221; in our Annual Report on Form 10-K for the fiscal year ended March 31, 2026, as well as in our Quarterly Reports on Form 10-Q and other filings with the Securities and Exchange Commission. Any forward-looking statement made by us in this press release is based only on information currently available to us and speaks only as of the date on which it is made. Except as required by applicable law or the listing rules of the New York Stock Exchange, we expressly disclaim any intent or obligation to update any forward-looking statements, or to update the reasons actual results could differ materially from those expressed or implied by these forward-looking statements, whether to conform such statements to actual results or changes in our expectations, or as a result of the availability of new information. # # # Investor Contact&#58; Erinn Kohler &#124; VP, Investor Relations, Corporate Planning &#38; Business Analytics &#124; Deckers Brands &#124; 805.967.7611"
+            }
+          ],
+          "problems": []
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-08-31",
+          "reportDate": "2026-08-27",
+          "accessionNumber": "0000910521-26-000024",
+          "items": [
+            "1.01",
+            "2.03",
+            "9.01"
+          ],
+          "majorItems": [
+            "1.01 Material agreement signed",
+            "2.03 New material debt or obligation"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/910521/000091052126000024/deck-20260827.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/910521/000091052126000024/0000910521-26-000024-index.htm",
+          "textLength": 5260,
+          "truncated": false,
+          "text": "Item 1.01 Entry into a Material Definitive Agreement. On August 27, 2026 (the &#8220;Effective Date&#8221;), Deckers Outdoor Corporation (the &#8220;Company&#8221;), Deckers Europe Limited, Deckers UK Ltd., Deckers Outdoor Canada ULC, Deckers Outdoor International Limited, Deckers Coromar, LLC and DBrands SGP Pte. Ltd. (collectively, the &#8220;Borrowers&#8221;), Deckers Consumer Direct Corporation, Deckers Retail, LLC, Deckers Camino, LLC, and Deckers Pacific Corporation (collectively, the &#8220;Guarantors&#8221;) entered into a First Amendment to the Credit Agreement (the &#8220;Amendment&#8221;) with Citibank, N.A. (&#8220;Citibank&#8221;), as administrative agent, and the lenders party thereto, with HSBC Bank USA, National Association (&#8220;HSBC&#8221;), CitiBank, and Fifth Third Bank, National Association acting as joint lead arrangers and joint bookrunners. The Company and the Borrowers previously entered into a credit agreement (the &#8220;Credit Agreement&#8221;), dated December 19, 2022, with Citibank, Comerica Bank (\"Comerica\"), as sole syndication agent, and the lenders party thereto, with Citibank, Comerica and HSBC acting as joint lead arrangers and joint bookrunners. The Credit Agreement as amended by the Amendment is referred to herein as the &#8220;Amended Credit Agreement&#8221;. The Amendment (i) provides for an increase in commitments under the unsecured revolving credit facility to $500 million (without changing the sublimit for the issuance of letters of credit or the sublimit for borrowings in Euros, Sterling, Canadian dollars and other foreign currencies); (ii) extends the maturity date of the unsecured revolving loans provided for under the Credit Agreement to August 27, 2031, which is the fifth anniversary of the Effective Date (which may be extended, at the Company's request and subject to certain conditions, for each lender that agrees to extend the termination date of its revolving commitment); and (iii) releases Deckers Benelux B.V. as a borrower under the Amended Credit Agreement. Under the Amended Credit Agreement, at the Company's option, revolving loans will bear interest at the Term SOFR Rate, the Adjusted EURIBOR Rate, the Term CORRA Rate, the Daily Simple RFR rate (as such terms are defined in the Amended Credit Agreement) or the adjusted base rate, in each case plus the applicable interest rate margin. The applicable interest rate margin is based on a pricing grid based the Company's total net leverage ratio and ranges from 1.00% per annum to 1.50% per annum in the case of loans based on Term SOFR Rate, Adjusted EURIBOR Rate, the Term CORRA Rate, or the Daily Simple RFR rate and from 0.00% per annum to 0.50% per annum in the case of loans based on the adjusted base rate. In addition, upon effectiveness of the Amendment, the commitment fees were reduced such that the Company is now required to pay fees of 0.10% to 0.175% per annum on the daily unused amount of the revolving credit facility, with the exact commitment fee based on the Company's total net leverage ratio. Funds provided under the Amended Credit Agreement will be used for working capital and general corporate purposes. In connection with the Amendment, the Company paid certain commitment, arrangement and other fees to Citibank and other parties to the Amended Credit Agreement, and reimbursed certain of the parties' expenses. The foregoing summary of the Amendment does not purport to be complete and is subject to and qualified in its entirety by reference to the Amendment, a copy of which is attached as Exhibit 10.1 hereto and incorporated herein by reference. Item 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off Balance Sheet Arrangement of a Registrant. The information set forth under Item 1.01 of this Current Report is incorporated herein by reference. Item 9.01 Financial Statements and Exhibits. (d) Exhibits. Exhibit No. Description. 10.1* First Amendment to Credit Agreement, dated as of August 27, 2026, by and among Deckers Outdoor Corporation, Deckers Europe Limited, Deckers UK Ltd., Deckers Outdoor Canada ULC, Deckers Outdoor International Limited, Deckers Coromar, LLC, DBrands SGP Pte. Ltd., as Borrowers, Deckers Consumer Direct Corporation, Deckers Retail, LLC, Deckers Camino, LLC and Deckers Pacific Corporation, as Guarantors, Citibank, N.A., as administrative agent, joint lead arranger and joint bookrunner, Fifth Third Bank, National Association, as joint lead arranger and joint bookrunner, HSBC Bank USA, National Association, as joint lead arranger and joint bookrunner, and the lenders party thereto. 104 Cover Page Interactive Data File (embedded within the Inline XBRL document). * Certain of the exhibits and schedules to this Exhibit have been omitted in accordance with Item 601(a)(5) of Regulation S-K. A copy of any omitted schedule or exhibit will be furnished to the Securities and Exchange Commission upon request. SIGNATURES Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. Date: August 28, 2026 Deckers Outdoor Corporation /s/ Steven J. Fasching Steven J. Fasching, Chief Financial Officer",
+          "exhibits": [],
+          "problems": []
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-07-23",
+          "reportDate": "2026-07-23",
+          "accessionNumber": "0000910521-26-000015",
+          "items": [
+            "2.02"
+          ],
+          "majorItems": [
+            "2.02 Earnings results"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/910521/000091052126000015/deck-20260723.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/910521/000091052126000015/0000910521-26-000015-index.htm",
+          "textLength": 1674,
+          "truncated": false,
+          "text": "Item 2.02 Results of Operations and Financial Condition. On July 23, 2026, Deckers Outdoor Corporation (the &#8220;Company&#8221;) issued a press release announcing its financial results for the three months ended June 30, 2026, and updating its financial outlook for the fiscal year ending March 31, 2027. The Company intends to hold a conference call regarding its financial results and outlook. A copy of the press release is furnished hereto as Exhibit 99.1. The information provided in Item 2.02 of this Current Report on Form 8-K, including Exhibit 99.1 attached hereto, is being furnished and shall not be deemed &#8220;filed&#8221; for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the &#8220;Exchange Act&#8221;), or otherwise subject to the liabilities of that section. Such information shall not be deemed incorporated by reference into any filing of the Company under the Securities Act of 1933, as amended, or the Exchange Act, whether made before or after the date hereof, regardless of any general incorporation language in such filing, except as otherwise expressly set forth by specific reference in such filing. Item 9.01 Financial Statements and Exhibits. (d) Exhibits. Exhibit No. Description. 99.1 Press Release, dated July 23 , 2026 104 Cover Page Interactive Data File (embedded within the Inline XBRL document). SIGNATURES Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. Date: July 23, 2026 Deckers Outdoor Corporation /s/ Steven J. Fasching Steven J. Fasching, Chief Financial Officer",
+          "exhibits": [
+            {
+              "type": "EX-99.1",
+              "url": "https://www.sec.gov/Archives/edgar/data/910521/000091052126000015/deckex991pressrelease-6302.htm",
+              "textLength": 14070,
+              "truncated": false,
+              "text": "EX-99.1\n2\ndeckex991pressrelease-6302.htm\nEX-99.1\n\n\n\n\nDocument Exhibit 99.1 DECKERS BRANDS REPORTS FIRST QUARTER FISCAL YEAR 2027 FINANCIAL RESULTS &#8226; FIRST QUARTER FY 2027 REVENUE INCREASED TO $1.02 BILLION &#8226; FIRST QUARTER FY 2027 DILUTED EPS INCREASED TO $0.94 &#8226; FULL YEAR FY 2027 DILUTED EPS GUIDANCE RAISED TO RANGE OF $7.35-$7.50 &#8226; COMPANY REPURCHASED $338 MILLION OF SHARES IN FIRST QUARTER FY 2027 Goleta, California (July 23, 2026) -- Deckers Brands (NYSE&#58; DECK), a global leader in designing, marketing, and distributing innovative footwear, apparel, and accessories, today announced financial results for the first fiscal quarter ended June 30, 2026. The Company also provided an update to its financial outlook for the full fiscal year ending March 31, 2027. &#8220;Deckers delivered a solid start to the fiscal year, surpassing $1 billion of first quarter revenue for the first time,&#8221; said Stefano Caroti, President and Chief Executive Officer. &#8220;This performance reflects the continued strength of HOKA and UGG, with growing global demand as both brands extend their reach through compelling product innovation. As we build deeper connections with consumers across geographies and channels, we remain focused on advancing our premium brands and executing with discipline against our long term strategies.&#34; First Quarter Fiscal 2027 Financial Review (Compared to the Same Period Last Year) &#8226; Net sales increased 5.7% to $1.020 billion compared to $964.5 million. On a constant currency basis, net sales increased 4.8%. &#9702; Brand &#9642; HOKA&#174; brand net sales increased 7.7% to $703.5 million compared to $653.1 million. &#9642; UGG&#174; brand net sales increased 4.9% to $278.0 million compared to $265.1 million. &#9642; Other brands net sales decreased 18.1% to $37.9 million compared to $46.3 million. &#9702; Channel &#9642; Wholesale net sales increased 2.2% to $666.7 million compared to $652.4 million. &#9642; Direct-to-Consumer (DTC) net sales increased 13.0% to $352.8 million compared to $312.2 million. DTC comparable net sales increased 6.8%. &#9702; Geography &#9642; Domestic net sales increased 3.2% to $517.4 million compared to $501.3 million. &#9642; International net sales increased 8.4% to $502.1 million compared to $463.3 million. &#8226; Gross margin was 56.4% compared to 55.8%. &#8226; Selling, General, and Administrative (SG&#38;A) expenses were $419.9 million compared to $372.6 million. &#8226; Operating income was $155.3 million compared to $165.3 million. &#8226; Diluted earnings per share was $0.94 compared to $0.93. Net sales in the above results for the respective Other brands, Wholesale channel, and Domestic geography include current fiscal year declines related to the phase-out of Koolaburra brand standalone operations. Balance Sheet (June 30, 2026 as compared to June 30, 2025) &#8226; Cash and cash equivalents were $1.603 billion compared to $1.720 billion. &#8226; Inventories were $807.6 million compared to $849.4 million. &#8226; The Company had no outstanding borrowings. Capital Allocation During the first fiscal quarter, the Company repurchased approximately 3.3 million shares of its common stock for a total of $338.2 million at a weighted average price paid per share of $103.79. As of June 30, 2026, the Company had approximately $4.7 billion remaining under its stock repurchase authorization. Full Fiscal Year 2027 Outlook for the Twelve Month Period Ending March 31, 2027 The Company's outlook is forward-looking in nature, reflecting our expectations as of July 23, 2026, and is subject to significant risks and uncertainties that limit our ability to accurately forecast results. This outlook assumes no meaningful changes to the Company's business prospects or risks and uncertainties identified by management that could impact future results, which include but are not limited to&#58; changes in macroeconomic and geopolitical conditions, including escalating global conflicts, shifts in consumer confidence and discretionary spending, inflationary pressures, and foreign currency exchange rate fluctuations&#59; changes to global trade policy, including tariffs and trade restrictions&#59; and supply chain disruption. This outlook does not assume the collection of refunds for tariffs previously paid. &#8226; Net consolidated sales are still expected to be in the range of $5.86 billion to $5.91 billion. &#9702; HOKA is still expected to increase by a low-double-digit percentage versus last year. &#9702; UGG is still expected to increase by a mid-single-digit percentage versus last year. &#8226; Gross margin is now expected to be slightly better than 56.5%. &#8226; SG&#38;A expenses as a percentage of net sales are still expected to be approximately 35%. &#8226; Operating margin is now expected to be slightly better than 21.5%. &#8226; Effective tax rate is still expected to be approximately 23%. &#8226; Diluted earnings per share is now expected to be in the range of $7.35 to $7.50, reflecting an increase of five cents versus the prior outlook. &#8226; The earnings per share guidance assumes the repurchase of shares with a value equal to approximately 80% of the projected fiscal year 2027 free cash flow. Non-GAAP Financial Measures In certain instances the Company presents financial measures that were not prepared in accordance with generally accepted accounting principles in the United States (non-GAAP financial measures), including constant currency and free cash flow. These non-GAAP financial measures provide information that may assist investors in understanding its financial results and assessing its prospects for future performance. The Company believes these non-GAAP financial measures are either important indicators of operating performance because they exclude items that are unrelated to, and may not be indicative of, its core operating results, or are useful supplemental measures of its liquidity. The non-GAAP financial measures presented by the Company may not necessarily be comparable to similarly titled measures of other companies and may not be appropriate measures for comparing the performance of other companies relative to Deckers. For example, to calculate constant currency information, the Company calculates the current period financial information using the foreign currency exchange rates that were in effect during the previous comparable period, excluding the effects of foreign currency exchange rate hedges and remeasurements in the condensed consolidated financial statements. Further, the Company reports DTC comparable net sales on a constant currency basis for DTC operations that were open throughout the current and prior reporting periods, and may adjust prior reporting periods to conform to current year accounting policies. Finally, free cash flow is defined as net cash provided by operating activities for a particular period less capital expenditures made during that same period. The Company believes free cash flow is a useful 2 supplemental measure of liquidity, as it reflects the cash generated from operations after investments required to support the strategic growth of the business. The non-GAAP financial measures utilized by the Company are not intended to represent, and should not be considered to be more meaningful measures than, or alternatives to, measures of operating performance or liquidity determined in accordance with GAAP. To the extent the Company utilizes such non-GAAP financial measures in the future, it expects to calculate them using a consistent method from period-to-period. Conference Call Information The Company's conference call to review the results for the first quarter fiscal year 2027 will be broadcast live today, Thursday, July 23, 2026, at 4&#58;30 pm Eastern Time and hosted at ir.deckers.com . You can access the broadcast by clicking &#34;Earnings Webcast&#34; on the page. A replay of the broadcast will be available for at least 30 days following the conference call and can be accessed under the &#8220;Financial Results&#8221; section of the &#8220;Financial Info&#8221; tab at the aforementioned website. About Deckers Brands Deckers Brands is a global leader in designing, marketing, and distributing innovative footwear, apparel, and accessories developed for both everyday casual lifestyle use and high-performance activities. The Company's portfolio of brands includes HOKA&#174;, UGG&#174;, and Teva&#174;. Deckers Brands products are sold in more than 50 countries and territories through select department and specialty stores, Company-owned and operated retail stores, and select online stores, including Company-owned websites. Deckers Brands has over 50 years of history building niche footwear brands into lifestyle market leaders attracting millions of loyal consumers globally. For more information, please visit www.deckers.com . Forward-Looking Statements This press release contains &#8220;forward-looking statements&#8221; within the meaning of the safe harbor provisions of the U.S. Private Securities Litigation Reform Act of 1995, which statements are subject to considerable risks and uncertainties. Forward-looking statements include all statements other than statements of historical fact contained in this press release, including statements regarding our projected financial results, including net sales, gross margin, SG&#38;A expenses, operating margin, inventories, effective tax rate, and diluted earnings per share&#59; the strength of our brands and demand for our products&#59; our ability to drive future growth and profitability&#59; our ability to achieve our financial outlook&#59; our ability to execute on our long-term strategies, objectives, and opportunities&#59; our ability to differentiate our company in a competitive environment&#59; and our ability to return value to our stockholders, including potential repurchase of shares. We have attempted to identify forward-looking statements by using words such as &#8220;anticipate,&#8221; &#8220;believe,&#8221; &#8220;estimate,&#8221; &#8220;intend,&#8221; &#8220;may,&#8221; &#8220;plan,&#8221; &#8220;predict,&#8221; &#8220;project,&#8221; &#8220;should,&#8221; &#8220;will,&#8221; or &#8220;would,&#8221; and similar expressions or the negative of these expressions. Forward-looking statements represent our management's current expectations and predictions about trends affecting our business and industry and are based on information available as of the time such statements are made. Although we do not make forward-looking statements unless we believe we have a reasonable basis for doing so, we cannot guarantee their accuracy or completeness. Forward-looking statements involve numerous known and unknown risks, uncertainties and other factors that may cause our actual results, performance or achievements to be materially different from any future results, performance or achievements predicted, assumed or implied by the forward-looking statements. Some of the risks and uncertainties that may cause our actual results to materially differ from those expressed or implied by these forward-looking statements are described in the section entitled &#8220;Risk Factors&#8221; in our Annual Report on Form 10-K for the fiscal year ended March 31, 2026, as well as in our Quarterly Reports on Form 10-Q and other filings with the Securities and Exchange Commission. 3 Any forward-looking statement made by us in this press release is based only on information currently available to us and speaks only as of the date on which it is made. Except as required by applicable law or the listing rules of the New York Stock Exchange, we expressly disclaim any intent or obligation to update any forward-looking statements, or to update the reasons actual results could differ materially from those expressed or implied by these forward-looking statements, whether to conform such statements to actual results or changes in our expectations, or as a result of the availability of new information. # # # Investor Contact&#58; Erinn Kohler &#124; VP, Investor Relations, Corporate Planning &#38; Business Analytics &#124; Deckers Brands &#124; 805.967.7611 4 DECKERS OUTDOOR CORPORATION AND SUBSIDIARIES CONDENSED CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME (UNAUDITED) (dollar and share data amounts in thousands, except per share data) Three Months Ended June 30, 2026 2025 Net sales $ 1,019,531 $ 964,538 Cost of sales 444,368 426,632 Gross profit 575,163 537,906 Selling, general, and administrative expenses 419,862 372,619 Income from operations 155,301 165,287 Total other income, net (13,749) (17,779) Income before income taxes 169,050 183,066 Income tax expense 39,078 43,863 Net income 129,972 139,203 Total other comprehensive income (loss), net of tax 3,287 (8,435) Comprehensive income $ 133,259 $ 130,768 Net income per share Basic $ 0.94 $ 0.93 Diluted $ 0.94 $ 0.93 Weighted-average common shares outstanding Basic 138,263 149,344 Diluted 138,559 149,635 5 DECKERS OUTDOOR CORPORATION AND SUBSIDIARIES CONDENSED CONSOLIDATED BALANCE SHEETS (UNAUDITED) (dollar amounts in thousands) June 30, 2026 March 31, 2026 ASSETS (AUDITED) Current assets Cash and cash equivalents $ 1,602,589 $ 1,907,249 Trade accounts receivable, net 378,348 318,978 Inventories 807,580 487,018 Other current assets 133,512 137,175 Total current assets 2,922,029 2,850,420 Property and equipment, net 337,750 337,782 Operating lease assets 432,484 335,098 Other noncurrent assets 176,358 164,465 Total assets $ 3,868,621 $ 3,687,765 LIABILITIES AND STOCKHOLDERS' EQUITY Current liabilities Trade accounts payable $ 726,407 $ 384,529 Operating lease liabilities 73,358 83,931 Other current liabilities 263,866 335,614 Total current liabilities 1,063,631 804,074 Long-term operating lease liabilities 398,976 291,263 Other long-term liabilities 104,332 92,790 Total long-term liabilities 503,308 384,053 Total stockholders' equity 2,301,682 2,499,638 Total liabilities and stockholders' equity $ 3,868,621 $ 3,687,765 6"
+            }
+          ],
+          "problems": []
+        }
+      ],
+      "failed": [],
+      "skipped": [
+        {
+          "form": "8-K",
+          "filingDate": "2026-09-15",
+          "reportDate": "2026-09-14",
+          "accessionNumber": "0000910521-26-000026",
+          "items": [
+            "5.07"
+          ],
+          "majorItems": [],
+          "url": "https://www.sec.gov/Archives/edgar/data/910521/000091052126000026/deck-20260914.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/910521/000091052126000026/0000910521-26-000026-index.htm",
+          "reason": "no major item"
+        }
+      ]
     }
   },
   "xbrlTrend": {
     "revenue": {
       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
       "points": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-09-30",
+          "val": 1480554000,
+          "accn": "0001628280-26-068116",
+          "fy": 2027,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-10-29",
+          "frame": "CY2026Q3"
+        },
+        {
+          "start": "2026-04-01",
+          "end": "2026-09-30",
+          "val": 2500085000,
+          "accn": "0001628280-26-068116",
+          "fy": 2027,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-10-29"
+        },
         {
           "start": "2026-04-01",
           "end": "2026-06-30",
@@ -256,49 +397,49 @@
           "start": "2025-07-01",
           "end": "2025-09-30",
           "val": 1430840000,
-          "accn": "0000910521-25-000044",
-          "fy": 2026,
+          "accn": "0001628280-26-068116",
+          "fy": 2027,
           "fp": "Q2",
           "form": "10-Q",
-          "filed": "2025-10-31",
+          "filed": "2026-10-29",
           "frame": "CY2025Q3"
         },
         {
-          "start": "2025-04-01",
+          "start": "2025-07-01",
           "end": "2025-09-30",
-          "val": 2395378000,
+          "val": 1430840000,
           "accn": "0000910521-25-000044",
           "fy": 2026,
           "fp": "Q2",
           "form": "10-Q",
           "filed": "2025-10-31"
-        },
-        {
-          "start": "2025-04-01",
-          "end": "2025-06-30",
-          "val": 964538000,
-          "accn": "0000910521-26-000022",
-          "fy": 2027,
-          "fp": "Q1",
-          "form": "10-Q",
-          "filed": "2026-07-30",
-          "frame": "CY2025Q2"
-        },
-        {
-          "start": "2025-04-01",
-          "end": "2025-06-30",
-          "val": 964538000,
-          "accn": "0000910521-25-000037",
-          "fy": 2026,
-          "fp": "Q1",
-          "form": "10-Q",
-          "filed": "2025-07-31"
         }
       ]
     },
     "eps": {
       "tag": "EarningsPerShareDiluted",
       "points": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-09-30",
+          "val": 2.31,
+          "accn": "0001628280-26-068116",
+          "fy": 2027,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-10-29",
+          "frame": "CY2026Q3"
+        },
+        {
+          "start": "2026-04-01",
+          "end": "2026-09-30",
+          "val": 3.24,
+          "accn": "0001628280-26-068116",
+          "fy": 2027,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-10-29"
+        },
         {
           "start": "2026-04-01",
           "end": "2026-06-30",
@@ -346,49 +487,60 @@
           "start": "2025-07-01",
           "end": "2025-09-30",
           "val": 1.82,
-          "accn": "0000910521-25-000044",
-          "fy": 2026,
+          "accn": "0001628280-26-068116",
+          "fy": 2027,
           "fp": "Q2",
           "form": "10-Q",
-          "filed": "2025-10-31",
+          "filed": "2026-10-29",
           "frame": "CY2025Q3"
         },
         {
-          "start": "2025-04-01",
+          "start": "2025-07-01",
           "end": "2025-09-30",
-          "val": 2.74,
+          "val": 1.82,
           "accn": "0000910521-25-000044",
           "fy": 2026,
           "fp": "Q2",
           "form": "10-Q",
           "filed": "2025-10-31"
-        },
-        {
-          "start": "2025-04-01",
-          "end": "2025-06-30",
-          "val": 0.93,
-          "accn": "0000910521-26-000022",
-          "fy": 2027,
-          "fp": "Q1",
-          "form": "10-Q",
-          "filed": "2026-07-30",
-          "frame": "CY2025Q2"
-        },
-        {
-          "start": "2025-04-01",
-          "end": "2025-06-30",
-          "val": 0.93,
-          "accn": "0000910521-25-000037",
-          "fy": 2026,
-          "fp": "Q1",
-          "form": "10-Q",
-          "filed": "2025-07-31"
         }
       ]
     },
     "netIncome": {
       "tag": "NetIncomeLoss",
       "points": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-09-30",
+          "val": 313135000,
+          "accn": "0001628280-26-068116",
+          "fy": 2027,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-10-29",
+          "frame": "CY2026Q3"
+        },
+        {
+          "start": "2026-04-01",
+          "end": "2026-09-30",
+          "val": 443107000,
+          "accn": "0001628280-26-068116",
+          "fy": 2027,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-10-29"
+        },
+        {
+          "start": "2026-04-01",
+          "end": "2026-06-30",
+          "val": 129972000,
+          "accn": "0001628280-26-068116",
+          "fy": 2027,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-10-29",
+          "frame": "CY2026Q2"
+        },
         {
           "start": "2026-04-01",
           "end": "2026-06-30",
@@ -397,8 +549,7 @@
           "fy": 2027,
           "fp": "Q1",
           "form": "10-Q",
-          "filed": "2026-07-30",
-          "frame": "CY2026Q2"
+          "filed": "2026-07-30"
         },
         {
           "start": "2025-04-01",
@@ -435,49 +586,39 @@
           "start": "2025-07-01",
           "end": "2025-09-30",
           "val": 268152000,
-          "accn": "0000910521-26-000005",
-          "fy": 2026,
-          "fp": "Q3",
-          "form": "10-Q",
-          "filed": "2026-02-03",
-          "frame": "CY2025Q3"
-        },
-        {
-          "start": "2025-07-01",
-          "end": "2025-09-30",
-          "val": 268152000,
-          "accn": "0000910521-25-000044",
-          "fy": 2026,
-          "fp": "Q2",
-          "form": "10-Q",
-          "filed": "2025-10-31"
-        },
-        {
-          "start": "2025-04-01",
-          "end": "2025-09-30",
-          "val": 407355000,
-          "accn": "0000910521-25-000044",
-          "fy": 2026,
-          "fp": "Q2",
-          "form": "10-Q",
-          "filed": "2025-10-31"
-        },
-        {
-          "start": "2025-04-01",
-          "end": "2025-06-30",
-          "val": 139203000,
-          "accn": "0000910521-26-000022",
+          "accn": "0001628280-26-068116",
           "fy": 2027,
-          "fp": "Q1",
+          "fp": "Q2",
           "form": "10-Q",
-          "filed": "2026-07-30",
-          "frame": "CY2025Q2"
+          "filed": "2026-10-29",
+          "frame": "CY2025Q3"
         }
       ]
     },
     "operatingIncome": {
       "tag": "OperatingIncomeLoss",
       "points": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-09-30",
+          "val": 389456000,
+          "accn": "0001628280-26-068116",
+          "fy": 2027,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-10-29",
+          "frame": "CY2026Q3"
+        },
+        {
+          "start": "2026-04-01",
+          "end": "2026-09-30",
+          "val": 544757000,
+          "accn": "0001628280-26-068116",
+          "fy": 2027,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-10-29"
+        },
         {
           "start": "2026-04-01",
           "end": "2026-06-30",
@@ -525,43 +666,22 @@
           "start": "2025-07-01",
           "end": "2025-09-30",
           "val": 326521000,
-          "accn": "0000910521-25-000044",
-          "fy": 2026,
+          "accn": "0001628280-26-068116",
+          "fy": 2027,
           "fp": "Q2",
           "form": "10-Q",
-          "filed": "2025-10-31",
+          "filed": "2026-10-29",
           "frame": "CY2025Q3"
         },
         {
-          "start": "2025-04-01",
+          "start": "2025-07-01",
           "end": "2025-09-30",
-          "val": 491808000,
+          "val": 326521000,
           "accn": "0000910521-25-000044",
           "fy": 2026,
           "fp": "Q2",
           "form": "10-Q",
           "filed": "2025-10-31"
-        },
-        {
-          "start": "2025-04-01",
-          "end": "2025-06-30",
-          "val": 165287000,
-          "accn": "0000910521-26-000022",
-          "fy": 2027,
-          "fp": "Q1",
-          "form": "10-Q",
-          "filed": "2026-07-30",
-          "frame": "CY2025Q2"
-        },
-        {
-          "start": "2025-04-01",
-          "end": "2025-06-30",
-          "val": 165287000,
-          "accn": "0000910521-25-000037",
-          "fy": 2026,
-          "fp": "Q1",
-          "form": "10-Q",
-          "filed": "2025-07-31"
         }
       ]
     }
@@ -570,60 +690,69 @@
     "ticker": "DECK",
     "name": "DECKERS OUTDOOR CORP",
     "sector": "Rubber & Plastics Footwear",
-    "pe": 13.83,
-    "pb": 5.79,
-    "ret3m": -5.1402,
-    "ret6m": -14.0286,
-    "roe": 44.49,
+    "pe": 9.67,
+    "pb": 4.2,
+    "ret3m": -2.9359,
+    "ret6m": -26.3051,
+    "ret1y": -24.3487,
+    "pctBelow52wHigh": 40.35,
+    "evEbitda": 6.331,
+    "fcfYield": 11.2708,
+    "netDebtEbitda": null,
+    "peg": 0.887,
+    "roe": 44.11,
     "debtEquity": 0,
+    "roic": null,
+    "fcfConversion": 107.1539,
+    "basicShareChange": -4.2726,
     "revenueGrowth": 9.76,
     "epsGrowth": 10.9,
     "fcfGrowth": 14.5,
     "operatingMargin": 23.08,
     "marginTrend": -0.57,
-    "sentiment": 0.731,
-    "analyst": 68.9,
-    "beta": 1.141508
+    "sentiment": 0.455,
+    "analyst": 64.6,
+    "beta": 1.1182694
   },
   "cachedNews": {
     "headlines": [
       {
-        "title": "Deckers Outdoor (DECK) Stock Fair Value Edges Lower As Analysts Weigh Mixed Outlook",
-        "url": "https://finnhub.io/api/news?id=17d01aaa8e89c186505535fc99535878733676c623daac6b60d781b6e262eaaa",
+        "title": "Can Deckers' Digital Marketing Push Improve Customer Reach?",
+        "url": "https://finnhub.io/api/news?id=288a5be4e4da6283a152d3ee53f0a2877408d3d071f4f51fb2eba2fff498445f",
         "source": "Yahoo",
-        "date": "2026-08-09"
+        "date": "2026-12-29"
       },
       {
-        "title": "CPRI Q1 Earnings Beat Estimates on Margin Gains, Jimmy Choo Growth",
-        "url": "https://finnhub.io/api/news?id=0f36f3122039d71fc826301a52f25c3a753e13f4e5c8d83f52a2f9166017c7f9",
-        "source": "Yahoo",
-        "date": "2026-08-06"
+        "title": "Nike: After Years Of Price Decline, Valuation Shoe Now Fits (Rating Upgrade)",
+        "url": "https://finnhub.io/api/news?id=bd6b5babc56c2bc64d0bc35c3bd4230db78b4b52fab06c041ba1455bff1b53a0",
+        "source": "SeekingAlpha",
+        "date": "2026-12-29"
       },
       {
-        "title": "ONON Stock Decision Growth Potential Versus Premium Valuation Now",
-        "url": "https://finnhub.io/api/news?id=bc07c808f44094f539da80d1b9396bafe84c7902722a655e30a247435a18b1f2",
+        "title": "Why Deckers Outdoor Could Be the Ultimate Value Stock of 2027",
+        "url": "https://finnhub.io/api/news?id=8b8f1e551833d4d30d8da17897be3172367d7e3ba365440ffa0a42ca446f3c52",
         "source": "Yahoo",
-        "date": "2026-08-05"
+        "date": "2026-12-27"
       },
       {
-        "title": "DECK or IDEXY: Which Is the Better Value Stock Right Now?",
-        "url": "https://finnhub.io/api/news?id=e0d408f3dfd68439513be91bff8254591dd59e6ff558e44f0998dc547cdaa2da",
+        "title": "Buying Deckers Near the Height of the Hoka Craze Turned $1,000 Into Less Than $400 in Two Years",
+        "url": "https://finnhub.io/api/news?id=e7980211f9d9909376b19bca5749e2f2c4fb06e4abdc5471cf91394f9cf5bde4",
         "source": "Yahoo",
-        "date": "2026-08-05"
+        "date": "2026-12-25"
       },
       {
-        "title": "ONON Gains 11.2% in 3 Months: Can Growth Momentum Continue Longer Term",
-        "url": "https://finnhub.io/api/news?id=ad61f953b7fc58a111c0acb9c6986dfe2bac7150a73cc7ea61cc6bd91939c5dc",
+        "title": "Deckers (DECK) Outpaces Stock Market Gains: What You Should Know",
+        "url": "https://finnhub.io/api/news?id=2de845d7fd71b0c78688cee83d71a6db465a67c1606f02c4ae5179fe0001211c",
         "source": "Yahoo",
-        "date": "2026-08-05"
+        "date": "2026-12-24"
       },
       {
-        "title": "Will BOOT's Raised Fiscal 2027 Outlook Hold as Tariff Refunds Fade?",
-        "url": "https://finnhub.io/api/news?id=e622e20b597878a78379d1e44d2cc34791da1d389faf3c822e50d90b6578c1d1",
+        "title": "Lululemon Is Exiting Footwear. These 2 Shoe Stocks Could Pick Up the Slack.",
+        "url": "https://finnhub.io/api/news?id=63c28cad0c2c834c16079e2aabf710a77f11886ccdeda025bcf80b95caeb660f",
         "source": "Yahoo",
-        "date": "2026-08-04"
+        "date": "2026-12-24"
       }
     ],
-    "cachedAt": "2026-08-11T05:48:31.368Z"
+    "cachedAt": "2026-12-29T18:07:28.453Z"
   }
 }

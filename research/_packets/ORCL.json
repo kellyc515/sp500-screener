@@ -1,0 +1,865 @@
+{
+  "ticker": "ORCL",
+  "entityName": "ORACLE CORP",
+  "cik": "0001341439",
+  "generatedAt": "2026-12-30T18:05:16.815Z",
+  "filings": {
+    "10-Q": {
+      "meta": {
+        "form": "10-Q",
+        "filingDate": "2026-12-15",
+        "reportDate": "2026-11-30",
+        "accessionNumber": "0001193125-26-497485",
+        "primaryDocument": "orcl-20261130.htm",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+        "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/"
+      },
+      "textLength": 170170,
+      "mda": {
+        "located": true,
+        "label": "MD&A",
+        "matchedHeading": "MANAGEMENT'S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+        "text": "Management's Discussion and Analysis of Financial Condition and Results of Operations contained in Part II, Item 7 of our Annual Report on Form 10-K for the fiscal year ended May 31, 2026 for a more complete discussion of our critical accounting estimates. Results of Operations Presentation of Operating Segment Results and Other Financial Information In our results of operations discussion below, we provide an overview of our total consolidated revenues, total consolidated operating expenses and total consolidated operating margin, all of which are presented on a GAAP basis. We also present a GAAP-based discussion below for substantially all of the other expense items as presented in our condensed consolidated statements of operations that are not directly attributable to our three businesses. In addition, we discuss below the results of each of our three businesses—cloud and software, hardware and services—which are our operating segments as defined pursuant to ASC 280, Segment Reporting . The financial\n26\n\nTable of Contents\n\nreporting for our three businesses that is presented below is presented in a manner that is consistent with that used by our CODMs. Our operating segment presentation below reflects revenues, direct costs and sales and marketing expenses that correspond to and are directly attributable to each of our three businesses. We also utilize these inputs to calculate and present a segment margin for each of our three businesses in the discussion below. Consistent with our internal management reporting processes, research and development expenses, general and administrative expenses, stock-based compensation expenses, amortization of intangible assets, certain other expense allocations, restructuring and other expenses, interest expense, non-operating income, net and provision for income taxes are not attributed to our three operating segments because our management does not view the performance of our three businesses including such items and/or it is impracticable to do so. Refer to &#8220;Supplemental Disclosure Related to Certain Charges&#8221; below for additional discussion of certain of these items and Note 10 of Notes to Condensed Consolidated Financial Statements included elsewhere in this Quarterly Report for more information about our operating segments and a reconciliation of the summations of total segment margin as presented in the discussion below to total income before income taxes as presented per our condensed consolidated statements of operations for all periods presented. Constant Currency Presentation Our international operations have provided, and are expected to continue to provide, a significant portion of each of our businesses' revenues and expenses. As a result, each of our businesses' revenues and expenses and our total revenues and expenses will continue to be affected by changes in the U.S. Dollar against major international currencies. In order to provide a framework for assessing how our underlying businesses performed, excluding the effects of foreign currency rate fluctuations, we compare the percent change in the results from one period to another period in this Quarterly Report using constant currency. To present this information, current and comparative prior period results for entities reporting in currencies other than U.S. Dollars are converted into U.S. Dollars at constant exchange rates (i.e., the rates in effect on May 31, 2026, which was the last day of our prior fiscal year) rather than the actual exchange rates in effect during the respective periods. For example, if an entity reporting in Euros had revenues of 1.0 million Euros from products sold on November 30, 2026 and 2025, our financial statements would reflect reported revenues of $1.09 million in the first half of fiscal 2027 (using 1.09 as the applicable average exchange rate for the period) and $1.16 million in the first half of fiscal 2026 (using 1.16 as the applicable average exchange rate for the period). The constant currency presentation, however, would translate the results for each of the first half of fiscal 2027 and 2026 using the May 31, 2026 exchange rate and indicate, in this example, no change in revenues between the periods compared. In each of the tables below, we present the percent change based on actual, unrounded results in reported currency and in constant currency.\n27\n\nTable of Contents\n\nTotal Revenues and Operating Expenses\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThree Months Ended November 30,\n\n\nSix Months Ended November 30,\n\n\n\n\n\n\n\n\nPercent Change\n\n\n\n\n\n\n\nPercent Change\n\n\n\n\n\n(Dollars in millions)\n\n2026\n\n\nActual\n\nConstant\n\n2025\n\n\n2026\n\n\nActual\n\nConstant\n\n2025\n\n\n\nTotal Revenues by Geography :\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAmericas\n\n$\n16,372\n\n\n56%\n\n56%\n\n$\n10,467\n\n\n$\n30,084\n\n\n49%\n\n49%\n\n$\n20,129\n\n\n\nEMEA (1)\n\n\n3,791\n\n\n1%\n\n3%\n\n\n3,760\n\n\n\n7,516\n\n\n4%\n\n5%\n\n\n7,240\n\n\n\nAsia Pacific\n\n\n1,926\n\n\n5%\n\n6%\n\n\n1,831\n\n\n\n3,834\n\n\n6%\n\n8%\n\n\n3,614\n\n\n\nTotal revenues\n\n\n22,089\n\n\n38%\n\n38%\n\n\n16,058\n\n\n\n41,434\n\n\n34%\n\n34%\n\n\n30,983\n\n\n\nTotal Operating Expenses\n\n\n14,659\n\n\n29%\n\n30%\n\n\n11,327\n\n\n\n27,276\n\n\n24%\n\n25%\n\n\n21,975\n\n\n\nTotal Operating Margin\n\n$\n7,430\n\n\n57%\n\n57%\n\n$\n4,731\n\n\n$\n14,158\n\n\n57%\n\n57%\n\n$\n9,008\n\n\n\nTotal Operating Margin %\n\n34%\n\n\n\n\n\n\n29%\n\n\n34%\n\n\n\n\n\n\n29%\n\n\n\n% Revenues by Geography :\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAmericas\n\n74%\n\n\n\n\n\n\n65%\n\n\n73%\n\n\n\n\n\n\n65%\n\n\n\nEMEA\n\n17%\n\n\n\n\n\n\n24%\n\n\n18%\n\n\n\n\n\n\n23%\n\n\n\nAsia Pacific\n\n9%\n\n\n\n\n\n\n11%\n\n\n9%\n\n\n\n\n\n\n12%\n\n\n\nTotal Revenues by Business :\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCloud and software\n\n$\n19,965\n\n\n44%\n\n45%\n\n$\n13,854\n\n\n$\n37,123\n\n\n39%\n\n39%\n\n$\n26,760\n\n\n\nHardware\n\n\n723\n\n\n-7%\n\n-6%\n\n\n776\n\n\n\n1,496\n\n\n3%\n\n4%\n\n\n1,446\n\n\n\nServices\n\n\n1,401\n\n\n-2%\n\n-1%\n\n\n1,428\n\n\n\n2,815\n\n\n1%\n\n2%\n\n\n2,777\n\n\n\nTotal revenues\n\n$\n22,089\n\n\n38%\n\n38%\n\n$\n16,058\n\n\n$\n41,434\n\n\n34%\n\n34%\n\n$\n30,983\n\n\n\n% Revenues by Business :\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCloud and software\n\n91%\n\n\n\n\n\n\n86%\n\n\n90%\n\n\n\n\n\n\n86%\n\n\n\nHardware\n\n3%\n\n\n\n\n\n\n5%\n\n\n3%\n\n\n\n\n\n\n5%\n\n\n\nServices\n\n6%\n\n\n\n\n\n\n9%\n\n\n7%\n\n\n\n\n\n\n9%\n\n\n(1) Comprises Europe, the Middle East and Africa. Total revenues increased by $6.0 billion and $10.5 billion in reported currency in the second quarter and the first half of fiscal 2027, respectively, relative to the corresponding prior year periods, primarily due to a $6.1 billion and a $10.4 billion increase in cloud and software revenues during the second quarter and the first half of fiscal 2027, respectively, in each case relative to the corresponding prior year periods. The increase in our cloud and software business revenues in reported currency was primarily due to growth in our cloud revenues of $6.4 billion and $10.8 billion as customers purchased our infrastructure and applications technologies and also renewed their related cloud contracts, partially offset by a $240 million and a $411 million decrease in software revenues in the second quarter and the first half of fiscal 2027, respectively. In constant currency, cloud infrastructure contributed 94% and 93% and cloud applications contributed 6% and 7% to the growth in cloud revenues in the second quarter and the first half of fiscal 2027, respectively. Total hardware revenues decreased by $53 million and increased by $50 million in reported currency in the second quarter and the first half of fiscal 2027, respectively. Total services revenues decreased by $27 million and increased by $38 million in reported currency in the second quarter and the first half of fiscal 2027, respectively. The Americas region contributed 96% and 94%, the EMEA region contributed 2% and 3% and the Asia Pacific region contributed 2% and 3% to the constant currency total revenue growth during the second quarter and the first half of fiscal 2027, respectively. Total GAAP operating expenses increased by $3.3 billion and $5.3 billion in reported currency in the second quarter and the first half of fiscal 2027, respectively, relative to the corresponding prior year periods. For the second quarter of fiscal 2027, the increase in GAAP operating expenses in reported currency was primarily due to a $3.8 billion increase in cloud and software expenses primarily due to higher infrastructure expenses; and a $161 million increase in restructuring and other expenses, partially offset by a $326 million decrease in sales and marketing expenses; a $228 million decrease in amortization of intangible assets; and an $86 million decrease in services expenses, in each case relative to the corresponding prior year period. For the first half of fiscal 2027, the increase in GAAP operating expenses in reported currency was primarily due to a $6.6 billion increase in cloud and software expenses primarily due to higher infrastructure expenses, partially offset by a $577 million decrease in sales and marketing expenses; a $445 million decrease in amortization of intangible assets; and a $161 million decrease in restructuring and other expenses, in each case relative to the corresponding prior year period.\n28\n\nTable of Contents\n\nOur total operating margin and total margin as a percentage of revenues increased in the fiscal 2027 periods presented, relative to the corresponding prior year periods, due to higher revenues as discussed above. Supplemental Disclosure Related to Certain Charges To supplement our condensed consolidated financial information, we believe that the following information is helpful to an overall understanding of our past financial performance and prospects for the future. Our operating results reported pursuant to GAAP included the following items that affected our GAAP net income:\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThree Months Ended November 30,\n\n\nSix Months Ended November 30,\n\n\n\n(in millions)\n\n2026\n\n\n2025\n\n\n2026\n\n\n2025\n\n\n\nAmortization of intangible assets (1)\n\n$\n179\n\n\n$\n407\n\n\n$\n381\n\n\n$\n826\n\n\n\nRestructuring and other (2)\n\n\n588\n\n\n\n427\n\n\n\n682\n\n\n\n843\n\n\n\nStock-based compensation, operating segments (3)\n\n\n371\n\n\n\n394\n\n\n\n733\n\n\n\n783\n\n\n\nStock-based compensation, R&D and G&A (3)\n\n\n769\n\n\n\n762\n\n\n\n1,534\n\n\n\n1,497\n\n\n\nIncome tax effects (4)\n\n\n(472\n)\n\n\n(1,527\n)\n\n\n(815\n)\n\n\n(2,131\n)\n\n\n\n\n$\n1,435\n\n\n$\n463\n\n\n$\n2,515\n\n\n$\n1,818\n\n\n(1) Represents the amortization of intangible assets, all of which were acquired in connection with our acquisitions. As of November 30, 2026, estimated future amortization related to intangible assets was as follows (in millions):\n\n\n\n\n\n\n\n\n\n\n\nRemainder of fiscal 2027\n\n$\n350\n\n\n\n\nFiscal 2028\n\n\n694\n\n\n\n\nFiscal 2029\n\n\n620\n\n\n\n\nFiscal 2030\n\n\n582\n\n\n\n\nFiscal 2031\n\n\n377\n\n\n\n\nFiscal 2032\n\n\n182\n\n\n\n\nThereafter\n\n\n43\n\n\n\n\nTotal intangible assets, net\n\n$\n2,848\n\n\n(2) Restructuring and other expenses in each of the fiscal 2027 and 2026 periods presented consist of employee severance costs in connection with the Fiscal 2026 Oracle Restructuring Plan (2026 Restructuring Plan) and certain other operating expenses, net. Additional information regarding certain of our restructuring plans is provided in management's discussion below under &#8220;Restructuring and Other Expenses,&#8221; in Note 5 of Notes to Condensed Consolidated Financial Statements included elsewhere in this Quarterly Report and in Note 7 of Notes to Consolidated Financial Statements included in our Annual Report on Form 10-K for the fiscal year ended May 31, 2026. (3) Stock-based compensation was included in the following operating expense line items of our condensed consolidated statements of operations (in millions):\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThree Months Ended November 30,\n\n\nSix Months Ended November 30,\n\n\n\n\n\n\n2026\n\n\n2025\n\n\n2026\n\n\n2025\n\n\n\n\nCloud and software\n\n$\n138\n\n\n$\n151\n\n\n$\n272\n\n\n$\n307\n\n\n\n\nHardware\n\n\n7\n\n\n\n7\n\n\n\n13\n\n\n\n14\n\n\n\n\nServices\n\n\n49\n\n\n\n51\n\n\n\n100\n\n\n\n100\n\n\n\n\nSales and marketing\n\n\n177\n\n\n\n185\n\n\n\n348\n\n\n\n362\n\n\n\n\nStock-based compensation, operating segments\n\n\n371\n\n\n\n394\n\n\n\n733\n\n\n\n783\n\n\n\n\nResearch and development\n\n\n678\n\n\n\n668\n\n\n\n1,345\n\n\n\n1,314\n\n\n\n\nGeneral and administrative\n\n\n91\n\n\n\n94\n\n\n\n189\n\n\n\n183\n\n\n\n\nTotal stock-based compensation\n\n$\n1,140\n\n\n$\n1,156\n\n\n$\n2,267\n\n\n$\n2,280\n\n\n(4) For all periods presented, the applicable jurisdictional tax rates were applied to our income before income taxes (after excluding the tax effects of items within the table above such as for stock-based compensation, amortization of intangible assets, restructuring and other expenses, and after excluding the net deferred tax effects associated with a previously recorded income tax benefit that resulted from a partial realignment of our legal entity structure; and for the first half of fiscal 2026, also after excluding the impact of the U.S. One, Big, Beautiful Bill Act related to the remeasurement of a deferred tax liability), resulted in effective tax rates of 21.5% and 19.4%, instead of 20.5% and 17.9%, for the second quarter and the first half of fiscal 2027, respectively, and 20.8% and 20.7%, instead of 3.3% and 7.2%, for the second quarter and the first half of fiscal 2026, respectively, which in each case represented our effective tax rates as derived per our condensed consolidated statements of operations.\n29\n\nTable of Contents\n\nCloud and Software Business\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThree Months Ended November 30,\n\n\nSix Months Ended November 30,\n\n\n\n\n\n\n\n\nPercent Change\n\n\n\n\n\n\n\nPercent Change\n\n\n\n\n\n(Dollars in millions)\n\n2026\n\n\nActual\n\nConstant\n\n2025\n\n\n2026\n\n\nActual\n\nConstant\n\n2025\n\n\n\nCloud and Software Revenues :\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAmericas\n\n$\n15,089\n\n\n65%\n\n64%\n\n$\n9,164\n\n\n$\n27,523\n\n\n56%\n\n55%\n\n$\n17,666\n\n\n\nEMEA\n\n\n3,256\n\n\n3%\n\n5%\n\n\n3,170\n\n\n\n6,424\n\n\n5%\n\n6%\n\n\n6,112\n\n\n\nAsia Pacific\n\n\n1,620\n\n\n7%\n\n7%\n\n\n1,520\n\n\n\n3,176\n\n\n6%\n\n8%\n\n\n2,982\n\n\n\nTotal revenues\n\n\n19,965\n\n\n44%\n\n45%\n\n\n13,854\n\n\n\n37,123\n\n\n39%\n\n39%\n\n\n26,760\n\n\n\nExpenses :\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCloud and software (1)\n\n\n7,625\n\n\n100%\n\n101%\n\n\n3,807\n\n\n\n13,861\n\n\n92%\n\n92%\n\n\n7,225\n\n\n\nSales and marketing (1)\n\n\n1,575\n\n\n-16%\n\n-15%\n\n\n1,870\n\n\n\n3,138\n\n\n-14%\n\n-14%\n\n\n3,668\n\n\n\nTotal expenses (1)\n\n\n9,200\n\n\n62%\n\n62%\n\n\n5,677\n\n\n\n16,999\n\n\n56%\n\n56%\n\n\n10,893\n\n\n\nTotal Margin\n\n$\n10,765\n\n\n32%\n\n32%\n\n$\n8,177\n\n\n$\n20,124\n\n\n27%\n\n27%\n\n$\n15,867\n\n\n\nTotal Margin %\n\n54%\n\n\n\n\n\n\n59%\n\n\n54%\n\n\n\n\n\n\n59%\n\n\n\n% Revenues by Geography :\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAmericas\n\n76%\n\n\n\n\n\n\n66%\n\n\n74%\n\n\n\n\n\n\n66%\n\n\n\nEMEA\n\n16%\n\n\n\n\n\n\n23%\n\n\n17%\n\n\n\n\n\n\n23%\n\n\n\nAsia Pacific\n\n8%\n\n\n\n\n\n\n11%\n\n\n9%\n\n\n\n\n\n\n11%\n\n\n\nRevenues by Offerings :\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCloud applications\n\n$\n4,291\n\n\n10%\n\n10%\n\n$\n3,898\n\n\n$\n8,510\n\n\n10%\n\n10%\n\n$\n7,736\n\n\n\nCloud infrastructure\n\n\n10,037\n\n\n146%\n\n146%\n\n\n4,079\n\n\n\n17,426\n\n\n135%\n\n135%\n\n\n7,426\n\n\n\nSoftware license\n\n\n793\n\n\n-16%\n\n-14%\n\n\n939\n\n\n\n1,447\n\n\n-15%\n\n-14%\n\n\n1,705\n\n\n\nSoftware support\n\n\n4,844\n\n\n-2%\n\n-1%\n\n\n4,938\n\n\n\n9,740\n\n\n-2%\n\n-1%\n\n\n9,893\n\n\n\nTotal revenues\n\n$\n19,965\n\n\n44%\n\n45%\n\n$\n13,854\n\n\n$\n37,123\n\n\n39%\n\n39%\n\n$\n26,760\n\n\n(1) Excludes stock-based compensation and certain expense allocations. Also excludes amortization of intangible assets and certain other GAAP-based expenses, which were not allocated to our operating segment results for purposes of reporting to and review by our CODMs, as further described under &#8220;Presentation of Operating Segment Results and Other Financial Information&#8221; above. Our cloud and software business' total reven",
+        "charRange": [
+          107590,
+          122590
+        ]
+      },
+      "riskFactors": {
+        "located": true,
+        "label": "Risk Factors",
+        "matchedHeading": "RISK FACTORS",
+        "text": "Risk Factors in our Annual Report on Form 10-K for the fiscal year ended May 31, 2026. The risks discussed in our Annual Report on Form 10-K could materially affect our business, financial condition and future results. The risks described in our Annual Report on Form 10-K are not the only risks facing us. Additional risks and uncertainties not currently known to us or that we currently deem to be insignificant also may materially and adversely affect our business, financial condition or operating results in the future. Item 2. Unregistered Sales of Equ ity Securities and Use of Proceeds Our Board of Directors has approved a program for us to repurchase shares of our common stock. As of November 30, 2026, approximately $6.3 billion remained available for stock repurchases pursuant to our stock repurchase program. There was no stock repurchase activity for the three months ended November 30, 2026. Our stock repurchase authorization does not have an expiration date and the pace of any future repurchase activity will depend on factors such as our working capital needs, our cash requirements for capital expenditures, acquisitions and dividend payments, our debt repayment obligations or repurchases of our debt, our stock price and economic and market conditions. Our stock repurchases may be effected from time to time through open market purchases or pursuant to a Rule 10b5-1 trading plan. Our stock repurchase program may be accelerated, suspended, delayed or discontinued at any time. Item 5. Other Information Rule 10b5-1 Trading Plans Our Section 16 officers and directors (as defined in Rule 16a-1 under the Exchange Act) may from time to time enter into plans for the purchase or sale of Oracle stock that are intended to satisfy the affirmative defense conditions of Rule 10b5-1(c) under the Exchange Act. During the quarter ended November 30, 2026, the following Section 16 officers adopted, modified or terminated a &#8220;Rule 10b5-1 trading arrangement&#8221; (as defined in Item 408 of Regulation S-K under the Exchange Act): &#8226; Lawrence J. Ellison , our Executive Chair of the Board of Directors and Chief Technology Officer , entered into a Rule 10b5-1 plan on June 22, 2026 and subsequently terminated the plan on September 12, 2026 . The trading plan was intended to permit Mr. Ellison to sell up to 50 million shares of Oracle common stock. No Oracle stock was sold under that plan; and &#8226; Jeffrey O. Henley , our Executive Vice Chair of the Board of Directors , adopted a new trading plan on November 6, 2026 . Mr. Henley's plan is scheduled to terminate on July 10, 2027 , subject to early termination for certain specified events set forth in the plan. The trading plan is intended to permit Mr. Henley to exercise and sell up to 400,000 Oracle stock options expiring on July 10, 2027. The Rule 10b5-1 trading arrangements described above were terminated or adopted, as applicable, in accordance with Oracle's Insider Trading Policy. For Mr. Henley's 10b5-1 trading plan, any actual sale transactions made pursuant to such trading arrangement will be disclosed publicly in future Section 16 filings with the SEC.\n40\n\nTable of Contents\n\nItem 6. Exhibits\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nExhibit No.\n\n\n\nIncorporated by Reference\n\n\n\nExhibit Description\n\nForm\n\nFile No.\n\nExhibit\n\nFiling Date\n\nFiled By\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n3.01\n\nAmended and Restated Certificate of Incorporation of Oracle Corporation and Certificate of Amendment of Amended and Restated Certificate of Incorporation of Oracle Corporation\n\n8-K 12G3\n\n000-51788\n\n3.1\n\n2/6/06\n\nOracle Corporation\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n3.02\n\nAmended and Restated Bylaws of Oracle Corporation\n\n8-K\n\n001-35992\n\n3.02\n\n11/17/23\n\nOracle Corporation\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n4.01\n\nForms of 7.000% Notes due 2029, 7.450% Notes due 2031, 7.850% Notes due 2033, 8.000% Notes due 2037 and 8.650% Notes due 2046, together with an Officers' Certificate issued November 4, 2026 setting forth the terms of the Notes\n\n8-K\n\n001-35992\n\n4.1\n\n11/4/26\n\nOracle Corporation\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n31.01&#135;\n\nRule 13a-14(a)/15d-14(a) Certification of Principal Executive Officer\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n31.02&#135;\n\nRule 13a-14(a)/15d-14(a) Certification of Principal Executive Officer\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n31.03&#135;\n\nRule 13a-14(a)/15d-14(a) Certification of Principal Financial Officer\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n32.01&#134;\n\nSection 1350 Certification of Principal Executive Officers and Principal Financial Officer\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n101&#135;\n\nInteractive Data Files Pursuant to Rule 405 of Regulation S-T, formatted in Inline XBRL: (i) Condensed Consolidated Balance Sheets as of November 30, 2026 and May 31, 2026, (ii) Condensed Consolidated Statements of Operations for the three and six months ended November 30, 2026 and 2025, (iii) Condensed Consolidated Statements of Comprehensive Income for the three and six months ended November 30, 2026 and 2025, (iv) Condensed Consolidated Statements of Stockholders' Equity for the three and six months ended November 30, 2026 and 2025, (v) Condensed Consolidated Statements of Cash Flows for the six months ended November 30, 2026 and 2025 and (vi) Notes to Condensed Consolidated Financial Statements\n\n\n\n\n\n\n\n\n\n\n\n\n41\n\nTable of Contents\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nExhibit No.\n\n\n\nIncorporated by Reference\n\n\n\nExhibit Description\n\nForm\n\nFile No.\n\nExhibit\n\nFiling Date\n\nFiled By\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n104&#135;\n\nThe cover page from the Company's Quarterly Report on Form 10-Q for the quarter ended November 30, 2026, formatted in Inline XBRL and included in Exhibit 101\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n&#135;\nFiled herewith.\n\n\n&#134;\nFurnished herewith.\n\n\n42\n\nTable of Contents\n\nSIGNAT URES Pursuant to the requirements of the Securities Exchange Act of 1934, Oracle Corporation has duly caused this report to be signed on its behalf by the undersigned, thereunto duly authorized.\n\n\n\n\n\n\n\n\n\n\n\nORACLE CORPORATION\n\n\n\n\n\n\n\nDate: December 15, 2026\n\nBy:\n\n/s/ Hilary Maxson\n\n\n\n\n\n\nHilary Maxson Chief Financial Officer (Principal Financial Officer)\n\n\n\n\n\n\n\n\n\nDate: December 15, 2026\n\nBy:\n\n/s/ Maria Smith\n\n\n\n\n\n\nMaria Smith\n\n\n\n\n\n\nExecutive Vice President, Chief Accounting Officer (Principal Accounting Officer)\n\n\n43",
+        "charRange": [
+          163974,
+          170170
+        ]
+      },
+      "keywordScan": {
+        "litigation": [
+          {
+            "charIndex": 70746,
+            "context": "urisdictions for years prior to fiscal 2001. We are under audit by the U.S. Internal Revenue Service and various other domestic and foreign tax authorities with regard to income tax and indirect tax matters and are involved in various challenges and litigation in a number of countries, including, in particular, Australia, Brazil, Canada, Egypt, India, Indonesia, Ireland, Israel, Pakistan, Saudi Arabia, South Korea and Spain, where the amounts under controversy are significant. In some, although not all, cases, we have reserved for potential adjustments to our provision for income taxes and acc"
+          },
+          {
+            "charIndex": 85757,
+            "context": "quated to the market value of the personal data for parties like the Oracle Defendants); compensation for losses suffered due to an alleged data breach (at a fixed amount of &#8364; 100 per Dutch internet user); and compensation for the costs of the litigation funder ( 10 % to 25 % of the compensation awarded); and the (actual) cost of the proceedings and extrajudicial costs. After the District Court issued a judgment holding that all of TPC's claims were deemed inadmissible because of fundamental procedural flaws, the Court of Appeal overturned the District Court's decision, and on July 17, 2"
+          },
+          {
+            "charIndex": 88352,
+            "context": "nst this action, and we will continue to vigorously defend it. While the final outcome of this matter cannot be predicted with certainty, we do not believe that it will have a material impact on our financial position or results of operations. Other Litigation We are party to various other legal proceedings and claims, either asserted or unasserted, which arise in the ordinary course of business, including proceedings and claims that relate to acquisitions we have completed or to companies we have acquired or are attempting to acquire. While the outcome of these matters cannot be predicted wit"
+          }
+        ],
+        "class action": [
+          {
+            "charIndex": 84656,
+            "context": "3) contingently issuable shares pursuant to performance-based stock option arrangements as the performance conditions were not yet met. These excluded stock awards and shares could be dilutive in the future. 12. LEGAL PROCEEDINGS Netherlands Privacy Class Action On August 14, 2020, The Privacy Collective (TPC), a foundation having its registered office in Amsterdam, filed a purported class action lawsuit against Oracle Nederland B.V., Oracle Corporation and Oracle America, Inc. (the Oracle Defendants), Salesforce.com, Inc. and SFDC Netherlands B.V. in the District Court of Amsterdam. TPC alleg"
+          },
+          {
+            "charIndex": 84793,
+            "context": "hese excluded stock awards and shares could be dilutive in the future. 12. LEGAL PROCEEDINGS Netherlands Privacy Class Action On August 14, 2020, The Privacy Collective (TPC), a foundation having its registered office in Amsterdam, filed a purported class action lawsuit against Oracle Nederland B.V., Oracle Corporation and Oracle America, Inc. (the Oracle Defendants), Salesforce.com, Inc. and SFDC Netherlands B.V. in the District Court of Amsterdam. TPC alleges that the Oracle Defendants' Data Management Platform product violates certain articles of the European Union Charter of Fundamental Ri"
+          },
+          {
+            "charIndex": 86209,
+            "context": "ms were deemed inadmissible because of fundamental procedural flaws, the Court of Appeal overturned the District Court's decision, and on July 17, 2026, the Supreme Court found that the Court of Appeal had applied the wrong standard for evaluating a class action. The Supreme Court remanded the case to a different Court of Appeal (in The Hague) for further proceedings. Oracle filed its Statement of Case on September 14, 2026, and TPC's reply was filed on December 8, 2026. A hearing date has not been set for this matter.\n21\n\nTable of Contents\nORACLE CORPORATION NOTES TO CONDENSED CONSOLIDATED FI"
+          }
+        ],
+        "guidance": [
+          {
+            "charIndex": 42820,
+            "context": "er 2024, the Financial Accounting Standards Board (FASB) issued ASU 2024-03, Income Statement—Reporting Comprehensive Income—Expense Disaggregation Disclosures (Subtopic 220-40): Disaggregation of Income Statement Expenses and also issued subsequent guidance clarifying the effective date of the initial guidance (collectively, Subtopic 220-40), which enhances the disclosures required for expense disaggregation in our annual and interim consolidated financial statements. This guidance is effective for us for our annual reporting for fiscal 2028 and for interim period reporting beginning in fisca"
+          },
+          {
+            "charIndex": 42874,
+            "context": "B) issued ASU 2024-03, Income Statement—Reporting Comprehensive Income—Expense Disaggregation Disclosures (Subtopic 220-40): Disaggregation of Income Statement Expenses and also issued subsequent guidance clarifying the effective date of the initial guidance (collectively, Subtopic 220-40), which enhances the disclosures required for expense disaggregation in our annual and interim consolidated financial statements. This guidance is effective for us for our annual reporting for fiscal 2028 and for interim period reporting beginning in fiscal 2029 on a prospective basis. Both early adoption and"
+          },
+          {
+            "charIndex": 43049,
+            "context": "so issued subsequent guidance clarifying the effective date of the initial guidance (collectively, Subtopic 220-40), which enhances the disclosures required for expense disaggregation in our annual and interim consolidated financial statements. This guidance is effective for us for our annual reporting for fiscal 2028 and for interim period reporting beginning in fiscal 2029 on a prospective basis. Both early adoption and retrospective application are permitted. We are currently evaluating the impact of our pending adoption of Subtopic 220-40 on our consolidated financial statements. 2. FAIR V"
+          }
+        ],
+        "impairment": [
+          {
+            "charIndex": 36266,
+            "context": "2026 and 2025 that were included in the opening deferred revenues balances as of May 31, 2026 and 2025 were approximately $ 7.2 billion and $ 7.0 billion, respectively. Revenues recognized from performance obligations satisfied in prior periods and impairment losses recognized on our receivables were immaterial in each of the three and six months ended November 30, 2026 and 2025.\n6\n\nTable of Contents\nORACLE CORPORATION NOTES TO CONDENSED CONSOLIDATED FINANCIAL STATEMENTS—(Continued) November 30, 2026 (Unaudited)\nRemaining performance obligations were $ 638 billion as of November 30, 2026 , of"
+          },
+          {
+            "charIndex": 40546,
+            "context": "$ 2.3 billion as of November 30, 2026 and May 31, 2026, respectively, and substantially all of the balance is included in other non-current assets in the accompanying condensed consolidated balance sheets and is subject to periodic credit losses and impairment reviews. Certain of these non-marketable equity securities are adjusted for observable price changes from orderly transactions. The substantial majority of the non-marketable investments we held as of November 30, 2026 were with TikTok USDS Joint Venture LLC, an equity method investee in which we have an ownership interest of 15 %. Non-O"
+          },
+          {
+            "charIndex": 136413,
+            "context": "angible assets were acquired through our business combinations. We amortize our intangible assets over, and monitor the appropriateness of, the estimated useful lives of these assets. We also periodically review these intangible assets for potential impairment based upon relevant facts and circumstances. Refer to Note 5 of Notes to Consolidated Financial Statements included in our Annual Report on Form 10-K for the fiscal year ended May 31, 2026 for additional information regarding our intangible assets and related amortization.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThree Months Ended November 30,"
+          }
+        ],
+        "regulatory": [
+          {
+            "charIndex": 38607,
+            "context": "yments from customers that included a significant financing component were received during the first half of fiscal 2026 . Certain prepayments received from customers will be refunded in connection with actions that we have taken as a result of U.S. regulatory requirements published in November 2026. Related refundable prepayments of $ 6.5 billion and $ 6.8 billion are included in other current liabilities and other non-current liabilities, respectively, on our condensed consolidated balance sheets as of November 30, 2026. We recognize interest expense related to significant financing componen"
+          },
+          {
+            "charIndex": 159158,
+            "context": "ted with certain contracts that we have canceled or under which we do not expect to provide further services as a result of this new rule. During the 90-day grace period, we intend to continue our review of remaining contracts and seek any necessary regulatory approvals. For more information about our remaining performance obligations, see Note 1 of Notes to Condensed Consolidated Financial Statements included elsewhere in this Quarterly Report. Recent Accounting Pronouncements For information with respect to recent accounting pronouncements, and the impact of these pronouncements on our conso"
+          }
+        ],
+        "settlement": [
+          {
+            "charIndex": 68398,
+            "context": "ax rates. Our provision for income taxes varied from the tax computed at the U.S. federal statutory income tax rate for the periods presented primarily due to earnings in foreign operations, state taxes, the U.S. research and development tax credit, settlements with tax authorities, the tax effects of stock-based compensation, the Foreign Derived Intangible Income deduction and the tax effect of Global Intangible Low-Taxed Income. Our effective tax rates were 20.5 % and 17.9 % for the three and six months ended November 30, 2026 , respectively, and 3.3 % and 7.2 % for the three and six months"
+          },
+          {
+            "charIndex": 145760,
+            "context": "scal 2026, primarily related to a decrease in tax benefits related to stock-based compensation of $1.1 billion and an unfavorable jurisdictional mix of earnings of $109 million, partially offset by net changes in our unrecognized tax benefits due to settlements with tax authorities and other events of $112 million. First Half of Fiscal 2027 Compared to First Half of Fiscal 2026 : Provision for income taxes increased in the first half of fiscal 2027, relative to the first half of fiscal 2026, primarily related to a decrease in tax benefits related to stock-based compensation of $2.2 billion, hi"
+          },
+          {
+            "charIndex": 146657,
+            "context": "4, 2025,\n35\n\nTable of Contents\n\nthat required a remeasurement of a deferred tax liability previously recorded during fiscal 2021 as part of the partial realignment of our legal entity structure and net changes in our unrecognized tax benefits due to settlements with tax authorities and other events of $362 million. Liquidity and Capital Resources\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n(Dollars in millions)\n\nNovember 30, 2026\n\n\nChange\n\nMay 31, 2026\n\n\n\nWorking capital\n\n$\n(2,050\n)\n\n*\n\n$\n4,803\n\n\n\nCash, cash equivalents and marketable securities\n\n$\n34,738\n\n\n9%\n\n$\n31,894\n\n\n\n\n\n\n\n\n\n*\nNot meaningful.\n\nWorking capital : The de"
+          }
+        ],
+        "liability": [
+          {
+            "charIndex": 529,
+            "context": "s-gaap/2026#OperatingLeaseRightOfUseAsset http://fasb.org/us-gaap/2026#OperatingLeaseRightOfUseAsset http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OperatingLeaseLiabilityNoncurrent http://fasb.org/us-gaap/2026#OperatingLeaseLiabilityNoncurrent http://fasb.org/us-gaap/2026#PropertyPlantAndEquipmentNet http://fasb.org/us-gaap/2026#PropertyPlantAndEquipmentNet http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilities"
+          },
+          {
+            "charIndex": 592,
+            "context": "ap/2026#OperatingLeaseRightOfUseAsset http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OperatingLeaseLiabilityNoncurrent http://fasb.org/us-gaap/2026#OperatingLeaseLiabilityNoncurrent http://fasb.org/us-gaap/2026#PropertyPlantAndEquipmentNet http://fasb.org/us-gaap/2026#PropertyPlantAndEquipmentNet http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurr"
+          },
+          {
+            "charIndex": 1098,
+            "context": "g/us-gaap/2026#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OperatingLeaseLiabilityNoncurrent P15Y http://fasb.org/srt/2026#ChiefExecutiveOfficerMember http://www.oracle.com/20261130#ChiefTechnologyOfficerMember 3 1 1 1 180 0001341439 orcl:CloudApplicationsMember 2025-09-01 2025-11-30 0001341439 us-gaap:CommonStockIncludingAdditionalPaidInCapitalMember 2025-06-01 2025-11-30 0001341439 srt:AmericasMember 2025-09-01 2025-1"
+          }
+        ]
+      }
+    },
+    "10-K": {
+      "meta": {
+        "form": "10-K",
+        "filingDate": "2026-06-22",
+        "reportDate": "2026-05-31",
+        "accessionNumber": "0001193125-26-277521",
+        "primaryDocument": "orcl-20260531.htm",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm",
+        "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/"
+      },
+      "textLength": 474738,
+      "mda": {
+        "located": true,
+        "label": "MD&A",
+        "matchedHeading": "MANAGEMENT'S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+        "text": "Management's Discussion and Analysis of Financial Condition and Results of Operations and the information contained within Item 1 Business and Note 13 of Notes to Consolidated Financial Statements included elsewhere in this Annual Report provide additional information related to our businesses and operating segments and align to how our chief operating decision makers (CODMs), which are our Chief Executive Officers and Chief Technology Officer, view our operating results and allocate resources. Cloud and Software Business Our cloud and software business, which represented 87% and 86% of our total revenues in fiscal 2026 and 2025, respectively, markets, sells and delivers a broad spectrum of enterprise applications and infrastructure technologies through our cloud and software offerings. Revenue streams included in our cloud and software business are: &#8226; Cloud revenues, which are earned by providing customers access to Oracle Cloud applications and infrastructure technologies via cloud-based deployment models that Oracle develops, provides unspecified updates and enhancements for, deploys, hosts, manages and supports and that customers access by entering into a subscription agreement with us for a stated period. Oracle Cloud Applications and Oracle Cloud Infrastructure (collectively Oracle Cloud) arrangements generally: have durations of one to five years; are renewed at the customer's option; and are recognized as revenues ratably over the contractual period of the cloud contract or, in the case of usage model contracts, as the cloud services are consumed over time; and &#8226; Software revenues, which include: o software license revenues, which are generated from licensing our software products, including Oracle Applications, Oracle Database, Oracle Middleware and Java, among others, for deployment by our customers in cloud-based, on-premise or other IT environments. Our software license transactions are generally perpetual in nature and are generally recognized as revenues up front at the point in time when the software is made available to the customer to download and use. Revenues from usage-based royalty arrangements for distinct software licenses are recognized at the point in time when the software end user usage occurs. The timing of a few large software license transactions can\n39\n\nTable of Contents\n\nsubstantially affect our quarterly software license revenues due to the point-in-time nature of revenue recognition for software license transactions. Software license customers have the option to purchase and renew software support contracts, as further described below; and o software support revenues, which are generated by providing Oracle software support services to customers that have elected to purchase support services in connection with the purchase of Oracle applications and infrastructure software licenses. Substantially all software support customers renew their support contracts with us upon expiration in order to continue to benefit from technical support services and the periodic issuance of unspecified updates and enhancements, which current software support customers are entitled to receive. Software support contracts are generally: priced as a percentage of the net fees paid by the customer to purchase a software license; billed in advance of the support services being performed; renewed at the customer's option; and recognized as revenues ratably over the contractual period that the support services are provided, which is generally one year. Providing choice and flexibility to our customers as to when and how they deploy Oracle applications and infrastructure technologies are important elements of our corporate strategy. In recent periods, customer demand for our applications and infrastructure technologies delivered through our Oracle Cloud has increased. To address customer demand and enable customer choice, we have certain programs for customers to pivot their applications and infrastructure software licenses and the related software support to the Oracle Cloud for new deployments and to migrate to and expand with the Oracle Cloud for their existing workloads. The proportion of our cloud revenues relative to our total revenues has increased and we expect this trend to continue. Cloud revenues represented 51% and 43% of our total revenues during fiscal 2026 and 2025, respectively. Our cloud and software business' revenue growth is affected by many factors, including the strength of general economic and business conditions, including the effects of inflation, tariffs and trade policy, geopolitical conditions and other macroeconomic factors on customer demand; governmental budgetary constraints; the strategy for and competitive position of our offerings; customer satisfaction with our offerings; the continued renewal of our cloud and software support customer contracts by the customer contract base; substantially all customers continuing to purchase software support contracts in connection with their license purchases; the pricing of software support contracts sold in connection with the sales of licenses; the pricing, amounts and volumes of cloud services and licenses sold; our ability to manage Oracle Cloud capacity requirements to meet existing and prospective customer demand; and foreign currency rate fluctuations. On a constant currency basis, we expect that our total cloud and software revenues generally will continue to increase due to: &#8226; expected growth in our cloud offerings; and &#8226; continued demand for our software offerings. We believe these factors should contribute to future growth in our cloud and software business' total revenues, which should enable us to continue to make investments in research and development and our cloud operations to develop, improve, increase the capacity of and expand the geographic footprint of our cloud and software products and services. We continue to place significant emphasis, both domestically and internationally, on direct sales through our own sales force. We also continue to market certain of our cloud and software offerings through indirect channels. Costs associated with our cloud and software business are included in cloud and software expenses and sales and marketing expenses. These costs are largely infrastructure- and personnel-related and include the cost of providing our cloud and software support offerings, salaries and commissions earned by our sales force for the sale of our cloud and software offerings and marketing program costs. Our cloud and software business' margin has historically trended upward over the course of the four quarters within a particular fiscal year due to the historical upward trend of our cloud and software business' revenues over those quarterly periods and because the majority of our costs for this business are generally fixed in the short term. The historical upward trend of our cloud and software business' revenues over the course of the four quarters within a particular fiscal year is primarily due to the addition of new cloud and software support contracts to the customer\n40\n\nTable of Contents\n\ncontract base, which we generally recognize as revenues ratably or based upon customer usage over the respective contractual terms and the renewal of existing customers' cloud and software support contracts over the course of each fiscal year, which we generally recognize as revenues in a similar manner; and the historical upward trend of our software license revenues, which we generally recognize at a point in time upon delivery; in each case over those four fiscal quarterly periods. Our margin for this business may be adversely impacted due to increases in supply chain and energy costs, the impact of tariffs and other trade barriers on our costs, and our ability to pass such costs on to customers; inflation; foreign currency rate fluctuations; governmental budgetary constraints; trade policy and other factors. Hardware Business Our hardware business, which represented 5% of our total revenues in each of fiscal 2026 and 2025, provides a broad selection of enterprise hardware products and hardware-related software products including Oracle Engineered Systems, servers, storage, industry-specific hardware offerings, operating systems, virtualization, management and other hardware-related software and related hardware support. Each hardware product and its related software, such as an operating system or firmware, are highly interdependent and interrelated and are accounted for as a combined performance obligation. The revenues for this combined performance obligation are generally recognized at the point in time that the hardware product and its related software are delivered to the customer and ownership is transferred to the customer. Our hardware support offerings provide customers with unspecified software updates for software components that are essential to the functionality of our hardware products and associated software products. Our hardware support offerings can also include product repairs, maintenance services and technical support services. Hardware support contracts are entered into and renewed at the option of the customer, are generally priced as a percentage of the net hardware products fees and are generally recognized as revenues ratably as the hardware support services are delivered over the contractual term, which is generally one year. The majority of our hardware products are sold through indirect channels, including independent distributors and value-added resellers, and we also market and sell our hardware products through our direct sales force. We expect to continue to make investments in research and development to improve existing hardware products and services and to develop new hardware products and services. Costs associated with our hardware business include the cost of hardware products, which consists of expenses for materials and labor used to produce these products by our internal manufacturing operations or by third-party manufacturers, warranty and related expenses and the impact of periodic changes in inventory valuation, including the impact of inventory determined to be excess and obsolete; the cost of materials used to repair customer products with eligible support contracts; the cost of labor and infrastructure to provide support services; and sales and marketing expenses, which are largely personnel-related and include variable compensation earned by our sales force for the sales of our hardware offerings. Our quarterly hardware revenues are difficult to predict. Our hardware revenues, cost of hardware and hardware operating margins that we report are affected by many factors, including our manufacturing partners' abilities to timely and cost-effectively manufacture or deliver a few large hardware transactions; our strategy for and the pricing and position of our hardware products relative to competitor offerings; customer demand for competing offerings, including cloud infrastructure offerings; the strength of general economic and business conditions, including the effects of inflation, tariffs and trade policy, geopolitical conditions and other macroeconomic factors on customer demand; governmental budgetary constraints; whether customers decide to purchase hardware support contracts at or in close proximity to the time of hardware product sale; the percentage of our hardware support contract customer base that renews its support contracts; the effect of tariffs and other trade barriers on our costs, and our ability to pass such costs on to customers; the geographic locations of our customers; the close association between hardware products, which have a finite life, and customer demand for related hardware support as hardware products age; customer decisions to either maintain or upgrade their existing hardware infrastructure to newly developed technologies that are available; and foreign currency rate fluctuations.\n41\n\nTable of Contents\n\nServices Business Our services business, which represented 8% and 9% of our total revenues in fiscal 2026 and 2025, respectively, helps customers and partners maximize the performance of their investments in Oracle applications and infrastructure technologies. We believe that our services are differentiated based on our focus on Oracle technologies, extensive experience, broad sets of intellectual property and best practices. Our services offerings include consulting services and customer success services (formerly referred to as advanced customer services). Services revenues are generally recognized over time as the services are performed. The cost of providing our services consists primarily of personnel-related expenses, technology infrastructure expenditures, facilities expenses and external contractor expenses. Our services business has lower margins than our cloud and software and hardware businesses. Our services revenues are affected by many factors including our strategy for, and the competitive position of, our services; customer demand for our cloud and software and hardware offerings and the related services that we may market and sell in connection with these offerings; general economic conditions; governmental budgetary constraints; personnel reductions in our customers' IT departments; tighter controls over customer discretionary spending; and foreign currency rate fluctuations. Acquisitions Our selective acquisition program is another element of our corporate strategy. Historically, we have invested billions of dollars to acquire a number of complementary companies, products, services and technologies. As compelling opportunities become available, we may acquire companies, products, services and technologies in furtherance of our corporate strategy. We estimate the financial impact of any potential acquisition with regard to earnings, operating margin, cash flows and return on invested capital targets, among others, before deciding to move forward with an acquisition. Critical Accounting Estimates Our consolidated financial statements are prepared in accordance with U.S. generally accepted accounting principles (GAAP), which requires us to make certain estimates, judgments and assumptions that can affect the reported amounts of assets, liabilities, revenues, expenses and related disclosures. Critical accounting estimates are those estimates that involve a significant level of estimation uncertainty and have had, or are reasonably likely to have, a material impact on our financial condition or results of operations. We believe that the estimates, judgments and assumptions upon which we rely are reasonable based upon information available to us at the time that these estimates, judgments and assumptions are made. To the extent that there are differences between these estimates, judgments or assumptions and actual results, our financial statements will be affected. We have critical accounting estimat",
+        "charRange": [
+          225359,
+          240359
+        ]
+      },
+      "riskFactors": {
+        "located": true,
+        "label": "Risk Factors",
+        "matchedHeading": "RISK FACTORS",
+        "text": "Risk Factors included in Item 1A within this Annual Report for additional discussion of the challenges we encounter with respect to cybersecurity risks. During fiscal 2026 , Oracle experienced cybersecurity incidents that, to date, have not had a material impact on our business, including our business strategy, results of operations or financial condition. Our corporate security and information security programs are designed to help us prevent, prepare for, detect, respond to and recover from cybersecurity threats. We leverage industry standard security frameworks to evaluate our security controls. Relevant personnel collaborate with subject matter experts throughout the process to identify and assess material cybersecurity threats, evaluate their severity, and explore ways to mitigate a potential security incident. We continually conduct security and privacy reviews to pinpoint risks associated with our products, services and enterprise. We also employ various monitoring tools to track suspicious or anomalous activity across our networks, systems, and data, and we simulate cyber threats to proactively address vulnerabilities. Finally, we routinely train our employees on cybersecurity matters. This program includes processes for triaging, assessing the severity of, escalating, containing, investigating and remediating information security events, as well as meeting legal obligations and minimizing customer impact and brand and reputational damage. In addition, we maintain insurance to protect against potential losses arising from a cybersecurity incident. Periodic tabletop exercises are conducted to test and reinforce our incident response controls, with incident severity and priority assessed on an ongoing basis. We also conduct external and internal risk management audits to assess and report on our internal incident response preparedness and help identify areas for continued focus and improvement. We conduct periodic penetration testing to identify vulnerabilities in our products, services, and systems. We also undergo security-related industry certifications and attestations by external auditors, including System and Organization Controls (SOC) 1, SOC 2, International Organization for Standardization (ISO) 27001, 27017 and 27018, Cloud Security Alliance Security Trust Assurance and Risk (CSA STAR), Payment Card Industry Data Security Standard (PCI DSS) and other compliance frameworks. Additionally, our vendor risk management program identifies and mitigates risks associated with third-party service providers, including those within our supply chain and those with access to our customer or employee data or systems. We use the findings from these and other processes to review our information security practices, procedures and technologies. Cybersecurity is an important area of focus for our Board. Our information security risk management program is designed to allow our Board to establish a mutual understanding with management of the effectiveness of our information security risk management practices and capabilities, including the division of responsibilities for reviewing our information security risk exposure and risk tolerance, tracking emerging information risks and ensuring proper escalation of certain key risks for periodic review by the Board of Directors and its committees. As part of its broader risk oversight activities, the Board oversees risks from cybersecurity risks, both directly and through the Finance and Audit Committee of the Board (the F&A Committee). As reflected in its charter, the F&A Committee assists the Board with the management and assessment of privacy and data security risk and is responsible for reviewing and discussing with management privacy and data security risk exposures , including, among other things, the potential impacts of those exposures on our business, financial results, operations and reputation. The F&A Committee also oversees our internal controls over financial reporting, including with respect to financial reporting-related information systems.\n35\n\nTable of Contents\n\nAs an element of its information security risk management oversight activities, the F&A Committee reviews the results of our incident response control tests, external and internal audits and penetration testing and oversees our vendor risk management program. The F&A Committee also receives quarterly updates regarding cybersecurity matters from senior management. In turn, the F&A Committee reports to the full Board on a quarterly basis regarding the F&A Committee's cybersecurity risk oversight activities. We also have Board members with expansive knowledge and expertise in the area of cybersecurity. In addition to these regularly scheduled updates, our Chief Privacy Officer and Senior Vice President, Oracle Security and Governance Risk Compliance may also report to the F&A Committee on how certain information security risks are being managed and progress towards agreed mitigation goals, as well as any potential material risks from cybersecurity threats that have been detected by the information security team. Jeppe Larsen, Senior Vice President, Oracle Security and Governance Risk Compliance is responsible for the day-to-day identification, assessment and management of the information security risks we face. Mr. Larsen has extensive experience in building and managing hyperscale cloud services, as well as overseeing security and risk management. Mr. Larsen has overseen cybersecurity matters at Oracle since 2023. He has been consequential in shaping our security and governance, risk, and compliance strategy related to cybersecurity, identity and encryption. Mr. Larsen holds a Master of Science degree in Applied Mathematics from the Technical University of Denmark and holds several U.S. patents. Our Senior Vice President, Oracle Security and Governance Risk Compliance is supported by team members who have relevant educational and industry experience. These team members provide regular reports to the Senior Vice President, Oracle Security and Governance Risk Compliance and work closely with our Chief Privacy Officer and include personnel dedicated to information security, product security, and physical security. Informed by the processes and practices discussed under &#8220;Risk Management and Strategy&#8221; above, team members escalate cybersecurity threats and incidents to the Senior Vice President, Oracle Security and Governance Risk Compliance who assesses the severity of such threats and incidents for inclusion in quarterly update to the F&A Committee where appropriate. In addition to the ordinary-course Board and F&A Committee reporting and oversight described above, we also maintain disclosure controls and procedures designed for prompt reporting to the Board and timely public disclosure, as appropriate, of material events covered by our risk management framework, including cybersecurity risks. Item 2. Pro perties Our properties consist of owned and leased facilities for cloud operations, sales, support, research and development, services, manufacturing and administrative and other functions. Our headquarters facility consists of approximately 0.9 million square feet in Austin, Texas, all of which we own. We also own or lease office facilities for current use consisting of approximately 25.4 million square feet in various other locations in the U.S. and abroad. Approximately 11.9 million square feet, or 45%, of our total owned and leased office facilities are sublet or are being actively marketed for sublease or disposition. We lease our principal internal manufacturing facility for our hardware products in Hillsboro, Oregon. Additionally, we have approximately 181 data center locations globally, substantially all of which are leased and used to deliver our Oracle Cloud offerings. We believe that our facilities are in good condition and suitable for the conduct of our business. Item 3. Leg al Proceedings The material set forth in Note 12 (pertaining to information regarding contingencies related to our income taxes) and Note 15 (pertaining to information regarding legal contingencies) of Notes to Consolidated Financial Statements in Item 15 of this Annual Report is incorporated herein by reference. Item 4. M ine Safety Disclosures Not applicable.\n36\n\nTable of Contents\n\nPART II Item 5. Ma rket for Registrant's Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities Our common stock is traded on the New York Stock Exchange under the symbol &#8220;ORCL.&#8221; According to the records of our transfer agent, we had 6,219 stockholders of record as of May 31, 2026. For equity compensation plan information, please refer to Item 12 in Part III of this Annual Report. Stock Repurchase Program Our Board has approved a program for us to repurchase shares of our common stock. As of May 31, 2026, approximately $6.3 billion remained available for stock repurchases pursuant to our stock repurchase program. There was no stock repurchase activity for the three months ended May 31, 2026. Our stock repurchase authorization does not have an expiration date and the pace of any future repurchase activity will depend on factors such as our working capital needs, our cash requirements for capital expenditures, acquisitions and dividend payments, our debt repayment obligations or repurchases of our debt, our stock price and economic and market conditions. Our stock repurchases may be effected from time to time through open market purchases or pursuant to a Rule 10b5-1 trading plan. Our stock repurchase program may be accelerated, suspended, delayed or discontinued at any time. Stock Performance Graph and Cumulative Total Return The graph below compares the cumulative total stockholder return on our common stock with the cumulative total return of the S&P 500 Index and the Dow Jones U.S. Technology Total Return Index for each of the last five fiscal years ended May 31, 2026, assuming an investment of $100 at the beginning of such period and the reinvestment of any dividends. The comparisons in the graphs below are based upon historical data and are not indicative of, nor intended to forecast, future performance of our common stock. COMPARISON OF 5 YEAR CUMULATIVE TOTAL RETURN* Among Oracle Corporation, the S&P 500 Index and the Dow Jones U.S. Technology Total Return Index *$100 INVESTED ON MAY 31, 2021 IN STOCK OR INDEX-INCLUDING REINVESTMENT OF DIVIDENDS\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n5/21\n\n\n5/22\n\n\n5/23\n\n\n5/24\n\n\n5/25\n\n\n5/26\n\n\n\nOracle Corporation\n\n\n100.0\n\n\n\n92.7\n\n\n\n138.9\n\n\n\n155.9\n\n\n\n222.7\n\n\n\n306.8\n\n\n\nS&P 500 Index\n\n\n100.0\n\n\n\n99.7\n\n\n\n102.6\n\n\n\n131.5\n\n\n\n149.3\n\n\n\n193.8\n\n\n\nDow Jones U.S. Technology Total Return Index\n\n\n100.0\n\n\n\n96.0\n\n\n\n114.1\n\n\n\n160.0\n\n\n\n184.0\n\n\n\n289.9\n\n\n\n37\n\nTable of Contents\n\nItem 6. [Rese rved]\n38\n\nTable of Contents\n\nItem 7. Management's Discussion and Analysis o f Financial Condition and Results of Operations We begin Management's Discussion and Analysis of Financial Condition and Results of Operations with an overview of our businesses and significant trends. This overview is followed by a summary of our critical accounting estimates that we believe are important to understanding significant assumptions and judgments incorporated in our reported financial results. We then provide a more detailed analysis of our results of operations and financial condition for fiscal 2026 compared to fiscal 2025. A discussion regarding our financial condition and results of operations for fiscal 2025 compared to fiscal 2024 can be found in Management's Discussion and Analysis of Financial Condition and Results of Operations in Part II, Item 7 of our Annual Report on Form 10-K for the fiscal year ended May 31, 2025, as filed with the SEC on June 18, 2025, which is available free of charge on the SEC's website at www.sec.gov and on our Investor Relations website at www.oracle.com/investor. Business Overview Oracle provides products and services that build, run and support enterprise information technology (IT) frameworks. Our products and services include enterprise applications and infrastructure offerings that incorporate and are enhanced by artificial intelligence (AI) technologies, including embedded AI-driven automation and analytics and generative AI capabilities. These offerings are delivered worldwide through a variety of flexible and interoperable IT deployment models. These models include cloud-based, on-premise and hybrid deployments. We provide choice and flexibility to our customers as to when and how they deploy Oracle applications and infrastructure technologies. Through our worldwide sales force and Oracle Partner Network, we sell to customers all over the world, including businesses of various sizes and industries, government agencies, educational institutions and resellers. We have three businesses: cloud and software (formerly referred to as cloud and license); hardware; and services; each of which is comprised of a single operating segment. The descriptions set forth below as a part of this Item 7 Management's Discussion and Analysis of Financial Condition and Results of Operations and the information contained within Item 1 Business and Note 13 of Notes to Consolidated Financial Statements included elsewhere in this Annual Report provide additional information related to our businesses and operating segments and align to how our chief operating decision makers (CODMs), which are our Chief Executive Officers and Chief Technology Officer, view our operating results and allocate resources. Cloud and Software Business Our cloud and software business, which represented 87% and 86% of our total revenues in fiscal 2026 and 2025, respectively, markets, sells and delivers a broad spectrum of enterprise applications and infrastructure technologies through our cloud and software offerings. Revenue streams included in our cloud and software business are: &#8226; Cloud revenues, which are earned by providing customers access to Oracle Cloud applications and infrastructure technologies via cloud-based deployment models that Oracle develops, provides unspecified updates and enhancements for, deploys, hosts, manages and supports and that customers access by entering into a subscription agreement with us for a stated period. Oracle Cloud Applications and Oracle Cloud Infrastructure (collectively Oracle Cloud) arrangements generally: have durations of one to five years; are renewed at the customer's option; and are recognized as revenues ratably over the contractual period of the cloud contract or, in the case of usage model contracts, as the cloud services are consumed over time; and &#8226; Software revenues, which include: o software license revenues, which are generated from licensing our software products, including Oracle Applications, Oracle Database, Oracle Middleware and Java, among others, for deployment by our customers in cloud-based, on-premise or other IT environments. Our soft",
+        "charRange": [
+          212273,
+          227273
+        ]
+      },
+      "keywordScan": {
+        "litigation": [
+          {
+            "charIndex": 111756,
+            "context": "ay claim, infringement or misuse of intellectual property rights and/or breach of license agreement provisions. &#8226; We may not be able to protect our intellectual property rights.\n15\n\nTable of Contents\n\nLegal and Regulatory Risks &#8226; Adverse litigation results could affect our business. &#8226; We may be subjected to increased taxes due to changes in U.S. or international tax laws, the inability to obtain or retain tax incentives, or from adverse resolutions of tax audits and controversies. &#8226; Our international sales and operations and global customer base subject us to additional"
+          },
+          {
+            "charIndex": 149514,
+            "context": "erate in jurisdictions with elevated corruption risks. Our compliance policies and procedures may fail to prevent or detect violations of anti-corruption or other laws, and channel participants may violate such laws, all of which could subject us to litigation or regulatory risk and result in liability. Acquisitions, joint ventures and strategic alliances present many risks and we may not achieve the financial and strategic goals that were contemplated at the time of a transaction. We regularly review and consider strategic acquisitions, joint ventures and strategic alliances. These transactio"
+          },
+          {
+            "charIndex": 155308,
+            "context": "geted by those who disagree with our public positions on ESG and related issues, or if we do not otherwise successfully manage ESG-related expectations across our stakeholders, it could erode stakeholder trust, impact our reputation or subject us to litigation, which could adversely affect our business and reputation. Data Privacy, Cybersecurity and Intellectual Property Risks We are subject to business, financial and reputational risks related to cybersecurity incidents and data breaches. Our products and services, including Oracle Cloud, store, retrieve, process and manage third-party data,"
+          }
+        ],
+        "class action": [
+          {
+            "charIndex": 202389,
+            "context": "lar, has experienced extreme price and volume fluctuations that have often been unrelated or disproportionate to the operating performance of those companies. We are a named defendant, along with certain of our officers and a director, in a putative class action brought by an alleged stockholder that alleges various violations of securities laws in connection with a drop in our stock price. Additional information regarding this lawsuit is discussed under Note 15 of Notes to Consolidated Financial Statements included elsewhere in this Annual Report. This litigation, and any future similar litig"
+          },
+          {
+            "charIndex": 454507,
+            "context": "PSO arrangements as the performance conditions were not met. These excluded stock awards and shares could be dilutive in the future. See Note 11 fo r information regarding our stock-based compensation plans. 15. LEGAL PROCEEDINGS Netherlands Privacy Class Action On August 14, 2020, The Privacy Collective (TPC), a foundation having its registered office in Amsterdam, filed a purported class action lawsuit against Oracle Nederland B.V, Oracle Corporation and Oracle America, Inc. (the Oracle Defendants), Salesforce.com, Inc. and SFDC Netherlands B.V. in the District Court of Amsterdam. TPC allege"
+          },
+          {
+            "charIndex": 454644,
+            "context": "Note 11 fo r information regarding our stock-based compensation plans. 15. LEGAL PROCEEDINGS Netherlands Privacy Class Action On August 14, 2020, The Privacy Collective (TPC), a foundation having its registered office in Amsterdam, filed a purported class action lawsuit against Oracle Nederland B.V, Oracle Corporation and Oracle America, Inc. (the Oracle Defendants), Salesforce.com, Inc. and SFDC Netherlands B.V. in the District Court of Amsterdam. TPC alleges that the Oracle Defendants' Data Management Platform product violates certain articles of the European Union Charter of Fundamental Rig"
+          }
+        ],
+        "guidance": [
+          {
+            "charIndex": 171461,
+            "context": "s well as governments of countries around the world and organizations such as the Organisation for Economic Co-operation and Development (OECD), continually consider and make changes to relevant tax, accounting and other laws, treaties, regulations, guidance and interpretations. For example, countries outside the U.S. may change their tax laws in a manner that could negatively affect us by increasing taxes imposed on our international revenue streams, operations and cross-border transactions, including by imposing taxes targeted at digital technology businesses and changing their withholding t"
+          },
+          {
+            "charIndex": 172053,
+            "context": "olding tax rules. Further, certain governments and the OECD continue to consider the impacts of digital technologies and business models on the existing international tax framework and rules and may propose or enact changes to tax laws, treaties and guidance or introduce new tax measures that would increase the level of income or other taxes on our international revenues and profits. If U.S. or other tax authorities make any of such changes or successfully challenge how or where our profits are currently recognized, our overall tax liabilities could increase. Such possible unfavorable tax chan"
+          },
+          {
+            "charIndex": 201730,
+            "context": "endations or earnings-related estimates by financial analysts; changes in investors' or analysts' valuation measures for our stock; negative analyst surveys or channel check surveys; earnings announcements where our financial results differ from our guidance or investors' expectations; our credit ratings; dissemination of inaccurate information or misinformation about our business and results of operations (including through the malicious use of generative AI tools); the enforcement or non-enforcement of laws and regulations; and market trends unrelated to our performance. The stock market in"
+          }
+        ],
+        "outlook": [
+          {
+            "charIndex": 198724,
+            "context": "in interest expense, our ability to utilize certain of our foreign tax credits to reduce our U.S. federal income tax could be limited, which could unfavorably affect our provision for income taxes and effective tax rate. In addition, changes to our outlook or credit rating or a withdrawal by any rating agency could negatively affect the value of both our debt and equity securities and increase the interest amounts we pay on certain outstanding or future debt. A downgrade could also reduce our access to, or increase the cost of, commercial paper or other short-term financing, affect the terms"
+          },
+          {
+            "charIndex": 207519,
+            "context": "ade measures or restrictions, or the occurrence of similar events in other countries that lead to uncertainty or instability in economic, political or market conditions could negatively affect our business, operating results, financial condition and outlook, which, in turn, could adversely affect our stock price. Any general weakening of, and related declining corporate confidence in, the global economy or the curtailment of government or corporate spending could cause current or potential customers to reduce or eliminate their IT budgets and spending, which could cause customers to delay, dec"
+          }
+        ],
+        "impairment": [
+          {
+            "charIndex": 150817,
+            "context": "mposed business practices or different go-to-market strategies, and the risk of overpaying or failing to realize expected returns on our investments, each or all of which could adversely affect our business or operating results and potentially cause impairment to assets that we recorded as a part of an acquisition, including intangible assets and goodwill; &#8226; negative financial impacts from (1) assumed claims or liabilities; (2) assumed costly or disruptive pre-existing contractual relationships; and (3) unfavorable revenue recognition or other accounting treatment as a result of an acqui"
+          },
+          {
+            "charIndex": 191583,
+            "context": "addition, we hold a portfolio of marketable and non-marketable debt and equity investments. It may take longer than expected to realize the full economic benefits from these investments or the benefits may ultimately be smaller than we expected. Any impairment charges and effect of changes in the fair values of certain of these investments are recorded as unrealized gains or losses as a component of consolidated net income in each period. The timing and amount of impairment charges or changes in fair value, if any, of these investments depends on factors beyond our control, including regulator"
+          },
+          {
+            "charIndex": 191801,
+            "context": "e smaller than we expected. Any impairment charges and effect of changes in the fair values of certain of these investments are recorded as unrealized gains or losses as a component of consolidated net income in each period. The timing and amount of impairment charges or changes in fair value, if any, of these investments depends on factors beyond our control, including regulatory risks, the perceived and actual performance of the companies or funds in which we invest, and are also subject to the general conditions of public and private equity markets, which are uncertain and have in the past"
+          }
+        ],
+        "regulatory": [
+          {
+            "charIndex": 74850,
+            "context": "enable customers to bring a self-contained OCI instance into their data centers while accessing the full portfolio of OCI and OCA offerings; &#8226; OCI Sovereign Cloud, which is designed to enable customers to utilize OCI services while addressing regulatory restrictions imposed upon customers that operate in certain industries, entities or jurisdictions. This capability now also allows us to offer sovereign AI to customers who want the latest in AI innovations while operating within their regulatory environments; &#8226; Oracle Alloy, which is engineered to enable partners to offer OCI and"
+          },
+          {
+            "charIndex": 75097,
+            "context": "ng regulatory restrictions imposed upon customers that operate in certain industries, entities or jurisdictions. This capability now also allows us to offer sovereign AI to customers who want the latest in AI innovations while operating within their regulatory environments; &#8226; Oracle Alloy, which is engineered to enable partners to offer OCI and other cloud services to their customers while controlling the commercial and customer experience to address their specific market needs; and &#8226; Oracle Compute Cloud@Customer and Oracle Roving Edge Infrastructure, which are designed to enable"
+          },
+          {
+            "charIndex": 111723,
+            "context": "have claimed, and in the future may claim, infringement or misuse of intellectual property rights and/or breach of license agreement provisions. &#8226; We may not be able to protect our intellectual property rights.\n15\n\nTable of Contents\n\nLegal and Regulatory Risks &#8226; Adverse litigation results could affect our business. &#8226; We may be subjected to increased taxes due to changes in U.S. or international tax laws, the inability to obtain or retain tax incentives, or from adverse resolutions of tax audits and controversies. &#8226; Our international sales and operations and global custo"
+          }
+        ],
+        "settlement": [
+          {
+            "charIndex": 188022,
+            "context": "be, subject to audits and investigations. Any violations of law or alleged violations of law could subject us to civil and criminal penalties and administrative sanctions, including termination of contracts, refund of fees received, treble damages, settlement payments, forfeiture of profits, suspension of payments, fines and suspensions or debarment from future government business, as well as adverse publicity and reputational damage. Environmental and other related laws and regulations subject us to a number of risks and could result in significant liabilities and costs. Our cloud and hardwa"
+          },
+          {
+            "charIndex": 244006,
+            "context": "t that the tax position will be sustained in an audit, including resolution of any related appeals or litigation processes. The second step is to measure the tax benefit as the largest amount that is more than 50% likely to be realized upon ultimate settlement. Although we believe that we have adequately reserved for our uncertain tax positions, no assurance can be given with respect to the final outcome of these matters. We adjust reserves for our uncertain tax positions due to changing facts and circumstances, such as the closing of a tax audit, judicial rulings and refinement of estimates o"
+          },
+          {
+            "charIndex": 273174,
+            "context": "rt of the partial realignment of our legal entity structure, an unfavorable jurisdictional mix of earnings of $589 million, higher income before provision for income taxes of $584 million and a net change in unrecognized tax benefits associated with settlements with tax authorities and other events of $240 million, substantially offset by an increase in tax benefits related to stock-based compensation of $1.5 billion and the realization of a one-time tax attribute of $125 million. Liquidity and Capital Resources\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAs of May 31,\n\n\n\n(Dollars in millions)\n\n2026\n\n\nChange\n\n2025\n\n\n\nWo"
+          }
+        ],
+        "liability": [
+          {
+            "charIndex": 1936,
+            "context": "s-gaap/2025#OperatingLeaseRightOfUseAsset http://fasb.org/us-gaap/2025#OperatingLeaseRightOfUseAsset http://fasb.org/us-gaap/2025#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2025#OperatingLeaseLiabilityNoncurrent http://fasb.org/us-gaap/2025#OperatingLeaseLiabilityNoncurrent http://fasb.org/us-gaap/2025#PropertyPlantAndEquipmentNet http://fasb.org/us-gaap/2025#PropertyPlantAndEquipmentNet http://fasb.org/us-gaap/2025#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2025#OtherLiabilities"
+          },
+          {
+            "charIndex": 1999,
+            "context": "ap/2025#OperatingLeaseRightOfUseAsset http://fasb.org/us-gaap/2025#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2025#OperatingLeaseLiabilityNoncurrent http://fasb.org/us-gaap/2025#OperatingLeaseLiabilityNoncurrent http://fasb.org/us-gaap/2025#PropertyPlantAndEquipmentNet http://fasb.org/us-gaap/2025#PropertyPlantAndEquipmentNet http://fasb.org/us-gaap/2025#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesNoncurr"
+          },
+          {
+            "charIndex": 2505,
+            "context": "g/us-gaap/2025#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2025#OperatingLeaseLiabilityNoncurrent fifteen years http://fasb.org/us-gaap/2025#DomesticCountryMember 2027-06-01 2038-05-31 2027-06-01 2046-05-31 2027-06-01 2046-05-31 2027-06-01 2046-05-31 http://fasb.org/srt/2025#ChiefExecutiveOfficerMember http://www.oracle.com/20260531#ChiefTechnologyOfficerMember Three One One One 0001341439 orcl:ServicesBusinessMember 2025-05"
+          }
+        ]
+      }
+    },
+    "8-K": {
+      "windowDays": 180,
+      "since": "2026-07-03",
+      "downloaded": [
+        {
+          "form": "8-K",
+          "filingDate": "2026-12-14",
+          "reportDate": "2026-12-14",
+          "accessionNumber": "0001193125-26-495937",
+          "items": [
+            "2.02",
+            "8.01",
+            "9.01"
+          ],
+          "majorItems": [
+            "2.02 Earnings results",
+            "8.01 Other important event"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/0001193125-26-495937-index.htm",
+          "textLength": 1522,
+          "truncated": false,
+          "text": "Item 2.02 Results of Operati ons and Financial Condition On December 14, 2026, Oracle Corporation (&#8220;Oracle&#8221;) issued a press release announcing financial results for its fiscal second quarter ended November 30, 2026. A copy of this press release is furnished as Exhibit 99.1 to this report. Section 8—Other Events Item 8.01 O ther Events Oracle announced that its Board of Directors has declared a cash dividend of $1,625 per share of our outstanding Mandatory Convertible Preferred Stock and $0.50 per share of our outstanding common stock. The Mandatory Convertible Preferred Stock dividend is payable on January 15, 2027 to stockholders of record as of the close of business on January 1, 2027 and the common stock dividend is payable on January 25, 2027 to stockholders of record as of the close of business on January 8, 2027. Section 9—Financial Statements and Exhibits Item 9.01 Financial Statements and Exhibits (d) Exhibits\n\n\n\n\n\n\n\nExhibit No.\n\nDescription of Exhibit\n\n\n99.1\n\nPress Release dated December 14, 2026\n\n\n104\n\nCover Page Interactive Data File (embedded within the Inline XBRL document)\n\n\n\n\n\nSIGNA TURE Pursuant to the requirements of the Securities Exchange Act of 1934, as amended, the Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nORACLE CORPORATION\n\n\n\n\n\n\n\n\nDated: December 14, 2026\n\n\n\nBy:\n\n/s/ M ARIA S MITH\n\n\n\n\n\n\n\n\nMaria Smith Executive Vice President, Chief Accounting Officer (Principal Accounting Officer)",
+          "exhibits": [
+            {
+              "type": "EX-99.1",
+              "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+              "textLength": 42538,
+              "truncated": true,
+              "text": "EX-99.1\n2\norcl-ex99_1.htm\nEX-99.1\n\n\n\n\nEX-99.1\n\n\n\nExhibit 99.1 For Immediate Release\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nContact:\n\nBill Choi, CFA\n\nDeborah Hellinger\n\n\n\n\nOracle Investor Relations\n\nOracle Corporate Communications\n\n\n\n\n1.512.501.7078\n\n1.212.508.7935\n\n\n\n\nbill.choi@oracle.com\n\ndeborah.hellinger@oracle.com\n\nOracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion &#x2022; Q2 Total Revenues up 38% in USD and constant currency to $22.1 billion &#x2022; Q2 Total Cloud Revenues up 80% in USD and constant currency to $14.3 billion o Q2 Cloud Infra (IaaS) Revenue up 146% in USD and constant currency to $10.0 billion o Q2 Cloud Apps (SaaS) Revenue up 10% in USD and constant currency to $4.3 billion &#x2022; Q2 GAAP earnings per share of $1.58 and Q2 Non-GAAP earnings per share of $2.04. Excluding a one-time gain in Q2 FY26 1 non-GAAP earnings rose 33% in USD and constant currency &#x2022; Remaining Performance Obligations or RPO up $115 billion year-over-year to $638 billion &#x2022; New Cloud Infrastructure contracts totaling $42 billion signed with Google, Meta and other customers during the quarter &#x2022; Completed gigawatt-scale AI datacenter ahead of schedule in Abilene, Texas AUSTIN, Texas, December 14, 2026 -- Oracle Corporation (NYSE: ORCL) today announced Q2 FY27 results with strong revenue and profit growth. Total quarterly revenues increased 38% to $22.1 billion driven by continued strong execution in infrastructure, with early delivery to key customers, and double-digit growth in cloud applications. Cloud revenues (IaaS + SaaS) increased 80% to $14.3 billion. Cloud Infrastructure (IaaS) grew 146% to $10.0 billion and Cloud Applications (SaaS) grew 10% to $4.3 billion. Software revenues were down 4% to $5.6 billion and Hardware revenues were down 7% to $0.7 billion, reflecting our customers&#x2019; continuing migration from on-premises to the Cloud. Services revenues were down 2% to $1.4 billion. Oracle&#x2019;s GAAP operating income was up 57% to $7.4 billion and non-GAAP operating income was up 39% to $9.3 billion, driven by continued broad-based demand in Cloud Infrastructure and Cloud Applications. Non-GAAP earnings per share reached $2.04, up 33% in USD and constant currency (excluding a one-time gain in Q2 FY26) 1 . Oracle is also today announcing the completion of its gigawatt-scale AI datacenter campus in Abilene, Texas, a major milestone in its cloud infrastructure growth plan. Early delivery of cloud capacity to customers, including Abilene, contributed to this quarter&#x2019;s rapid cloud revenue growth. Oracle generated Q2 operating cash flow of $6.4 billion, up 210%. Early delivery of datacenter capacity brought forward related capital expenditures. Free cash flow for the quarter was negative $24.4 billion reflecting the accelerated capital expenditures. Oracle does not expect this shift in capital expenditures timing to impact overall spending for the full year and reaffirms its full-year fiscal 2027 capital expenditures guidance of $90 to $95 billion and net cash outlay for capital expenditures of approximately $70 billion 2 . Based on the timing of capital expenditures, customer prepayments and vendor financing, the company expects free cash flow in the second half of fiscal 2027 (2H FY27) to be approximately negative $5 billion. Remaining Performance Obligations Remaining Performance Obligations, or RPO, ended the quarter at $638 billion, up $115 billion year-over-year. Customer demand remained very strong. During the quarter, new Cloud Infrastructure contracts totaling $42 billion were signed with Google, Meta and several other customers. Capital Investment Program and Capital Funding During Q2 FY 2027, Oracle completed concurrent underwritten public offerings of common stock and senior notes, raising $20 billion in combined gross proceeds. The offerings comprised approximately $10 billion from the issuance of 86.2 million shares of common stock at $116.00 per share and $10 billion of senior notes. These offerings completed the $20 billion capital markets raise outlined at Investor Day. With these issuances complete, Oracle confirms that it is fully funded for its fiscal 2027 through fiscal 2030 investment cycle, excluding refinancing of existing debt. All contractual agreements needed to support the ~50% reduction in capital requirements outlined by the company at its Investor Day are fully in place. While it transitions back to positive free cash flow from Q2 FY 2027 through second half of FY 2028, Oracle expects to defer approximately $110 billion in upfront cash outlays through $40 billion in contracted customer prepayments, $45 billion in contracted customer provided hardware, and $25 billion in contracted vendor financing. Together, these arrangements substantially reduce Oracle's upfront capital funding requirements and better align cash outflows with cash generated from customer contracts. Current contractually committed customer prepayments and vendor financing are in excess of $110 billion and will continue to offset capital expenditures into FY 2029 and beyond. Oracle reaffirms the medium-term outlook presented at Investor Day. The company expects to reach free cash flow positive during the second half of its fiscal year 2028 and is targeting more than $30 billion in free cash flow in fiscal year 2029. Oracle continues to expect total revenue of $225 billion or more in fiscal year 2030, representing a compound annual growth rate of more than 35% from fiscal 2026 through fiscal 2030.\n\n\n\nGuidance for Q3 FY 2027 Oracle is providing the following forward-looking guidance for Q3 FY 2027: &#x2022; Total revenues are expected to grow between 38% and 42% in constant currency and between 36% and 40% in USD. &#x2022; Total Cloud revenue is expected to grow between 77% and 83% in constant currency and between 75% and 81% in USD. &#x2022; Non-GAAP earnings per share 3 is expected to be between $2.07 and $2.15 in constant currency and between $2.03 and $2.11 in USD. Guidance for Full FY 2027 For fiscal year 2027, Oracle continues to expect total revenue above $90 billion and non-GAAP earnings per share 4 above $8.10. Common Stock Quarterly Dividend The board of directors declared a quarterly cash dividend of $0.50 per share of outstanding common stock. This dividend will be paid to stockholders of record as of the close of business on January 8, 2027, with a payment date of January 25, 2027. Earnings Conference Call and Webcast Oracle will hold a conference call and webcast today to discuss these results at 4:00 p.m. Central. A live and replay webcast will be available on the Oracle Investor Relations website at www.oracle.com/investor/. Footnotes 1 Fiscal Q2 2026 non-GAAP earnings per share benefited from a $2.7 billion pre-tax gain in the sale of Oracle&#x2019;s interest in Ampere chip company. 2 Net cash outlay for capital expenditures is defined as capital expenditures, less short-term financing cash flow related to capital expenditures, customer prepayments, and long-term supplier financing for capital expenditures, net of repayments and principal payments. 3 Third-quarter non-GAAP earnings per share guidance assumes approximately 3.15 billion diluted weighted-average common shares outstanding, reflecting shares issued through Oracle&#x2019;s completed equity offerings. This assumption reflects the issuance of 141 million shares under the at-the-market equity program in Q1 and 86.2 million shares in the underwritten common stock offering completed in Q2. 4 Fiscal year 2027 non-GAAP earnings per share guidance assumes approximately 3.1 billion diluted weighted-average common shares outstanding. About Oracle Oracle offers integrated suites of applications plus secure, autonomous infrastructure in the Oracle Cloud. For more information about Oracle (NYSE: ORCL), please visit us at www.oracle.com. # # # Trademarks Oracle, Java, MySQL, and NetSuite are registered trademarks of Oracle Corporation. NetSuite was the first cloud company&#x2014;ushering in the new era of cloud computing. &#34;Safe Harbor&#34; Statement: Statements in this press release relating to future plans, expectations, beliefs, intentions and prospects, including statements regarding the timing and amount of our capital expenditures and related net cash outlays, the expected effect of accelerated spending on full-year capital expenditures, the sufficiency of our funding for the fiscal year 2027 through fiscal year 2030 investment cycle, the expected timing and extent of cash outlay deferrals and capital expenditure offsets, future customer demand, the timing of our return to positive free cash flow and our future free cash flow targets, expected future revenues, cloud revenue growth, earnings per share, and future dividend payments are &#34;forward-looking statements&#34; and are subject to material risks and uncertainties. Risks and uncertainties that could affect our current expectations and our actual results, include, among others: our ability to develop new products and services, integrate acquired products and services and enhance our existing products and services, including our AI products; our AI products not operating as anticipated; our ability to successfully execute our Oracle Cloud strategy; our ability to anticipate, plan for, secure and manage datacenter capacity; our management of complex cloud and hardware offerings, including the sourcing of technologies and technology components such as graphic processing units; significant coding, manufacturing or configuration errors in our offerings; risks associated with acquisitions, joint ventures and strategic alliances; business volatility and risks associated with government contracting; economic, political and market conditions, including tariffs and trade wars; information technology system failures, privacy and data security concerns; cybersecurity breaches; disruptions from our period workforce restructurings; unfavorable legal proceedings, government investigations, and complex and changing laws and regulations, including healthcare regulations. A detailed discussion of these factors and other risks that affect our business is contained in our SEC filings, including our most recent reports on Form 10-K and Form 10-Q, particularly under the heading &#34;Risk Factors.&#34; Copies of these filings are available online from the SEC or by contacting Oracle's Investor Relations Department at (650) 506-4073 or by clicking on SEC Filings on the Oracle Investor Relations website at www.oracle.com/investor/. All information set forth in this press release is current as of December 14, 2026. Oracle undertakes no duty to update any statement in light of new information or future events.\n\n\n\nORACLE CORPORATION Q2 FISCAL 2027 FINANCIAL RESULTS CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS ($ in millions, except per share data)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThree Months Ended November 30,\n\n% Increase\n\n% Increase (Decrease)\n\n\n\n\n2026\n\n\n% of Revenues\n\n2025\n\n\n% of Revenues\n\n(Decrease) in US $\n\nin Constant Currency (1)\n\n\nREVENUES\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCloud\n\n$\n14,328\n\n\n65%\n\n$\n7,977\n\n\n50%\n\n80%\n\n80%\n\n\nSoftware\n\n\n5,637\n\n\n26%\n\n\n5,877\n\n\n36%\n\n(4%)\n\n(3%)\n\n\nHardware\n\n\n723\n\n\n3%\n\n\n776\n\n\n5%\n\n(7%)\n\n(6%)\n\n\nServices\n\n\n1,401\n\n\n6%\n\n\n1,428\n\n\n9%\n\n(2%)\n\n(1%)\n\n\nTotal revenues\n\n\n22,089\n\n\n100%\n\n\n16,058\n\n\n100%\n\n38%\n\n38%\n\n\nOPERATING EXPENSES\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCloud and software\n\n\n7,783\n\n\n35%\n\n\n3,990\n\n\n25%\n\n95%\n\n96%\n\n\nHardware\n\n\n254\n\n\n1%\n\n\n215\n\n\n1%\n\n18%\n\n19%\n\n\nServices\n\n\n1,083\n\n\n5%\n\n\n1,169\n\n\n7%\n\n(7%)\n\n(7%)\n\n\nSales and marketing\n\n\n1,823\n\n\n8%\n\n\n2,149\n\n\n13%\n\n(15%)\n\n(15%)\n\n\nResearch and development\n\n\n2,524\n\n\n11%\n\n\n2,561\n\n\n16%\n\n(1%)\n\n(1%)\n\n\nGeneral and administrative\n\n\n425\n\n\n2%\n\n\n409\n\n\n3%\n\n4%\n\n5%\n\n\nAmortization of intangible assets\n\n\n179\n\n\n1%\n\n\n407\n\n\n3%\n\n(56%)\n\n(56%)\n\n\nRestructuring and other\n\n\n588\n\n\n3%\n\n\n427\n\n\n3%\n\n38%\n\n40%\n\n\nTotal operating expenses\n\n\n14,659\n\n\n66%\n\n\n11,327\n\n\n71%\n\n29%\n\n30%\n\n\nOPERATING INCOME\n\n\n7,430\n\n\n34%\n\n\n4,731\n\n\n29%\n\n57%\n\n57%\n\n\nInterest expense\n\n\n(1,531\n)\n\n(7%)\n\n\n(1,057\n)\n\n(7%)\n\n45%\n\n45%\n\n\nNon-operating income, net\n\n\n338\n\n\n1%\n\n\n2,668\n\n\n17%\n\n(87%)\n\n(87%)\n\n\nINCOME BEFORE INCOME TAXES\n\n\n6,237\n\n\n28%\n\n\n6,342\n\n\n39%\n\n(2%)\n\n(1%)\n\n\nProvision for income taxes\n\n\n1,279\n\n\n6%\n\n\n207\n\n\n1%\n\n519%\n\n521%\n\n\nNET INCOME\n\n$\n4,958\n\n\n22%\n\n$\n6,135\n\n\n38%\n\n(19%)\n\n(19%)\n\n\nPreferred stock dividends\n\n\n81\n\n\n\n\n\n&#x2014;\n\n\n\n\n\n\n\n\n\nNET INCOME AVAILABLE TO COMMON SHAREHOLDERS\n\n$\n4,877\n\n\n\n\n$\n6,135\n\n\n\n\n\n\n\n\n\nEARNINGS PER SHARE ATTRIBUTABLE TO COMMON SHAREHOLDERS:\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nBasic\n\n$\n1.59\n\n\n\n\n$\n2.14\n\n\n\n\n\n\n\n\n\nDiluted\n\n$\n1.58\n\n\n\n\n$\n2.10\n\n\n\n\n\n\n\n\n\nWEIGHTED AVERAGE COMMON SHARES OUTSTANDING:\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nBasic\n\n\n3,072\n\n\n\n\n\n2,864\n\n\n\n\n\n\n\n\n\nDiluted\n\n\n3,092\n\n\n\n\n\n2,922\n\n\n\n\n\n\n\n\n(1) We compare the percent change in the results from one period to another period using constant currency disclosure. We present constant currency information to provide a framework for assessing how our underlying businesses performed excluding the effect of foreign currency rate fluctuations. To present this information, current and comparative prior period results for entities reporting in currencies other than United States dollars are converted into United States dollars at the exchange rates in effect on May 31, 2026, which was the last day of our prior fiscal year, rather than the actual exchange rates in effect during the respective periods. Movements in international currencies relative to the United States dollar during the three months ended November 30, 2026 compared with the corresponding prior year period decreased our total operating expenses by 1 percentage point.\n1\n\n\nORACLE CORPORATION Q2 FISCAL 2027 FINANCIAL RESULTS RECONCILIATION OF SELECTED GAAP MEASURES TO NON-GAAP MEASURES (1) ($ in millions, except per share data)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThree Months Ended November 30,\n\n\n% Increase (Decrease) in US $\n\n% Increase (Decrease) in Constant Currency (2)\n\n\n\n\n2026 GAAP\n\n\nAdj.\n\n\n2026 Non-GAAP\n\n\n2025 GAAP\n\n\nAdj.\n\n\n2025 Non-GAAP\n\n\nGAAP\n\nNon-GAAP\n\nGAAP\n\nNon-GAAP\n\n\nTOTAL REVENUES\n\n$\n22,089\n\n\n$\n&#x2014;\n\n\n$\n22,089\n\n\n$\n16,058\n\n\n$\n&#x2014;\n\n\n$\n16,058\n\n\n38%\n\n38%\n\n38%\n\n38%\n\n\nTOTAL OPERATING EXPENSES\n\n$\n14,659\n\n\n$\n(1,907\n)\n\n$\n12,752\n\n\n$\n11,327\n\n\n$\n(1,990\n)\n\n$\n9,337\n\n\n29%\n\n37%\n\n30%\n\n37%\n\n\nStock-based compensation (3)\n\n\n1,140\n\n\n\n(1,140\n)\n\n\n&#x2014;\n\n\n\n1,156\n\n\n\n(1,156\n)\n\n\n&#x2014;\n\n\n(1%)\n\n*\n\n(1%)\n\n*\n\n\nAmortization of intangible assets (4)\n\n\n179\n\n\n\n(179\n)\n\n\n&#x2014;\n\n\n\n407\n\n\n\n(407\n)\n\n\n&#x2014;\n\n\n(56%)\n\n*\n\n(56%)\n\n*\n\n\nRestructuring and other\n\n\n588\n\n\n\n(588\n)\n\n\n&#x2014;\n\n\n\n427\n\n\n\n(427\n)\n\n\n&#x2014;\n\n\n38%\n\n*\n\n40%\n\n*\n\n\nOPERATING INCOME\n\n$\n7,430\n\n\n$\n1,907\n\n\n$\n9,337\n\n\n$\n4,731\n\n\n$\n1,990\n\n\n$\n6,721\n\n\n57%\n\n39%\n\n57%\n\n39%\n\n\nOPERATING MARGIN %\n\n34%\n\n\n\n\n\n42%\n\n\n29%\n\n\n\n\n\n42%\n\n\n417 bp.\n\n41 bp.\n\n406 bp.\n\n36 bp.\n\n\nINCOME TAX EFFECTS (5)\n\n$\n1,279\n\n\n$\n472\n\n\n$\n1,751\n\n\n$\n207\n\n\n$\n1,527\n\n\n$\n1,734\n\n\n519%\n\n1%\n\n521%\n\n1%\n\n\nNET INCOME\n\n$\n4,958\n\n\n$\n1,435\n\n\n$\n6,393\n\n\n$\n6,135\n\n\n$\n463\n\n\n$\n6,598\n\n\n(19%)\n\n(3%)\n\n(19%)\n\n(3%)\n\n\nNET INCOME AVAILABLE TO COMMON SHAREHOLDERS\n\n$\n4,877\n\n\n$\n1,435\n\n\n$\n6,312\n\n\n$\n6,135\n\n\n$\n463\n\n\n$\n6,598\n\n\n(21%)\n\n(4%)\n\n(20%)\n\n(4%)\n\n\nDILUTED EARNINGS PER SHARE ATTRIBUTABLE TO COMMON SHAREHOLDERS\n\n$\n1.58\n\n\n\n\n\n$\n2.04\n\n\n$\n2.10\n\n\n\n\n\n$\n2.26\n\n\n(25%)\n\n(10%)\n\n(25%)\n\n(9%)\n\n\nDILUTED WEIGHTED AVERAGE COMMON SHARES OUTSTANDING\n\n\n3,092\n\n\n\n&#x2014;\n\n\n\n3,092\n\n\n\n2,922\n\n\n\n&#x2014;\n\n\n\n2,922\n\n\n6%\n\n6%\n\n6%\n\n6%\n\n(1) This presentation includes non-GAAP measures. Our non-GAAP measures are not meant to be considered in isolation or as a substitute for comparable GAAP measures, and should be read only in conjunction with our consolidated financial statements prepared in accordance with GAAP. For a detailed explanation of the adjustments made to comparable GAAP measures, the reasons why management uses these measures, the usefulness of these measures and the material limitations on the usefulness of these measures, please see Appendix A. (2) We compare the percent change in the results from one period to another period using constant currency disclosure. We present constant currency information to provide a framework for assessing how our underlying businesses performed excluding the effect of foreign currency rate fluctuations. To present this information, current and comparative prior period results for entities reporting in currencies other than United States dollars are converted into United States dollars at the exchange rates in effect on May 31, 2026, which was the last day of our prior fiscal year, rather than the actual exchange rates in effect during the respective periods. (3) Stock-based compensation was included in the following GAAP operating expense categories:\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThree Months Ended November 30, 2026\n\n\nThree Months Ended November 30, 2025\n\n\n\n\n\nGAAP\n\n\nAdj.\n\n\nNon-GAAP\n\n\nGAAP\n\n\nAdj.\n\n\nNon-GAAP\n\n\n\nCloud and software\n\n$\n138\n\n\n$\n(138\n)\n\n$\n&#x2014;\n\n\n$\n151\n\n\n$\n(151\n)\n\n$\n&#x2014;\n\n\n\nHardware\n\n\n7\n\n\n\n(7\n)\n\n\n&#x2014;\n\n\n\n7\n\n\n\n(7\n)\n\n\n&#x2014;\n\n\n\nServices\n\n\n49\n\n\n\n(49\n)\n\n\n&#x2014;\n\n\n\n51\n\n\n\n(51\n)\n\n\n&#x2014;\n\n\n\nSales and marketing\n\n\n177\n\n\n\n(177\n)\n\n\n&#x2014;\n\n\n\n185\n\n\n\n(185\n)\n\n\n&#x2014;\n\n\n\nResearch and development\n\n\n678\n\n\n\n(678\n)\n\n\n&#x2014;\n\n\n\n668\n\n\n\n(668\n)\n\n\n&#x2014;\n\n\n\nGeneral and administrative\n\n\n91\n\n\n\n(91\n)\n\n\n&#x2014;\n\n\n\n94\n\n\n\n(94\n)\n\n\n&#x2014;\n\n\n\nTotal stock-based compensation\n\n$\n1,140\n\n\n$\n(1,140\n)\n\n$\n&#x2014;\n\n\n$\n1,156\n\n\n$\n(1,156\n)\n\n$\n&#x2014;\n\n\n(4) Estimated future annual amortization expense related to intangible assets as of November 30, 2026 was as follows:\n\n\n\n\n\n\n\n\n\nRemainder of fiscal 2027\n\n$\n350\n\n\n\nFiscal 2028\n\n\n694\n\n\n\nFiscal 2029\n\n\n620\n\n\n\nFiscal 2030\n\n\n582\n\n\n\nFiscal 2031\n\n\n377\n\n\n\nFiscal 2032\n\n\n182\n\n\n\nThereafter\n\n\n43\n\n\n\nTotal intangible assets, net\n\n$\n2,848\n\n\n(5) Income tax effects were calculated reflecting an effective GAAP tax rate of 20.5% and 3.3% in the second quarter of fiscal 2027 and 2026, respectively, and an effective non-GAAP tax rate of 21.5% and 20.8% in the second quarter of fiscal 2027 and 2026, respectively. The difference in our GAAP and non-GAAP tax rates in each of the second quarters of fiscal 2027 and 2026 was primarily due to the net tax effects related to stock-based compensation expense, amortization of intangible assets and restructuring and other expenses, partially offset by the net deferred tax effects related to an income tax benefit that was previously recorded due to the partial realignment of our legal entity structure.\n\n\n\n\n\n\n*\nNot meaningful\n\n\n2\n\n\nORACLE CORPORATION Q2 FISCAL 2027 YEAR TO DATE FINANCIAL RESULTS CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS ($ in millions, except per share data)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSix Months Ended November 30,\n\n% Increase\n\n% Increase (Decrease)\n\n\n\n\n2026\n\n\n% of Revenues\n\n2025\n\n\n% of Revenues\n\n(Decrease) in US $\n\nin Constant Currency (1)\n\n\nREVENUES\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCloud\n\n$\n25,936\n\n\n63%\n\n$\n15,162\n\n\n49%\n\n71%\n\n71%\n\n\nSoftware\n\n\n11,187\n\n\n27%\n\n\n11,598\n\n\n37%\n\n(4%)\n\n(3%)\n\n\nHardware\n\n\n1,496\n\n\n3%\n\n\n1,446\n\n\n5%\n\n3%\n\n4%\n\n\nServices\n\n\n2,815\n\n\n7%\n\n\n2,777\n\n\n9%\n\n1%\n\n2%\n\n\nTotal revenues\n\n\n41,434\n\n\n100%\n\n\n30,983\n\n\n100%\n\n34%\n\n34%\n\n\nOPERATING EXPENSES\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCloud and software\n\n\n14,183\n\n\n34%\n\n\n7,597\n\n\n24%\n\n87%\n\n87%\n\n\nHardware\n\n\n535\n\n\n1%\n\n\n393\n\n\n1%\n\n36%\n\n36%\n\n\nServices\n\n\n2,135\n\n\n5%\n\n\n2,268\n\n\n7%\n\n(6%)\n\n(5%)\n\n\nSales and marketing\n\n\n3,634\n\n\n9%\n\n\n4,211\n\n\n14%\n\n(14%)\n\n(14%)\n\n\nResearch and development\n\n\n4,925\n\n\n12%\n\n\n5,051\n\n\n16%\n\n(3%)\n\n(2%)\n\n\nGeneral and administrative\n\n\n801\n\n\n2%\n\n\n786\n\n\n3%\n\n2%\n\n3%\n\n\nAmortization of intangible assets\n\n\n381\n\n\n1%\n\n\n826\n\n\n3%\n\n(54%)\n\n(54%)\n\n\nRestructuring and other\n\n\n682\n\n\n2%\n\n\n843\n\n\n3%\n\n(19%)\n\n(17%)\n\n\nTotal operating expenses\n\n\n27,276\n\n\n66%\n\n\n21,975\n\n\n71%\n\n24%\n\n25%\n\n\nOPERATING INCOME\n\n\n14,158\n\n\n34%\n\n\n9,008\n\n\n29%\n\n57%\n\n57%\n\n\nInterest expense\n\n\n(2,959\n)\n\n(7%)\n\n\n(1,980\n)\n\n(7%)\n\n49%\n\n49%\n\n\nNon-operating income, net\n\n\n645\n\n\n2%\n\n\n2,741\n\n\n9%\n\n(76%)\n\n(76%)\n\n\nINCOME BEFORE INCOME TAXES\n\n\n11,844\n\n\n29%\n\n\n9,769\n\n\n31%\n\n21%\n\n21%\n\n\nProvision for income taxes (2)\n\n\n2,126\n\n\n5%\n\n\n707\n\n\n2%\n\n201%\n\n201%\n\n\nNET INCOME\n\n$\n9,718\n\n\n24%\n\n$\n9,062\n\n\n29%\n\n7%\n\n7%\n\n\nPreferred stock dividends\n\n\n163\n\n\n\n\n\n&"
+            }
+          ],
+          "problems": []
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-11-04",
+          "reportDate": "2026-11-02",
+          "accessionNumber": "0001193125-26-447507",
+          "items": [
+            "8.01",
+            "9.01"
+          ],
+          "majorItems": [
+            "8.01 Other important event"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526447507/d131790d8k.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526447507/0001193125-26-447507-index.htm",
+          "textLength": 7699,
+          "truncated": false,
+          "text": "8-K\n\n\nUNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 OR 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): November 2, 2026 Oracle Corporation (Exact name of registrant as specified in its charter)\n\n\n\n\n\n\n\n\nDelaware (State or other jurisdiction of incorporation)\n\n001-35992 (Commission File Number)\n\n54-2185193 (IRS Employer Identification No.) 2300 Oracle Way , Austin , Texas 78741 (Address of principal executive offices) (Zip Code) (737) 867-1000 (Registrant's telephone number, including area code) N/A (Former name or former address, if changed since last report.) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n\n\n&#9744;\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n\n\n&#9744;\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n\n\n&#9744;\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n\n\n&#9744;\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act:\n\n\n\n\n\n\n\n\nTitle of each class\n\nTrading Symbol(s)\n\nName of each exchange on which registered\n\nCommon Stock, par value $0.01 per share\n\nORCL\n\nNew York Stock Exchange\n\nDepositary Shares, each representing a 1/2,000th interest in a share of 6.50% Series D Mandatory Convertible Preferred Stock, par value $0.01 per share\n\nORCL-PRD\n\n&#8195;&#8195;&#8194; New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (&#167;230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (&#167;240.12b-2 of this chapter). Emerging growth company &#9744; If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. &#9744;\n\n\n\n\n\nSection 8—Other Events\n\n\nItem&#8201;8.01\nOther Events Issuance of $10 Billion of Common Stock On November 2, 2026, Oracle Corporation, a Delaware corporation (&#8220;Oracle&#8221;), entered into an underwriting agreement (the &#8220;Common Stock Underwriting Agreement&#8221;) with BofA Securities, Inc., as representative of the several underwriters named therein, pursuant to which Oracle agreed to issue and sell 86,206,897 shares of its common stock, par value $0.01 per share (the &#8220;Common Stock&#8221; and such offering, the &#8220;Common Stock Offering&#8221;). The Common Stock Offering closed on November 4, 2026. The Common Stock Offering was made pursuant to Oracle's automatic shelf registration statement on Form S-3 (File No. 333-299752), including the prospectus contained therein (the &#8220;Registration Statement&#8221;), filed with the Securities and Exchange Commission (the &#8220;SEC&#8221;) on November 2, 2026, and a related preliminary prospectus supplement dated November 2, 2026 and prospectus supplement dated November 2, 2026. The foregoing description of the Common Stock Underwriting Agreement is not complete and is qualified in its entirety by reference to the full text of such agreement, a copy of which is filed herewith as Exhibit 1.1 to this Current Report on Form 8-K and is incorporated herein by reference. In connection with the Common Stock Offering, the legal opinion as to the legality of the Common Stock sold is being filed as Exhibit 5.1 to this Current Report on Form 8-K and is incorporated herein and into the Registration Statement by reference. Issuance of $10 Billion Aggregate Principal Amount of Notes On November 4, 2026, Oracle consummated the issuance and sale of $2,000,000,000 principal amount of its 7.000% Notes due 2029, $1,750,000,000 principal amount of its 7.450% Notes due 2031, $2,250,000,000 principal amount of its 7.850% Notes due 2033, $2,500,000,000 principal amount of its 8.000% Notes due 2037 and $1,500,000,000 principal amount of its 8.650% Notes due 2046 (collectively, the &#8220;Notes&#8221;), pursuant to an underwriting agreement dated November 2, 2026 by and between Oracle and BofA Securities, Inc., as representative of the several underwriters named therein (such offering, the &#8220;Notes Offering&#8221; and, together with the Common Stock Offering, the &#8220;Offerings&#8221;). The Notes were issued pursuant to an Indenture dated as of January 13, 2006 (the &#8220;Indenture&#8221;) among Oracle (formerly known as Ozark Holding Inc.), Oracle Systems Corporation (formerly known as Oracle Corporation) and Citibank, N.A., as amended by the First Supplemental Indenture dated as of May 9, 2007 (the &#8220;First Supplemental Indenture&#8221;) among Oracle, Citibank, N.A. and The Bank of New York Mellon Trust Company, N.A. (formerly known as The Bank of New York Trust Company, N.A.), as trustee, and an officers' certificate issued pursuant thereto. The Notes Offering was made pursuant to the Registration Statement and a related preliminary prospectus supplement dated November 2, 2026 and prospectus supplement dated November 2, 2026. The material terms and conditions of the Notes are set forth in the Officers' Certificate filed herewith as Exhibit 4.1 and incorporated by reference herein, in the Indenture filed as Exhibit 10.34 to the Current Report on Form 8-K filed by Oracle Systems Corporation on January 20, 2006, and in the First Supplemental Indenture filed as Exhibit 4.3 to the Registration Statement on Form S-3 filed by Oracle Corporation on May 10, 2007. In connection with the Notes Offering, the legal opinion as to the legality of the Notes sold is being filed as Exhibit 5.2 to this Current Report on Form 8-K and is incorporated herein and into the Registration Statement by reference. The net proceeds of the Offerings will be used for general corporate purposes, which may include capital expenditures, repayment of indebtedness, future investments or acquisitions and payment of cash dividends on or repurchases of Common Stock.\n\n\n\n\n\n\n\n\nSection 9—Financial Statements and Exhibits\n\n\nItem&#8201;9.01\nFinancial Statements and Exhibits (d) Exhibits\n\n\n\n\n\n\n\n\n\n\nExhibit No.\n\nDescription\n\n\n\n\n\n\n1.1\n\nCommon Stock Underwriting Agreement, dated as of November 2, 2026, by and among Oracle Corporation and BofA Securities, Inc. as representative of the several underwriters named therein.\n\n\n\n\n4.1\n\nForms of 7.000% Notes due 2029, 7.450% Notes due 2031, 7.850% Notes due 2033, 8.000% Notes due 2037 and 8.650% Notes due 2046, together with an Officers' Certificate issued November 4, 2026 setting forth the terms of the Notes.\n\n\n\n\n5.1\n\nOpinion of Freshfields US LLP as to the validity of the Common Stock.\n\n\n\n\n5.2\n\nOpinion of Freshfields US LLP as to the validity of the Notes.\n\n\n\n\n23.1\n\nConsent of Freshfields US LLP (contained in Exhibit 5.1).\n\n\n\n\n23.2\n\nConsent of Freshfields US LLP (contained in Exhibit 5.2).\n\n\n\n\n104\n\nCover Page Interactive Data File (embedded within the Inline XBRL document).\n\n\n\n\n\n\n\n\n\nSIGNATURE Pursuant to the requirements of the Securities Exchange Act of 1934, as amended, the Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nORACLE CORPORATION\n\n\n\n\n\n\nDated: November 4, 2026\n\n\n\nBy:\n\n/s/ Kimberly Woolley\n\n\n\n\n\nName:\n\nKimberly Woolley\n\n\n\n\n\nTitle:\n\nSenior Vice President, Assistant General Counsel and Assistant Secretary",
+          "exhibits": [],
+          "problems": []
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-10-28",
+          "reportDate": "2026-10-28",
+          "accessionNumber": "0001193125-26-435853",
+          "items": [
+            "7.01",
+            "9.01"
+          ],
+          "majorItems": [
+            "7.01 Regulation FD disclosure"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526435853/d75538d8k.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526435853/0001193125-26-435853-index.htm",
+          "textLength": 1089,
+          "truncated": false,
+          "text": "Item 7.01 and in the attached Exhibit 99.1 shall not be deemed &#8220;filed&#8221; for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the &#8220;Exchange Act&#8221;), or incorporated by reference in any filing under the Securities Act of 1933, as amended, or the Exchange Act, except as shall be expressly set forth by specific reference in such filing. Section 9—Financial Statements and Exhibits Item&#8201;9.01 Financial Statements and Exhibits (d) Exhibits\n\n\n\n\n\n\n\n\n\n\nExhibit No.\n\nDescription\n\n\n\n\n\n\n99.1\n\nPress Release dated October 28, 2026\n\n\n\n\n104\n\nCover Page Interactive Data File (embedded within the Inline XBRL document)\n\n\n\n\n\n\n\n\n\nSIGNATURE Pursuant to the requirements of the Securities Exchange Act of 1934, as amended, the Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nORACLE CORPORATION\n\n\n\n\n\n\nDated: October 28, 2026\n\n\n\nBy:\n\n/s/ Kimberly Woolley\n\n\n\n\n\n\n\nName: Kimberly Woolley\n\n\n\n\n\n\n\nTitle: Senior Vice President, Assistant General Counsel and Assistant Secretary",
+          "exhibits": [
+            {
+              "type": "EX-99.1",
+              "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526435853/d75538dex991.htm",
+              "textLength": 6962,
+              "truncated": false,
+              "text": "EX-99.1\n2\nd75538dex991.htm\nEX-99.1\n\n\nEX-99.1\n\n\n\n\nExhibit 99.1\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nContact:\n\nBill Choi, CFA\n\nDeborah Hellinger\n\n\n\n\n\n\n\nOracle Investor Relations\n\nOracle Corporate Communications\n\n\n\n\n\n\n\n1.650.506.0650\n\n1.212.508.7935\n\n\n\n\n\n\n\nbill.choi@oracle.com\n\ndeborah.hellinger@oracle.com\nOracle Investor Day 2026: Accelerating Value Creation\n\n\n\n\n&#149;\n\nSet long-term outlook for FY30 of $225 billion+ in total revenue, representing more than 35% CAGR from\nFY26, non-GAAP operating margin of 40%+ and non-GAAP EPS $21+.\n\n\n\n&#149;\n\nDefined timeline to positive free cash flow during the second half of FY28 and set free cash flow target of $30\nbillion+ for FY29.\n\n\n\n&#149;\n\nCommitted to limiting additional capital raises through FY30 to $20 billion, excluding refinancing of\nexisting debt, split between $10 billion in equity and $10 billion in gross debt.\n\n\n\n&#149;\n\nConfirmed that growth will be self-funded beginning in FY29 and net debt to adjusted EBITDA will be below 3.5\ntimes in FY29.&sup1; AUSTIN, Texas, October 28, 2026 — Oracle Corporation (NYSE: ORCL) today hosted an\nInvestor Day in Las Vegas, NV. At the event co-CEO Clay Magouryk, co-CEO Mike Sicilia and CFO Hilary Maxson presented and responded to questions about the\ncompany's strategy and updated medium-term financial guidance.\n\n\n\n\n\n\n\n\n\n\n\nAt its Investor Day, Oracle described how its unique portfolio positioning across cloud infrastructure, database and\napplications is expected to drive total revenue growth of more than 35% CAGR from FY26 through FY30, reaching total revenue of $225 billion or more in FY30. It also outlined its expectations for strong profitability and free cash flow\ngeneration from each of its three business models. Following a period of peak capex in FY27-FY28, capital expenditures are expected to step-down in FY29, supporting positive free cash flow of at least $30 billion in FY29.\nOracle committed to limiting additional funding to be raised in the capital markets for its FY27-FY30 investment cycle to $20 billion, currently expected to be\n$10 billion in equity and $10 billion in gross debt. This incremental funding requirement excludes refinancing of existing debt. This is in addition to the $20 billion\nat-the-market equity raise completed in the first quarter of fiscal 2027. Vendor financing, customer-provided hardware and customer prepayments are expected to reduce\nupfront cash requirements through the transition to positive free cash flow. Oracle reaffirmed its fiscal 2027 outlook for total revenue of at least\n$90 billion and non-GAAP earnings per share of $8.10. The company's capital allocation priorities remain maintaining investment-grade credit ratings, paying a dividend and funding growth\nopportunities. The Investor Day presentations and webcast replay will be available on the Oracle Investor Day website .\n1. Net debt includes borrowings, vendor financing, and operating and finance lease liabilities, less cash and marketable securities. Adjusted EBITDA is based on\nOracle's reported non-GAAP results, with depreciation and operating lease expense added back. About Oracle\nOracle provides cloud applications and infrastructure for enterprises worldwide. For more information about Oracle (NYSE: ORCL), visit www.oracle.com.\n# # # Non GAAP Financial Measures\nTo supplement our financial results presented on a GAAP basis, we use non-GAAP measures, which exclude certain significant\nexpenses including stock-based compensation, expenses related to acquisitions, restructuring and certain other operating expenses, that we believe are helpful in understanding our past financial performance and our future results. Our non-GAAP financial measures are not meant to be considered in isolation or as a substitute for comparable GAAP measures and should be read only in conjunction with our consolidated financial statements prepared in\naccordance with GAAP.\n\n\n\n\n\n\n\nSafe Harbor Statement\nStatements in this press release relating to Oracle's future plans, expectations, beliefs, intentions and prospects, including statements regarding future\nrevenues and revenue growth, non-GAAP operating margin and earnings per share; the timing and amount of positive free cash flow; expected capital expenditures; future funding needs and financing strategy,\nincluding Oracle's commitment to limit additional capital raises; the expected effects of vendor financing, customer-provided hardware and customer prepayments on upfront cash requirements; the timing of self-funded growth; future net debt to\nadjusted EBITDA; and capital allocation priorities, including maintaining investment-grade credit ratings, paying dividends and funding growth opportunities, are &#8220;forward-looking statements&#8221; and are subject to material risks and\nuncertainties. Forward-looking statements may be identified by words such as &#8220;expect,&#8221; &#8220;anticipate,&#8221; &#8220;plan,&#8221; &#8220;believe,&#8221; &#8220;intend,&#8221; &#8220;target,&#8221; &#8220;will,&#8221; and\n&#8220;committed,&#8221; and similar expressions, although not all forward-looking statements contain these words. Risks and uncertainties that could affect our current expectations and our actual results, include, among others: our ability to\ndevelop new products and services, integrate acquired products and services and enhance our existing products and services, including our AI products; our AI products not operating as anticipated; our ability to successfully execute our Oracle Cloud\nstrategy; our ability to anticipate, plan for, secure and manage datacenter capacity; our management of complex cloud and hardware offerings, including the sourcing of technologies and technology components such as graphic processing units;\nsignificant coding, manufacturing or configuration errors in our offerings; risks associated with acquisitions, joint ventures and strategic alliances; business volatility and risks associated with government contracting; economic, political and\nmarket conditions, including tariffs and trade wars; information technology system failures, privacy and data security concerns; cybersecurity breaches; disruptions from our period workforce restructurings; unfavorable legal proceedings, government\ninvestigations, and complex and changing laws and regulations, including healthcare regulations. A detailed discussion of these factors and other risks that affect our business is contained in our SEC filings, including our most recent reports on\nForm 10-K and Form 10-Q, particularly under the heading &#8220;Risk Factors.&#8221; Copies of these filings are available online from the SEC or by contacting\nOracle's Investor Relations Department at (650) 506-4073 or by clicking on SEC Filings on the Oracle Investor Relations website at www.oracle.com/investor/. All information set forth in this press\nrelease is current as of October 28, 2026. Oracle undertakes no duty to update any statement in light of new information or future events."
+            }
+          ],
+          "problems": []
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-09-14",
+          "reportDate": "2026-09-12",
+          "accessionNumber": "0001193125-26-389753",
+          "items": [
+            "8.01",
+            "9.01"
+          ],
+          "majorItems": [
+            "8.01 Other important event"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389753/d20034d8k.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389753/0001193125-26-389753-index.htm",
+          "textLength": 3506,
+          "truncated": false,
+          "text": "8-K\n\n\nUNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 OR 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): September 12, 2026 Oracle Corporation (Exact name of registrant as specified in its charter)\n\n\n\n\n\n\n\n\nDelaware\n\n001-35992\n\n54-2185193\n\n(State or other jurisdiction of incorporation)\n\n(Commission File Number)\n\n(IRS Employer Identification No.) 2300 Oracle Way , Austin , Texas 78741 (Address of principal executive offices) (Zip Code) (737) 867-1000 (Registrant's telephone number, including area code) N/A (Former name or former address, if changed since last report.) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n\n\n&#9744;\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n\n\n&#9744;\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n\n\n&#9744;\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n\n\n&#9744;\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act:\n\n\n\n\n\n\n\n\nTitle of each class\n\nTrading Symbol(s)\n\nName of each exchange on which registered\n\nCommon Stock, par value $0.01 per share\n\nORCL\n\nNew York Stock Exchange\n\nDepositary Shares, each representing a 1/2,000th interest in a share of 6.50% Series D Mandatory Convertible Preferred Stock, par value $0.01 per share\n\nORCL-PRD\n\nNew York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (&#167;230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (&#167;240.12b-2 of this chapter). Emerging growth company&#8194; &#9744; If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.&#8194;&#9744;\n\n\n\n\n\nSection 8—Other Events Item&#8201;8.01 Other Events On September 12, 2026, Oracle issued a press release announcing that Larry Ellison, Executive Chair of the Board and Chief Technology Officer of Oracle Corporation (&#8220;Oracle&#8221;), has cancelled his 10b5-1 Plan to sell Oracle stock. No Oracle stock was sold under the plan prior to termination. A copy of the press release is attached as Exhibit 99.1 to this Current Report on Form 8-K and is incorporated herein by reference. Section 9—Financial Statements and Exhibits Item&#8201;9.01 Financial Statements and Exhibits (d) Exhibits\n\n\n\n\n\n\n\n\n\n\nExhibit No.\n\nDescription\n\n\n\n\n\n\n99.1\n\nPress Release &#8211; Larry Ellison Cancels His Plan to Sell Oracle Stock, dated September 12, 2026\n\n\n\n\n104\n\nCover Page Interactive Data File (embedded within the Inline XBRL document)\n\n\n\n\n\n\n\n\n\nSIGNATURE Pursuant to the requirements of the Securities Exchange Act of 1934, as amended, the Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nORACLE CORPORATION\n\n\n\n\n\n\nDated: September 14, 2026\n\n\n\nBy:\n\n/s/ Kimberly Woolley\n\n\n\n\n\nName:\n\nKimberly Woolley\n\n\n\n\n\nTitle:\n\nSenior Vice President, Assistant General Counsel and Assistant Secretary",
+          "exhibits": [
+            {
+              "type": "EX-99.1",
+              "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389753/d20034dex991.htm",
+              "textLength": 1902,
+              "truncated": false,
+              "text": "EX-99.1\n2\nd20034dex991.htm\nEX-99.1\n\n\nEX-99.1\n\n\n\n\nExhibit 99.1\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nContact:&#8195;&#8194;\n\nKen Bond\n\nDeborah Hellinger\n\n\n\nOracle Investor Relations\n\nOracle Corporate Communications\n\n\n\n1.650.607.0349\n\n1.212.508.7935\n\n\n\nken.bond@oracle.com\n\ndeborah.hellinger@oracle.com\nLarry Ellison Cancels His Plan to Sell Oracle Stock\nAUSTIN, Texas, September 12, 2026 — Oracle Corporation (NYSE: ORCL) today announced that Larry Ellison, Executive Chair of the Board and Chief\nTechnology Officer, has cancelled his 10b5-1 Plan to sell Oracle stock. No Oracle stock was sold under that plan, and he has no other plans to sell any of his Oracle stock.\nAbout Oracle Oracle offers integrated suites of\napplications plus secure, autonomous infrastructure in the Oracle Cloud. For more information about Oracle (NYSE: ORCL), please visit us at www.oracle.com .\n# # # Trademarks\nOracle, Java, MySQL, and NetSuite are registered trademarks of Oracle Corporation. NetSuite was the first cloud company—ushering in the new era of cloud\ncomputing. &#8220;Safe Harbor&#8221; Statement: Statements in this press release relating to future plans, expectations, beliefs,\nintentions and prospects, are &#8220;forward-looking statements&#8221; and are subject to material risks and uncertainties. A detailed discussion of risks that affect our business is contained in our SEC filings, including our most recent reports on\nForm 10-K and Form 10-Q, particularly under the heading &#8220;Risk Factors.&#8221; Copies of these filings are available online from the SEC or by contacting\nOracle's Investor Relations Department at (650) 506-4073 or by clicking on SEC Filings on the Oracle Investor Relations website at www.oracle.com/investor/. All information set forth in this press\nrelease is current as of September 12, 2026. Oracle undertakes no duty to update any statement in light of new information or future events."
+            }
+          ],
+          "problems": []
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-09-10",
+          "reportDate": "2026-09-10",
+          "accessionNumber": "0001193125-26-387905",
+          "items": [
+            "2.02",
+            "8.01",
+            "9.01"
+          ],
+          "majorItems": [
+            "2.02 Earnings results",
+            "8.01 Other important event"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526387905/orcl-20260910.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526387905/0001193125-26-387905-index.htm",
+          "textLength": 1522,
+          "truncated": false,
+          "text": "Item 2.02 Results of Operati ons and Financial Condition On September 10, 2026, Oracle Corporation (&#8220;Oracle&#8221;) issued a press release announcing financial results for its fiscal first quarter ended August 31, 2026. A copy of this press release is furnished as Exhibit 99.1 to this report. Section 8—Other Events Item 8.01 O ther Events Oracle announced that its Board of Directors has declared a cash dividend of $1,625 per share of our outstanding Mandatory Convertible Preferred Stock and $0.50 per share of our outstanding common stock. The Mandatory Convertible Preferred Stock dividend is payable on October 15, 2026 to stockholders of record as of the close of business on October 1, 2026 and the common stock dividend is payable on October 23, 2026 to stockholders of record as of the close of business on October 9, 2026. Section 9—Financial Statements and Exhibits Item 9.01 Financial Statements and Exhibits (d) Exhibits\n\n\n\n\n\n\n\nExhibit No.\n\nDescription of Exhibit\n\n\n99.1\n\nPress Release dated September 10, 2026\n\n\n104\n\nCover Page Interactive Data File (embedded within the Inline XBRL document)\n\n\n\n\n\nSIGNA TURE Pursuant to the requirements of the Securities Exchange Act of 1934, as amended, the Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nORACLE CORPORATION\n\n\n\n\n\n\n\n\nDated: September 10, 2026\n\n\n\nBy:\n\n/s/ M ARIA S MITH\n\n\n\n\n\n\n\n\nMaria Smith Executive Vice President, Chief Accounting Officer (Principal Accounting Officer)",
+          "exhibits": [
+            {
+              "type": "EX-99.1",
+              "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526387905/orcl-ex99_1.htm",
+              "textLength": 32123,
+              "truncated": true,
+              "text": "EX-99.1\n2\norcl-ex99_1.htm\nEX-99.1\n\n\n\n\nEX-99.1\n\n\n\nExhibit 99.1 For Immediate Release\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nContact:\n\nKen Bond\n\nDeborah Hellinger\n\n\n\n\nOracle Investor Relations\n\nOracle Corporate Communications\n\n\n\n\n1.650.607.0349\n\n1.212.508.7935\n\n\n\n\nken.bond@oracle.com\n\ndeborah.hellinger@oracle.com\n\nOracle Announces Q1 Results Driven by Triple Digit Growth in Cloud Infrastructure Revenues &#x2022; Q1 GAAP Earnings per Share up 55% in USD and up 54% in constant currency to $1.56, non-GAAP Earnings per Share up 30% in USD and constant currency to $1.92. &#x2022; Record Q1 Total Revenues up 30% in USD and constant currency to $19.3 billion. &#x2022; Record Q1 Total Cloud Revenues up 62% in USD & up 61% in constant currency to $11.6 billion. o Q1 Cloud Infra (IaaS) Revenue up 121% in USD & up 120% in constant currency to $7.4 billion. o Q1 Cloud Apps (SaaS) Revenue up 10% in USD and constant currency to $4.2 billion. &#x2022; Remaining Performance Obligations or RPO up $209 billion year-over-year to $664 billion AUSTIN, Texas, September 10, 2026 -- Oracle Corporation (NYSE: ORCL) today announced Q1 FY27 results with strong revenue growth. Total quarterly revenues increased 30% to $19.3 billion, reflecting strong execution in our infrastructure business, with the delivery of 850MW additional datacenter capacity. Cloud revenues (IaaS + SaaS) increased 62% to $11.6 billion, driven by 121% growth in Cloud Infrastructure (IaaS), and 10% growth in Cloud Applications (SaaS). Software revenues were down 3% to $5.5 billion, reflecting our customers&#x2019; continuing migration from on-premises software to the Cloud. Services revenues were $1.4 billion, up 5%, and Hardware revenues were $0.8 billion, up 15%. Oracle generated Q1 GAAP operating income of $6.7 billion, up 57%, while non-GAAP operating income rose to $8.2 billion, up 31%, driven by continued broad-based demand in Cloud Infrastructure and Cloud Applications. GAAP net income available to common shareholders reached $4.7 billion, up 60%, and non-GAAP net income available to common shareholders grew to $5.8 billion, up 34%. Q1 GAAP earnings per share increased to $1.56, up 55%, and non-GAAP earnings per share climbed to $1.92, up 30%. Oracle&#x2019;s strong operating income translated to a record Q1 operating cash flow of $23 billion, up 184%. Free cash flow was negative $5 billion for Q1 as Oracle continued to execute on investments to support the growth of its Cloud Infrastructure business. Remaining Performance Obligations Customer demand for AI Cloud Training and Inferencing Services continues to grow faster than supply. Oracle booked more than $30 billion of additional AI cloud contracts in Q1 increasing its RPO to $664 billion. Based on the structuring of those new contracts, the Company confirms there is no incremental impact on its plans to raise capital. Since the end of Q4, Oracle also delivered more than 300,000 GPUs to its AI Cloud customers and almost triple the capacity delivered in Q4 FY26. Capital Investment Program and Capital Funding During Q1 FY 2027, Oracle successfully completed the sale of $20 billion of common stock (before commissions) through an At-the-Market (ATM) equity program, as part of its previously disclosed capital investment program. Guidance for Q2 FY 2027 Oracle is providing the following forward-looking guidance for Q2 FY 2027: &#x2022; Total revenues are expected to grow between 30% and 34% in constant currency and USD. &#x2022; Total Cloud revenue is expected to grow between 64% and 70% in constant currency and between 65% and 71% in USD. &#x2022; Non-GAAP earnings per share is expected to be between $1.83 and $1.91 in constant currency and between $1.85 and $1.93 in USD, which represents growth of 19% to 23% in constant currency and 21% to 25% in USD excluding a one-time gain from Q2 FY2026 1 . Guidance for Full FY 2027 For fiscal year 2027, we now expect total revenue to be at least $90 billion, and non-GAAP EPS to be at $8.10. New Oracle AI Data Platform Automatically Generates Enterprise Ontology Virtually all of Oracle&#x2019;s enterprise customers want to use AI to reason on their private data and to use AI agents to automate their business processes. To do this efficiently, customers must first precisely describe the semantic details of their private data and business processes in an Enterprise Ontology (a model defining the core concepts, relationships and rules of the business). Palantir pioneered the use of AI on private enterprise data by carefully crafting Enterprise Ontologies for each of their customers. The new Oracle AI Data Platform fully automates the creation of Enterprise Ontologies&#x2014;making it inexpensive, easy and fast and for any enterprise to use the most advanced AI models to reason on their private data and automate their business processes. New 100% Agentic AI Health Care Management System for Hospitals and Clinics Oracle&#x2019;s AI Health Care Management and Electronic Health Records system is an all-new 100% Agentic system made up of a collection of AI agents for every medical specialty from General Medicine to Oncology to Radiology. These specialized AI agents assist medical professionals in diagnosing and treating their patients&#x2014;leading to better quality of care and better outcomes. AI is on the brink of making quality healthcare accessible to more people throughout the world. Common Stock Quarterly Dividend The board of directors declared a quarterly cash dividend of $0.50 per share of outstanding common stock. This dividend will be paid to stockholders of record as of the close of business on October 9, 2026, with a payment date of October 23, 2026. Footnote 1 &#x2013; Q2 FY26 results included a one-time net investment gain from the sale of Oracle's interest in Ampere. Including the investment gain, Q2 FY27 non-GAAP earnings per share is expected to decline between -19% and -15% in constant currency and decline between -18% and -14% in USD. Earnings Conference Call and Webcast Oracle will hold a conference call and webcast today to discuss these results at 4:00 p.m. Central. A live and replay webcast will be available on the Oracle Investor Relations website at www.oracle.com/investor/. About Oracle Oracle offers integrated suites of applications plus secure, autonomous infrastructure in the Oracle Cloud. For more information about Oracle (NYSE: ORCL), please visit us at www.oracle.com. # # # Trademarks Oracle, Java, MySQL, and NetSuite are registered trademarks of Oracle Corporation. NetSuite was the first cloud company&#x2014;ushering in the new era of cloud computing. &#34;Safe Harbor&#34; Statement: Statements in this press release relating to future plans, expectations, beliefs, intentions and prospects, including statements regarding the anticipated benefits and future use cases for AI, expected future revenues, cloud revenue growth, earnings per share, and future dividend payments are &#34;forward-looking statements&#34; and are subject to material risks and uncertainties. Risks and uncertainties that could affect our current expectations and our actual results, include, among others: our ability to develop new products and services, integrate acquired products and services and enhance our existing products and services, including our AI products; our AI products not operating as anticipated; our ability to successfully execute our Oracle Cloud strategy; our ability to anticipate, plan for, secure and manage datacenter capacity; our management of complex cloud and hardware offerings, including the sourcing of technologies and technology components such as graphic processing units; significant coding, manufacturing or configuration errors in our offerings; risks associated with acquisitions, joint ventures and strategic alliances; business volatility and risks associated with government contracting; economic, political and market conditions, including tariffs and trade wars; information technology system failures, privacy and data security concerns; cybersecurity breaches; disruptions from our period workforce restructurings; unfavorable legal proceedings, government investigations, and complex and changing laws and regulations, including healthcare regulations. A detailed discussion of these factors and other risks that affect our business is contained in our SEC filings, including our most recent reports on Form 10-K and Form 10-Q, particularly under the heading &#34;Risk Factors.&#34; Copies of these filings are available online from the SEC or by contacting Oracle's Investor Relations Department at (650) 506-4073 or by clicking on SEC Filings on the Oracle Investor Relations website at www.oracle.com/investor/. All information set forth in this press release is current as of September 10, 2026. Oracle undertakes no duty to update any statement in light of new information or future events.\n\n\n\nORACLE CORPORATION Q1 FISCAL 2027 FINANCIAL RESULTS CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS ($ in millions, except per share data)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThree Months Ended August 31,\n\n% Increase\n\n% Increase (Decrease)\n\n\n\n\n2026\n\n\n% of Revenues\n\n2025\n\n\n% of Revenues\n\n(Decrease) in US $\n\nin Constant Currency (1)\n\n\nREVENUES\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCloud\n\n$\n11,607\n\n\n60%\n\n$\n7,186\n\n\n48%\n\n62%\n\n61%\n\n\nSoftware\n\n\n5,550\n\n\n29%\n\n\n5,721\n\n\n38%\n\n(3%)\n\n(3%)\n\n\nHardware\n\n\n774\n\n\n4%\n\n\n670\n\n\n5%\n\n15%\n\n16%\n\n\nServices\n\n\n1,414\n\n\n7%\n\n\n1,349\n\n\n9%\n\n5%\n\n5%\n\n\nTotal revenues\n\n\n19,345\n\n\n100%\n\n\n14,926\n\n\n100%\n\n30%\n\n30%\n\n\nOPERATING EXPENSES\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCloud and software\n\n\n6,400\n\n\n33%\n\n\n3,607\n\n\n24%\n\n77%\n\n78%\n\n\nHardware\n\n\n281\n\n\n2%\n\n\n178\n\n\n1%\n\n58%\n\n57%\n\n\nServices\n\n\n1,052\n\n\n5%\n\n\n1,099\n\n\n7%\n\n(4%)\n\n(4%)\n\n\nSales and marketing\n\n\n1,811\n\n\n9%\n\n\n2,063\n\n\n14%\n\n(12%)\n\n(12%)\n\n\nResearch and development\n\n\n2,401\n\n\n12%\n\n\n2,491\n\n\n17%\n\n(4%)\n\n(3%)\n\n\nGeneral and administrative\n\n\n376\n\n\n2%\n\n\n376\n\n\n2%\n\n0%\n\n0%\n\n\nAmortization of intangible assets\n\n\n202\n\n\n1%\n\n\n420\n\n\n3%\n\n(52%)\n\n(52%)\n\n\nRestructuring and other\n\n\n94\n\n\n1%\n\n\n415\n\n\n3%\n\n(77%)\n\n(77%)\n\n\nTotal operating expenses\n\n\n12,617\n\n\n65%\n\n\n10,649\n\n\n71%\n\n18%\n\n19%\n\n\nOPERATING INCOME\n\n\n6,728\n\n\n35%\n\n\n4,277\n\n\n29%\n\n57%\n\n57%\n\n\nInterest expense\n\n\n(1,428\n)\n\n(8%)\n\n\n(923\n)\n\n(6%)\n\n55%\n\n55%\n\n\nNon-operating income, net\n\n\n307\n\n\n2%\n\n\n73\n\n\n0%\n\n323%\n\n331%\n\n\nINCOME BEFORE INCOME TAXES\n\n\n5,607\n\n\n29%\n\n\n3,427\n\n\n23%\n\n64%\n\n63%\n\n\nProvision for income taxes (2)\n\n\n847\n\n\n4%\n\n\n500\n\n\n3%\n\n69%\n\n69%\n\n\nNET INCOME\n\n$\n4,760\n\n\n25%\n\n$\n2,927\n\n\n20%\n\n63%\n\n62%\n\n\nPreferred stock dividends\n\n\n81\n\n\n\n\n\n&#x2014;\n\n\n\n\n\n\n\n\n\nNET INCOME AVAILABLE TO COMMON SHAREHOLDERS\n\n$\n4,679\n\n\n\n\n$\n2,927\n\n\n\n\n\n\n\n\n\nEARNINGS PER SHARE ATTRIBUTABLE TO COMMON SHAREHOLDERS:\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nBasic\n\n$\n1.58\n\n\n\n\n$\n1.04\n\n\n\n\n\n\n\n\n\nDiluted\n\n$\n1.56\n\n\n\n\n$\n1.01\n\n\n\n\n\n\n\n\n\nWEIGHTED AVERAGE COMMON SHARES OUTSTANDING:\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nBasic\n\n\n2,966\n\n\n\n\n\n2,826\n\n\n\n\n\n\n\n\n\nDiluted\n\n\n3,000\n\n\n\n\n\n2,909\n\n\n\n\n\n\n\n\n(1) We compare the percent change in the results from one period to another period using constant currency disclosure. We present constant currency information to provide a framework for assessing how our underlying businesses performed excluding the effect of foreign currency rate fluctuations. To present this information, current and comparative prior period results for entities reporting in currencies other than United States dollars are converted into United States dollars at the exchange rates in effect on May 31, 2026, which was the last day of our prior fiscal year, rather than the actual exchange rates in effect during the respective periods. Movements in international currencies relative to the United States dollar during the three months ended August 31, 2026 compared with the corresponding prior year period decreased our total operating expenses by 1 percentage point. (2) Provision for income taxes for the first quarter of fiscal 2026 includes the impact of the U.S. One, Big, Beautiful Bill Act, which was signed into law on July 4, 2025.\n1\n\n\nORACLE CORPORATION Q1 FISCAL 2027 FINANCIAL RESULTS RECONCILIATION OF SELECTED GAAP MEASURES TO NON-GAAP MEASURES (1) ($ in millions, except per share data)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThree Months Ended August 31,\n\n\n% Increase (Decrease) in US $\n\n% Increase (Decrease) in Constant Currency (2)\n\n\n\n\n2026 GAAP\n\n\nAdj.\n\n\n2026 Non-GAAP\n\n\n2025 GAAP\n\n\nAdj.\n\n\n2025 Non-GAAP\n\n\nGAAP\n\nNon-GAAP\n\nGAAP\n\nNon-GAAP\n\n\nTOTAL REVENUES\n\n$\n19,345\n\n\n$\n&#x2014;\n\n\n$\n19,345\n\n\n$\n14,926\n\n\n$\n&#x2014;\n\n\n$\n14,926\n\n\n30%\n\n30%\n\n30%\n\n30%\n\n\nTOTAL OPERATING EXPENSES\n\n$\n12,617\n\n\n$\n(1,423\n)\n\n$\n11,194\n\n\n$\n10,649\n\n\n$\n(1,959\n)\n\n$\n8,690\n\n\n18%\n\n29%\n\n19%\n\n29%\n\n\nStock-based compensation (3)\n\n\n1,127\n\n\n\n(1,127\n)\n\n\n&#x2014;\n\n\n\n1,124\n\n\n\n(1,124\n)\n\n\n&#x2014;\n\n\n0%\n\n*\n\n0%\n\n*\n\n\nAmortization of intangible assets (4)\n\n\n202\n\n\n\n(202\n)\n\n\n&#x2014;\n\n\n\n420\n\n\n\n(420\n)\n\n\n&#x2014;\n\n\n(52%)\n\n*\n\n(52%)\n\n*\n\n\nRestructuring and other\n\n\n94\n\n\n\n(94\n)\n\n\n&#x2014;\n\n\n\n415\n\n\n\n(415\n)\n\n\n&#x2014;\n\n\n(77%)\n\n*\n\n(77%)\n\n*\n\n\nOPERATING INCOME\n\n$\n6,728\n\n\n$\n1,423\n\n\n$\n8,151\n\n\n$\n4,277\n\n\n$\n1,959\n\n\n$\n6,236\n\n\n57%\n\n31%\n\n57%\n\n31%\n\n\nOPERATING MARGIN %\n\n35%\n\n\n\n\n\n42%\n\n\n29%\n\n\n\n\n\n42%\n\n\n612 bp.\n\n35 bp.\n\n597 bp.\n\n27 bp.\n\n\nINCOME TAX EFFECTS (5)\n\n$\n847\n\n\n$\n344\n\n\n$\n1,191\n\n\n$\n500\n\n\n$\n603\n\n\n$\n1,103\n\n\n69%\n\n8%\n\n69%\n\n8%\n\n\nNET INCOME\n\n$\n4,760\n\n\n$\n1,079\n\n\n$\n5,839\n\n\n$\n2,927\n\n\n$\n1,356\n\n\n$\n4,283\n\n\n63%\n\n36%\n\n62%\n\n36%\n\n\nNET INCOME AVAILABLE TO COMMON SHAREHOLDERS\n\n$\n4,679\n\n\n$\n1,079\n\n\n$\n5,758\n\n\n$\n2,927\n\n\n$\n1,356\n\n\n$\n4,283\n\n\n60%\n\n34%\n\n59%\n\n34%\n\n\nDILUTED EARNINGS PER SHARE ATTRIBUTABLE TO COMMON SHAREHOLDERS\n\n$\n1.56\n\n\n\n\n\n$\n1.92\n\n\n$\n1.01\n\n\n\n\n\n$\n1.47\n\n\n55%\n\n30%\n\n54%\n\n30%\n\n\nDILUTED WEIGHTED AVERAGE COMMON SHARES OUTSTANDING\n\n\n3,000\n\n\n\n&#x2014;\n\n\n\n3,000\n\n\n\n2,909\n\n\n\n&#x2014;\n\n\n\n2,909\n\n\n3%\n\n3%\n\n3%\n\n3%\n\n(1) This presentation includes non-GAAP measures. Our non-GAAP measures are not meant to be considered in isolation or as a substitute for comparable GAAP measures, and should be read only in conjunction with our consolidated financial statements prepared in accordance with GAAP. For a detailed explanation of the adjustments made to comparable GAAP measures, the reasons why management uses these measures, the usefulness of these measures and the material limitations on the usefulness of these measures, please see Appendix A. (2) We compare the percent change in the results from one period to another period using constant currency disclosure. We present constant currency information to provide a framework for assessing how our underlying businesses performed excluding the effect of foreign currency rate fluctuations. To present this information, current and comparative prior period results for entities reporting in currencies other than United States dollars are converted into United States dollars at the exchange rates in effect on May 31, 2026, which was the last day of our prior fiscal year, rather than the actual exchange rates in effect during the respective periods. (3) Stock-based compensation was included in the following GAAP operating expense categories:\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThree Months Ended August 31, 2026\n\n\nThree Months Ended August 31, 2025\n\n\n\n\n\nGAAP\n\n\nAdj.\n\n\nNon-GAAP\n\n\nGAAP\n\n\nAdj.\n\n\nNon-GAAP\n\n\n\nCloud and software\n\n$\n134\n\n\n$\n(134\n)\n\n$\n&#x2014;\n\n\n$\n156\n\n\n$\n(156\n)\n\n$\n&#x2014;\n\n\n\nHardware\n\n\n6\n\n\n\n(6\n)\n\n\n&#x2014;\n\n\n\n7\n\n\n\n(7\n)\n\n\n&#x2014;\n\n\n\nServices\n\n\n51\n\n\n\n(51\n)\n\n\n&#x2014;\n\n\n\n49\n\n\n\n(49\n)\n\n\n&#x2014;\n\n\n\nSales and marketing\n\n\n171\n\n\n\n(171\n)\n\n\n&#x2014;\n\n\n\n177\n\n\n\n(177\n)\n\n\n&#x2014;\n\n\n\nResearch and development\n\n\n667\n\n\n\n(667\n)\n\n\n&#x2014;\n\n\n\n647\n\n\n\n(647\n)\n\n\n&#x2014;\n\n\n\nGeneral and administrative\n\n\n98\n\n\n\n(98\n)\n\n\n&#x2014;\n\n\n\n88\n\n\n\n(88\n)\n\n\n&#x2014;\n\n\n\nTotal stock-based compensation\n\n$\n1,127\n\n\n$\n(1,127\n)\n\n$\n&#x2014;\n\n\n$\n1,124\n\n\n$\n(1,124\n)\n\n$\n&#x2014;\n\n\n(4) Estimated future annual amortization expense related to intangible assets as of August 31, 2026 was as follows:\n\n\n\n\n\n\n\n\n\nRemainder of fiscal 2027\n\n$\n529\n\n\n\nFiscal 2028\n\n\n694\n\n\n\nFiscal 2029\n\n\n620\n\n\n\nFiscal 2030\n\n\n582\n\n\n\nFiscal 2031\n\n\n377\n\n\n\nFiscal 2032\n\n\n182\n\n\n\nThereafter\n\n\n43\n\n\n\nTotal intangible assets, net\n\n$\n3,027\n\n\n(5) Income tax effects were calculated reflecting an effective GAAP tax rate of 15.1% and 14.6% in the first quarter of fiscal 2027 and 2026, respectively, and an effective non-GAAP tax rate of 16.9% and 20.5% in the first quarter of fiscal 2027 and 2026, respectively. The difference in our GAAP and non-GAAP tax rates in each of the first quarters of fiscal 2027 and 2026 was primarily due to the net tax effects related to stock-based compensation expense, amortization of intangible assets and restructuring and other expense, partially offset by the net deferred tax effects related to an income tax benefit that was previously recorded due to the partial realignment of our legal entity structure; and, for the first quarter of fiscal 2026, also due to the impact of the U.S. One, Big, Beautiful Bill Act (refer to Appendix A for additional information).\n\n\n\n\n\n\n*\nNot meaningful\n\n\n2\n\n\nORACLE CORPORATION Q1 FISCAL 2027 FINANCIAL RESULTS CONDENSED CONSOLIDATED BALANCE SHEETS ($ in millions)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAugust 31, 2026\n\n\nMay 31, 2026\n\n\n\nASSETS\n\n\n\n\n\n\n\n\nCurrent Assets:\n\n\n\n\n\n\n\n\nCash and cash equivalents\n\n$\n36,369\n\n\n$\n31,289\n\n\n\nMarketable securities\n\n\n708\n\n\n\n605\n\n\n\nTrade receivables, net\n\n\n11,394\n\n\n\n10,385\n\n\n\nPrepaid expenses and other current assets\n\n\n7,159\n\n\n\n4,288\n\n\n\nTotal Current Assets\n\n\n55,630\n\n\n\n46,567\n\n\n\nNon-Current Assets:\n\n\n\n\n\n\n\n\nProperty, plant and equipment, net\n\n\n127,845\n\n\n\n99,957\n\n\n\nOperating lease right-of-use assets\n\n\n33,967\n\n\n\n29,690\n\n\n\nGoodwill\n\n\n62,267\n\n\n\n62,261\n\n\n\nDeferred tax assets\n\n\n11,625\n\n\n\n11,541\n\n\n\nOther non-current assets\n\n\n11,925\n\n\n\n11,743\n\n\n\nTotal Non-Current Assets\n\n\n247,629\n\n\n\n215,192\n\n\n\nTOTAL ASSETS\n\n$\n303,259\n\n\n$\n261,759\n\n\n\nLIABILITIES AND STOCKHOLDERS&#x2019; EQUITY\n\n\n\n\n\n\n\n\nCurrent Liabilities:\n\n\n\n\n\n\n\n\nNotes payable and other borrowings, current\n\n$\n7,625\n\n\n$\n7,199\n\n\n\nAccounts payable\n\n\n11,063\n\n\n\n10,977\n\n\n\nAccrued compensation and related benefits\n\n\n1,760\n\n\n\n2,225\n\n\n\nDeferred revenues\n\n\n14,686\n\n\n\n9,916\n\n\n\nOther current liabilities\n\n\n12,380\n\n\n\n11,447\n\n\n\nTotal Current Liabilities\n\n\n47,514\n\n\n\n41,764\n\n\n\nNon-Current Liabilities:\n\n\n\n\n\n\n\n\nNotes payable and other borrowings, non-current\n\n\n117,712\n\n\n\n122,342\n\n\n\nIncome taxes payable\n\n\n12,060\n\n\n\n11,771\n\n\n\nOperating lease liabilities\n\n\n30,594\n\n\n\n26,648\n\n\n\nOther non-current liabilities\n\n\n28,183\n\n\n\n16,178\n\n\n\nTotal Non-Current Liabilities\n\n\n188,549\n\n\n\n176,939\n\n\n\nStockholders&#x2019; Equity\n\n\n67,196\n\n\n\n43,056\n\n\n\nTOTAL LIABILITIES AND STOCKHOLDERS&#x2019; EQUITY\n\n$\n303,259\n\n\n$\n261,759\n\n\n\n3\n\n\nORACLE CORPORATION Q1 FISCAL 2027 FINANCIAL RESULTS CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS ($ in millions)\n\n\n\n\n\n\n\n\n\n\n\n\n\nThree Months Ended August 31,\n\n\n\n\n2026\n\n\n2025\n\n\n\nCash Flows From Operating Activities:\n\n\n\n\n\n\n\nNet income\n$\n4,760\n\n\n$\n2,927\n\n\n\nAdjustments to reconcile net income to net cash provided by operating activities:\n\n\n\n\n\n\n\nDepreciation\n\n3,156\n\n\n\n1,351\n\n\n\nAmortization of intangible assets\n\n202\n\n\n\n420\n\n\n\nDeferred income taxes\n\n(73\n)\n\n\n515\n\n\n\nStock-based compensation\n\n1,127\n\n\n\n1,124\n\n\n\nOther, net\n\n(4\n)\n\n\n164\n\n\n\nChanges in operating assets and liabilities:\n\n\n\n\n\n\n\nIncrease in trade receivables, net\n\n(1,009\n)\n\n\n(245\n)\n\n\nDecrease in prepaid expenses and other assets\n\n114\n\n\n\n59\n\n\n\nDecrease in accounts payable and other liabilities\n\n(1,076\n)\n\n\n(334\n)\n\n\nIncrease (decrease) in income taxes payable\n\n546\n\n\n\n(391\n)\n\n\nIncrease in deferred revenues from customer prepayments with significant financing component\n\n11,363\n\n\n\n&#x2014;\n\n\n\nIncrease in other deferred revenues\n\n3,997\n\n\n\n2,550\n\n\n\nNet cash provided by operating activities\n\n23,103\n\n\n\n8,140\n\n\n\nCash Flows From Investing Activities:\n\n\n\n\n\n\n\nPurchases of marketable securities and other investments\n\n(306\n)\n\n\n(471\n)\n\n\nProceeds from sales and maturities of marketable securities and other investments\n\n225\n\n\n\n255\n\n\n\nCapital expenditures\n\n(28,499\n)\n\n\n(8,502\n)\n\n\nNet cash used for investing activities\n\n(28,580\n)\n\n\n(8,718\n)\n\n\nCash Flows From Financing Activities:\n\n\n\n\n\n\n\nProceeds from issuances of common stock via at-the-market program, net of issuance costs\n\n19,909\n\n\n\n&#x2014;\n\n\n\nNet proceeds from employee stock progra"
+            }
+          ],
+          "problems": []
+        }
+      ],
+      "failed": [],
+      "skipped": [
+        {
+          "form": "8-K",
+          "filingDate": "2026-11-20",
+          "reportDate": "2026-11-18",
+          "accessionNumber": "0001193125-26-470351",
+          "items": [
+            "5.07"
+          ],
+          "majorItems": [],
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526470351/orcl-20261118.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526470351/0001193125-26-470351-index.htm",
+          "reason": "no major item"
+        }
+      ]
+    }
+  },
+  "xbrlTrend": {
+    "revenue": {
+      "tag": "Revenues",
+      "points": [
+        {
+          "start": "2025-06-01",
+          "end": "2026-05-31",
+          "val": 67357000000,
+          "accn": "0001193125-26-277521",
+          "fy": 2026,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-06-22",
+          "frame": "CY2025"
+        },
+        {
+          "start": "2024-06-01",
+          "end": "2025-05-31",
+          "val": 57399000000,
+          "accn": "0001193125-26-277521",
+          "fy": 2026,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-06-22",
+          "frame": "CY2024"
+        },
+        {
+          "start": "2024-06-01",
+          "end": "2025-05-31",
+          "val": 57399000000,
+          "accn": "0000950170-25-087926",
+          "fy": 2025,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2025-06-18"
+        },
+        {
+          "start": "2023-06-01",
+          "end": "2024-05-31",
+          "val": 52961000000,
+          "accn": "0001193125-26-277521",
+          "fy": 2026,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-06-22",
+          "frame": "CY2023"
+        },
+        {
+          "start": "2023-06-01",
+          "end": "2024-05-31",
+          "val": 52961000000,
+          "accn": "0000950170-25-087926",
+          "fy": 2025,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2025-06-18"
+        },
+        {
+          "start": "2023-06-01",
+          "end": "2024-05-31",
+          "val": 52961000000,
+          "accn": "0000950170-24-075605",
+          "fy": 2024,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2024-06-20"
+        },
+        {
+          "start": "2022-06-01",
+          "end": "2023-05-31",
+          "val": 49954000000,
+          "accn": "0000950170-25-087926",
+          "fy": 2025,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2025-06-18",
+          "frame": "CY2022"
+        },
+        {
+          "start": "2022-06-01",
+          "end": "2023-05-31",
+          "val": 49954000000,
+          "accn": "0000950170-24-075605",
+          "fy": 2024,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2024-06-20"
+        }
+      ]
+    },
+    "eps": {
+      "tag": "EarningsPerShareDiluted",
+      "points": [
+        {
+          "start": "2026-09-01",
+          "end": "2026-11-30",
+          "val": 1.58,
+          "accn": "0001193125-26-497485",
+          "fy": 2027,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-12-15",
+          "frame": "CY2026Q4"
+        },
+        {
+          "start": "2026-06-01",
+          "end": "2026-11-30",
+          "val": 3.14,
+          "accn": "0001193125-26-497485",
+          "fy": 2027,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-12-15"
+        },
+        {
+          "start": "2026-06-01",
+          "end": "2026-08-31",
+          "val": 1.56,
+          "accn": "0001193125-26-389274",
+          "fy": 2026,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2026-09-11",
+          "frame": "CY2026Q3"
+        },
+        {
+          "start": "2025-06-01",
+          "end": "2026-05-31",
+          "val": 5.83,
+          "accn": "0001193125-26-277521",
+          "fy": 2026,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-06-22",
+          "frame": "CY2025"
+        },
+        {
+          "start": "2025-12-01",
+          "end": "2026-02-28",
+          "val": 1.27,
+          "accn": "0001193125-26-101045",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-03-11",
+          "frame": "CY2026Q1"
+        },
+        {
+          "start": "2025-06-01",
+          "end": "2026-02-28",
+          "val": 4.38,
+          "accn": "0001193125-26-101045",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-03-11"
+        },
+        {
+          "start": "2025-09-01",
+          "end": "2025-11-30",
+          "val": 2.1,
+          "accn": "0001193125-26-497485",
+          "fy": 2027,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-12-15",
+          "frame": "CY2025Q4"
+        },
+        {
+          "start": "2025-09-01",
+          "end": "2025-11-30",
+          "val": 2.1,
+          "accn": "0001193125-25-315925",
+          "fy": 2026,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2025-12-11"
+        }
+      ]
+    },
+    "netIncome": {
+      "tag": "NetIncomeLoss",
+      "points": [
+        {
+          "start": "2026-09-01",
+          "end": "2026-11-30",
+          "val": 4958000000,
+          "accn": "0001193125-26-497485",
+          "fy": 2027,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-12-15",
+          "frame": "CY2026Q4"
+        },
+        {
+          "start": "2026-06-01",
+          "end": "2026-11-30",
+          "val": 9718000000,
+          "accn": "0001193125-26-497485",
+          "fy": 2027,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-12-15"
+        },
+        {
+          "start": "2026-06-01",
+          "end": "2026-08-31",
+          "val": 4760000000,
+          "accn": "0001193125-26-389274",
+          "fy": 2026,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2026-09-11",
+          "frame": "CY2026Q3"
+        },
+        {
+          "start": "2025-06-01",
+          "end": "2026-05-31",
+          "val": 17087000000,
+          "accn": "0001193125-26-277521",
+          "fy": 2026,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-06-22"
+        },
+        {
+          "start": "2025-12-01",
+          "end": "2026-02-28",
+          "val": 3721000000,
+          "accn": "0001193125-26-101045",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-03-11",
+          "frame": "CY2026Q1"
+        },
+        {
+          "start": "2025-06-01",
+          "end": "2026-02-28",
+          "val": 12783000000,
+          "accn": "0001193125-26-101045",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-03-11"
+        },
+        {
+          "start": "2025-09-01",
+          "end": "2025-11-30",
+          "val": 6135000000,
+          "accn": "0001193125-26-497485",
+          "fy": 2027,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-12-15",
+          "frame": "CY2025Q4"
+        },
+        {
+          "start": "2025-09-01",
+          "end": "2025-11-30",
+          "val": 6135000000,
+          "accn": "0001193125-25-315925",
+          "fy": 2026,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2025-12-11"
+        }
+      ]
+    },
+    "operatingIncome": {
+      "tag": "OperatingIncomeLoss",
+      "points": [
+        {
+          "start": "2026-09-01",
+          "end": "2026-11-30",
+          "val": 7430000000,
+          "accn": "0001193125-26-497485",
+          "fy": 2027,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-12-15",
+          "frame": "CY2026Q4"
+        },
+        {
+          "start": "2026-06-01",
+          "end": "2026-11-30",
+          "val": 14158000000,
+          "accn": "0001193125-26-497485",
+          "fy": 2027,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-12-15"
+        },
+        {
+          "start": "2026-06-01",
+          "end": "2026-08-31",
+          "val": 6728000000,
+          "accn": "0001193125-26-389274",
+          "fy": 2026,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2026-09-11",
+          "frame": "CY2026Q3"
+        },
+        {
+          "start": "2025-06-01",
+          "end": "2026-05-31",
+          "val": 20606000000,
+          "accn": "0001193125-26-277521",
+          "fy": 2026,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-06-22",
+          "frame": "CY2025"
+        },
+        {
+          "start": "2025-12-01",
+          "end": "2026-02-28",
+          "val": 5464000000,
+          "accn": "0001193125-26-101045",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-03-11",
+          "frame": "CY2026Q1"
+        },
+        {
+          "start": "2025-06-01",
+          "end": "2026-02-28",
+          "val": 14473000000,
+          "accn": "0001193125-26-101045",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-03-11"
+        },
+        {
+          "start": "2025-09-01",
+          "end": "2025-11-30",
+          "val": 4731000000,
+          "accn": "0001193125-26-497485",
+          "fy": 2027,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-12-15",
+          "frame": "CY2025Q4"
+        },
+        {
+          "start": "2025-09-01",
+          "end": "2025-11-30",
+          "val": 4731000000,
+          "accn": "0001193125-25-315925",
+          "fy": 2026,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2025-12-11"
+        }
+      ]
+    }
+  },
+  "companyMetrics": {
+    "ticker": "ORCL",
+    "name": "ORACLE CORP",
+    "sector": "Services-Prepackaged Software",
+    "pe": 19.07,
+    "pb": 4.38,
+    "ret3m": -14.143,
+    "ret6m": -25.2777,
+    "ret1y": -40.5475,
+    "pctBelow52wHigh": 54.69,
+    "evEbitda": 17.8283,
+    "fcfYield": -6.6543,
+    "netDebtEbitda": null,
+    "peg": 0.555,
+    "roe": 21.03,
+    "debtEquity": 1.66,
+    "roic": null,
+    "fcfConversion": -138.62,
+    "basicShareChange": 2.5457,
+    "revenueGrowth": 17.35,
+    "epsGrowth": 34.33,
+    "fcfGrowth": null,
+    "operatingMargin": 30.59,
+    "marginTrend": -0.21,
+    "sentiment": 0.19,
+    "analyst": 78.7,
+    "beta": 1.8628399
+  },
+  "cachedNews": {
+    "headlines": [
+      {
+        "title": "Salesforce Is Down Roughly 40% This Year but Has Raised Its Dividend Twice Since 2024",
+        "url": "https://finnhub.io/api/news?id=5996fe240cf807d79e0f4de5a47f527f973ea6f872ac04df05fe19d733d15c47",
+        "source": "Yahoo",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "OpenAI Is Reportedly Missing Its Targets, and CoreWeave Stock Shrugged It Off",
+        "url": "https://finnhub.io/api/news?id=da1d7c66216bae6ffa4641f7607681fe59e850ba3110885e783a217d9a862e5f",
+        "source": "Yahoo",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "Oracle Stock Is 3 Days From Its Longest Run of Losing Quarters Since the 1986 IPO",
+        "url": "https://finnhub.io/api/news?id=e505638a8e9748627e27129870d7b0e12b4d1b4c856d685ca5940af988646838",
+        "source": "Yahoo",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "OpenAI Could Own $77 Billion of AMD for Almost Nothing",
+        "url": "https://finnhub.io/api/news?id=7060204dbb92b5f0ad34728dfb3595242dc7da4664588645f23b8a708e11bdbf",
+        "source": "Yahoo",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "Micron Stock Hasn’t Had an Up Day Since Earnings. Buy the Dip at 3.6 Times Forward Earnings?",
+        "url": "https://finnhub.io/api/news?id=673c73bd2eb23e752cc984a15ac8bdd116c083e43cca8617afd94dae4cc1c203",
+        "source": "Yahoo",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "Opinion: Beware “an Abrupt End to the AI Investment Cycle,” per Morgan Stanley. Oracle’s Bonds Would Sell Off First",
+        "url": "https://finnhub.io/api/news?id=81d772bbad88ca501f283b52db3c0d3e27cb65b74f8c650a0b36d9cabe9719ec",
+        "source": "Yahoo",
+        "date": "2026-12-29"
+      }
+    ],
+    "cachedAt": "2026-12-29T18:26:38.337Z"
+  }
+}

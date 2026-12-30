@@ -1,107 +1,124 @@
 {
-  "generatedAt": "2026-08-12T01:53:21.799Z",
+  "generatedAt": "2026-12-30T18:04:23.716Z",
   "staleAgeThresholdDays": 14,
-  "candidateCount": 30,
+  "candidateCount": 32,
   "maxResearchPerRun": 25,
   "queue": [
-    {
-      "ticker": "CHTR",
-      "tier": "trap",
-      "reason": "STALE_FILING",
-      "researchedAt": "2026-08-12T02:10:00.000Z",
-      "newFiling": {
-        "form": "8-K",
-        "filingDate": "2026-08-03"
-      },
-      "priorLatestFilingDate": "2026-07-24"
-    },
     {
       "ticker": "EIX",
       "tier": "trap",
       "reason": "STALE_FILING",
       "researchedAt": "2026-08-12T02:12:00.000Z",
       "newFiling": {
-        "form": "8-K",
-        "filingDate": "2026-07-31"
+        "form": "10-Q",
+        "filingDate": "2026-10-29"
       },
       "priorLatestFilingDate": "2026-07-30"
     },
     {
-      "ticker": "INTU",
+      "ticker": "LEN",
       "tier": "trap",
       "reason": "STALE_FILING",
-      "researchedAt": "2026-08-12T02:14:00.000Z",
+      "researchedAt": "2026-08-11T18:45:00.000Z",
       "newFiling": {
-        "form": "8-K",
-        "filingDate": "2026-06-11"
+        "form": "10-Q",
+        "filingDate": "2026-10-02"
       },
-      "priorLatestFilingDate": "2026-05-20"
+      "priorLatestFilingDate": "2026-06-29"
     },
     {
-      "ticker": "FDX",
+      "ticker": "SYF",
       "tier": "trap",
+      "reason": "NEW"
+    },
+    {
+      "ticker": "SMCI",
+      "tier": "trap",
+      "reason": "NEW"
+    },
+    {
+      "ticker": "BG",
+      "tier": "trap",
+      "reason": "NEW"
+    },
+    {
+      "ticker": "ORCL",
+      "tier": "trap",
+      "reason": "NEW"
+    },
+    {
+      "ticker": "RF",
+      "tier": "trap",
+      "reason": "NEW"
+    },
+    {
+      "ticker": "CPT",
+      "tier": "trap",
+      "reason": "NEW"
+    },
+    {
+      "ticker": "LII",
+      "tier": "trap",
+      "reason": "NEW"
+    },
+    {
+      "ticker": "HBAN",
+      "tier": "trap",
+      "reason": "NEW"
+    },
+    {
+      "ticker": "USB",
+      "tier": "trap",
+      "reason": "NEW"
+    },
+    {
+      "ticker": "IP",
+      "tier": "trap",
+      "reason": "NEW"
+    },
+    {
+      "ticker": "ALL",
+      "tier": "rest",
       "reason": "STALE_FILING",
-      "researchedAt": "2026-08-12T02:16:00.000Z",
+      "researchedAt": "2026-08-11T06:15:00.000Z",
       "newFiling": {
-        "form": "8-K",
-        "filingDate": "2026-07-24"
+        "form": "10-Q",
+        "filingDate": "2026-11-04"
       },
-      "priorLatestFilingDate": "2026-07-20"
+      "priorLatestFilingDate": "2026-08-05"
     },
     {
-      "ticker": "TSCO",
-      "tier": "trap",
-      "reason": "STALE_FILING",
-      "researchedAt": "2026-08-12T02:10:00.000Z",
-      "newFiling": {
-        "form": "8-K",
-        "filingDate": "2026-08-07"
-      },
-      "priorLatestFilingDate": "2026-08-06"
-    },
-    {
-      "ticker": "CRM",
-      "tier": "trap",
+      "ticker": "DECK",
+      "tier": "rest",
       "reason": "STALE_FILING",
       "researchedAt": "2026-08-12T02:15:00.000Z",
       "newFiling": {
-        "form": "8-K",
-        "filingDate": "2026-08-05"
+        "form": "10-Q",
+        "filingDate": "2026-10-29"
       },
-      "priorLatestFilingDate": "2026-05-28"
+      "priorLatestFilingDate": "2026-07-30"
     },
     {
-      "ticker": "QCOM",
-      "tier": "trap",
+      "ticker": "CMCSA",
+      "tier": "rest",
       "reason": "STALE_FILING",
-      "researchedAt": "2026-08-12T02:20:00.000Z",
+      "researchedAt": "2026-08-12T02:15:00.000Z",
       "newFiling": {
-        "form": "8-K",
-        "filingDate": "2026-07-31"
+        "form": "10-Q",
+        "filingDate": "2026-10-22"
+      },
+      "priorLatestFilingDate": "2026-07-23"
+    },
+    {
+      "ticker": "CTSH",
+      "tier": "rest",
+      "reason": "STALE_FILING",
+      "researchedAt": "2026-08-12T02:15:00.000Z",
+      "newFiling": {
+        "form": "10-Q",
+        "filingDate": "2026-10-29"
       },
       "priorLatestFilingDate": "2026-07-29"
-    },
-    {
-      "ticker": "MOS",
-      "tier": "rest",
-      "reason": "STALE_FILING",
-      "researchedAt": "2026-08-12T02:00:00.000Z",
-      "newFiling": {
-        "form": "8-K",
-        "filingDate": "2026-08-10"
-      },
-      "priorLatestFilingDate": "2026-08-05"
-    },
-    {
-      "ticker": "UBER",
-      "tier": "rest",
-      "reason": "STALE_FILING",
-      "researchedAt": "2026-08-12T02:05:00.000Z",
-      "newFiling": {
-        "form": "8-K",
-        "filingDate": "2026-08-07"
-      },
-      "priorLatestFilingDate": "2026-08-05"
     },
     {
       "ticker": "LULU",
@@ -109,34 +126,59 @@
       "reason": "STALE_FILING",
       "researchedAt": "2026-08-12T02:10:00.000Z",
       "newFiling": {
-        "form": "8-K",
-        "filingDate": "2026-06-26"
+        "form": "10-Q",
+        "filingDate": "2026-12-08"
       },
       "priorLatestFilingDate": "2026-06-04"
+    },
+    {
+      "ticker": "DAL",
+      "tier": "rest",
+      "reason": "STALE_FILING",
+      "researchedAt": "2026-08-12T02:15:00.000Z",
+      "newFiling": {
+        "form": "10-Q",
+        "filingDate": "2026-10-09"
+      },
+      "priorLatestFilingDate": "2026-07-10"
+    },
+    {
+      "ticker": "ACGL",
+      "tier": "rest",
+      "reason": "NEW"
+    },
+    {
+      "ticker": "MU",
+      "tier": "rest",
+      "reason": "NEW"
+    },
+    {
+      "ticker": "NEM",
+      "tier": "rest",
+      "reason": "NEW"
+    },
+    {
+      "ticker": "EXE",
+      "tier": "rest",
+      "reason": "NEW"
+    },
+    {
+      "ticker": "CF",
+      "tier": "rest",
+      "reason": "NEW"
+    },
+    {
+      "ticker": "SNDK",
+      "tier": "rest",
+      "reason": "NEW"
+    },
+    {
+      "ticker": "VICI",
+      "tier": "rest",
+      "reason": "NEW"
     }
   ],
-  "fresh": [
-    "ZTS",
-    "PNR",
-    "FISV",
-    "IBM",
-    "NOC",
-    "PEG",
-    "NXPI",
-    "DG",
-    "ALL",
-    "EG",
-    "CINF",
-    "PTC",
-    "CTSH",
-    "DECK",
-    "REGN",
-    "CMCSA",
-    "LDOS",
-    "UHS",
-    "DAL",
-    "LYB"
-  ],
+  "fresh": [],
   "orphaned": [
     {
       "ticker": "ARE",
@@ -144,8 +186,63 @@
       "note": "No longer a current candidate as of today's scores - may be stale."
     },
     {
-      "ticker": "LEN",
+      "ticker": "CHTR",
+      "researchedAt": "2026-08-12T02:10:00.000Z",
+      "note": "No longer a current candidate as of today's scores - may be stale."
+    },
+    {
+      "ticker": "CINF",
+      "researchedAt": "2026-08-12T02:25:00.000Z",
+      "note": "No longer a current candidate as of today's scores - may be stale."
+    },
+    {
+      "ticker": "CRM",
+      "researchedAt": "2026-08-12T02:15:00.000Z",
+      "note": "No longer a current candidate as of today's scores - may be stale."
+    },
+    {
+      "ticker": "DG",
+      "researchedAt": "2026-08-11T19:20:00.000Z",
+      "note": "No longer a current candidate as of today's scores - may be stale."
+    },
+    {
+      "ticker": "EG",
+      "researchedAt": "2026-08-11T19:40:00.000Z",
+      "note": "No longer a current candidate as of today's scores - may be stale."
+    },
+    {
+      "ticker": "FDX",
+      "researchedAt": "2026-08-12T02:16:00.000Z",
+      "note": "No longer a current candidate as of today's scores - may be stale."
+    },
+    {
+      "ticker": "FISV",
+      "researchedAt": "2026-08-11T19:00:00.000Z",
+      "note": "No longer a current candidate as of today's scores - may be stale."
+    },
+    {
+      "ticker": "IBM",
       "researchedAt": "2026-08-11T18:45:00.000Z",
+      "note": "No longer a current candidate as of today's scores - may be stale."
+    },
+    {
+      "ticker": "INTU",
+      "researchedAt": "2026-08-12T02:14:00.000Z",
+      "note": "No longer a current candidate as of today's scores - may be stale."
+    },
+    {
+      "ticker": "LDOS",
+      "researchedAt": "2026-08-12T02:15:00.000Z",
+      "note": "No longer a current candidate as of today's scores - may be stale."
+    },
+    {
+      "ticker": "LYB",
+      "researchedAt": "2026-08-12T02:20:00.000Z",
+      "note": "No longer a current candidate as of today's scores - may be stale."
+    },
+    {
+      "ticker": "MOS",
+      "researchedAt": "2026-08-12T02:00:00.000Z",
       "note": "No longer a current candidate as of today's scores - may be stale."
     },
     {
@@ -159,8 +256,23 @@
       "note": "No longer a current candidate as of today's scores - may be stale."
     },
     {
+      "ticker": "NOC",
+      "researchedAt": "2026-08-11T18:45:00.000Z",
+      "note": "No longer a current candidate as of today's scores - may be stale."
+    },
+    {
       "ticker": "NVR",
       "researchedAt": "2026-08-11T19:15:00.000Z",
+      "note": "No longer a current candidate as of today's scores - may be stale."
+    },
+    {
+      "ticker": "NXPI",
+      "researchedAt": "2026-08-11T19:40:00.000Z",
+      "note": "No longer a current candidate as of today's scores - may be stale."
+    },
+    {
+      "ticker": "PEG",
+      "researchedAt": "2026-08-11T19:00:00.000Z",
       "note": "No longer a current candidate as of today's scores - may be stale."
     },
     {
@@ -169,8 +281,28 @@
       "note": "No longer a current candidate as of today's scores - may be stale."
     },
     {
+      "ticker": "PNR",
+      "researchedAt": "2026-08-11T20:10:00.000Z",
+      "note": "No longer a current candidate as of today's scores - may be stale."
+    },
+    {
       "ticker": "PSKY",
       "researchedAt": "2026-08-11T19:40:00.000Z",
+      "note": "No longer a current candidate as of today's scores - may be stale."
+    },
+    {
+      "ticker": "PTC",
+      "researchedAt": "2026-08-12T02:30:00.000Z",
+      "note": "No longer a current candidate as of today's scores - may be stale."
+    },
+    {
+      "ticker": "QCOM",
+      "researchedAt": "2026-08-12T02:20:00.000Z",
+      "note": "No longer a current candidate as of today's scores - may be stale."
+    },
+    {
+      "ticker": "REGN",
+      "researchedAt": "2026-08-12T02:15:00.000Z",
       "note": "No longer a current candidate as of today's scores - may be stale."
     },
     {
@@ -179,10 +311,66 @@
       "note": "No longer a current candidate as of today's scores - may be stale."
     },
     {
+      "ticker": "TSCO",
+      "researchedAt": "2026-08-12T02:10:00.000Z",
+      "note": "No longer a current candidate as of today's scores - may be stale."
+    },
+    {
       "ticker": "TTD",
       "researchedAt": "2026-08-11T19:25:00.000Z",
       "note": "No longer a current candidate as of today's scores - may be stale."
+    },
+    {
+      "ticker": "UBER",
+      "researchedAt": "2026-08-12T02:05:00.000Z",
+      "note": "No longer a current candidate as of today's scores - may be stale."
+    },
+    {
+      "ticker": "UHS",
+      "researchedAt": "2026-08-11T06:15:00.000Z",
+      "note": "No longer a current candidate as of today's scores - may be stale."
+    },
+    {
+      "ticker": "ZTS",
+      "researchedAt": "2026-08-11T19:55:00.000Z",
+      "note": "No longer a current candidate as of today's scores - may be stale."
     }
   ],
-  "cappedOut": []
+  "cappedOut": [
+    {
+      "ticker": "HIG",
+      "tier": "rest",
+      "reason": "NEW"
+    },
+    {
+      "ticker": "FRT",
+      "tier": "rest",
+      "reason": "NEW"
+    },
+    {
+      "ticker": "WDC",
+      "tier": "rest",
+      "reason": "NEW"
+    },
+    {
+      "ticker": "GOOG",
+      "tier": "rest",
+      "reason": "NEW"
+    },
+    {
+      "ticker": "GOOGL",
+      "tier": "rest",
+      "reason": "NEW"
+    },
+    {
+      "ticker": "FSLR",
+      "tier": "rest",
+      "reason": "NEW"
+    },
+    {
+      "ticker": "WSM",
+      "tier": "rest",
+      "reason": "NEW"
+    }
+  ]
 }

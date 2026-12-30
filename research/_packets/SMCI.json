@@ -1,0 +1,899 @@
+{
+  "ticker": "SMCI",
+  "entityName": "Super Micro Computer, Inc.",
+  "cik": "0001375365",
+  "generatedAt": "2026-12-30T18:05:01.341Z",
+  "filings": {
+    "10-Q": {
+      "meta": {
+        "form": "10-Q",
+        "filingDate": "2026-11-06",
+        "reportDate": "2026-09-30",
+        "accessionNumber": "0001375365-26-000027",
+        "primaryDocument": "smci-20260930.htm",
+        "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/smci-20260930.htm",
+        "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/"
+      },
+      "textLength": 209054,
+      "mda": {
+        "located": true,
+        "label": "MD&A",
+        "matchedHeading": "MANAGEMENT'S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+        "text": "Management's Discussion and Analysis of Financial Condition and Results of Operations The following discussion and analysis should be read in conjunction with the condensed consolidated financial statements and the related footnotes included elsewhere in this Quarterly Report on Form 10-Q, and the consolidated financial statements included in our Annual Report on Form 10-K for the fiscal year ended June 30, 2026. Overview We are a global leader in Application-Optimized Total IT Solutions. Founded and operating in San Jose, California, we are committed to delivering first-to-market innovation for Enterprise, Cloud, artificial intelligence (&#8220;AI&#8221;), and 5G Telco/Edge IT Infrastructure. As a Total IT Solutions manufacturer, our offerings include server, AI systems, storage, IoT devices, switches, software, and support services. Supermicro's expertise in motherboard, power, and chassis design drives our ability to develop and produce next-generation innovations, from cloud to edge, for our global customers. Our products are designed and manufactured in-house across facilities in the United States, Taiwan, the Netherlands, and Malaysia. Leveraging our global operations for scale and efficiency, we optimize solutions to improve total cost of ownership (&#8220;TCO&#8221;) while reducing environmental impact through Green Computing initiatives. Our award-winning portfolio of Server Building Block Solutions empowers customers to tailor systems precisely to their exact workloads and applications. By selecting from a broad family of flexible and reusable building blocks, customers can configure a comprehensive range of form factors, processors, memory, graphics processing units (&#8220;GPUs&#8221;), storage, networking, power, and cooling solutions, including air-conditioned, free air, and liquid cooling solutions. We commenced operations in 1993 and have been profitable every year since inception. For the three months ended September 30, 2026 and 2025, our net income was $1,594.2 million and $168.3 million, respectively. In order to increase our sales and profits, we believe that we must continue to develop flexible application optimized server and storage solutions while being among the first to market with new features and products. Our focus is on delivering Total IT Solutions that integrate, validate, and deliver server, storage, networking and software at the rack and cluster (multi-rack) level. Additionally, we will continue to expand our software offerings and enhance customer service and support, particularly as we increase our focus on large enterprise and data center customers. A key component of our strategy is our Data Center Building Block Solutions (&#8220;DCBBS&#8221;), which significantly reduces data center build time and enables full integration of AI computing, server, storage, networking, rack, cabling, liquid cooling, end-to-end management software, onsite deployment services, and ongoing maintenance. To further expand our market share, we intend to strengthen our network of sales partners and distribution channels. We measure our financial success based on various key indicators, including growth in net sales, gross profit, income from operations, and net income per common share. In addition to these financial metrics, a critical non-financial indicator of our success is our ability to rapidly introduce new products and deliver the latest application-optimized server and storage solutions. To support this, we work closely with the developers and manufacturers of key components, allowing us to integrate emerging technologies as they become available. Our ability to quickly bring new products to market, which we believe is enabled by our Building Block Solution architecture, has historically enabled us to capitalize on major technology transitions such as the launch of new GPUs, microprocessors and storage technologies. Accordingly, we closely monitor the product introduction cycles of industry leaders, including NVIDIA Corporation, Intel Corporation, Advanced Micro Devices, Inc., Broadcom Inc., Samsung Electronics Company Limited, Micron Technology, Inc. and others. This strategic focus directly informs our research and development investments, as we continue to allocate resources toward both our current initiatives and future product innovation. SMCI | Q1 2027 Form 10-Q | 40 Table of Contents AI and Data Centers The growing use of AI, which requires enhanced data center capabilities, has substantially increased demand for our products. We expect this trend to continue, with further demand for data center expansion driven by the AI market. As a result, we will continue to enhance our product capabilities and expand our service offerings, including DCBBS to address the growing demand in the AI market and data center markets. We believe that our ability to tailor certain products to the unique needs of these sectors sets us apart from many competitors and positions us to capture an even greater market share going forward. Macroeconomic Factors Macroeconomic factors, including inflation, interest rate changes, capital market volatility, global supply chain constraints, tariffs, and global economic and geopolitical developments, have had and may continue to have direct and indirect impacts on our business and results of operations, particularly demand for our products and net sales. While difficult to isolate and quantify, these macroeconomic factors have also impacted and may continue to impact our supply chain and manufacturing costs, employee wages, costs for capital equipment, the value of our investments, revenue and competitive position. Further, while many of these macroeconomic factors could have a long-term impact, others may have a short-term impact which could lead to our financial results not being comparable on a period-to-period basis. Within our supply chain, we continuously manage product availability and costs with our vendors. Financial Highlights The following is a summary of our financial highlights for the three months ended September 30, 2026 and 2025 (in thousands, except per share amounts): Three Months Ended September 30, 2026 2025 Net sales $ 19,945,832 $ 5,017,790 Gross profit $ 2,541,043 $ 467,373 Total operating expenses $ 476,550 $ 285,117 Income from operations $ 2,064,493 $ 182,256 Net income $ 1,594,205 $ 168,285 Net income per common share - diluted $ 1.75 $ 0.26 &#8226; Net sales increased by 297.5% in the three months ended September 30, 2026, as compared to the three months ended September 30, 2025, primarily driven by increased demand for AI platforms. &#8226; Gross margin increased to 12.7% in the three months ended September 30, 2026 from 9.3% in the three months ended September 30, 2025, primarily due to a change in product and customer mix. &#8226; Operating expenses increased by 67.1% in the three months ended September 30, 2026, as compared to the three months ended September 30, 2025, primarily due to higher headcount and increases in salary and stock-based compensation as well as increase in product development costs to support our business growth. &#8226; Net income increased to $1,594.2 million in the three months ended September 30, 2026, as compared to $168.3 million in the three months ended September 30, 2025, primarily due to a higher increase in net sales, as well as an increase in gross margin. SMCI | Q1 2027 Form 10-Q | 41 Table of Contents Critical Accounting Estimates Our discussion and analysis of our financial condition and results of operations are based upon our condensed consolidated financial statements, which are prepared in accordance with generally accepted accounting principles in the United States (&#8220;U.S. GAAP&#8221;). The preparation of these condensed consolidated financial statements requires us to make estimates and assumptions that affect the reported amounts of assets, liabilities, revenue, costs and expenses, and related disclosures. On an ongoing basis, we regularly evaluate our accounting estimates based on historical experience and on various other assumptions that we believe are reasonable under the circumstances. The actual impact on our financial performance could differ from these estimates under different assumptions or conditions. An accounting estimate is considered critical if both (i) the nature of the estimates or assumptions is material due to the levels of subjectivity and judgment involved, and (ii) the impact within a reasonable range of outcomes of the estimates and assumptions is material to our condensed consolidated financial statements. Critical accounting estimates in the areas of revenue recognition, inventories, and income taxes, when applicable, have the greatest potential impact on our condensed consolidated financial statements. Therefore, we consider these to be our critical accounting estimates. There have been no material changes to our critical estimates as compared to those disclosed in our Annual Report on Form 10-K for the fiscal year ended June 30, 2026. Results of Operations Components of Results of Operations Net Sales Net sales primarily consist of sales of our server and storage solutions, including systems and related services, subsystems, and accessories. The key factors that impact net sales of our server and storage systems are the number of servers and racks sold, as well as the average selling prices per server or rack. For subsystems and accessories, the main drivers of net sales are the number of units shipped and the average selling price per unit. The prices for our server and storage systems can vary widely depending on the configuration, including factors such as speed, functionality and performance of key components, including CPUs, GPUs, SSDs, cooling systems, and memory. Similarly, the prices for our subsystems and accessories fluctuate depending on the relative value of the specific item being purchased, such as power supplies, server boards, chassis or other accessories. Cost of Sales, Gross Profit, and Gross Margin Cost of sales primarily consists of the costs to manufacture our products, which includes: the costs of components and materials, contract manufacturing, shipping, personnel expenses (salaries, benefits, stock-based compensation and incentive bonuses), equipment and facility expenses, warranty costs, and inventory valuation adjustment write-downs. We use several suppliers and contract manufacturers to design and manufacture subsystems in accordance with our specifications, with most final assembly and testing performed at our manufacturing facilities in the region where our products are sold. We work with Ablecom, one of our key contract manufacturers and a related party, for our chassis and certain other components. We also outsource a significant part of the manufacturing of certain components, particularly power supplies, to Compuware, also a related party. We also collaborate on design and development activities with Ablecom and Compuware, where we substantially fund the design costs and retain the intellectual property rights. Our purchases of products from Ablecom and Compuware combined represented 1.1% and 3.4% of cost of sales on our condensed consolidated statements of operations for the three months ended September 30, 2026 and 2025, respectively. For further details on our dealings with related parties, see Note 11, &#8220;Related Party Transactions&#8221; in the notes to the condensed consolidated financial statements in this Quarterly Report. SMCI | Q1 2027 Form 10-Q | 42 Table of Contents Research and Development Research and development expenses consist of personnel expenses including salaries, benefits, stock-based compensation and incentive bonuses, and related expenses for our research and development personnel, as well as product development costs such as materials and supplies, consulting services, third-party testing services, and equipment and facility expenses related to our research and development activities. Sales and Marketing Sales and marketing expenses consist primarily of personnel expenses including salaries, benefits, stock-based compensation, commissions and incentive bonuses, and related expenses for our sales and marketing personnel, cost for trade shows, sales representative fees, and marketing programs. From time to time, we receive marketing development funding from certain suppliers. Under these arrangements, we are reimbursed for certain marketing costs that we incur as part of the joint promotion of our products and those of our suppliers. These amounts offset a portion of the related expenses and have the effect of reducing our reported sales and marketing expenses. General and Administrative General and administrative expenses consist primarily of general corporate costs, including personnel expenses such as salaries, benefits, stock-based compensation and incentive bonuses, and related expenses for our general and administrative personnel, financial reporting, corporate governance and compliance, outside legal, audit, tax fees, insurance, and credit losses on accounts receivable. Other Expense, Net, Interest Income, and Interest Expense Other expense, net, interest income, and interest expense consist primarily of interest earned on our investments and cash balances, interest incurred on our debt, and foreign exchange gains and losses. Income Tax Provision Our income tax provision is based on our taxable income generated in the jurisdictions in which we operate, which primarily include the United States, Taiwan, and the Netherlands. Our effective tax rate differs from the statutory rate primarily due to state income taxes, and offset by research and development tax credits, and tax benefits from foreign-derived deduction eligible income. SMCI | Q1 2027 Form 10-Q | 43 Table of Contents The following table presents certain items of our condensed consolidated statements of operations for the three months ended September 30, 2026 and 2025 (in millions): Three Months Ended September 30, 2026 2025 Net sales $ 19,945.8 $ 5,017.8 Cost of sales 17,404.8 4,550.4 Gross profit 2,541.0 467.4 Operating expenses: Research and development 227.3 173.3 Sales and marketing 132.5 47.9 General and administrative 116.7 63.9 Total operating expenses 476.5 285.1 Income from operations 2,064.5 182.3 Other expense, net (5.5) (0.1) Interest income 54.2 51.3 Interest expense (82.5) (24.9) Income before income tax provision 2,030.7 208.6 Income tax provision (435.5) (40.2) Share of loss from equity investee, net of taxes (1.0) (0.1) Net income $ 1,594.2 $ 168.3 The following table presents certain items of our condensed consolidated statements of operations expressed as a percentage of net sales for the three months ended September 30, 2026 and 2025: Three Months Ended September 30, 2026 2025 Net sales 100.0 % 100.0 % Cost of sales 87.3 % 90.7 % Gross profit 12.7 % 9.3 % Operating expenses: Research and development 1.1 % 3.5 % Sale",
+        "charRange": [
+          157693,
+          172693
+        ]
+      },
+      "riskFactors": {
+        "located": true,
+        "label": "Risk Factors",
+        "matchedHeading": "RISK FACTORS",
+        "text": "risk factors discussed in our Annual Report on Form 10-K for the fiscal year ended June 30, 2026. Item 2. Unregistered Sales of Equity Securities and Use of Proceeds Recent Sales of Unregistered Securities None. Issuer Purchases of Equity Securities During the three months ended September 30, 2026 , we did not repurchase shares of our common stock. Item 3. Defaults Upon Senior Securities Not applicable. Item 4. Mine Safety Disclosures Not applicable. SMCI | Q1 2027 Form 10-Q | 54 Table of Contents Item 5. Other Information Rule 10b5-1 Trading Plans During the three months ended September 30, 2026, the following executive officer (as defined in Rule 16a-1(f) under the Exchange Act) of ours adopted or terminated a &#8220;Rule 10b5-1 trading arrangement&#8221; or &#8220;non-Rule 10b5-1 trading arrangement,&#8221; as each term is defined in Item 408(a) of Regulation S-K. Name Action Adoption/Termination Date Trading Arrangement Total Shares of Common Stock to be Sold (3) Expiration Date (4) Rule 10b5-1 (1) Non-Rule 10b5-1 (2) David Weigand ( Senior Vice President, Former Chief Financial Officer ) Adoption August 28, 2026 X 60,000 April 1, 2027 _________________ (1) Contract, instruction or written plan intended to satisfy the affirmative defense conditions of Rule 10b5-1(c) under the Exchange Act. (2) &#8220;Non-Rule 10b5-1 trading arrangement&#8221; as defined in Item 408(c) of Regulation S-K under the Exchange Act. (3) This number represents the maximum number of shares of common stock that may be sold pursuant to the trading plan. The number of shares actually sold will depend on the satisfaction of certain conditions as set forth in the plan. (4) In each case, the trading plan may expire on an earlier date if and when all transactions thereunder are completed. SMCI | Q1 2027 Form 10-Q | 55 Table of Contents Item 6. Exhibits (a) Exhibits. Exhibit Number Description 10.1 Amended and Restated Certificate of Incorporation of Super Micro Computer, Inc. as amended by the Certificate of Amendment to Amended and Restated Certificate of Incorporation of Super Micro Computer, Inc. (incorporated herein by reference to Exhibit 3.1 to the Company's Annual Report on Form 10-K for the fiscal year ended June 30, 2026, filed with the Securities and Exchange Commission on August 31, 2026) 10.2 Amended and Restated Bylaws of Super Micro Computer, Inc. (incorporated herein by reference to Exhibit 3.2 to the Company's Annual Report on Form 10-K for the fiscal year ended June 30, 2026, filed with the Securities and Exchange Commission on August 31, 2026) 31.1+ Certification of Chief Executive Officer pursuant to Section 302 of the Sarbanes-Oxley Act of 2002 31.2+ Certification of Chief Financial Officer pursuant to Section 302 of the Sarbanes-Oxley Act of 2002 32.1+ Certification of Chief Executive Officer pursuant to Section 906 of the Sarbanes-Oxley Act of 2002 32.2+ Certification of Chief Financial Officer pursuant to Section 906 of the Sarbanes-Oxley Act of 2002 101.INS+ Inline XBRL Instance Document 101.SCH+ Inline XBRL Taxonomy Extension Schema Document 101.CAL+ Inline XBRL Taxonomy Extension Calculation Linkbase Document 101.DEF+ Inline XBRL Taxonomy Extension Definition Linkbase Document 101.LAB+ Inline XBRL Taxonomy Extension Label Linkbase Document 101.PRE+ Inline XBRL Taxonomy Extension Presentation Linkbase Document 104+ Cover Page Interactive Data File (formatted as inline XBRL and contained in Exhibit 101) + Filed herewith &#8224; Schedules and exhibits to the agreement have been omitted pursuant to Regulation S-K Item 601(a)(5). A copy of any omitted schedule and/or exhibit will be furnished to the Securities and Exchange Commission upon its request. SMCI | Q1 2027 Form 10-Q | 56 Table of Contents",
+        "charRange": [
+          204600,
+          208360
+        ]
+      },
+      "keywordScan": {
+        "litigation": [
+          {
+            "charIndex": 143147,
+            "context": "21 through 2025. As of September 30, 2026, we are under examination in certain tax jurisdictions, including the United States for fiscal year ended June 30, 2024, and India for tax years ended in 2024 and 2025. Note 15. Commitments and Contingencies Litigation and claims On August 30, 2024, a putative class action complaint was filed against the Company, the Company's Chief Executive Officer, and the Company's Chief Financial Officer in the U.S. District Court for the Northern District of California (Averza v. Super Micro Computer, Inc., et al., No. 5:24-cv-06147). Additional putative class ac"
+          },
+          {
+            "charIndex": 146360,
+            "context": "et al., Case No. 5:24-cv-07753 (filed Nov. 6, 2024), Roy v. Liang, et al., Case No. 5:24-cv-08006 (filed Nov. 14, 2024), and Jha v. Liang, et al., No. 5:24-cv-08792 (filed Dec. 5, 2024) (together with the Hollin Action, the &#8220;Federal Derivative Litigation&#8221;). On November 20, 2024, a similar putative derivative lawsuit was filed in the Superior Court of California, County of Santa Clara, captioned Spatz v. Liang, et al., Case No. 24CV452241 (the &#8220;Spatz Action&#8221;). Two additional putative derivative lawsuits have been filed in the same court, captioned Clark v. Liang, et al.,"
+          },
+          {
+            "charIndex": 146899,
+            "context": "en filed in the same court, captioned Clark v. Liang, et al., Case No. 24CV454416 (filed Dec. 17, 2024) and Carter, et al. v. Liang, et al., Case No. 24CV454689 (filed Dec. 20, 2024) (together with the Spatz Action, the &#8220;State Court Derivative Litigation,&#8221; and together with the Federal Derivative Litigation, the &#8220;Derivative Litigation&#8221;). The Company was also named as a nominal defendant in the Derivative Litigation. The Federal Derivative Litigation purports to allege derivative claims for breaches of Sections 10(b), 14(a), and 20(a) of the Securities Exchange Act of 19"
+          }
+        ],
+        "class action": [
+          {
+            "charIndex": 143200,
+            "context": "er examination in certain tax jurisdictions, including the United States for fiscal year ended June 30, 2024, and India for tax years ended in 2024 and 2025. Note 15. Commitments and Contingencies Litigation and claims On August 30, 2024, a putative class action complaint was filed against the Company, the Company's Chief Executive Officer, and the Company's Chief Financial Officer in the U.S. District Court for the Northern District of California (Averza v. Super Micro Computer, Inc., et al., No. 5:24-cv-06147). Additional putative class action complaints were filed in the same court on Octob"
+          },
+          {
+            "charIndex": 143489,
+            "context": "t the Company, the Company's Chief Executive Officer, and the Company's Chief Financial Officer in the U.S. District Court for the Northern District of California (Averza v. Super Micro Computer, Inc., et al., No. 5:24-cv-06147). Additional putative class action complaints were filed in the same court on October 4, 2024 (Norfolk County Retirement System v. Super Micro Computer, Inc., et al., No. 5:24-cv-06980); and on October 18, 2024 (Covey Financial Inc., et al. v. Super Micro Computer, Inc., et al., No. 5:24-cv-07274). A similar complaint was filed on March 25, 2026 (Bhuva v. Super Micro Co"
+          },
+          {
+            "charIndex": 153554,
+            "context": "ram and internal controls. These matters are too preliminary to form a judgment as to whether the likelihood of an adverse outcome is probable and we are unable to estimate the possible loss or range of loss, if any. On November 22, 2024, a putative class action claim was filed against the Company in Ontario Superior Court of Justice, Canada, captioned 1000099739 Ontario Ltd. v. Super Micro Computer, Inc., No. CV-24-00731863-OOCP. The claim alleges that the Company violated Common Law (primary and secondary market misrepresentations) and the Ontario Securities Act, due to alleged misrepresenta"
+          }
+        ],
+        "guidance": [
+          {
+            "charIndex": 58717,
+            "context": "osses (Topic 326): Measurement of Credit Losses for Accounts Receivable and Contract Assets, which provides all entities with a practical expedient and entities other than public business entities with an accounting policy election when applying the guidance in Topic 326, Financial Instruments&#8211;Credit Losses, to current accounts receivable and current contract assets arising from transactions accounted for under Topic 606, Revenue from Contracts with Customers. The ASU is effective for annual reporting periods beginning after December 15, 2025, and interim reporting periods within those a"
+          },
+          {
+            "charIndex": 60953,
+            "context": "the ASU on our consolidated financial statements and disclosures. In December 2025, the FASB issued ASU 2025-11, Interim Reporting (Topic 270): Narrow-scope Improvements. This update makes targeted, narrow-scope improvements to the interim reporting guidance in Topic 270 to clarify application and improve consistency in practice. The amendments do not change the underlying principles of interim reporting. The ASU is effective for interim reporting periods within annual reporting periods beginning after December 15, 2027. Early adoption is permitted. The ASU is effective for interim reporting p"
+          },
+          {
+            "charIndex": 61453,
+            "context": "g after December 15, 2027. Early adoption is permitted. The ASU is effective for interim reporting periods beginning in our fiscal year beginning July 1, 2028. We are currently evaluating the effects of the ASU and do not expect the adoption of this guidance to have a material impact on our consolidated financial statements and disclosures. In December 2025, the FASB issued ASU 2025-12, Codification Improvements, which includes 33 technical corrections, clarifications, and minor refinements across multiple Accounting Standards Codification (&#8220;ASC&#8221;) Topics intended to improve consist"
+          }
+        ],
+        "impairment": [
+          {
+            "charIndex": 50892,
+            "context": "n 15,040 12,341 Amortization of right-of-use (&#8220;ROU&#8221;) assets 13,791 8,266 Amortization of debt discount and issuance costs 8,789 4,743 Inventory valuation adjustment write-down 14,241 36,199 Stock-based compensation expense 100,223 89,139 Impairment loss — 12,000 Share of loss from equity investee 979 106 Unrealized foreign currency exchange loss (gain) 2,121 ( 1,017 ) Deferred income taxes, net ( 6,881 ) ( 12,201 ) Other non-cash expense (income), net 5,533 ( 7,539 ) Changes in operating assets and liabilities: Accounts receivable, net (including changes in related party balances o"
+          },
+          {
+            "charIndex": 74085,
+            "context": "ollowing table shows our non-marketable equity securities that were measured using the measurement alternative (in thousands): September 30, 2026 June 30, 2026 Non-marketable equity securities: Gross investment balance $ 155,830 $ 150,830 Cumulative impairment adjustments ( 11,600 ) ( 11,600 ) Total carrying value $ 144,230 $ 139,230 SMCI | Q1 2027 Form 10-Q | 13 Table of Contents SUPER MICRO COMPUTER, INC. NOTES TO CONDENSED CONSOLIDATED FINANCIAL STATEMENTS—(Continued) (Unaudited) Our non-marketable equity securities include $ 92.5 million invested in an unrelated party (the &#8220;Sub-licen"
+          },
+          {
+            "charIndex": 74897,
+            "context": "ncluded that equity investment agreements and sub-licensing agreements are separate from revenue contracts as all transactions have been recorded at the respective fair values. Please refer to Note 10, &#8220;Leases&#8221; for further discussion. No impairment loss was recorded during the three months ended September 30, 2026. During the fiscal year ended June 30, 2026, we recognized an impairment loss of $ 12.0 million related to an investment, and subsequently realized a gain of $ 13.3 million upon sale of such investment in the later part of the year, resulting in a net gain of $ 1.3 millio"
+          }
+        ],
+        "regulatory": [
+          {
+            "charIndex": 151921,
+            "context": "iness, the Company is involved in lawsuits, commercial disputes, employment issues, a variety of other claims, disputes involving claims by third parties that our activities infringe their patents, copyright, trademark or other IP rights, as well as regulatory investigations or inquiries. Legal proceedings and regulatory investigations or inquiries are often complex, may require the expenditure of significant funds and other resources, and the outcomes of such proceedings are inherently uncertain, with material adverse outcomes possible. The Company evaluates these matters on an ongoing basis"
+          },
+          {
+            "charIndex": 151983,
+            "context": "s, employment issues, a variety of other claims, disputes involving claims by third parties that our activities infringe their patents, copyright, trademark or other IP rights, as well as regulatory investigations or inquiries. Legal proceedings and regulatory investigations or inquiries are often complex, may require the expenditure of significant funds and other resources, and the outcomes of such proceedings are inherently uncertain, with material adverse outcomes possible. The Company evaluates these matters on an ongoing basis and establishes accruals when losses are considered probable a"
+          },
+          {
+            "charIndex": 201818,
+            "context": "further enhance monitoring and appropriate access to our systems. Implementing and maintaining an effective financial reporting system is a continuous effort that requires us to anticipate and react to changes in our business and in the economic and regulatory environments, and to expend significant resources to maintain a financial reporting system that is adequate to satisfy our reporting obligations. As we continue to evaluate and take actions to improve our internal control over financial reporting, we may take additional actions to address control deficiencies or modify certain of the rem"
+          }
+        ],
+        "settlement": [
+          {
+            "charIndex": 48801,
+            "context": "4,600,893 $ 397 $ 5,651,904 $ 164 $ 14,479,616 Exercise of stock options — — 297,212 3,109 — — — 3,109 Release of shares of common stock upon vesting of restricted stock units — — 2,952,365 — — — — — Shares withheld for withholding taxes related to settlement of equity awards — — ( 936,406 ) ( 32,561 ) — — — ( 32,561 ) Stock-based compensation — — — 100,223 — — — 100,223 Series A Mandatory Convertible Preferred Stock dividends — — — — — ( 75,796 ) — ( 75,796 ) Net income (loss) — — — — — 1,594,205 ( 2 ) 1,594,203 Balance at September 30, 2026 4,312,500 $ 4,226,258 659,195,670 $ 4,671,664 $ 39"
+          },
+          {
+            "charIndex": 49907,
+            "context": "$ 2,866,449 $ 705 $ 3,434,539 $ 178 $ 6,301,871 Exercise of stock options — — 631,240 7,922 — — — 7,922 Release of shares of common stock upon vesting of restricted stock units — — 2,994,432 — — — — — Shares withheld for withholding taxes related to settlement of equity awards — — ( 925,181 ) ( 43,642 ) — — — ( 43,642 ) Stock-based compensation — — — 89,139 — — — 89,139 Other comprehensive loss — — — — ( 7 ) — — ( 7 ) Net income (loss) — — — — — 168,285 ( 8 ) 168,277 Balance at September 30, 2025 — $ — 596,837,343 $ 2,919,868 $ 698 $ 3,602,824 $ 170 $ 6,523,560 See accompanying notes to conden"
+          },
+          {
+            "charIndex": 52843,
+            "context": "2,270 ) FINANCING ACTIVITIES: Proceeds from lines of credit and term loans 162,236 28,588 Repayment of lines of credit and term loans ( 244,168 ) ( 11,540 ) Proceeds from exercise of stock options 3,109 7,922 Payment for withholding taxes related to settlement of equity awards ( 32,561 ) ( 43,642 ) Proceeds related to Receivables Purchase Agreement, net 43,376 — Payments of equity issuance costs ( 3,546 ) — Dividends declared and paid on preferred stock ( 63,729 ) — Other ( 9 ) 7 Net cash used in financing activities ( 135,292 ) ( 18,665 ) Effect of exchange rate fluctuations on cash ( 15 ) ("
+          }
+        ],
+        "liability": [
+          {
+            "charIndex": 80827,
+            "context": "er-related liabilities 177,819 135,937 Input tax payable 108,025 95,180 Accrued cooperative marketing expenses 63,823 50,267 Import tax and tariff liabilities 50,105 30,809 Receivable purchase agreement payable to purchasers 43,376 — Operating lease liability 42,971 40,626 Accrued interest - lines of credit and term loans 41,909 59,491 Accrued preferred stock dividends 25,155 13,088 Accrued professional fees 21,373 27,592 Accrued warranty costs 16,504 19,458 Accrued interest - convertible notes 8,356 27,388 Other 64,268 56,986 Total accrued liabilities $ 1,545,485 $ 1,032,716 Product Warrantie"
+          },
+          {
+            "charIndex": 81367,
+            "context": "ccrued liabilities $ 1,545,485 $ 1,032,716 Product Warranties Three Months Ended September 30, 2026 2025 Balance, beginning of the period $ 28,354 $ 16,954 Provision for warranty 37,497 16,902 Costs utilized ( 41,481 ) ( 12,873 ) Change in estimated liability for pre-existing warranties 2,003 281 Balance, end of the period $ 26,373 $ 21,264 Current portion $ 16,504 $ 13,612 Non-current portion $ 9,869 $ 7,652 The portion of the accrued warranty costs expected to be incurred within the next 12 months is included within accrued liabilities, while the remaining balance is included within other lo"
+          },
+          {
+            "charIndex": 98034,
+            "context": "notes for cash equal to 100 % of principal plus accrued interest, and the conversion rate may be increased for holders converting in connection with a qualifying corporate event or redemption. We accounted for the 2028 Convertible Notes as a single liability measured at amortized cost, as no embedded features required bifurcation as derivatives. As of September 30, 2026 and June 30, 2026, unamortized issuance costs are $ 8.8 million and $ 10.0 million, respectively. Interest expense for the three months ended September 30, 2026 and 2025 totaled $ 5.1 million and $ 5.1 million, respectively, i"
+          }
+        ]
+      }
+    },
+    "10-K": {
+      "meta": {
+        "form": "10-K",
+        "filingDate": "2026-08-31",
+        "reportDate": "2026-06-30",
+        "accessionNumber": "0001375365-26-000022",
+        "primaryDocument": "smci-20260630.htm",
+        "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm",
+        "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/"
+      },
+      "textLength": 759220,
+      "mda": {
+        "located": true,
+        "label": "MD&A",
+        "matchedHeading": "MANAGEMENT'S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+        "text": "Management's Discussion and Analysis of Financial Condition and Results of Operations The following discussion should be read in conjunction with the consolidated financial statements and related notes which appear elsewhere in this Annual Report. This discussion contains forward-looking statements that involve risks and uncertainties. Our actual results could differ materially from those anticipated in these forward-looking statements as a result of various factors, including those discussed below and elsewhere in this Annual Report, particularly under the heading &#8220;Risk Factors.&#8221; Overview We are a global leader in Application-Optimized Total IT Solutions. Founded and operating in San Jose, California, we are committed to delivering first-to-market innovation for Enterprise, Cloud, AI, and 5G Telco/Edge IT Infrastructure. As a Total IT Solutions manufacturer, our offerings include server, artificial intelligence (&#8220;AI&#8221;) systems, storage, IoT devices, switches, software, and support services. Supermicro's expertise in motherboard, power, and chassis design drives our ability to develop and produce next-generation innovations, from cloud to edge, for our global customers. Our products are designed and manufactured in-house across facilities in the United States, Taiwan, and the Netherlands. Leveraging our global operations for scale and efficiency, we optimize solutions to improve TCO while reducing environmental impact through Green Computing initiatives. Our award-winning portfolio of Server Building Block Solutions empowers customers to tailor systems precisely to their exact workloads and applications. By selecting from a broad family of flexible and reusable building blocks, customers can configure a comprehensive range of form factors, processors, memory, GPUs, storage, networking, power, and cooling solutions, including air-conditioned, free air, and liquid cooling solutions. We commenced operations in 1993 and have been profitable every year since inception. For fiscal years 2026, 2025, and 2024, our net income was $2,230.5 million, $1,048.9 million, and $1,152.7 million, respectively. In order to increase our sales and profits, we believe that we must continue to develop flexible application optimized server and storage solutions while being among the first to market with new features and products. Our focus is on delivering Total IT Solutions that integrate, validate, and deliver server, storage, networking and software at the rack and cluster (multi-rack) level. Additionally, we will continue to expand our software offerings and enhance customer service and support, particularly as we increase our focus on large enterprise and data center customers. A key component of our strategy is our DCBBS, which significantly reduces data center build time and enables full integration of AI computing, server, storage, networking, rack, cabling, liquid cooling, end-to-end management software, onsite deployment services, and ongoing maintenance. To further expand our market share, we intend to strengthen our network of sales partners and distribution channels. We measure our financial success based on various key indicators, including growth in net sales, gross profit, income from operations, and net income per common share. In addition to these financial metrics, a critical non-financial indicator of our success is our ability to rapidly introduce new products and deliver the latest application-optimized server and storage solutions. To support this, we work closely with the developers and manufacturers of key components, allowing us to integrate emerging technologies as they become available. Our ability to quickly bring new products to market, which we believe is enabled by our Building Block Solution architecture, has historically enabled us to capitalize on major technology transitions such as the launch of new GPUs, microprocessors and storage technologies. Accordingly, we closely monitor the product introduction cycles of industry leaders, including NVIDIA Corporation, Intel Corporation, Advanced Micro Devices, Inc., Broadcom Inc., Samsung Electronics Company Limited, Micron Technology, Inc. and others. This strategic focus directly informs our research and development investments, as we continue to allocate resources toward both our current initiatives and future product innovation. AI and Data Centers The growing use of AI, which requires enhanced data center capabilities, has substantially increased demand for our products. We expect this trend to continue, with further demand for data center expansion driven by the AI market. As a result, we will continue to enhance our product capabilities and expand our service offerings, including DCBBS to address the growing demand in the AI market and data center markets. We believe that our ability to tailor certain products to the unique needs of these sectors sets us apart from many competitors and positions us to capture an even greater market share going forward. SMCI | 2026 Form 10-K | 40 Table of Contents Macroeconomic Factors Macroeconomic factors, including inflation, interest rate changes, capital market volatility, global supply chain constraints, tariffs, and global economic and geopolitical developments, have had and may continue to have direct and indirect impacts on our business and results of operations, particularly demand for our products and net sales. While difficult to isolate and quantify, these macroeconomic factors have also impacted and may continue to impact our supply chain and manufacturing costs, employee wages, costs for capital equipment, the value of our investments, revenue and competitive position. During fiscal year 2026, the computer server industry experienced supply constraints for certain components, including memory and storage, as well as GPU and CPU availability, which affected the timing of certain of our product deliveries, as well as the pricing of these items. Further, while many of these macroeconomic factors could have a long-term impact, others may have a short-term impact which could lead to our financial results not being comparable on a period-to-period basis. Within our supply chain, we continuously manage product availability and costs with our vendors. Financial Highlights The following is a summary of our financial highlights for fiscal years 2026 and 2025 (in thousands, except per share amounts): Years Ended June 30, 2026 2025 Net sales $ 39,063,072 $ 21,972,042 Gross profit $ 4,227,251 $ 2,429,922 Total operating expenses $ 1,456,765 $ 1,176,928 Income from operations $ 2,770,486 $ 1,252,994 Net income $ 2,230,453 $ 1,048,854 Net income per common share - diluted $ 3.26 $ 1.68 &#8226; Net sales increased by 77.8% in fiscal year 2026, as compared to fiscal year 2025, primarily driven by fulfillment and shipment of orders to support our customers' data center deployment, including large design wins from a few customers. The strong year-on-year growth was driven by our product mix, customer diversification, growth in enterprise and channel revenues and an increase in our average selling prices. &#8226; Gross margin decreased to 10.8% in fiscal year 2026, from 11.1% in fiscal year 2025, primarily due to our strategy to offer competitive pricing to gain market share, change in product and customer mix, and higher manufacturing related expenses. &#8226; Operating expenses increased by 23.8% in fiscal year 2026, as compared to fiscal year 2025, primarily due to higher headcount and increases in salary and stock-based compensation. &#8226; Net income increased to $2,230.5 million in fiscal year 2026, as compared to $1,048.9 million in fiscal year 2025, as the increase in net sales was greater than the increase in operating costs, and was also sufficient to offset the decline in gross margin percentage. Critical Accounting Estimates Our discussion and analysis of our financial condition and results of operations are based upon our consolidated financial statements, which are prepared in accordance with generally accepted accounting principles in the United States (\"U.S. GAAP\"). The preparation of these consolidated financial statements requires us to make estimates and assumptions that affect the reported amounts of assets, liabilities, revenue, costs and expenses, and related disclosures. On an ongoing basis, we regularly evaluate our accounting estimates based on historical experience and on various other assumptions that we believe are reasonable under the circumstances. The actual impact on our financial performance could differ from these estimates under different assumptions or conditions. An accounting estimate is considered critical if both (i) the nature of the estimates or assumptions is material due to the levels of subjectivity and judgment involved, and (ii) the impact within a reasonable range of outcomes of the estimates and assumptions is material to our consolidated financial statements. Critical accounting estimates in the areas of revenue recognition, inventories, and income taxes, when applicable, have the greatest potential impact on our consolidated financial statements. Therefore, we consider these to be our critical accounting estimates. SMCI | 2026 Form 10-K | 41 Table of Contents For further information on all of our significant accounting policies, see Note 1. &#8220;Organization and Summary of Significant Accounting Policies&#8221; in the notes to the consolidated financial statements in this Annual Report. Revenue Recognition We generate revenues from the sale of server and storage systems, subsystems, accessories and services. We apply judgment in determining the transaction price as we may be required to estimate variable consideration when determining the amount of revenue to recognize. We include estimated variable consideration in the transaction price only to the extent it is probable that a significant reversal of cumulative revenue recognized will not occur when the uncertainty associated with the variable consideration is resolved. Estimates of variable consideration are reassessed each reporting period and recorded as an adjustment to revenue, as applicable. We allocate the transaction price for each customer contract to each performance obligation based on the relative Stand-alone Selling Price (&#8220;SSP&#8221;) for each performance obligation within each contract. We recognize the amount of transaction price allocated to each performance obligation within a customer contract as revenue at the time the related performance obligation is satisfied by transferring control of the promised good or service to a customer. Determining the relative SSP for contracts that contain multiple performance obligations requires significant judgment. We determine SSP based on the price at which the performance obligation is sold separately. If the SSP is not observable through past transactions, we apply judgment to estimate the SSP. For all performance obligations, we are able to establish the SSP by maximizing the use of observable inputs. We typically establish an SSP range for our products and services, which is reassessed on a periodic basis or when facts and circumstances change. SSP for our products and services can evolve over time due to changes in our pricing practices, internally approved pricing guidelines with respect to geographies, customer type, internal costs, and gross margin objectives for the related performance obligations which can also be influenced by intense competition, changes in demand for our products and services, economic and other factors. Revenue is recognized either over time or at a point in time, depending on when control of the underlying products or services are transferred to the customer, which may require judgment. Revenue is recognized at a point in time for products. Revenue is recognized over time for extended warranty, on-site services provided. Revenue related to system rack installation and integration services is recognized over time when services are performed and the customer receives and consumes the benefits. Inventories Inventories are stated at lower of cost, using weighted average cost method, or net realizable value. Net realizable value is the estimated selling price of our products in the ordinary course of business, less reasonably predictable costs of completion, disposal, and transportation. Inventories consist of raw materials (principally electronic components), work in process (principally products being assembled), and finished goods (principally finished products and products ready for sale). We evaluate inventory on a quarterly basis for lower of cost or net realizable value and excess and obsolescence and, as necessary, write down the valuation of inventories. We charge cost of sales for inventory provisions to write-down our inventory to the lower of cost or net realizable value or for obsolete or excess inventory, and for excess product purchase commitments. Most of our inventory provisions relate to excess quantities of products or components, based on our inventory levels and future product purchase commitments compared to assumptions about future demand and market conditions, which requires management judgment, that vary based on inventory aging. Situations that may result in excess or obsolete inventory or excess product purchase commitments include changes in business and economic conditions, changes in market conditions, sudden and significant decreases in demand for our products, including potential cancellation or deferral of customer purchase orders, inventory obsolescence because of changing technology and customer requirements, new product introductions resulting in less demand for existing products or inconsistent spikes in demand, failure to estimate customer demand properly, ordering in advance of historical lead-times, government regulations and the impact of changes in future demand, or increase in demand for competitive products, including competitive actions. Net realizable value is the estimated selling price of our products in the ordinary course of business, less reasonably predictable costs of completion, disposal, and transportation. SMCI | 2026 Form 10-K | 42 Table of Contents Our inventory and capacity purchase commitments are based on forecasts of future customer demand and consider our third-party manufacturers' lead times and constraints. Our manufacturing lead times can be and have been long, and in some cases, extended beyond twelve months for some products. We may place non-cancellable inventory orders for certain product components in advance of our historical lead times, pay premiums and provide deposits to secure future supply and capacity. We also adjust to other market factors, such as product offerings and pricing actions by our competitors, new product transitions, and macroeconomic conditions - all of which may impact demand for our products. Income Taxes We are sub",
+        "charRange": [
+          256564,
+          271564
+        ]
+      },
+      "riskFactors": {
+        "located": true,
+        "label": "Risk Factors",
+        "matchedHeading": "RISK FACTORS",
+        "text": "Risk Factors.&#8221; Overview We are a global leader in Application-Optimized Total IT Solutions. Founded and operating in San Jose, California, we are committed to delivering first-to-market innovation for Enterprise, Cloud, AI, and 5G Telco/Edge IT Infrastructure. As a Total IT Solutions manufacturer, our offerings include server, artificial intelligence (&#8220;AI&#8221;) systems, storage, IoT devices, switches, software, and support services. Supermicro's expertise in motherboard, power, and chassis design drives our ability to develop and produce next-generation innovations, from cloud to edge, for our global customers. Our products are designed and manufactured in-house across facilities in the United States, Taiwan, and the Netherlands. Leveraging our global operations for scale and efficiency, we optimize solutions to improve TCO while reducing environmental impact through Green Computing initiatives. Our award-winning portfolio of Server Building Block Solutions empowers customers to tailor systems precisely to their exact workloads and applications. By selecting from a broad family of flexible and reusable building blocks, customers can configure a comprehensive range of form factors, processors, memory, GPUs, storage, networking, power, and cooling solutions, including air-conditioned, free air, and liquid cooling solutions. We commenced operations in 1993 and have been profitable every year since inception. For fiscal years 2026, 2025, and 2024, our net income was $2,230.5 million, $1,048.9 million, and $1,152.7 million, respectively. In order to increase our sales and profits, we believe that we must continue to develop flexible application optimized server and storage solutions while being among the first to market with new features and products. Our focus is on delivering Total IT Solutions that integrate, validate, and deliver server, storage, networking and software at the rack and cluster (multi-rack) level. Additionally, we will continue to expand our software offerings and enhance customer service and support, particularly as we increase our focus on large enterprise and data center customers. A key component of our strategy is our DCBBS, which significantly reduces data center build time and enables full integration of AI computing, server, storage, networking, rack, cabling, liquid cooling, end-to-end management software, onsite deployment services, and ongoing maintenance. To further expand our market share, we intend to strengthen our network of sales partners and distribution channels. We measure our financial success based on various key indicators, including growth in net sales, gross profit, income from operations, and net income per common share. In addition to these financial metrics, a critical non-financial indicator of our success is our ability to rapidly introduce new products and deliver the latest application-optimized server and storage solutions. To support this, we work closely with the developers and manufacturers of key components, allowing us to integrate emerging technologies as they become available. Our ability to quickly bring new products to market, which we believe is enabled by our Building Block Solution architecture, has historically enabled us to capitalize on major technology transitions such as the launch of new GPUs, microprocessors and storage technologies. Accordingly, we closely monitor the product introduction cycles of industry leaders, including NVIDIA Corporation, Intel Corporation, Advanced Micro Devices, Inc., Broadcom Inc., Samsung Electronics Company Limited, Micron Technology, Inc. and others. This strategic focus directly informs our research and development investments, as we continue to allocate resources toward both our current initiatives and future product innovation. AI and Data Centers The growing use of AI, which requires enhanced data center capabilities, has substantially increased demand for our products. We expect this trend to continue, with further demand for data center expansion driven by the AI market. As a result, we will continue to enhance our product capabilities and expand our service offerings, including DCBBS to address the growing demand in the AI market and data center markets. We believe that our ability to tailor certain products to the unique needs of these sectors sets us apart from many competitors and positions us to capture an even greater market share going forward. SMCI | 2026 Form 10-K | 40 Table of Contents Macroeconomic Factors Macroeconomic factors, including inflation, interest rate changes, capital market volatility, global supply chain constraints, tariffs, and global economic and geopolitical developments, have had and may continue to have direct and indirect impacts on our business and results of operations, particularly demand for our products and net sales. While difficult to isolate and quantify, these macroeconomic factors have also impacted and may continue to impact our supply chain and manufacturing costs, employee wages, costs for capital equipment, the value of our investments, revenue and competitive position. During fiscal year 2026, the computer server industry experienced supply constraints for certain components, including memory and storage, as well as GPU and CPU availability, which affected the timing of certain of our product deliveries, as well as the pricing of these items. Further, while many of these macroeconomic factors could have a long-term impact, others may have a short-term impact which could lead to our financial results not being comparable on a period-to-period basis. Within our supply chain, we continuously manage product availability and costs with our vendors. Financial Highlights The following is a summary of our financial highlights for fiscal years 2026 and 2025 (in thousands, except per share amounts): Years Ended June 30, 2026 2025 Net sales $ 39,063,072 $ 21,972,042 Gross profit $ 4,227,251 $ 2,429,922 Total operating expenses $ 1,456,765 $ 1,176,928 Income from operations $ 2,770,486 $ 1,252,994 Net income $ 2,230,453 $ 1,048,854 Net income per common share - diluted $ 3.26 $ 1.68 &#8226; Net sales increased by 77.8% in fiscal year 2026, as compared to fiscal year 2025, primarily driven by fulfillment and shipment of orders to support our customers' data center deployment, including large design wins from a few customers. The strong year-on-year growth was driven by our product mix, customer diversification, growth in enterprise and channel revenues and an increase in our average selling prices. &#8226; Gross margin decreased to 10.8% in fiscal year 2026, from 11.1% in fiscal year 2025, primarily due to our strategy to offer competitive pricing to gain market share, change in product and customer mix, and higher manufacturing related expenses. &#8226; Operating expenses increased by 23.8% in fiscal year 2026, as compared to fiscal year 2025, primarily due to higher headcount and increases in salary and stock-based compensation. &#8226; Net income increased to $2,230.5 million in fiscal year 2026, as compared to $1,048.9 million in fiscal year 2025, as the increase in net sales was greater than the increase in operating costs, and was also sufficient to offset the decline in gross margin percentage. Critical Accounting Estimates Our discussion and analysis of our financial condition and results of operations are based upon our consolidated financial statements, which are prepared in accordance with generally accepted accounting principles in the United States (\"U.S. GAAP\"). The preparation of these consolidated financial statements requires us to make estimates and assumptions that affect the reported amounts of assets, liabilities, revenue, costs and expenses, and related disclosures. On an ongoing basis, we regularly evaluate our accounting estimates based on historical experience and on various other assumptions that we believe are reasonable under the circumstances. The actual impact on our financial performance could differ from these estimates under different assumptions or conditions. An accounting estimate is considered critical if both (i) the nature of the estimates or assumptions is material due to the levels of subjectivity and judgment involved, and (ii) the impact within a reasonable range of outcomes of the estimates and assumptions is material to our consolidated financial statements. Critical accounting estimates in the areas of revenue recognition, inventories, and income taxes, when applicable, have the greatest potential impact on our consolidated financial statements. Therefore, we consider these to be our critical accounting estimates. SMCI | 2026 Form 10-K | 41 Table of Contents For further information on all of our significant accounting policies, see Note 1. &#8220;Organization and Summary of Significant Accounting Policies&#8221; in the notes to the consolidated financial statements in this Annual Report. Revenue Recognition We generate revenues from the sale of server and storage systems, subsystems, accessories and services. We apply judgment in determining the transaction price as we may be required to estimate variable consideration when determining the amount of revenue to recognize. We include estimated variable consideration in the transaction price only to the extent it is probable that a significant reversal of cumulative revenue recognized will not occur when the uncertainty associated with the variable consideration is resolved. Estimates of variable consideration are reassessed each reporting period and recorded as an adjustment to revenue, as applicable. We allocate the transaction price for each customer contract to each performance obligation based on the relative Stand-alone Selling Price (&#8220;SSP&#8221;) for each performance obligation within each contract. We recognize the amount of transaction price allocated to each performance obligation within a customer contract as revenue at the time the related performance obligation is satisfied by transferring control of the promised good or service to a customer. Determining the relative SSP for contracts that contain multiple performance obligations requires significant judgment. We determine SSP based on the price at which the performance obligation is sold separately. If the SSP is not observable through past transactions, we apply judgment to estimate the SSP. For all performance obligations, we are able to establish the SSP by maximizing the use of observable inputs. We typically establish an SSP range for our products and services, which is reassessed on a periodic basis or when facts and circumstances change. SSP for our products and services can evolve over time due to changes in our pricing practices, internally approved pricing guidelines with respect to geographies, customer type, internal costs, and gross margin objectives for the related performance obligations which can also be influenced by intense competition, changes in demand for our products and services, economic and other factors. Revenue is recognized either over time or at a point in time, depending on when control of the underlying products or services are transferred to the customer, which may require judgment. Revenue is recognized at a point in time for products. Revenue is recognized over time for extended warranty, on-site services provided. Revenue related to system rack installation and integration services is recognized over time when services are performed and the customer receives and consumes the benefits. Inventories Inventories are stated at lower of cost, using weighted average cost method, or net realizable value. Net realizable value is the estimated selling price of our products in the ordinary course of business, less reasonably predictable costs of completion, disposal, and transportation. Inventories consist of raw materials (principally electronic components), work in process (principally products being assembled), and finished goods (principally finished products and products ready for sale). We evaluate inventory on a quarterly basis for lower of cost or net realizable value and excess and obsolescence and, as necessary, write down the valuation of inventories. We charge cost of sales for inventory provisions to write-down our inventory to the lower of cost or net realizable value or for obsolete or excess inventory, and for excess product purchase commitments. Most of our inventory provisions relate to excess quantities of products or components, based on our inventory levels and future product purchase commitments compared to assumptions about future demand and market conditions, which requires management judgment, that vary based on inventory aging. Situations that may result in excess or obsolete inventory or excess product purchase commitments include changes in business and economic conditions, changes in market conditions, sudden and significant decreases in demand for our products, including potential cancellation or deferral of customer purchase orders, inventory obsolescence because of changing technology and customer requirements, new product introductions resulting in less demand for existing products or inconsistent spikes in demand, failure to estimate customer demand properly, ordering in advance of historical lead-times, government regulations and the impact of changes in future demand, or increase in demand for competitive products, including competitive actions. Net realizable value is the estimated selling price of our products in the ordinary course of business, less reasonably predictable costs of completion, disposal, and transportation. SMCI | 2026 Form 10-K | 42 Table of Contents Our inventory and capacity purchase commitments are based on forecasts of future customer demand and consider our third-party manufacturers' lead times and constraints. Our manufacturing lead times can be and have been long, and in some cases, extended beyond twelve months for some products. We may place non-cancellable inventory orders for certain product components in advance of our historical lead times, pay premiums and provide deposits to secure future supply and capacity. We also adjust to other market factors, such as product offerings and pricing actions by our competitors, new product transitions, and macroeconomic conditions - all of which may impact demand for our products. Income Taxes We are subject to income taxes in the United States and numerous foreign jurisdictions. Significant judgment is required in determining our provision for income taxes and income tax assets and liabilities, including evaluating uncertainties in the application of accounting principles and complex tax laws. Our calculation of deferred tax assets and liabilities is based on certain estimates and judgments and involves dealing with uncertainties in the application of complex tax laws. Our estimates of deferred tax assets and liabilities may change based, in part, on added certainty or f",
+        "charRange": [
+          257143,
+          272143
+        ]
+      },
+      "keywordScan": {
+        "wildfire": [
+          {
+            "charIndex": 187195,
+            "context": "gions where we conduct business is critical, and certain of our facilities may be vulnerable to the impacts of extreme weather events. Extreme heat and wind coupled with dry conditions in Northern California may lead to power safety shut offs due to wildfire risk, which can have adverse implications for our offices and data centers, including impairing the ability of our employees to work effectively. Climate change, its impact on our supply chain and critical infrastructure worldwide and its potential to increase political instability in regions where we, our customers, partners and our vendo"
+          }
+        ],
+        "litigation": [
+          {
+            "charIndex": 71223,
+            "context": "bility to successfully compete in the markets in which we serve; the impact of current and future U.S. and foreign trade regulations, government actions and regulatory changes; the impact of tariffs on our business; the status or expected outcome of litigation and/or regulatory investigations; our capital allocation strategy, including our intention not to pay dividends on our common stock; and our cash, cash equivalents and cash generated from operations and our future liquidity requirements. In some cases, you can identify forward-looking statements by terminology including &#8220;would,&#82"
+          },
+          {
+            "charIndex": 155493,
+            "context": "or security breach or incident affecting, our systems or those of our third-party partners could damage our reputation, lead to theft or misappropriation of our intellectual property and trade secrets, result in regulatory investigations, claims or litigation, affect our relationships with our customers, require us to bear significant remediation and other costs, and ultimately harm our business, financial condition and operating results. These risks may be heightened as cyber threats evolve through the use of artificial intelligence and other advanced technologies, which could enable attacke"
+          },
+          {
+            "charIndex": 180826,
+            "context": "minatory, or otherwise not function as intended, and any of the foregoing could have a negative impact on our business, our reputation, operating results and financial condition, or we could be subject to claims (including product liability claims), litigation (including class actions) or incur liability. Our ability to mitigate these risks will depend on our continued effective training, monitoring and enforcement of appropriate policies, procedures and controls governing the use of AI technology, and compliance by our workforce. However, our policies, controls, training and monitoring may no"
+          }
+        ],
+        "class action": [
+          {
+            "charIndex": 180848,
+            "context": "not function as intended, and any of the foregoing could have a negative impact on our business, our reputation, operating results and financial condition, or we could be subject to claims (including product liability claims), litigation (including class actions) or incur liability. Our ability to mitigate these risks will depend on our continued effective training, monitoring and enforcement of appropriate policies, procedures and controls governing the use of AI technology, and compliance by our workforce. However, our policies, controls, training and monitoring may not be sufficient to pre"
+          },
+          {
+            "charIndex": 195349,
+            "context": "ions or rulings not in our favor could have a material adverse effect on our business, results of operations, and financial condition. We have been, are currently, and may in the future be subject to various lawsuits, stockholder derivative actions, class action lawsuits, individual or mass arbitration proceedings, and other types of legal proceedings, as well as other disputes, claims, and regulatory or governmental inquiries and investigations, including with regard to contract or commercial disputes, consumer protection, privacy, data protection, intellectual property, tax, employment, and"
+          },
+          {
+            "charIndex": 529669,
+            "context": "incentive and the 15% minimum tax requirement under Pillar Two and will evaluate the impact when the outcome of our application and such guidance are known. Note 15. Commitments and Contingencies Litigation and claims On August 30, 2024, a putative class action complaint was filed against the Company, the Company's Chief Executive Officer, and the Company's Chief Financial Officer in the U.S. District Court for the Northern District of California (Averza v. Super Micro Computer, Inc., et al., No. 5:24-cv-06147). Additional putative class action complaints were filed in the same court on Octob"
+          }
+        ],
+        "guidance": [
+          {
+            "charIndex": 109884,
+            "context": "n of our advanced computing products (the &#8220;AI Diffusion Rule&#8221;). In May 2025, BIS announced the rescission of the AI Diffusion Rule and stated that it would not enforce the rule's worldwide licensing and other requirements, and issued new guidance to strengthen export controls on advanced computing integrated circuits, including guidance regarding the potential diversion of such items and the application of General Prohibition 10. BIS has stated that it intends to issue replacement export control regulations in the future, but the scope and timing of those regulatory changes remain"
+          },
+          {
+            "charIndex": 109976,
+            "context": "announced the rescission of the AI Diffusion Rule and stated that it would not enforce the rule's worldwide licensing and other requirements, and issued new guidance to strengthen export controls on advanced computing integrated circuits, including guidance regarding the potential diversion of such items and the application of General Prohibition 10. BIS has stated that it intends to issue replacement export control regulations in the future, but the scope and timing of those regulatory changes remain uncertain. BIS did not change the pre-existing controls over advanced computing items, which"
+          },
+          {
+            "charIndex": 121396,
+            "context": "e in the past fluctuated and will likely fluctuate in the future, and if our operating results are below the expectations of securities analysts or investors, our stock price could decline; &#8226; If we fail to meet any publicly announced financial guidance or other expectations about our business, it could cause our stock to decline in value; &#8226; Failure to meet the evolving needs of our industry and markets may adversely impact our financial results; &#8226; Our sales are concentrated in a few large customers, and if we lose or experience a significant reduction in sales to any key cust"
+          }
+        ],
+        "outlook": [
+          {
+            "charIndex": 70785,
+            "context": "g statements regarding: our future results of operations and financial performance; our business strategy and objectives; our planned product development and innovation; our goals for manufacturing and operational expansion; market opportunities and outlook, including technological trends, such as artificial intelligence; the potential impact of the uncertain macroeconomic and global economic conditions on our financial results; our ability to successfully compete in the markets in which we serve; the impact of current and future U.S. and foreign trade regulations, government actions and regul"
+          },
+          {
+            "charIndex": 410914,
+            "context": "ginning on the date (no earlier than September 30, 2026) when we attain an investment grade corporate family rating from at least two of Moody's (Baa3 or higher), S&P (BBB- or higher), and Fitch (BBB- or higher), in each case with a stable or better outlook, and delivers an officer's certificate to the administrative agent confirming such ratings, and continuing until the occurrence of a subsequent non-investment grade trigger event. The Revolving Credit Facility matures on December 29, 2030. During any non-investment grade period, the Revolving Credit Facility is guaranteed by us and certain"
+          }
+        ],
+        "impairment": [
+          {
+            "charIndex": 184068,
+            "context": "the instruments in which we invest are non-marketable and illiquid at the time of our initial investment, and we are not always able to achieve a return. To the extent any of the companies in which we invest are not successful, we could recognize an impairment and/or lose all or part of our investment. In addition, we have also made some limited investments in public companies, and any investments we make in such companies could create volatility in our results and may generate losses up to the value of the investment. Our growth into markets outside the United States exposes us to risks inher"
+          },
+          {
+            "charIndex": 300794,
+            "context": "total net sales* — % — % — % *Represents an amount less than 0.1%. Fiscal Year 2026 Compared with Fiscal Year 2025 The period-over-period decrease of $3.7 million or 59.7% in share of loss from equity investees, net of taxes was primarily due to the impairment of the Corporate Venture investment in fiscal year 2025, which did not recur in fiscal year 2026. This was partially offset by losses of $2.5 million from our equity method investees recorded in fiscal year 2026. Refer to Note 11, &#8220;Related Party Transactions&#8221; in the notes to the consolidated financial statements in this Annua"
+          },
+          {
+            "charIndex": 301177,
+            "context": "t by losses of $2.5 million from our equity method investees recorded in fiscal year 2026. Refer to Note 11, &#8220;Related Party Transactions&#8221; in the notes to the consolidated financial statements in this Annual Report for more details on the impairment of our Corporate Venture investment. Fiscal Year 2025 Compared with Fiscal Year 2024 The period-over-period decrease of $8.0 million in share of income from equity investees, net of taxes was primarily due to reduction in profitability from reduced sales of the Corporate Venture. During the year ended June 30, 2025, we recognized an impa"
+          }
+        ],
+        "regulatory": [
+          {
+            "charIndex": 71130,
+            "context": "of the uncertain macroeconomic and global economic conditions on our financial results; our ability to successfully compete in the markets in which we serve; the impact of current and future U.S. and foreign trade regulations, government actions and regulatory changes; the impact of tariffs on our business; the status or expected outcome of litigation and/or regulatory investigations; our capital allocation strategy, including our intention not to pay dividends on our common stock; and our cash, cash equivalents and cash generated from operations and our future liquidity requirements. In some"
+          },
+          {
+            "charIndex": 71241,
+            "context": "ully compete in the markets in which we serve; the impact of current and future U.S. and foreign trade regulations, government actions and regulatory changes; the impact of tariffs on our business; the status or expected outcome of litigation and/or regulatory investigations; our capital allocation strategy, including our intention not to pay dividends on our common stock; and our cash, cash equivalents and cash generated from operations and our future liquidity requirements. In some cases, you can identify forward-looking statements by terminology including &#8220;would,&#8221; &#8220;could,&"
+          },
+          {
+            "charIndex": 105705,
+            "context": "not been material to our business, financial condition, results of operations, and competitive position, although compliance-related costs, including legal, consulting and personnel expenditures, may continue to increase as a result of the evolving regulatory landscape and matters described in &#8220;Risks Related to Regulatory, Legal, Our Stock, and Other Matters&#8221; below. We are subject to U.S. and other applicable trade control regulations that restrict with whom we may transact business, including the economic sanctions administered and enforced by the U.S. Department of the Treasury,"
+          }
+        ],
+        "settlement": [
+          {
+            "charIndex": 201163,
+            "context": "nes, or other penalties or sanctions, require us to change our policies or practices, result in increased operating costs, divert management's attention, harm our reputation, and require us to incur significant legal fees, other litigation costs and settlement costs, as well as other expenses. In addition, our insurance may not be adequate to protect us from all material expenses related to pending and future claims. Any of these factors could materially and adversely affect our business, financial condition, and results of operations. We are subject to complex laws, rules, regulations, and po"
+          },
+          {
+            "charIndex": 307142,
+            "context": "redit and term loans of $3,948.3 million, as well as proceeds received from our equity offerings completed during the fourth quarter of fiscal 2026 of $5,638.6 million. These proceeds were partially offset by payment for withholding taxes related to settlement of equity awards of $129.9 million. The increase in cash provided by financing activities during fiscal 2026, as compared to fiscal 2025, was mostly due to this increase in net proceeds from lines of credit and term loans, as well as the proceeds received from our equity offerings completed during the fourth quarter of fiscal 2026. Mater"
+          },
+          {
+            "charIndex": 327043,
+            "context": "38,352 $ 639 $ 1,433,014 $ 165 $ 1,972,170 Exercise of stock options — — 8,725,220 29,453 — — — 29,453 Release of shares of common stock upon vesting of restricted stock units — — 10,340,470 — — — — — Shares withheld for withholding taxes related to settlement of equity awards — — ( 3,142,910 ) ( 174,354 ) — — — ( 174,354 ) Issuances of common stock in public offerings, net of issuance costs — — 43,151,050 2,313,983 — — — 2,313,983 Purchase of capped calls, net of tax — — — ( 108,121 ) — — — ( 108,121 ) Stock-based compensation — — — 231,507 — — — 231,507 Other comprehensive income — — — — 67"
+          }
+        ],
+        "liability": [
+          {
+            "charIndex": 75910,
+            "context": "mization by providing a broad array of server models and configurations from which they can choose the best solutions to meet their computing needs. Our server and storage systems, sub-systems, and accessories are architecturally designed for high reliability, quality, configurability, and scalability. SMCI | 2026 Form 10-K | 1 Table of Contents Our in-house design competencies, design control over many of the sub-systems required within our server and storage systems, and our Server Building Block Solutions &#174; (an innovative, modular and open architecture) enable us to rapidly develop, bu"
+          },
+          {
+            "charIndex": 103003,
+            "context": "8226; first to market with new emerging technologies, offered at a competitive price; &#8226; broad product portfolio providing customers more options to optimize for their workload and environment; &#8226; high product performance, efficiency and reliability; &#8226; early identification of emerging opportunities; &#8226; cost-effective design and manufacturing; &#8226; sufficient manufacturing capacity necessary to support market demand; &#8226; energy efficient (Green Computing) product designs that reduce environmental impact, overall power consumption, and costs; and &#8226; localized and"
+          },
+          {
+            "charIndex": 133378,
+            "context": "business models including software, services, and cloud solutions, as well as software, or infrastructure; &#8226; Expand the ecosystem for our products and technologies; &#8226; Meet evolving and prevailing customer and industry safety, security, reliability expectations, and compliance standards; &#8226; Manage product and software lifecycles to maintain customer and end-user satisfaction; &#8226; Develop, acquire, maintain, and secure access to the internal and external infrastructure needed to scale our business, including sufficient energy for powering data centers using our products, acq"
+          }
+        ]
+      }
+    },
+    "8-K": {
+      "windowDays": 180,
+      "since": "2026-07-03",
+      "downloaded": [
+        {
+          "form": "8-K",
+          "filingDate": "2026-11-03",
+          "reportDate": "2026-11-03",
+          "accessionNumber": "0001375365-26-000026",
+          "items": [
+            "2.02",
+            "8.01",
+            "9.01"
+          ],
+          "majorItems": [
+            "2.02 Earnings results",
+            "8.01 Other important event"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000026/smci-20261103.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000026/0001375365-26-000026-index.htm",
+          "textLength": 2341,
+          "truncated": false,
+          "text": "Item 2.02 Results of Operations and Financial Condition On November 3, 2026, Super Micro Computer, Inc. (the &#8220;Company&#8221;) issued a press release (the &#8220;Press Release&#8221;) announcing unaudited financial results for the quarter ended September 30, 2026. A copy of the Press Release is attached as Exhibit 99.1 to this report and is incorporated herein by reference. The information in, and the exhibit furnished pursuant to, Item 2.02 of this report, including Exhibit 99.1, are being furnished and shall not be deemed &#8220;filed&#8221; for the purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the &#8220;Exchange Act&#8221;), and are not to be incorporated by reference into any filing under the Securities Act of 1933, as amended, or the Exchange Act, regardless of any general incorporation language contained in such filing, unless otherwise expressly stated in such filing. Item 8.01 Other Events On November 3, 2026, the Company announced that its Board of Directors has declared a cash dividend on the Company's 7.00% Series A Mandatory Convertible Preferred Stock (the &#8220;Mandatory Convertible Preferred Stock&#8221;). The Board of Directors declared the cash dividend of $17.50 per share of Mandatory Convertible Preferred Stock, which is equivalent to $0.875 per depositary share. Each depositary share represents a 1/20th fractional interest in a share of Mandatory Convertible Preferred Stock and is listed on the Nasdaq Global Select Market under the symbol &#8220;SMCIP.&#8221; The dividend is payable on December 1, 2026 to holders of record of the depositary shares as of the close of business on November 15, 2026. Item 9.01 Financial Statements and Exhibits (d) Exhibits Exhibit Number Description 99.1 Press Release entitled &#8220;Supermicro Announces First Quarter of Fiscal Year 2027 Financial Results&#8221; dated November 3, 2026 104 The cover page from this Current Report on Form 8-K, formatted in Inline XBRL. SIGNATURE Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. SUPER MICRO COMPUTER, INC. Date: November 3, 2026 By: /s/ Charles Liang President, Chief Executive Officer and Chairman of the Board (Principal Executive Officer)",
+          "exhibits": [
+            {
+              "type": "EX-99.1",
+              "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000026/exhibit991_20260930.htm",
+              "textLength": 22158,
+              "truncated": true,
+              "text": "EX-99.1\n2\nexhibit991_20260930.htm\nEX-99.1\n\n\n\n\nDocument Exhibit 99.1 Supermicro Announces First Quarter of Fiscal Year 2027 Financial Results SAN JOSE, Calif. -- November 3, 2026 -- (BUSINESS WIRE) -- Super Micro Computer, Inc. (NASDAQ&#58; SMCI) (&#8220;Supermicro&#8221; or the &#8220;Company&#8221;), an AI, Enterprise, Storage, and 5G&#47;Edge IT Total Solution Provider, featuring Data Center Building Block Solutions&#174; (DCBBS), today announced unaudited financial results for its first quarter ended September 30, 2026. First Quarter Fiscal Year 2027 Highlights &#8226; Net sales of $19.9 billion versus $11.1 billion in Q4'26 and $5.0 billion in Q1'26. &#8226; Gross margin of 12.7% versus 17.5% in Q4'26 and 9.3% in Q1'26. &#8226; Net income of $1,594 million versus $1,178 million in Q4'26 and $168 million in Q1'26. &#8226; Diluted net income per common share of $1.75 versus $1.62 in Q4'26 and $0.26 in Q1'26. &#8226; Non-GAAP gross margin of 12.8% versus 9.5% in Q1'26. &#8226; Non-GAAP diluted net income per common share of $1.81 versus $0.35 in Q1'26. &#8226; Cash flow used in operations for Q1'27 of $434 million and capital expenditures and investments of $47 million. &#8220;Supermicro's transformation into a Total AI and IT Datacenter Solution provider continues to accelerate, delivering record revenue of $19.9 billion for the first quarter fiscal 2027,&#8221; said Charles Liang, Founder, President, and CEO of Supermicro. &#8220;DCBBS is driving significant value for our customers—from gigawatt-scale datacenters down to single-container PODs—which, including our expanding software, proactive service, and networking solutions, is enhancing profitability and long-term shareholder value. Through key enterprise partnerships and expanding global production capacity, we are making AI infrastructure faster to deploy, superior up-time, and more cost-effective for our customer base.&#8221; The Non-GAAP gross margin for the first quarter of fiscal year 2027 was 12.8% with adjustments for stock-based compensation expense of $8 million. The Non-GAAP diluted net income per common share for the first quarter of fiscal year 2027 was $1.81. As of September 30, 2026, total cash and cash equivalents was $6.9 billion and total bank debt and convertible notes were $8.6 billion. Business Outlook The Company expects net sales in the range of $19.5 billion and $21.5 billion for the second quarter of fiscal year 2027 ending December 31, 2026, GAAP net income per diluted share of $1.59 to $1.83 and non-GAAP net income per diluted share of $1.66 to $1.90. The Company's projections for GAAP and non-GAAP net income per diluted share assume a tax rate of approximately 21.2% and 21.1%, respectively, and a fully diluted share count of 753 million shares for GAAP and fully diluted share count of 769 million shares for non-GAAP. The outlook for the second quarter of fiscal year 2027 GAAP net income per diluted share includes approximately $89 million in expected stock-based compensation expense, net of related tax effects of $22 million that are excluded from non-GAAP net income per diluted share. For fiscal year 2027, the Company expects net sales in the range of $72.0 billion to $82.0 billion. Conference Call and Webcast Information Supermicro will present a live audio webcast of our conference call to review its first quarter 2027 financial results on Tuesday, November 3, 2026, at 5&#58;00 p.m. ET &#47; 2&#58;00 p.m. PT. The webcast will be available at https&#58;&#47;&#47;ir.supermicro.com . A replay of the webcast will be available shortly after the call at the same website and will remain accessible for one year. Forward Looking Statements and Other Disclosures Statements contained in this press release that are not historical fact may be forward looking statements within the meaning of Section 27A of the Securities Act of 1933 and Section 21E of the Securities Exchange Act of 1934. These forward-looking statements can be identified by the use of forward-looking terminology such as &#8220;anticipate,&#8221; &#8220;believe,&#8221; &#8220;continue,&#8221; &#8220;could,&#8221; &#8220;estimate,&#8221; &#8220;expect,&#8221; &#8220;may,&#8221; &#8220;plan,&#8221; &#8220;seek,&#8221; &#8220;should,&#8221; &#8220;will,&#8221; &#8220;would&#8221; &#8220;optimistic&#8221; or similar expressions and the negatives of those terms. Such forward looking statements may include statements regarding, among other things, guidance for the second quarter of fiscal year 2027. Such forward looking statements do not constitute guarantees of future performance and are subject to a variety of risks and uncertainties that could cause our actual results to differ materially from those anticipated, including&#58; (i) our quarterly operating results may fluctuate, (ii) as we increasingly target larger customers and larger sales opportunities, our customer base may become more concentrated, our cost of sales may increase, our margins may be lower and our sales may become less predictable for a variety of reasons, many of which are not in our control, (iii) the average sales prices for our server solutions could decline if customers do not continue to purchase our latest generation products or additional components, and (iv) adverse economic conditions could affect our business, including, but not limited to, increased tariffs. Certain prior period amounts have been reclassified to conform to the current period presentation. Additional factors that could cause actual results to differ materially from those projected or suggested in any forward-looking statements are detailed in our filings with the Securities and Exchange Commission, including those factors discussed under the caption &#8220;Risk Factors&#8221; in such filings, particularly in our Annual Report on Form 10-K for our fiscal year ended June 30, 2026. Financial Information Is Preliminary and May Be Subject to Change The unaudited financial information presented in this press release is preliminary. The final financial results reported for this period may also differ from the results reported in this release. The financial results presented reflect the Company's preliminary estimated unaudited financial results, based upon information available to the Company as of the date of this press release. The Company has provided preliminary estimates of financial results primarily because its financial closing procedures for the quarter ended September 30, 2026 are not yet complete. The data are not a comprehensive statement of the Company's results for such periods, and the actual results may differ materially from these preliminary estimated data. The Company's actual results remain subject to the completion of management's and its audit committee's review and other financial closing processes as well as the completion and preparation of its financial data for such periods. The Company's independent registered public accounting firm has not audited, reviewed, compiled or performed any procedures with respect to such preliminary data. During the course of the preparation of the Company's financial statements and related notes and the completion of the review for such periods, additional adjustments to the preliminary estimated financial information presented here may be identified, and its final results for these periods may vary from these preliminary estimates. This preliminary estimated data should not be considered a substitute for the financial statements to be prepared in accordance with accounting principles generally accepted in the United States and to be filed with the Securities and Exchange Commission once available. About Super Micro Computer, Inc. Supermicro (NASDAQ&#58; SMCI) is a global leader in Application-Optimized Total IT Solutions. Founded and operating in San Jose, California, Supermicro is committed to delivering first-to-market innovation for Enterprise, Cloud, AI, and 5G&#47;Edge IT Infrastructure. We are a Total IT Solutions provider with server, AI, storage, IoT, switch systems, software, and support services. Supermicro's motherboard, power, and chassis design expertise further enables our development and production, enabling next-generation innovation from cloud to edge for our global customers. Our products are designed and manufactured in-house (in the US, Taiwan, Malaysia, and the Netherlands), leveraging global operations for scale and efficiency and optimized to improve TCO and reduce environmental impact (Green Computing). The award-winning portfolio of Server Building Block Solutions&#174; allows customers to optimize for their exact workload and application by selecting from a broad family of systems built from our flexible and reusable building blocks that support a comprehensive set of form factors, processors, memory, GPUs, storage, networking, power, and cooling solutions (air-conditioned, free air cooling, or liquid cooling). Supermicro, Server Building Block Solutions, and We Keep IT Green are trademarks and&#47;or registered trademarks of Super Micro Computer, Inc. All other brands, names, and trademarks are the property of their respective owners. Investor Relations Contact&#58; email&#58; ir&#64;supermicro.com Source&#58; Super Micro Computer, Inc. SUPER MICRO COMPUTER, INC. CONDENSED CONSOLIDATED BALANCE SHEETS (in thousands) (unaudited) September 30, June 30, 2026 2026 ASSETS Current assets&#58; Cash and cash equivalents $ 6,897,497 $ 7,521,474 Accounts receivable, net of allowance for credit losses 9,685,158 6,125,414 Inventories 15,053,640 12,895,949 Prepaid expenses and other current assets 1,778,608 1,183,415 Total current assets 33,414,903 27,726,252 Property, plant, and equipment, net 660,657 625,553 Deferred income taxes, net 704,476 697,441 Other assets 947,091 896,221 Total assets $ 35,727,127 $ 29,945,467 LIABILITIES AND STOCKHOLDERS' EQUITY Current liabilities&#58; Accounts payable $ 2,727,379 $ 2,247,003 Accrued liabilities 1,545,485 1,032,716 Income taxes payable 485,697 262,608 Lines of credit and term loans, current 1,962,690 2,039,774 Deferred revenue 4,329,345 1,578,005 Total current liabilities 11,050,596 7,160,106 Deferred revenue, non-current 1,336,365 1,034,027 Lines of credit and term loans, non-current 2,014,381 2,016,374 Convertible notes 4,668,946 4,664,139 Other long-term liabilities 588,045 591,205 Total liabilities 19,658,333 15,465,851 Stockholders' equity&#58; Preferred stock and additional paid-in capital 4,226,258 4,226,258 Common stock and additional paid-in capital 4,671,664 4,600,893 Accumulated other comprehensive income 397 397 Retained earnings 7,170,313 5,651,904 Total Super Micro Computer, Inc. stockholders' equity 16,068,632 14,479,452 Non-controlling interest 162 164 Total stockholders' equity 16,068,794 14,479,616 Total liabilities and stockholders' equity $ 35,727,127 $ 29,945,467 SUPER MICRO COMPUTER, INC. CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS (in thousands, except per share amounts) (unaudited) Three Months Ended September 30, 2026 2025 Net sales $ 19,945,832 $ 5,017,790 Cost of sales 17,404,789 4,550,417 Gross profit 2,541,043 467,373 Operating expenses&#58; Research and development 227,279 173,314 Sales and marketing 132,527 47,928 General and administrative 116,744 63,875 Total operating expenses 476,550 285,117 Income from operations 2,064,493 182,256 Other expense, net (5,467) (129) Interest income 54,188 51,356 Interest expense (82,539) (24,931) Income before income tax provision 2,030,675 208,552 Income tax provision (435,491) (40,161) Share of loss from equity investee, net of taxes (979) (106) Net income $ 1,594,205 $ 168,285 Net income per common share&#58; Basic $ 1.92 $ 0.28 Diluted $ 1.75 $ 0.26 Weighted-average shares used in the calculation of net income per common share&#58; Basic 658,128 595,624 Diluted 749,351 663,235 Stock-based compensation is included in the following cost and expense categories by period (in thousands)&#58; Three Months Ended September 30, 2026 2025 Cost of sales $ 8,096 $ 7,075 Research and development 67,227 57,433 Sales and marketing 9,448 11,100 General and administrative 15,452 13,531 Stock-based compensation expense, before taxes $ 100,223 $ 89,139 SUPER MICRO COMPUTER, INC. CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS (in thousands) (unaudited) Three Months Ended September 30, 2026 2025 OPERATING ACTIVITIES&#58; Net income $ 1,594,205 $ 168,285 Reconciliation of net income to net cash used in operating activities&#58; Depreciation and amortization 15,040 12,341 Amortization of right-of-use (&#8220;ROU&#8221;) assets 13,791 8,266 Amortization of debt discount and issuance costs 8,789 4,743 Inventory valuation adjustment write-down 14,241 36,199 Stock-based compensation expense 100,223 89,139 Impairment loss — 12,000 Share of loss from equity investee 979 106 Unrealized foreign currency exchange loss (gain) 2,121 (1,017) Deferred income taxes, net (6,881) (12,201) Other non-cash expense (income), net 5,533 (7,539) Changes in operating assets and liabilities&#58; Accounts receivable, net (3,559,839) (321,244) Inventories (2,477,392) (1,087,010) Prepaid expenses and other assets (349,754) 134,087 Accounts payable 473,879 901 Accrued liabilities 445,557 (259,350) Income taxes payable 222,971 4,978 Deferred revenue 3,053,678 296,622 Other long-term liabilities 8,838 3,171 Net cash used in operating activities (434,021) (917,523) INVESTING ACTIVITIES&#58; Purchases of property, plant, and equipment (41,588) (32,270) Investment in equity securities (5,000) — Net cash used in investing activities (46,588) (32,270) FINANCING ACTIVITIES&#58; Proceeds from lines of credit and term loans 162,236 28,588 Repayment of lines of credit and term loans (244,168) (11,540) Proceeds from exercise of stock options 3,109 7,922 Payment for withholding taxes related to settlement of equity awards (32,561) (43,642) Proceeds related to Receivables Purchase Agreement, net 43,376 — Payments of equity issuance costs (3,546) — Dividends declared and paid on preferred stock (63,729) — Other (9) 7 Net cash used in financing activities (135,292) (18,665) Effect of exchange rate fluctuations on cash (15) (4,588) Net decrease in cash, cash equivalents, and restricted cash (615,916) (973,046) Cash, cash equivalents, and restricted cash at the beginning of period 7,631,536 5,172,301 Cash, cash equivalents, and restricted cash at the end of period $ 7,015,620 $ 4,199,255 SUPER MICRO COMPUTER, INC. CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS (in thousands) (unaudited) Three Months Ended September 30, 2026 2025 Supplemental disclosure of cash flow information&#58; Cash paid for interest $ 110,394 $ 39,244 Cash paid for income taxes, net of refunds $ 208,392 $ 38,502 Non-cash investing and financing activities&#58; Unpaid property, plant, and equipment purchases $ 29,636 $ 11,127 ROU assets obtained in exchange for operating lease commitments $ 1,977 $ 90,542 Series A Mandatory Convertible Preferred Stock accrued dividends $ 25,155 $ — Transfer of inventory to property, plant, and equipment, net $ — $ 1,184 SUPER MICRO COMPUTER, INC. RECONCILIATION OF GAAP TO NON-GAAP FINANCIAL MEASURES (in thousands, except per share amounts) (unaudited) Use of Non-GAAP Financial Measures To supplement its consolidated financial results presented in accordance with United States Generally Accepted Accounting Principles (&#8220;GAAP&#8221;), the Company uses non-GAAP measures that are adjusted for certain items from the most directly comparable GAAP measures. The specific non-GAAP measures presented below are&#58; gross profit, gross margin&#59; operating expenses&#59; net income&#59; net income per common share&#59; diluted net income&#59; diluted net income per common share, adjusted earnings before interest, taxes, depreciation, and amortization, (&#8220;Adjusted EBITDA&#8221;)&#59; and effective tax rate. Management believes these non-GAAP measures provide useful information to investors by offering a consistent basis for comparing the Company's performance across periods, excluding items that are not reflective of our core operating results. These non-GAAP measures are not prepared in accordance with GAAP or intended to be a replacement for GAAP financial data&#59; and therefore, should be reviewed together with the GAAP measures and are not intended to serve as a substitute for results under GAAP, and may be different from non-GAAP measures used by other companies. We exclude the following adjustments from our non-GAAP financial measures&#58; Non-GAAP Adjustments &#8226; Stock-based compensation&#58; Stock-based compensation relates primarily to our equity incentive awards. Stock-based compensation is a non-cash expense that is dependent on market forces that are difficult to predict. We believe that this adjustment for stock-based compensation provides investors with a basis to measure the company's core performance, including compared with the performance of other companies, without the period-to-period variability created by stock-based compensation. &#8226; Adjusted EBITDA adjustments&#58; When calculating Adjusted EBITDA, in addition to the adjustments described above, we exclude the impact of Interest expense, Income tax (provision) benefit, and Depreciation and amortization during the period. Pursuant to the requirements of SEC Regulation G, please see the tables below for the reconciliations of GAAP to Non-GAAP measures. These should be read together with the preceding financial statements prepared in accordance with GAAP. SUPER MICRO COMPUTER, INC. RECONCILIATION OF GAAP TO NON-GAAP FINANCIAL MEASURES (in thousands, except per share amounts) (unaudited) Reconciliation of GAAP Net Income to Adjusted EBITDA&#58; Three Months Ended September 30, 2026 September 30, 2025 GAAP net income $ 1,594,205 $ 168,285 Interest expense 82,539 24,931 Income tax provision 435,491 40,161 Depreciation and amortization 15,040 12,341 Stock-based compensation 100,223 89,139 Adjusted EBITDA $ 2,227,498 $ 334,857 Adjusted EBITDA % of net sales 11.2 % 6.7 % Reconciliation of GAAP to Non-GAAP Gross Margin&#58; Three Months Ended September 30, 2026 September 30, 2025 GAAP gross profit $ 2,541,043 $ 467,373 Stock-based compensation 8,096 7,075 Non-GAAP gross profit $ 2,549,139 $ 474,448 GAAP gross margin (%) 12.7 % 9.3 % Stock-based compensation (%) 0.1 % 0.2 % Non-GAAP gross margin (%) 12.8 % 9.5 % Reconciliation of GAAP to Non-GAAP Operating Expenses&#58; Three Months Ended September 30, 2026 September 30, 2025 GAAP operating expenses $ 476,550 $ 285,117 Adjustments to operating expenses GAAP R&#38;D operating expenses 227,279 173,314 Stock-based compensation (67,227) (57,433) Non-GAAP R&#38;D operating expenses 160,052 115,881 GAAP S&#38;M operating expenses 132,527 47,928 Stock-based compensation (9,448) (11,100) Non-GAAP S&#38;M operating expenses 123,079 36,828 GAAP G&#38;A operating expenses 116,744 63,875 Stock-based compensation (15,452) (13,531) Non-GAAP G&#38;A operating expenses 101,292 50,344 Non-GAAP operating expenses $ 384,423 $ 203,053 SUPER MICRO COMPUTER, INC. RECONCILIATION OF GAAP TO NON-GAAP FINANCIAL MEASURES (in thousands, except per share amounts) (unaudited) Reconciliation of GAAP to Non-GAAP Net Income&#58; Three Months Ended September 30, 2026 September 30, 2025 GAAP net income - basic $ 1,594,205 $ 168,285 Preferred stock dividends (75,796) — Earnings allocated to participating securities - GAAP (251,561) — GAAP net income attributable to common stockholders - basic 1,266,848 168,285 Adjustments related to stock-based compensation&#58; Cost of sales 8,096 7,075 Operating expenses 92,127 82,064 Total adjustments to GAAP income from operations 100,223 89,139 Income tax effect of non-GAAP adjustments (20,048) (19,201) Adjustments to earnings allocated to participating securities&#58; Earnings allocated to participating securities GAAP 251,561 — Earnings allocated to participating securities - Non-GAAP (26"
+            }
+          ],
+          "problems": []
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-10-20",
+          "reportDate": "2026-10-20",
+          "accessionNumber": "0001375365-26-000025",
+          "items": [
+            "2.02",
+            "9.01"
+          ],
+          "majorItems": [
+            "2.02 Earnings results"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000025/smci-20261020.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000025/0001375365-26-000025-index.htm",
+          "textLength": 1573,
+          "truncated": false,
+          "text": "Item 2.02 Results of Operations and Financial Condition On October 20, 2026, Super Micro Computer, Inc. (the &#8220;Company&#8221;) issued a press release (the &#8220;Press Release&#8221;) providing a preliminary business update for the quarter ended September 30, 2026. A copy of the Press Release is attached as Exhibit 99.1 to this report and is incorporated herein by reference. The information in, and the exhibit furnished pursuant to, Item 2.02 of this report, including Exhibit 99.1, are being furnished and shall not be deemed &#8220;filed&#8221; for the purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the &#8220;Exchange Act&#8221;), and are not to be incorporated by reference into any filing under the Securities Act of 1933, as amended, or the Exchange Act, regardless of any general incorporation language contained in such filing, unless otherwise expressly stated in such filing. Item 9.01 Financial Statements and Exhibits (d) Exhibits Exhibit Number Description 99.1 Press Release entitled &#8220;Supermicro Provides First Quarter of Fiscal Year 2027 Preliminary Business Update&#8221; dated October 20, 2026 104 Cover Page Interactive Data File (embedded within the Inline XBRL document) SIGNATURE Pursuant to the requirements of the Securities Exchange Act of 1934, as amended, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. SUPER MICRO COMPUTER, INC. Date: October 20, 2026 By: /s/ Charles Liang President, Chief Executive Officer and Chairman of the Board",
+          "exhibits": [
+            {
+              "type": "EX-99.1",
+              "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000025/smcifirstquarterfy2027busi.htm",
+              "textLength": 6440,
+              "truncated": false,
+              "text": "EX-99.1\n2\nsmcifirstquarterfy2027busi.htm\nEX-99.1\n\n\n\n\nDocument Supermicro Provides First Quarter of Fiscal Year 2027 Preliminary Business Update SAN JOSE, Calif. &#8211; October 20, 2026 &#8211; (BUSINESS WIRE) &#8211; Super Micro Computer, Inc. (NASDAQ&#58; SMCI) (&#8220;Supermicro&#8221; or the &#8220;Company&#8221;), an AI, Enterprise, Storage, and 5G&#47;Edge IT Total Solution Provider, featuring Data Center Building Block Solutions&#174; (DCBBS), today is providing a preliminary business update for the first quarter of fiscal year 2027 (Q1'27), ended September 30, 2026, and schedules earnings call for November 3rd at 5pm EST . &#8226; Revenues for the first quarter of fiscal year 2027 are estimated to be in the range of $18.5 billion to $19.5 billion versus guidance of $14.5 billion to $15.5 billion, primarily due to increased demand for AI platforms. &#8226; Gross margins are estimated to be in the range of 12.0% to 12.5%, versus guidance of 10.4% to 10.8%, primarily due to customer and product mix. This unaudited financial information is based on preliminary results and management's estimates and is inherently uncertain and subject to revision in connection with the Company's financial closing procedures and finalization of the Company's financial statements for its first quarter of fiscal year 2027. Actual results for the first quarter of fiscal year 2027 may differ materially from these preliminary unaudited financial results. Conference Call and Webcast Information Supermicro will present a live audio webcast of our conference call to review its first quarter fiscal 2027 financial results on Tuesday, November 3, 2026, at 5&#58;00 p.m. ET &#47; 2&#58;00 p.m. PT. The webcast will be available at https&#58;&#47;&#47;ir.supermicro.com . A replay of the webcast will be available shortly after the call at the same website and will remain accessible for one year. Forward Looking Statements and Other Disclosures Statements contained in this press release that are not historical fact may be forward looking statements within the meaning of Section 27A of the Securities Act of 1933 and Section 21E of the Securities Exchange Act of 1934. These forward-looking statements can be identified by the use of forward-looking terminology such as &#8220;anticipate,&#8221; &#8220;believe,&#8221; &#8220;continue,&#8221; &#8220;could,&#8221; &#8220;estimate,&#8221; &#8220;expect,&#8221; &#8220;may,&#8221; &#34;plan,&#8221; &#8220;seek,&#8221; &#8220;should,&#8221; &#8220;will,&#8221; &#8220;would&#8221; &#8220;optimistic&#8221; or similar expressions and the negatives of those terms. Such forward looking statements may include statements regarding, among other things, updated guidance for the first quarter of fiscal year 2027 and statements regarding demand, new orders and backlog levels. Such forward looking statements do not constitute guarantees of future performance and are subject to a variety of risks and uncertainties that could cause our actual results to differ materially from those anticipated, including&#58; (i) our quarterly operating results may fluctuate, (ii) as we increasingly target larger customers and larger sales opportunities, our customer base may become more concentrated, our cost of sales may increase, our margins may be lower and our sales may become less predictable for a variety of reasons, many of which are not in our control, (iii) the average sales prices for our server solutions could decline if customers do not continue to purchase our latest generation products or additional components, and (iv) adverse economic conditions could affect our business, including, but not limited to, increased tariffs. Additional factors that could cause actual results to differ materially from those projected or suggested in any forward-looking statements are detailed in our filings with the Securities and Exchange Commission, including those factors discussed under the caption &#34;Risk Factors&#34; in such filings, particularly in our Annual Report on Form 10-K for our fiscal year ended June 30, 2026. Furthermore, the Company's independent registered public accounting firm has not audited, reviewed, compiled or performed any procedures with respect to the preliminary revenues and gross margins included herein. During the preparation of the Company's financial statements and related notes and the completion of the review for such periods, additional adjustments to the preliminary estimates presented here may be identified, and its final results for these periods may vary from these preliminary estimates. These preliminary estimates should not be considered a substitute for the financial statements to be prepared in accordance with accounting principles generally accepted in the United States and to be filed with the Securities and Exchange Commission once available. About Super Micro Computer, Inc. Supermicro (NASDAQ&#58; SMCI) is a global leader in Application-Optimized Total IT Solutions. Founded and operating in San Jose, California, Supermicro is committed to delivering first-to-market innovation for Enterprise, Cloud, AI, and 5G&#47;Edge IT Infrastructure. We are a Total IT Solutions provider with server, AI, storage, IoT, switch systems, software, and support services. Supermicro's motherboard, power, and chassis design expertise further enables our development and production, enabling next-generation innovation from cloud to edge for our global customers. Our products are designed and manufactured in-house (in the US, Taiwan, and the Netherlands), leveraging global operations for scale and efficiency and optimized to improve TCO and reduce environmental impact (Green Computing). The award-winning portfolio of Server Building Block Solutions&#174; allows customers to optimize for their exact workload and application by selecting from a broad family of systems built from our flexible and reusable building blocks that support a comprehensive set of form factors, processors, memory, GPUs, storage, networking, power, and cooling solutions (air-conditioned, free air cooling or liquid cooling). Supermicro, Server Building Block Solutions, and We Keep IT Green are trademarks and&#47;or registered trademarks of Super Micro Computer, Inc. All other brands, names, and trademarks are the property of their respective owners. Investor Relations Contact&#58; email&#58; ir&#64;supermicro.com Source&#58; Super Micro Computer, Inc."
+            }
+          ],
+          "problems": []
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-10-15",
+          "reportDate": "2026-10-14",
+          "accessionNumber": "0001375365-26-000024",
+          "items": [
+            "5.02",
+            "9.01"
+          ],
+          "majorItems": [
+            "5.02 Executive or director change"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000024/smci-20261014.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000024/0001375365-26-000024-index.htm",
+          "textLength": 3146,
+          "truncated": false,
+          "text": "Item 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers Chief Financial Officer Transition On October 14, 2026, the Board of Directors of Super Micro Computer, Inc. (the &#8220;Company&#8221;) appointed Mark Long as Chief Financial Officer of the Company, effective immediately, at which time David Weigand ceased serving in that role. Mr. Long, age 59, has served since 2019 as a principal of Prime Impact Capital, LLC, an early-stage investment and advisory firm. From 2020 to 2023, he also served as Co-Chief Executive Officer and Chief Financial Officer of Prime Impact Acquisition I, a publicly listed special purpose acquisition company focused on technology sector opportunities. Previously, Mr. Long served as Chief Financial Officer of Western Digital Corporation, a publicly listed data storage company, from 2016 to 2019, and as its Chief Strategy Officer from 2015 to 2019. Mr. Long holds a Juris Doctor and a Master of Business Administration from the University of Michigan. There are no arrangements or understandings between Mr. Long and any other person pursuant to which he was selected as Chief Financial Officer, no family relationships between Mr. Long and any director or executive officer of the Company, and no transactions involving Mr. Long requiring disclosure under Item 404(a) of Regulation S-K. Employment Arrangement In connection with his appointment, the Company entered into an employment offer letter with Mr. Long, which provides for an annual base salary of $725,000 and a sign-on bonus of $500,000, subject to prorated repayment if he leaves the Company before completing two years of employment. Mr. Long will receive a guaranteed annual cash bonus of $500,000, payable monthly or quarterly, and will be eligible for an additional annual performance-based cash bonus ranging from $225,000 to $725,000, with the applicable terms to be determined. He will also be eligible for an annual special bonus in the form of restricted stock units based on Company performance and individual achievement. Mr. Long is expected to receive, subject to approval of the Compensation Committee of the Board, an initial award of 120,000 restricted stock units and an option to purchase 150,000 shares of the Company's common stock, each vesting over a four-year period, subject to continued employment and the terms of the applicable equity plan and award agreements. Mr. Long's employment is at will, and he will be eligible to participate in the benefit programs generally available to the Company's full-time employees. Item 9.01 Financial Statements and Exhibits (d) Exhibits Exhibit Number Description 104 Cover Page Interactive Data File (embedded within the Inline XBRL document) SIGNATURE Pursuant to the requirements of the Securities Exchange Act of 1934, as amended, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. SUPER MICRO COMPUTER, INC. Date: October 15, 2026 By: /s/ Charles Liang President, Chief Executive Officer and Chairman of the Board",
+          "exhibits": [],
+          "problems": []
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-10-08",
+          "reportDate": "2026-10-07",
+          "accessionNumber": "0001375365-26-000023",
+          "items": [
+            "5.02",
+            "9.01"
+          ],
+          "majorItems": [
+            "5.02 Executive or director change"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000023/smci-20261007.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000023/0001375365-26-000023-index.htm",
+          "textLength": 2245,
+          "truncated": false,
+          "text": "Item 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers On October 8, 2026, the Board of Directors (the &#8220;Board&#8221;) of Super Micro Computer, Inc. (the &#8220;Company&#8221;) appointed Shesha Krishnapura to serve as a member of the Board, effective October 9, 2026. Mr. Krishnapura will serve as an independent director. Mr. Krishnapura most recently served as Chief Technology Officer of Intel IT at Intel Corporation and an Intel Fellow, where he held leadership roles over a 35-year career, including responsibility for technology strategy, architecture and engineering governance for global computing environments. His experience includes high-performance computing, artificial intelligence infrastructure and data center operations. Mr. Krishnapura will participate in the Company's standard non-employee director compensation arrangements, as described under &#8220;Director Compensation&#8221; in the Company's Annual Report on Form 10-K for the fiscal year ended June 30, 2026, filed with the Securities and Exchange Commission. On October 7, 2026, Judy Lin, a member of the Board, notified the Company of her decision to retire from the Board. Her service on the Board will conclude on October 9, 2026. Ms. Lin has served as a member of the Board since April 2022 and currently serves as Chair of the Board's Nominating and Corporate Governance Committee. Ms. Lin's decision to retire from the Board was not the result of any disagreement with the Company on any matter relating to the Company's operations, policies or practices. The Board expresses its gratitude to Ms. Lin for her service and contributions to the business. Item 9.01 Financial Statements and Exhibits (d) Exhibits Exhibit Number Description 104 Cover Page Interactive Data File (embedded within the Inline XBRL document) SIGNATURE Pursuant to the requirements of the Securities Exchange Act of 1934, as amended, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. SUPER MICRO COMPUTER, INC. Date: October 8, 2026 By: /s/ Charles Liang President, Chief Executive Officer and Chairman of the Board",
+          "exhibits": [],
+          "problems": []
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-08-11",
+          "reportDate": "2026-08-11",
+          "accessionNumber": "0001375365-26-000021",
+          "items": [
+            "2.02",
+            "9.01"
+          ],
+          "majorItems": [
+            "2.02 Earnings results"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000021/smci-20260811.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000021/0001375365-26-000021-index.htm",
+          "textLength": 1605,
+          "truncated": false,
+          "text": "Item 2.02 Results of Operations and Financial Condition On August 11, 2026, Super Micro Computer, Inc. (the &#8220;Company&#8221;) issued a press release (the &#8220;Press Release&#8221;) announcing unaudited financial results for the quarter and full fiscal year ended June 30, 2026. A copy of the Press Release is attached as Exhibit 99.1 to this report and is incorporated herein by reference. The information in, and the exhibit furnished pursuant to, Item 2.02 of this report, including Exhibit 99.1, are being furnished and shall not be deemed &#8220;filed&#8221; for the purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the &#8220;Exchange Act&#8221;), and are not to be incorporated by reference into any filing under the Securities Act of 1933, as amended, or the Exchange Act, regardless of any general incorporation language contained in such filing, unless otherwise expressly stated in such filing. Item 9.01 Financial Statements and Exhibits (d) Exhibits Exhibit Number Description 99.1 Press Release entitled &#8220;Supermicro Announces Fourth Quarter and Full Fiscal Year 2026 Financial Results&#8221; dated August 11 , 2026 104 The cover page from this Current Report on Form 8-K, formatted in Inline XBRL. SIGNATURE Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. SUPER MICRO COMPUTER, INC. Date: August 11, 2026 By: /s/ Charles Liang President, Chief Executive Officer and Chairman of the Board (Principal Executive Officer)",
+          "exhibits": [
+            {
+              "type": "EX-99.1",
+              "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000021/exhibit991_20260630.htm",
+              "textLength": 26215,
+              "truncated": true,
+              "text": "EX-99.1\n2\nexhibit991_20260630.htm\nEX-99.1\n\n\n\n\nDocument Exhibit 99.1 Supermicro Announces Fourth Quarter and Full Fiscal Year 2026 Financial Results SAN JOSE, Calif. -- August 11, 2026 -- (BUSINESS WIRE) -- Super Micro Computer, Inc. (NASDAQ&#58; SMCI) (&#8220;Supermicro&#8221; or the &#8220;Company&#8221;), a Total IT Solution Provider for AI, Cloud, Storage, and 5G&#47;Edge, today announced unaudited financial results for its fourth quarter and full fiscal year ended June 30, 2026. Fourth Quarter Fiscal Year 2026 Highlights &#8226; Net sales of $11.1 billion versus $10.2 billion in Q3'26 and $5.8 billion in Q4'25. &#8226; Gross margin of 17.5% versus 9.9% in Q3'26 and 9.5% in Q4'25. &#8226; Net income of $1,178 million versus $483 million in Q3'26 and $195 million in Q4'25. &#8226; Diluted net income per common share of $1.62 versus $0.72 in Q3'26 and $0.31 in Q4'25. &#8226; Non-GAAP gross margin of 17.6% versus 9.6% in Q4'25. &#8226; Non-GAAP diluted net income per common share of $1.70 versus $0.41 in Q4'25. &#8226; Cash flow provided by operations for Q4'26 of $747 million and capital expenditures and investments of $25 million. &#34;Our Total AI&#47;IT Solutions strategy continues to deliver strong results, we added several hundred enterprise and other customers in the past year, generated more than $60 billion in new orders, and booked record backlog entering fiscal 2027,&#34; said Charles Liang, Founder, President and CEO of Supermicro. &#34;As demand accelerates, we are improving profitability through a richer enterprise customer mix and broader adoption of our optimized Data Center Building Block Solutions&#174; (DCBBS) architecture. Combined with continued investment in technology leadership, manufacturing scale, and global compliance, we are enabling customers to deploy AI infrastructure faster and more efficiently.&#34; The Non-GAAP gross margin for the fourth quarter of fiscal year 2026 was 17.6% with adjustments for stock-based compensation expense of $9 million. The Non-GAAP diluted net income per common share for the fourth quarter of fiscal year 2026 was $1.70. Fiscal Year 2026 Summary Net sales for the full fiscal year ended June 30, 2026, were $39.1 billion versus $22.0 billion for the fiscal year ended June 30, 2025. Gross margin for fiscal year 2026 was 10.8% versus 11.1% for the fiscal year ended June 30, 2025. Net income for fiscal year 2026 was $2.2 billion, or $3.26 per diluted share, versus $1.0 billion, or $1.68 per diluted share, for fiscal year 2025. For the full fiscal year ended 2026, non-GAAP gross margin was 10.9%, with adjustments for stock-based compensation expenses of $34 million. Non-GAAP net income attributable to common stockholders for fiscal year 2026 was $2.5 billion, or $3.63 per diluted share, versus $1.3 billion, or $2.06 per diluted share, for fiscal year 2025. This non-GAAP net income attributable to common stockholders includes adjustments for stock-based compensation expense of $316 million, which are net of the related tax effect of $97 million for fiscal year 2026. As of June 30, 2026, total cash and cash equivalents was $7.5 billion and total bank debt and convertible notes were $8.7 billion. Business Outlook The Company expects net sales in the range of $14.5 billion and $15.5 billion for the first quarter of fiscal year 2027 ending September 30, 2026, GAAP net income per diluted share of $0.89 to $0.98 and non-GAAP net income per diluted share of $1.01 to $1.10. The Company's projections for GAAP and non-GAAP net income per diluted share assume a tax rate of approximately 20.1% and 20.5%, respectively, and a fully diluted share count of 745 million shares for GAAP and fully diluted share count of 761 million shares for non-GAAP. The outlook for the first quarter of fiscal year 2027 GAAP net income per diluted share includes approximately $106 million in expected stock-based compensation expense, net of related tax effects of $32 million that are excluded from non-GAAP net income per diluted share. For fiscal year 2027, the Company expects net sales in the range of $65.0 billion to $72.0 billion. Conference Call and Webcast Information Supermicro will present a live audio webcast of our conference call to review its fourth quarter and full fiscal year 2026 financial results on Tuesday, August 11, 2026, at 5&#58;00 p.m. ET &#47; 2&#58;00 p.m. PT. The webcast will be available at https&#58;&#47;&#47;ir.supermicro.com . A replay of the webcast will be available shortly after the call at the same website and will remain accessible for one year. Forward Looking Statements and Other Disclosures Statements contained in this press release that are not historical fact may be forward looking statements within the meaning of Section 27A of the Securities Act of 1933 and Section 21E of the Securities Exchange Act of 1934. These forward-looking statements can be identified by the use of forward-looking terminology such as &#8220;anticipate,&#8221; &#8220;believe,&#8221; &#8220;continue,&#8221; &#8220;could,&#8221; &#8220;estimate,&#8221; &#8220;expect,&#8221; &#8220;may,&#8221; &#34;plan,&#8221; &#8220;seek,&#8221; &#8220;should,&#8221; &#8220;will,&#8221; &#8220;would,&#8221; &#8220;optimistic&#8221; or similar expressions and the negatives of those terms. Such forward looking statements may include statements regarding, among other things, guidance for the first quarter of fiscal year 2027 and full year fiscal 2027 guidance, expectations related to customer mix and strong customer engagements and that additional customer commitments will be secured in the upcoming quarters of fiscal year 2027, our efforts to strengthen our operational and financial execution, our focus on capturing the next wave of AI and IT infrastructure demand, meeting the Company's long-term targets and capitalizing on the growing market opportunity in the long-term, and our progressing leadership in DCBBS and AI technology. Such forward looking statements do not constitute guarantees of future performance and are subject to a variety of risks and uncertainties that could cause our actual results to differ materially from those anticipated, including&#58; (i) our quarterly operating results may fluctuate, (ii) as we increasingly target larger customers and larger sales opportunities, our customer base may become more concentrated, our cost of sales may increase, our margins may be lower and our sales may become less predictable for a variety of reasons, many of which are not in our control, (iii) the average sales prices for our server solutions could decline if customers do not continue to purchase our latest generation products or additional components, and (iv) adverse economic conditions could affect our business, including, but not limited to, increased tariffs. In addition, as the Company has disclosed, the Board is conducting an independent review of certain transactions in connection with export-control issues. The outcome of that investigation could affect our forecasts, these preliminary results and prior period results. Certain prior period amounts have been reclassified to conform to the current period presentation. Additional factors that could cause actual results to differ materially from those projected or suggested in any forward looking statements are detailed in our filings with the Securities and Exchange Commission, including those factors discussed under the caption &#34;Risk Factors&#34; in such filings, particularly in our Annual Report on Form 10-K for our fiscal year ended June 30, 2025 and any subsequent Quarterly Report on Form 10-Q. Financial Information Is Preliminary and May Be Subject to Change The unaudited financial information presented in this press release is preliminary. The final financial results reported for this period may also differ from the results reported in this release. The financial results presented reflect the Company's preliminary estimated unaudited financial results, based upon information available to the Company as of the date of this press release. The Company has provided preliminary estimates of financial results primarily because its financial closing procedures for the quarter and fiscal year ended June 30, 2026 are not yet complete. The data are not a comprehensive statement of the Company's results for such periods, and the actual results may differ materially from these preliminary estimated data. The Company's actual results remain subject to the completion of management's and its audit committee's review and other financial closing processes as well as the completion and preparation of its financial data for such periods. The Company's independent registered public accounting firm has not audited, reviewed, compiled or performed any procedures with respect to such preliminary data. During the course of the preparation of the Company's financial statements and related notes and the completion of the audit for such periods, additional adjustments to the preliminary estimated financial information presented here may be identified, and its final results for these periods may vary from these preliminary estimates. This preliminary estimated data should not be considered a substitute for the financial statements to be prepared in accordance with accounting principles generally accepted in the United States and to be filed with the Securities and Exchange Commission once available. About Super Micro Computer, Inc. Supermicro (NASDAQ&#58; SMCI) is a global leader in Application-Optimized Total IT Solutions. Founded and operating in San Jose, California, Supermicro is committed to delivering first-to-market innovation for Enterprise, Cloud, AI, and 5G&#47;Edge IT Infrastructure. We are a Total IT Solutions provider with server, AI, storage, IoT, switch systems, software, and support services. Supermicro's motherboard, power, and chassis design expertise further enables our development and production, enabling next-generation innovation from cloud to edge for our global customers. Our products are designed and manufactured in-house (in the US, Taiwan, and the Netherlands), leveraging global operations for scale and efficiency and optimized to improve TCO and reduce environmental impact (Green Computing). The award-winning portfolio of Server Building Block Solutions&#174; allows customers to optimize for their exact workload and application by selecting from a broad family of systems built from our flexible and reusable building blocks that support a comprehensive set of form factors, processors, memory, GPUs, storage, networking, power, and cooling solutions (air-conditioned, free air cooling or liquid cooling). Supermicro, Server Building Block Solutions, and We Keep IT Green are trademarks and&#47;or registered trademarks of Super Micro Computer, Inc. All other brands, names, and trademarks are the property of their respective owners. Investor Relations Contact&#58; email&#58; ir&#64;supermicro.com Source&#58; Super Micro Computer, Inc. SUPER MICRO COMPUTER, INC. CONDENSED CONSOLIDATED BALANCE SHEETS (in thousands) (unaudited) June 30, June 30, 2026 2025 ASSETS Current assets&#58; Cash and cash equivalents $ 7,521,474 $ 5,169,911 Accounts receivable, net of allowance for credit losses 6,125,414 2,203,942 Inventories 12,895,949 4,680,375 Prepaid expenses and other current assets 1,183,415 247,426 Total current assets 27,726,252 12,301,654 Property, plant, and equipment, net 625,553 504,488 Deferred income taxes, net 697,441 607,416 Other assets 896,221 604,871 Total assets $ 29,945,467 $ 14,018,429 LIABILITIES AND STOCKHOLDERS' EQUITY Current liabilities&#58; Accounts payable $ 2,247,003 $ 1,281,977 Accrued liabilities 1,032,716 565,637 Income taxes payable 262,608 53,381 Lines of credit and term loans, current 2,039,774 75,060 Deferred revenue 1,578,005 368,737 Total current liabilities 7,160,106 2,344,792 Deferred revenue, non-current 1,034,027 362,645 Lines of credit and term loans, non-current 2,016,374 37,415 Convertible notes 4,664,139 4,645,178 Other long-term liabilities 591,205 326,528 Total liabilities 15,465,851 7,716,558 Stockholders' equity&#58; Mandatory Convertible Preferred Stock and additional paid-in capital 4,226,258 — Common stock and additional paid-in capital 4,600,893 2,866,449 Accumulated other comprehensive income 397 705 Retained earnings 5,651,904 3,434,539 Total Super Micro Computer, Inc. stockholders' equity 14,479,452 6,301,693 Non-controlling interest 164 178 Total stockholders' equity 14,479,616 6,301,871 Total liabilities and stockholders' equity $ 29,945,467 $ 14,018,429 SUPER MICRO COMPUTER, INC. CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS (in thousands, except per share amounts) (unaudited) Three Months Ended June 30, Year Ended June 30, 2026 2025 2026 2025 Net sales $ 11,119,777 $ 5,756,911 $ 39,063,072 $ 21,972,042 Cost of sales 9,177,146 5,212,809 34,835,821 19,542,120 Gross profit 1,942,631 544,102 4,227,251 2,429,922 Operating expenses&#58; Research and development 201,498 183,221 771,232 636,550 Sales and marketing 142,078 64,739 352,594 273,139 General and administrative 110,991 67,751 332,939 267,239 Total operating expenses 454,567 315,711 1,456,765 1,176,928 Income from operations 1,488,064 228,391 2,770,486 1,252,994 Other income (expense), net 22,189 (11,781) 26,432 (41,339) Interest income 39,085 28,397 186,920 59,834 Interest expense (79,802) (22,282) (194,574) (59,573) Income before income tax provision 1,469,536 222,725 2,789,264 1,211,916 Income tax provision (290,130) (19,307) (556,329) (156,851) Share of loss from equity investee, net of taxes (1,189) (8,264) (2,482) (6,211) Net income 1,178,217 195,154 2,230,453 1,048,854 Preferred stock dividends (13,088) — (13,088) — Net income attributable to common stockholders $ 1,165,129 $ 195,154 $ 2,217,365 $ 1,048,854 Net income per common share (A) &#58; Basic $ 1.83 $ 0.33 $ 3.65 $ 1.77 Diluted $ 1.62 $ 0.31 $ 3.26 $ 1.68 Weighted-average shares used in the calculation of net income per common share (A) &#58; Basic 613,484 597,627 601,806 593,665 Diluted 705,001 624,671 697,348 628,402 (A) Reflects a ten-for-one stock split on September 30, 2024. Stock-based compensation is included in the following cost and expense categories by period (in thousands)&#58; Three Months Ended June 30, Year Ended June 30, 2026 2025 2026 2025 Cost of sales $ 8,892 $ 6,792 $ 34,292 $ 24,505 Research and development 69,881 53,854 269,971 195,444 Sales and marketing 11,315 10,539 45,015 37,784 General and administrative 16,469 12,427 62,837 56,719 Stock-based compensation expense, before taxes $ 106,557 $ 83,612 $ 412,115 $ 314,452 SUPER MICRO COMPUTER, INC. CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS (in thousands) (unaudited) Year Ended June 30, 2026 2025 OPERATING ACTIVITIES&#58; Net income $ 2,230,453 $ 1,048,854 Reconciliation of net income to net cash (used in) provided by operating activities&#58; Depreciation and amortization 53,673 41,298 Amortization of right-of-use (&#8220;ROU&#8221;) assets 36,594 17,046 Amortization of debt discount and issuance costs 25,889 10,268 Inventory valuation adjustment write-down 188,110 232,083 Stock-based compensation expense 412,115 314,452 Impairment loss and gain on sale of investments, net 414 — Share of loss from equity investee 2,482 6,211 Unrealized foreign currency exchange loss 976 18,832 Loss on extinguishment of convertible notes — 30,251 Deferred income taxes, net (95,367) (214,638) Other non-cash income, net (16,956) (3,077) Changes in operating assets and liabilities&#58; Accounts receivable, net (3,921,872) 533,341 Inventories (8,876,747) (587,689) Prepaid expenses and other assets (356,230) (229,107) Accounts payable 963,258 (180,968) Accrued liabilities 406,200 272,404 Income taxes payable 213,532 32,043 Deferred revenue 1,880,650 315,006 Other long-term liabilities 42,940 2,914 Net cash (used in) provided by operating activities (6,809,886) 1,659,524 INVESTING ACTIVITIES&#58; Purchases of property, plant, and equipment (161,999) (127,214) Investment in equity securities (51,613) (56,000) Proceeds from disposal of equity investment 13,333 — Net cash used in investing activities (200,279) (183,214) FINANCING ACTIVITIES&#58; Proceeds from lines of credit and term loans 4,468,808 1,387,991 Repayment of lines of credit and term loans (520,510) (1,768,650) Payments of debt issuance costs (23,483) — Proceeds from exercise of stock options 46,260 20,898 Payment for withholding taxes related to settlement of equity awards (129,881) (142,457) Stock repurchases — (200,000) Debt issuance costs in connection with amended 2029 Convertibles Notes — (31,217) Proceeds from issuance of 2028 Convertible Notes, net of issuance costs — 683,696 Proceeds from issuance of 2030 Convertible Notes, net of issuance costs — 2,255,973 Purchase of capped calls — (182,215) Common stock issuance, net of issuance costs 1,406,753 — Mandatory Convertible Preferred Stock issuance, net of issuance costs 4,230,844 — Other (36) 26 Net cash provided by financing activities 9,478,755 2,024,045 SUPER MICRO COMPUTER, INC. CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS (in thousands) (unaudited) Effect of exchange rate fluctuations on cash (9,355) 1,673 Net increase in cash, cash equivalents, and restricted cash 2,459,235 3,502,028 Cash, cash equivalents, and restricted cash at the beginning of year 5,172,301 1,670,273 Cash, cash equivalents, and restricted cash at the end of year $ 7,631,536 $ 5,172,301 Supplemental disclosure of cash flow information&#58; Cash paid for interest $ 109,306 $ 25,490 Cash paid for income taxes, net of refunds $ 399,276 $ 327,158 Non-cash investing and financing activities&#58; Unpaid property, plant, and equipment purchases $ 21,142 $ 16,208 ROU assets obtained in exchange for operating lease commitments $ 266,753 $ 276,170 Transfer of inventory to property, plant, and equipment, net $ 7,304 $ 8,260 SUPER MICRO COMPUTER, INC. RECONCILIATION OF GAAP TO NON-GAAP FINANCIAL MEASURES (in thousands, except per share amounts) (unaudited) Use of Non-GAAP Financial Measures To supplement its consolidated financial results presented in accordance with United States Generally Accepted Accounting Principles (&#8220;GAAP&#8221;), the Company uses non-GAAP measures that are adjusted for certain items from the most directly comparable GAAP measures. The specific non-GAAP measures presented below are&#58; gross profit, gross margin&#59; operating expenses&#59; net income&#59; net income per common share&#59; diluted net income&#59; diluted net income per common share, adjusted earnings before interest, taxes, depreciation, and amortization, (&#8220;Adjusted EBITDA&#8221;)&#59; and effective tax rate. Management believes these non-GAAP measures provide useful information to investors by offering a consistent basis for comparing the Company's performance across periods, excluding items that are not reflective of our core operating results. These non-GAAP measures are not prepared in accordance with GAAP or intended to be a replacement for GAAP financial data&#59; and therefore, should be reviewed together with the GAAP measures and are not intended to serve as a substitute for results under GAAP, and may be different from non-GAAP measures used by other companies. We exclude the following adjustments from our non-GAAP financial measures&#58; Non-GAAP Adjustments &#8226; Stock-based compensation&#58; Stock-based compensation relates primarily to our equity incentive awards. Stock-based compensation is a non-cash expense that is dependent on market forces that are difficult to predict. We believe that this adjustment for stock-based compensation provides investors with a basis to measure the company's core performance, including compared with the performance of other companies, without the period-to-period variability created by stock-based compensation. &#8226; Adjusted EBITDA adjustments&#58; When calculating Adjusted EBITDA, in"
+            }
+          ],
+          "problems": []
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-08-05",
+          "reportDate": "2026-08-05",
+          "accessionNumber": "0001375365-26-000020",
+          "items": [
+            "8.01",
+            "9.01"
+          ],
+          "majorItems": [
+            "8.01 Other important event"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000020/smci-20260805.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000020/0001375365-26-000020-index.htm",
+          "textLength": 1273,
+          "truncated": false,
+          "text": "Item 8.01 Other Events Supermicro today announced that its Board of Directors has declared a cash dividend on the Company's 7.00% Series A Mandatory Convertible Preferred Stock (the &#8220;Mandatory Convertible Preferred Stock&#8221;). The Board of Directors declared the initial cash dividend of $14.7778 per share of Mandatory Convertible Preferred Stock, which is equivalent to $0.73889 per depositary share. Each depositary share represents a 1/20th fractional interest in a share of Mandatory Convertible Preferred Stock and is listed on the Nasdaq Global Select Market under the symbol &#8220;SMCIP.&#8221; The dividend is payable on September 1, 2026 to holders of record of the depositary shares as of the close of business on August 15, 2026. Item 9.01 Financial Statements and Exhibits (d) Exhibits Exhibit Number Description 104 The cover page from this Current Report on Form 8-K, formatted in Inline XBRL. SIGNATURE Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. SUPER MICRO COMPUTER, INC. Date: August 5, 2026 By: /s/ Charles Liang President, Chief Executive Officer and Chairman of the Board (Principal Executive Officer)",
+          "exhibits": [],
+          "problems": []
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-07-21",
+          "reportDate": "2026-07-21",
+          "accessionNumber": "0001375365-26-000019",
+          "items": [
+            "2.02",
+            "9.01"
+          ],
+          "majorItems": [
+            "2.02 Earnings results"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000019/smci-20260721.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000019/0001375365-26-000019-index.htm",
+          "textLength": 1582,
+          "truncated": false,
+          "text": "Item 2.02 Results of Operations and Financial Condition On July 21, 2026, Super Micro Computer, Inc. (the &#8220;Company&#8221;) issued a press release (the &#8220;Press Release&#8221;) providing a preliminary business update for the quarter ended June 30, 2026. A copy of the Press Release is attached as Exhibit 99.1 to this report and is incorporated herein by reference. The information in, and the exhibit furnished pursuant to, Item 2.02 of this report, including Exhibit 99.1, are being furnished and shall not be deemed &#8220;filed&#8221; for the purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the &#8220;Exchange Act&#8221;), and are not to be incorporated by reference into any filing under the Securities Act of 1933, as amended, or the Exchange Act, regardless of any general incorporation language contained in such filing, unless otherwise expressly stated in such filing. Item 9.01 Financial Statements and Exhibits (d) Exhibits Exhibit Number Description 99.1 Press Release entitled &#8220;Supermicro Provides Fourth Quarter of Fiscal Year 2026 Preliminary Business Update &#8221; dated July 21, 2026 104 The cover page from this Current Report on Form 8-K, formatted in Inline XBRL. SIGNATURE Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. SUPER MICRO COMPUTER, INC. Date: July 21, 2026 By: /s/ Charles Liang President, Chief Executive Officer and Chairman of the Board (Principal Executive Officer)",
+          "exhibits": [
+            {
+              "type": "EX-99.1",
+              "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000019/fq42026businessupdate.htm",
+              "textLength": 7261,
+              "truncated": false,
+              "text": "EX-99.1\n2\nfq42026businessupdate.htm\nEX-99.1\n\n\n\n\nDocument Supermicro Provides Fourth Quarter of Fiscal Year 2026 Preliminary Business Update SAN JOSE, Calif. &#8211; July 21, 2026&#8211; BUSINESS WIRE -- Super Micro Computer, Inc. (NASDAQ&#58; SMCI) (&#8220;Supermicro&#8221; or the &#8220;Company&#8221;), an AI, Enterprise, Storage, and 5G&#47;Edge IT Total Solution Provider, featuring Data Center Building Block Solutions&#174; (DCBBS), today is providing a preliminary business update for the fourth quarter of fiscal year 2026 (Q4'26), ended June 30, 2026, and schedules earnings call for August 11th at 5pm EST. &#8226; Revenues for the fourth quarter of fiscal year 2026 are estimated to be near the low end of our guidance of $11.0 billion to $12.5 billion. &#8226; GAAP and non-GAAP gross margins are estimated to be in the range of 15% to 17% which is significantly higher than our guidance of 8.2% to 8.4%, primarily due to a favorable customer and product mix. &#8226; Backlog rose to record levels at the end of fiscal 2026 with total new orders in excess of $60 billion received during the fourth quarter of fiscal 2026. These new orders are expected to be delivered over future quarters. This unaudited financial information is based on preliminary results and management's estimates and is inherently uncertain and subject to revision in connection with the Company's financial closing procedures and finalization of the Company's financial statements for its fourth quarter of fiscal year 2026. Actual results for the fourth quarter of fiscal year 2026 may differ materially from these preliminary unaudited financial results. Conference Call and Webcast Information Supermicro will present a live audio webcast of our conference call to review its fourth quarter and full-year fiscal 2026 financial results on Tuesday, August 11, 2026, at 5&#58;00 p.m. ET &#47; 2&#58;00 p.m. PT. The webcast will be available at https&#58;&#47;&#47;ir.supermicro.com . A replay of the webcast will be available shortly after the call at the same website and will remain accessible for one year. Forward Looking Statements and Other Disclosures Statements contained in this press release that are not historical fact may be forward looking statements within the meaning of Section 27A of the Securities Act of 1933 and Section 21E of the Securities Exchange Act of 1934. These forward-looking statements can be identified by the use of forward-looking terminology such as &#8220;anticipate,&#8221; &#8220;believe,&#8221; &#8220;continue,&#8221; &#8220;could,&#8221; &#8220;estimate,&#8221; &#8220;expect,&#8221; &#8220;may,&#8221; &#34;plan,&#8221; &#8220;seek,&#8221; &#8220;should,&#8221; &#8220;will,&#8221; &#8220;would&#8221; &#8220;optimistic&#8221; or similar expressions and the negatives of those terms. Such forward looking statements including statements regarding, among other things, updated guidance for the fourth quarter of fiscal year 2026 and statements regarding demand, new orders and backlog levels, and statements regarding the $60 billion of orders that the Company has received, some of which may not constitute firm commitments and may be subject to cancellation or delays and remain subject to fulfillment of the applicable terms and conditions by both parties. Such forward looking statements do not constitute guarantees of future performance and are subject to a variety of risks and uncertainties that could cause our actual results to differ materially from those anticipated, including&#58; (i) our quarterly operating results may fluctuate, (ii) as we increasingly target larger customers and larger sales opportunities, our customer base may become more concentrated, our cost of sales may increase, our margins may be lower and our sales may become less predictable for a variety of reasons, many of which are not in our control, (iii) the average sales prices for our server solutions could decline if customers do not continue to purchase our latest generation products or additional components, and (iv) adverse economic conditions could affect our business, including, but not limited to, increased tariffs. In addition, as the Company has disclosed, the Board is conducting an independent review of certain transactions in connection with alleged export-control issues. The outcome of that investigation could affect our forecasts, these preliminary results and prior period results. Additional factors that could cause actual results to differ materially from those projected or suggested in any forward looking statements are detailed in our filings with the Securities and Exchange Commission, including those factors discussed under the caption &#34;Risk Factors&#34; in such filings, particularly in our Annual Report on Form 10-K for our fiscal year ended June 30, 2025 and any subsequent Quarterly Report on Form 10-Q or Current Report on Form 8-K. Furthermore, the Company's independent registered public accounting firm has not audited, reviewed, compiled or performed any procedures with respect to the preliminary revenues and gross margins included herein. During the preparation of the Company's financial statements and related notes and the completion of the review for such periods, additional adjustments to the preliminary estimates presented here may be identified, and its final results for these periods may vary from these preliminary estimates. These preliminary estimates should not be considered a substitute for the financial statements to be prepared in accordance with accounting principles generally accepted in the United States and to be filed with the Securities and Exchange Commission once available. About Super Micro Computer, Inc. Supermicro (NASDAQ&#58; SMCI) is a global leader in Application-Optimized Total IT Solutions. Founded and operating in San Jose, California, Supermicro is committed to delivering first-to-market innovation for Enterprise, Cloud, AI, and 5G&#47;Edge IT Infrastructure. We are a Total IT Solutions provider with server, AI, storage, IoT, switch systems, software, and support services. Supermicro's motherboard, power, and chassis design expertise further enables our development and production, enabling next-generation innovation from cloud to edge for our global customers. Our products are designed and manufactured in-house (in the US, Taiwan, and the Netherlands), leveraging global operations for scale and efficiency and optimized to improve TCO and reduce environmental impact (Green Computing). The award-winning portfolio of Server Building Block Solutions&#174; allows customers to optimize for their exact workload and application by selecting from a broad family of systems built from our flexible and reusable building blocks that support a comprehensive set of form factors, processors, memory, GPUs, storage, networking, power, and cooling solutions (air-conditioned, free air cooling or liquid cooling). Supermicro, Server Building Block Solutions, and We Keep IT Green are trademarks and&#47;or registered trademarks of Super Micro Computer, Inc. All other brands, names, and trademarks are the property of their respective owners. Investor Relations Contact&#58; email&#58; ir&#64;supermicro.com Source&#58; Super Micro Computer, Inc."
+            }
+          ],
+          "problems": []
+        }
+      ],
+      "failed": [],
+      "skipped": []
+    }
+  },
+  "xbrlTrend": {
+    "revenue": {
+      "tag": "Revenues",
+      "points": [
+        {
+          "start": "2017-04-01",
+          "end": "2017-06-30",
+          "val": 678168000,
+          "accn": "0001375365-19-000039",
+          "fy": 2017,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2019-05-17",
+          "frame": "CY2017Q2"
+        },
+        {
+          "start": "2016-07-01",
+          "end": "2017-06-30",
+          "val": 2484929000,
+          "accn": "0001375365-19-000039",
+          "fy": 2017,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2019-05-17",
+          "frame": "CY2017"
+        },
+        {
+          "start": "2017-01-01",
+          "end": "2017-03-31",
+          "val": 614798000,
+          "accn": "0001375365-19-000039",
+          "fy": 2017,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2019-05-17",
+          "frame": "CY2017Q1"
+        },
+        {
+          "start": "2017-01-01",
+          "end": "2017-03-31",
+          "val": 614798000,
+          "accn": "0001375365-19-000037",
+          "fy": 2017,
+          "fp": "Q3",
+          "form": "10-Q/A",
+          "filed": "2019-05-17"
+        },
+        {
+          "start": "2016-07-01",
+          "end": "2017-03-31",
+          "val": 1806761000,
+          "accn": "0001375365-19-000037",
+          "fy": 2017,
+          "fp": "Q3",
+          "form": "10-Q/A",
+          "filed": "2019-05-17"
+        },
+        {
+          "start": "2016-10-01",
+          "end": "2016-12-31",
+          "val": 663200000,
+          "accn": "0001375365-19-000039",
+          "fy": 2017,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2019-05-17",
+          "frame": "CY2016Q4"
+        },
+        {
+          "start": "2016-10-01",
+          "end": "2016-12-31",
+          "val": 663200000,
+          "accn": "0001375365-19-000035",
+          "fy": 2017,
+          "fp": "Q2",
+          "form": "10-Q/A",
+          "filed": "2019-05-17"
+        },
+        {
+          "start": "2016-07-01",
+          "end": "2016-12-31",
+          "val": 1191963000,
+          "accn": "0001375365-19-000035",
+          "fy": 2017,
+          "fp": "Q2",
+          "form": "10-Q/A",
+          "filed": "2019-05-17"
+        }
+      ]
+    },
+    "eps": {
+      "tag": "EarningsPerShareDiluted",
+      "points": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-09-30",
+          "val": 1.75,
+          "accn": "0001375365-26-000027",
+          "fy": 2027,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2026-11-06",
+          "frame": "CY2026Q3"
+        },
+        {
+          "start": "2025-07-01",
+          "end": "2026-06-30",
+          "val": 3.26,
+          "accn": "0001375365-26-000022",
+          "fy": 2026,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-08-31",
+          "frame": "CY2026"
+        },
+        {
+          "start": "2026-01-01",
+          "end": "2026-03-31",
+          "val": 0.72,
+          "accn": "0001375365-26-000014",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-05-11",
+          "frame": "CY2026Q1"
+        },
+        {
+          "start": "2025-07-01",
+          "end": "2026-03-31",
+          "val": 1.59,
+          "accn": "0001375365-26-000014",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-05-11"
+        },
+        {
+          "start": "2025-10-01",
+          "end": "2025-12-31",
+          "val": 0.6,
+          "accn": "0001375365-26-000007",
+          "fy": 2026,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-02-06",
+          "frame": "CY2025Q4"
+        },
+        {
+          "start": "2025-07-01",
+          "end": "2025-12-31",
+          "val": 0.86,
+          "accn": "0001375365-26-000007",
+          "fy": 2026,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-02-06"
+        },
+        {
+          "start": "2025-07-01",
+          "end": "2025-09-30",
+          "val": 0.26,
+          "accn": "0001375365-26-000027",
+          "fy": 2027,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2026-11-06",
+          "frame": "CY2025Q3"
+        },
+        {
+          "start": "2025-07-01",
+          "end": "2025-09-30",
+          "val": 0.26,
+          "accn": "0001375365-25-000030",
+          "fy": 2026,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2025-11-07"
+        }
+      ]
+    },
+    "netIncome": {
+      "tag": "NetIncomeLoss",
+      "points": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-09-30",
+          "val": 1594205000,
+          "accn": "0001375365-26-000027",
+          "fy": 2027,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2026-11-06",
+          "frame": "CY2026Q3"
+        },
+        {
+          "start": "2025-07-01",
+          "end": "2026-06-30",
+          "val": 2230453000,
+          "accn": "0001375365-26-000022",
+          "fy": 2026,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-08-31"
+        },
+        {
+          "start": "2026-01-01",
+          "end": "2026-03-31",
+          "val": 483387000,
+          "accn": "0001375365-26-000014",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-05-11",
+          "frame": "CY2026Q1"
+        },
+        {
+          "start": "2025-07-01",
+          "end": "2026-03-31",
+          "val": 1052236000,
+          "accn": "0001375365-26-000014",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-05-11"
+        },
+        {
+          "start": "2025-10-01",
+          "end": "2025-12-31",
+          "val": 400564000,
+          "accn": "0001375365-26-000007",
+          "fy": 2026,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-02-06",
+          "frame": "CY2025Q4"
+        },
+        {
+          "start": "2025-07-01",
+          "end": "2025-12-31",
+          "val": 568849000,
+          "accn": "0001375365-26-000007",
+          "fy": 2026,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-02-06"
+        },
+        {
+          "start": "2025-07-01",
+          "end": "2025-09-30",
+          "val": 168285000,
+          "accn": "0001375365-26-000027",
+          "fy": 2027,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2026-11-06",
+          "frame": "CY2025Q3"
+        },
+        {
+          "start": "2025-07-01",
+          "end": "2025-09-30",
+          "val": 168285000,
+          "accn": "0001375365-25-000030",
+          "fy": 2026,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2025-11-07"
+        }
+      ]
+    },
+    "operatingIncome": {
+      "tag": "OperatingIncomeLoss",
+      "points": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-09-30",
+          "val": 2064493000,
+          "accn": "0001375365-26-000027",
+          "fy": 2027,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2026-11-06",
+          "frame": "CY2026Q3"
+        },
+        {
+          "start": "2025-07-01",
+          "end": "2026-06-30",
+          "val": 2770486000,
+          "accn": "0001375365-26-000022",
+          "fy": 2026,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-08-31",
+          "frame": "CY2026"
+        },
+        {
+          "start": "2026-01-01",
+          "end": "2026-03-31",
+          "val": 625868000,
+          "accn": "0001375365-26-000014",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-05-11",
+          "frame": "CY2026Q1"
+        },
+        {
+          "start": "2025-07-01",
+          "end": "2026-03-31",
+          "val": 1282422000,
+          "accn": "0001375365-26-000014",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-05-11"
+        },
+        {
+          "start": "2025-10-01",
+          "end": "2025-12-31",
+          "val": 474298000,
+          "accn": "0001375365-26-000007",
+          "fy": 2026,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-02-06",
+          "frame": "CY2025Q4"
+        },
+        {
+          "start": "2025-07-01",
+          "end": "2025-12-31",
+          "val": 656554000,
+          "accn": "0001375365-26-000007",
+          "fy": 2026,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-02-06"
+        },
+        {
+          "start": "2025-07-01",
+          "end": "2025-09-30",
+          "val": 182256000,
+          "accn": "0001375365-26-000027",
+          "fy": 2027,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2026-11-06",
+          "frame": "CY2025Q3"
+        },
+        {
+          "start": "2025-07-01",
+          "end": "2025-09-30",
+          "val": 182256000,
+          "accn": "0001375365-25-000030",
+          "fy": 2026,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2025-11-07"
+        }
+      ]
+    }
+  },
+  "companyMetrics": {
+    "ticker": "SMCI",
+    "name": "Super Micro Computer, Inc.",
+    "sector": "Electronic Computers",
+    "pe": 5.29,
+    "pb": 1.07,
+    "ret3m": -38.2108,
+    "ret6m": -17.6271,
+    "ret1y": -12.7611,
+    "pctBelow52wHigh": 49.22,
+    "evEbitda": 4.126,
+    "fcfYield": -40.5205,
+    "netDebtEbitda": null,
+    "peg": 0.056,
+    "roe": 13.88,
+    "debtEquity": 0.248,
+    "roic": null,
+    "fcfConversion": -312.5771,
+    "basicShareChange": 1.3713,
+    "revenueGrowth": 77.79,
+    "epsGrowth": 94.05,
+    "fcfGrowth": -554.99,
+    "operatingMargin": 7.09,
+    "marginTrend": 1.39,
+    "sentiment": 0.091,
+    "analyst": 44,
+    "beta": 2.3460724
+  },
+  "cachedNews": {
+    "headlines": [
+      {
+        "title": "What Would Make Super Micro Stock A Buy?",
+        "url": "https://finnhub.io/api/news?id=36b56dd8f13f64a961d9e9686663854140d5519e4a7b77c3ba3b960a0398447a",
+        "source": "Yahoo",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "Super Micro’s Sales Jumped 298%. Its Stock Is Still Down 13.7% in 2026",
+        "url": "https://finnhub.io/api/news?id=fedb92c2a6aabbb6ec8bd67143cb7ea4660b345bccc9d4e25f8ca12542266469",
+        "source": "Yahoo",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "Super Micro Computer Shed 38% Of Its Market Cap in 3 Months: This Wall Street Pro Says 143% Will Materialize Within 12 Months",
+        "url": "https://finnhub.io/api/news?id=3d7a7761d0bd7669afdd2a92e05a19f29cd9d872e188811876c3060f27e6ae76",
+        "source": "Yahoo",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "Company News for Dec 29, 2026",
+        "url": "https://finnhub.io/api/news?id=e27db8b83badce5e315f36d68469f0e94cbed3d02c0c47bc761edf16f598b662",
+        "source": "Yahoo",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "Update: US Equities Fall on China Chip Export Curbs, Cuba Strike",
+        "url": "https://finnhub.io/api/news?id=bf5bb9e35a1b73be574edc6cd2fc124e2460086909a62f4492321f2ba7a4f3e7",
+        "source": "Yahoo",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "S&P 500 Top Movers: Today's Session Gainers and Losers",
+        "url": "https://finnhub.io/api/news?id=6b816def3a4ac10e5a6dd11c47db4d9d741bcd0efd1c4e3e08c0ba4c6154fbad",
+        "source": "ChartMill",
+        "date": "2026-12-28"
+      }
+    ],
+    "cachedAt": "2026-12-29T18:33:37.551Z"
+  }
+}

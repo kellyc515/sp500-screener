@@ -1,0 +1,822 @@
+{
+  "ticker": "BG",
+  "entityName": "Bunge Global SA",
+  "cik": "0001996862",
+  "generatedAt": "2026-12-30T18:05:10.077Z",
+  "filings": {
+    "10-Q": {
+      "meta": {
+        "form": "10-Q",
+        "filingDate": "2026-10-29",
+        "reportDate": "2026-09-30",
+        "accessionNumber": "0001628280-26-068130",
+        "primaryDocument": "bg-20260930.htm",
+        "url": "https://www.sec.gov/Archives/edgar/data/1996862/000162828026068130/bg-20260930.htm",
+        "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1996862/000162828026068130/"
+      },
+      "textLength": 252836,
+      "mda": {
+        "located": true,
+        "label": "MD&A",
+        "matchedHeading": "MANAGEMENT'S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+        "text": "Management's Discussion and Analysis of Financial Condition and Results of Operations - Factors Affecting Operating Results\" in our Annual Report on Form 10-K for the year ended December 31, 2025, for a discussion of key factors affecting operating results in each of our business segments. In addition, you should refer to \"Item 9A, Controls and Procedures\" in our Annual Report on Form 10-K for the year ended December 31, 2025, and to \"Item 4, Controls and Procedures\" in this Quarterly Report on Form 10-Q for the period ended September 30, 2026, for a discussion of our internal controls over financial reporting. Viterra Acquisition On July 2, 2025, we completed our previously announced acquisition (the \"Acquisition\") of Viterra Limited (\"Viterra\"). Pursuant to the terms of the business combination agreement, Viterra shareholders received approximately 65.6 million registered shares of Bunge, with an aggregate value of approximately $5.3 billion as of July 2, 2025, and approximately $1.9 billion in cash, in return for 100% of the outstanding equity of Viterra. This section is inclusive of the results of operations of Viterra from the date of Acquisition. As such, the Acquisition of Viterra is frequently one of the primary drivers of the year-over-year variances for the year-to-date results discussed throughout this section. Non-U.S. GAAP Financial Measures Total earnings before interest and taxes (\"EBIT\") is an operating performance measure used by Bunge's management to evaluate reportable segment operating activities as well as Corporate and Other results. Bunge also uses Segment EBIT, Corporate and Other EBIT, and Total EBIT to evaluate the operating performance of Bunge's reportable segments and Total reportable segments together with Corporate and Other activities. Segment EBIT is the aggregate of the EBIT of each of Bunge's Soybean Processing and Refining, Softseed Processing and Refining, Tropical Oils and Specialty Ingredients, and Grain Merchandising and Milling reportable segments. Total EBIT is the aggregate of the EBIT of Bunge's reportable segments, together with Corporate and Other activities. Bunge's management believes Segment EBIT, Corporate and Other EBIT, and Total EBIT are useful measures of operating profitability since the measures allow for an evaluation of performance without regard to financing methods or capital structure. In addition, EBIT is a financial measure that is widely used by analysts and investors in Bunge's industry. Total EBIT is a non-U.S. GAAP financial measure and is not intended to replace Net income (loss) attributable to Bunge shareholders, the most directly comparable U.S. GAAP financial measure. Further, Total EBIT excludes EBIT attributable to noncontrolling interests and EBIT attributable to discontinued operations and is not a measure of consolidated operating results under U.S. GAAP and should not be considered as an alternative to Net income (loss) or any other measure of consolidated operating results under U.S. GAAP. See the reconciliation of Net income (loss) attributable to Bunge shareholders to Total EBIT below. Executive Summary Net income (loss) attributable to Bunge shareholders - For the three months ended September 30, 2026, Net income attributable to Bunge shareholders was $318 million, an increase of $152 million compared to $166 million, for the three months ended September 30, 2025. For the nine months ended September 30, 2026, Net income attributable to Bunge shareholders was $1,064 million, an increase of $343 million, compared to $721 million for the nine months ended September 30, 2025. The increase for the three months ended September 30, 2026, was primarily due to higher Segment EBIT and Corporate and Other EBIT, as further described in the Segment Results section below, partially offset by higher income tax expense, as further described in the Consolidated Results of Operations section below. The increase for the nine months ended September 30, 2026, was primarily due to higher Segment EBIT, as further described in the Segment Results section below, partially offset by higher net interest expense as a result of increased debt levels to finance the Viterra Acquisition and fund working capital requirements, as well as higher income tax expense, as further described in the Consolidated Results of Operations section below. Net income (loss) attributable to Bunge shareholders - Earnings per share - diluted - For the three months ended September 30, 2026, Net income attributable to Bunge shareholders - diluted, was $1.64 per share, an increase of $0.80 per share, compared to $0.84 per share for the three months ended September 30, 2025. For the nine months ended September 30, 2026, Net income attributable to Bunge shareholders - diluted, was $5.45 per share, an increase of $0.85 per share, compared to $4.60 per share for the nine months ended September 30, 2025. The increase for the three and nine months ended September 30, 2026 was primarily due to higher Net income (loss) attributable to Bunge shareholders discussed 42 Table of Contents above. Further, the increase for the nine months ended September 30, 2026, was partially offset by dilution from the issuance of registered shares as part of the Viterra Acquisition. Total EBIT - For the three months ended September 30, 2026, Total EBIT was $667 million, an increase of $264 million compared to $403 million for the three months ended September 30, 2025. For the nine months ended September 30, 2026, Total EBIT was $1,911 million, an increase of $642 million compared to Total EBIT of $1,269 million for the nine months ended September 30, 2025. The increase in Total EBIT for the three months ended September 30, 2026, was primarily due to higher Segment EBIT, resulting primarily from more favorable results in our Soybean Processing and Refining and Softseed Processing and Refining segments, and higher Corporate and Other EBIT, resulting from lower Selling, general and administrative expenses. The increase was partially offset by less favorable results in our Grain Merchandising and Milling and Tropical Oils and Specialty Ingredients segments. The increase in Total EBIT for the nine months ended September 30, 2026, was primarily due to higher Segment EBIT, resulting primarily from more favorable results in our Soybean Processing and Refining and Softseed Processing and Refining segments, partially offset by less favorable results in our Grain Merchandising and Milling segment. The Segment Overview section below provides further details as well as a reconciliation of Net income attributable to Bunge shareholders to Total EBIT. Liquidity and Capital Resources &#8211; At September 30, 2026, working capital, which equals Total current assets less Total current liabilities, was $9,774 million, a decrease of $848 million, compared to working capital of $10,622 million at September 30, 2025, and an increase of $510 million, compared to working capital of $9,264 million at December 31, 2025. The decrease in working capital at September 30, 2026, compared to September 30, 2025, was primarily due to higher Short-term debt and Trade accounts payable balances, as well as lower Cash and cash equivalents and Other current assets, partially offset by higher Inventories. The increase in working capital at September 30, 2026, compared to December 31, 2025, was primarily due to higher Inventories and Other current assets, partially offset by higher Short-term debt, Other current liabilities, and Trade accounts payable balances, as further described in the Liquidity and Capital Resources section below. Consolidated Results of Operations Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 % Change 2026 2025 % Change Net sales $ 23,804 $ 22,155 7 % $ 69,706 $ 46,567 50 % Cost of goods sold (22,472) (21,092) 7 % (65,927) (44,169) 49 % Gross profit 1,332 1,063 25 % 3,779 2,398 58 % Selling, general and administrative expenses (605) (678) (11) % (1,742) (1,476) 18 % Interest income 20 57 (65) % 108 162 (33) % Interest expense (208) (202) 3 % (586) (412) 42 % Foreign exchange gains (losses) &#8211; net (63) (55) 15 % (183) 14 (1,407) % Other income (expense) &#8211; net 17 77 (78) % 109 346 (68) % Income (loss) from affiliates 22 8 175 % 34 16 113 % Income (loss) before income tax 515 270 91 % 1,519 1,048 45 % Income tax (expense) benefit (168) (86) 95 % (390) (290) 34 % Income (loss) from continuing operations 347 184 89 % 1,129 758 49 % Income (loss) from discontinued operations, net of tax — (3) (100) % — (3) (100) % Net income (loss) 347 181 92 % 1,129 755 50 % Net (income) loss attributable to noncontrolling interests and redeemable noncontrolling interests (29) (15) 93 % (65) (34) 91 % Net income (loss) attributable to Bunge shareholders $ 318 $ 166 92 % $ 1,064 $ 721 48 % Three Months Ended September 30, 2026 Compared to Three Months Ended September 30, 2025 Net sales &#8211; Net sales increased 7%, to $23,804 million for the three months ended September 30, 2026. See Reportable Segments section below for further discussion. 43 Table of Contents Cost of goods sold - Cost of goods sold increased 7%, to $22,472 million for the three months ended September 30, 2026. The increase in Cost of goods sold was primarily due to higher Net sales, as well as current period charges related to the announced sale of two sugarcane mills in Brazil, which included $66 million of impairment charges and $16 million of hedge losses (see Note 2 - Acquisitions and Dispositions to our condensed consolidated financial statements), and $10 million of charges related to losses from inventory damage sustained in relation to the Ukraine-Russia war. The increases were partially offset by more favorable mark-to-market results in the current period. Selling, general, and administrative expenses - Selling, general, and administrative expenses decreased 11%, to $605 million for the three months ended September 30, 2026. The decrease is primarily due to lower acquisition and integration costs associated with the Viterra Acquisition. Interest - Interest income decreased 65%, to $20 million for the three months ended September 30, 2026. Interest expense increased 3%, to $208 million for the three months ended September 30, 2026. Lower Interest income is the result of lower average balances in Cash and cash equivalents, as well as lower balances in marketable securities and other short-term investments due to funding strategies in Argentina in the prior year. Higher Interest expense is a result of higher debt levels, driven by higher working capital requirements, partially offset by lower average interest rates. Foreign exchange gains (losses) &#8211; net - Foreign exchange gains (losses) &#8211; net increased 15%, to a loss of $63 million for the three months ended September 30, 2026 from a loss of $55 million for the three months ended September 30, 2025. The net loss in the current quarter primarily reflects the impact of hedging costs attributable to monetary assets in South America and losses on U.S. dollar-denominated loans payable in non-U.S. dollar functional currency operations. Other income (expense) - net - Other income (expense) - net decreased 78%, to $17 million for the three months ended September 30, 2026. The decrease was primarily due to lower gains in Argentina related to foreign currency positioning compared to the prior year. Income tax (expense) benefit - Income tax (expense) benefit increased 95%, to an income tax expense of $168 million for the three months ended September 30, 2026. The increase in income tax expense for the three months ended September 30, 2026 was primarily due to higher pre-tax income in 2026. Income tax expense for the three months ended September 30, 2026 included the recognition of a deferred tax valuation allowance resulting from the Ukraine-Russia war. Nine Months Ended September 30, 2026 Compared to Nine Months Ended September 30, 2025 Net sales &#8211; Net sales increased 50%, to $69,706 million for the nine months ended September 30, 2026. See Reportable Segments section below for further discussion. Cost of goods sold - Cost of goods sold increased 49%, to $65,927 million for the nine months ended September 30, 2026. The increase in Cost of goods sold was primarily due to higher Net sales, as well as current period charges related to the announced sale of two sugarcane mills in Brazil, which included $66 million of impairment charges and $16 million of hedge losses (see Note 2 - Acquisitions and Dispositions to our condensed consolidated financial statements), and $10 million of charges related to losses from inventory damage sustained in relation to the Ukraine-Russia war. The increases were partially offset by favorable mark-to-market results in the current period. Selling, general, and administrative expenses - Selling, general, and administrative expenses increased 18%, to $1,742 million for the nine months ended September 30, 2026. The increase is primarily due to increased labor costs as a result of the Viterra Acquisition, partially offset by lower acquisition and integration costs associated with the Viterra Acquisition. Interest - Interest income decreased 33%, to $108 million for the nine months ended September 30, 2026. Interest expense increased 42%, to $586 million for the nine months ended September 30, 2026. Lower Interest income is the result of lower average balances in Cash and cash equivalents. Higher Interest expense is a result of higher debt levels, driven by the financing of the Viterra Acquisition and higher working capital requirements, partially offset by lower average interest rates. Foreign exchange gains (losses) &#8211; net - Foreign exchange gains (losses) &#8211; net decreased 1,407%, to a loss of $183 million for the nine months ended September 30, 2026 from a gain of $14 million for the nine months ended September 30, 2025. The net loss in the current period primarily reflects the impact of hedging costs attributable to monetary assets in South America, as well as additional losses in South America on net monetary assets due to a weaker U.S. dollar. These losses are partially offset by gains on U.S. dollar-denominated loans payable in non-U.S. dollar functional currency operations. 44 Table of Contents Other income (expense) - net - Other income (expense) - net decreased 68%, to a gain of $109 million for the nine months ended September 30, 2026. The decrease was primarily due to the absence of a $155 million prior year gain on the sale of Bunge's North America corn milling business recognized in the second quarter of 2025, as well as lower gains in Argentina related to foreign currency positioning compared to the prior year. Income tax (expense) benefit - Income tax (expense) benefit increased 34%, to an income tax expense of $390 million for the nine months ended September 30, 2026. The increase in income tax expense for the nine months ended Septe",
+        "charRange": [
+          171182,
+          186182
+        ]
+      },
+      "riskFactors": {
+        "located": true,
+        "label": "Risk Factors",
+        "matchedHeading": "RISK FACTORS",
+        "text": "RISK FACTORS In addition to the other information set forth in this report, you should carefully consider the factors discussed in Part I, &#8220;Item 1A. Risk Factors&#8221; in our 2025 Annual Report on Form 10-K, which could materially affect our business, financial condition or future results. The risks described in our Annual Report on Form 10-K are not the only risks facing our Company. Additional risks and uncertainties not currently known to us or that we currently deem to be immaterial also may materially adversely affect our business, financial condition, and/or operating results. 62 Table of Contents ITEM 2.",
+        "charRange": [
+          249893,
+          250519
+        ]
+      },
+      "keywordScan": {
+        "litigation": [
+          {
+            "charIndex": 108197,
+            "context": "As a global enterprise, the Company files income tax returns that are subject to periodic examination and challenge by federal, state, and foreign tax authorities. In many jurisdictions, income tax examinations, including settlement negotiations or litigation, may take several years to finalize. The Company is currently under examination or litigation in various locations throughout the world. While it is difficult to predict the outcome or timing of resolution of any particular matter, management believes that the condensed consolidated financial statements reflect the largest amount of tax"
+          },
+          {
+            "charIndex": 108291,
+            "context": "mination and challenge by federal, state, and foreign tax authorities. In many jurisdictions, income tax examinations, including settlement negotiations or litigation, may take several years to finalize. The Company is currently under examination or litigation in various locations throughout the world. While it is difficult to predict the outcome or timing of resolution of any particular matter, management believes that the condensed consolidated financial statements reflect the largest amount of tax benefit that is more likely than not to be realized. 10. OTHER CURRENT LIABILITIES Other curre"
+          },
+          {
+            "charIndex": 144540,
+            "context": "is party to claims and lawsuits, primarily from indemnities provided to third parties and labor claims in South America, arising in the normal course of business. Bunge is also involved from time to time in various contract, antitrust, environmental litigation and remediation, and other litigation, claims, government investigations, and legal proceedings. The ability to predict the ultimate outcome of such matters involves judgments, estimates, and inherent uncertainties. Bunge records liabilities related to legal matters when the exposure item becomes probable and can be reasonably estimated."
+          }
+        ],
+        "guidance": [
+          {
+            "charIndex": 75625,
+            "context": "2026, and 2025, respectively. New Accounting Pronouncements and Disclosure Rules In May 2026, the FASB issued ASU 2026-02, Environmental Credits and Environmental Credit Obligations (Topic 818) (\"ASU 2026-02\"), which provides specific authoritative guidance for recognition, measurement, presentation, and disclosure of environmental credits and environmental credit obligations. ASU 2026-02 is effective for annual reporting periods beginning after December 15, 2027, and interim reporting periods within those annual reporting periods. Entities must adopt the standard using a modified retrospecti"
+          },
+          {
+            "charIndex": 76311,
+            "context": "ing the impact of this standard on its consolidated financial statements and related disclosures. 9 Table of Contents In December 2025, the FASB issued ASU 2025-10, Government Grants (Topic 832) (\"ASU 2025-10\"), which provides specific authoritative guidance for recognition, measurement, and presentation of government grants. Either a modified prospective or retrospective method of transition or a fully retrospective method of transition is permissible for the adoption of this standard. ASU 2025-10 is effective for annual reporting periods beginning after December 15, 2028, including interim r"
+          }
+        ],
+        "outlook": [
+          {
+            "charIndex": 220160,
+            "context": "on, or dissolution of a subsidiary (other than BLFC) and following payment of its liabilities, the subsidiary may not have sufficient assets remaining to make payments to Bunge as a shareholder or otherwise. Credit Ratings — Bunge's debt ratings and outlook by major credit rating agencies at September 30, 2026, were as follows: Short-term Debt (1) Long-term Debt Outlook Standard & Poor's A-2 A- Stable Moody's P-2 Baa1 Stable Fitch F-2 BBB+ Stable (1) Short-term debt rating applies only to the commercial paper program with BLFC as the issuer. Our debt agreements do not have any credit rating do"
+          },
+          {
+            "charIndex": 220275,
+            "context": "ot have sufficient assets remaining to make payments to Bunge as a shareholder or otherwise. Credit Ratings — Bunge's debt ratings and outlook by major credit rating agencies at September 30, 2026, were as follows: Short-term Debt (1) Long-term Debt Outlook Standard & Poor's A-2 A- Stable Moody's P-2 Baa1 Stable Fitch F-2 BBB+ Stable (1) Short-term debt rating applies only to the commercial paper program with BLFC as the issuer. Our debt agreements do not have any credit rating downgrade triggers that would accelerate maturity of our debt. However, credit rating downgrades would increase borro"
+          }
+        ],
+        "impairment": [
+          {
+            "charIndex": 63922,
+            "context": "MENTS OF CASH FLOWS (Unaudited) (U.S. dollars in millions) Nine Months Ended September 30, 2026 2025 OPERATING ACTIVITIES Net income (loss) $ 1,129 $ 755 Adjustments to reconcile net income (loss) to cash provided by (used for) operating activities: Impairment charges 85 15 Foreign exchange (gain) loss on net debt ( 87 ) ( 251 ) Depreciation, depletion and amortization 742 477 Share-based compensation expense 70 54 Deferred income tax expense (benefit) ( 37 ) ( 88 ) (Gain) loss on sale of investments and property, plant and equipment ( 6 ) ( 155 ) Results from affiliates ( 40 ) ( 16 ) Dividend"
+          },
+          {
+            "charIndex": 82613,
+            "context": "primarily attributable to expected synergies and the assembled workforce of Viterra. None of the goodwill is expected to be deductible for income tax purposes. Goodwill is not amortized to earnings but instead will be reviewed at least annually for impairment. International Flavors and Fragrances Purchase Agreement On August 5, 2025, Bunge entered into an asset purchase agreement with Solae, L.L.C. to acquire substantially all assets related to the lecithin, soy protein concentrate and crush businesses of International Flavors and Fragrances, Inc. (\"IFF\"). On March 1, 2026, the acquisition cl"
+          },
+          {
+            "charIndex": 85050,
+            "context": "djustments. The sugarcane mills were formerly owned by Viterra and became part of Bunge upon the close of the Acquisition in July 2025. The carrying value of the disposal group exceeded the fair value less costs to sell, resulting in a corresponding impairment loss of $ 66 million, recognized in Cost of goods sold for the quarter ended September 30, 2026. Completion of the sale of the business is subject to customary closing conditions, including regulatory approval and is expected to close in 2026. The following table presents the disposal group's major classes of assets and liabilities inclu"
+          }
+        ],
+        "regulatory": [
+          {
+            "charIndex": 85251,
+            "context": "less costs to sell, resulting in a corresponding impairment loss of $ 66 million, recognized in Cost of goods sold for the quarter ended September 30, 2026. Completion of the sale of the business is subject to customary closing conditions, including regulatory approval and is expected to close in 2026. The following table presents the disposal group's major classes of assets and liabilities included in Assets held for sale and Liabilities held for sale, respectively, on the condensed consolidated balance sheet as of September 30, 2026. Intercompany balances between the disposal group and other"
+          },
+          {
+            "charIndex": 86796,
+            "context": "nt to sell its European margarines and spreads business to Vandemoortele Lipids NV for cash proceeds of approximately $ 239 million, subject to certain closing adjustments. Completion of the sale is subject to customary closing conditions, including regulatory approval, and is now expected to close in 2027. 13 Table of Contents The following table presents the disposal group's major classes of assets and liabilities included in Assets held for sale and Liabilities held for sale, respectively, on the condensed consolidated balance sheet as of September 30, 2026. Intercompany balances between th"
+          },
+          {
+            "charIndex": 169222,
+            "context": "es and laws affecting our business, including agricultural, trade, tariff and foreign investment policies, financial markets regulation and environmental, tax and biofuels regulation; &#8226; the impact of seasonality; &#8226; the outcome of pending regulatory and legal proceedings; &#8226; our ability to complete, integrate and benefit from acquisitions, divestitures, joint ventures and strategic alliances, including without limitation Bunge's business combination with Viterra Limited; &#8226; the impact of industry conditions, including fluctuations in supply, demand and prices for agricultu"
+          }
+        ],
+        "settlement": [
+          {
+            "charIndex": 65116,
+            "context": "( 2,302 ) ( 503 ) INVESTING ACTIVITIES Payments made for capital expenditures ( 1,163 ) ( 1,185 ) Acquisitions of businesses (net of cash acquired) ( 105 ) ( 4,116 ) Proceeds from investments 1,596 1,237 Payments for investments ( 1,155 ) ( 2,471 ) Settlements of net investment hedges ( 8 ) ( 34 ) Proceeds from disposal of business and property, plant and equipment 21 946 Proceeds from sale of investments in affiliates — 100 Payments for investments in affiliates ( 56 ) ( 69 ) Other, net 30 68 Cash provided by (used for) investing activities ( 840 ) ( 5,524 ) FINANCING ACTIVITIES Net change i"
+          },
+          {
+            "charIndex": 79365,
+            "context": "on transferred in exchange for 100 % of the outstanding equity and repayment of certain debt of Viterra: (US$ in millions) Fair value of Bunge stock issued (1) $ 5,340 Cash consideration (2) 1,880 Repayment of certain debt of Viterra 3,554 Effective settlement of pre-existing relationships ( 157 ) Total purchase consideration $ 10,617 (1) Based on Bunge's closing share price on the New York Stock Exchange as of July 2, 2025 of $ 81.39 per share. (2) Represents the base amount of cash consideration transferred to the Sellers, adjusted for certain items per the terms of the Business Combination"
+          },
+          {
+            "charIndex": 103120,
+            "context": "elic rate, which is the benchmark rate of the Brazilian central bank. Income taxes receivable - Income taxes receivable includes overpayments of current income taxes plus accrued interest. These income tax prepayments are expected to be used for the settlement of future income tax obligations. Income taxes receivable in Brazil bear interest at the Selic rate. Long-term investments - Long-term investments primarily comprise Bunge's noncontrolling equity investments held by Bunge Ventures in growth stage companies and related investment funds in the agribusiness and food sectors. Affiliate loans"
+          }
+        ],
+        "liability": [
+          {
+            "charIndex": 44530,
+            "context": "lAndOtherClaimsMember 2026-09-30 0001996862 bg:CivilAndOtherClaimsMember 2025-12-31 0001996862 us-gaap:AssetRetirementObligationCostsMember 2026-09-30 0001996862 us-gaap:AssetRetirementObligationCostsMember 2025-12-31 0001996862 country:BR bg:ICMSTaxLiabilityMember bg:TaxReturnExamination1990ToPresentMember 2026-01-01 2026-09-30 0001996862 country:BR bg:ICMSTaxLiabilityMember bg:TaxReturnExamination1990ToPresentMember 2025-01-01 2025-12-31 0001996862 country:BR bg:PisCofinsLiabilityMember bg:TaxReturnExamination2002ToPresentMember 2026-01-01 2026-09-30 0001996862 country:BR bg:PisCofinsLiabili"
+          },
+          {
+            "charIndex": 44643,
+            "context": "ementObligationCostsMember 2026-09-30 0001996862 us-gaap:AssetRetirementObligationCostsMember 2025-12-31 0001996862 country:BR bg:ICMSTaxLiabilityMember bg:TaxReturnExamination1990ToPresentMember 2026-01-01 2026-09-30 0001996862 country:BR bg:ICMSTaxLiabilityMember bg:TaxReturnExamination1990ToPresentMember 2025-01-01 2025-12-31 0001996862 country:BR bg:PisCofinsLiabilityMember bg:TaxReturnExamination2002ToPresentMember 2026-01-01 2026-09-30 0001996862 country:BR bg:PisCofinsLiabilityMember bg:TaxReturnExamination2002ToPresentMember 2025-01-01 2025-12-31 0001996862 bg:UnconsolidatedAffiliatesF"
+          },
+          {
+            "charIndex": 44758,
+            "context": "country:BR bg:ICMSTaxLiabilityMember bg:TaxReturnExamination1990ToPresentMember 2026-01-01 2026-09-30 0001996862 country:BR bg:ICMSTaxLiabilityMember bg:TaxReturnExamination1990ToPresentMember 2025-01-01 2025-12-31 0001996862 country:BR bg:PisCofinsLiabilityMember bg:TaxReturnExamination2002ToPresentMember 2026-01-01 2026-09-30 0001996862 country:BR bg:PisCofinsLiabilityMember bg:TaxReturnExamination2002ToPresentMember 2025-01-01 2025-12-31 0001996862 bg:UnconsolidatedAffiliatesFinancingGuaranteesMember 2026-09-30 0001996862 bg:ResidualValueGuaranteeMember 2026-09-30 0001996862 us-gaap:Indemn"
+          }
+        ]
+      }
+    },
+    "10-K": {
+      "meta": {
+        "form": "10-K",
+        "filingDate": "2026-02-19",
+        "reportDate": "2025-12-31",
+        "accessionNumber": "0001628280-26-009842",
+        "primaryDocument": "bg-20251231.htm",
+        "url": "https://www.sec.gov/Archives/edgar/data/1996862/000162828026009842/bg-20251231.htm",
+        "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1996862/000162828026009842/"
+      },
+      "textLength": 644485,
+      "mda": {
+        "located": true,
+        "label": "MD&A",
+        "matchedHeading": "MANAGEMENT'S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+        "text": "Management's Discussion and Analysis of Financial Condition and Results of Operations of Bunge Global SA's Annual Report on Form 10-K for the fiscal year ended December 31, 2024, filed with the SEC on February 20, 2025. Capital Expenditures Our cash payments made for capital expenditures were $1,723 million and $1,376 million for the years ended December 31, 2025 and 2024, respectively. The increase in capital expenditures compared to the prior year was primarily due to higher spend on capital projects in North America and additional spend as a result of the Acquisition of Viterra. We intend to make capital expenditures in the range of $1.5 billion to $1.7 billion in 2026. Our priorities for 2026 are to maintain the cash generating capacity of our assets through non-discretionary projects, such as maintenance, safety and compliance, as well as discretionary investments in growth and productivity projects, focusing on our strategy to strengthen our oilseeds platform, increase participation in biofuels and plant-based proteins, and grow our value-added oils business. These discretionary and non-discretionary capital investments will also help us achieve certain of our environmental and sustainability related objectives. We intend to fund these capital expenditures primarily with cash flows from operations and cash on hand. Off-Balance Sheet Arrangements Guarantees and Indemnifications Please refer to Note 20- Commitments and Contingencies to our consolidated financial statements included as part of this Annual Report on Form 10-K for details concerning our off-balance sheet arrangements related to guarantees and indemnifications. 50 Table of Contents Contractual Obligations The following table summarizes our scheduled contractual obligations and their expected maturities at December 31, 2025, and the effect such obligations are expected to have on our liquidity and cash flows in the future periods indicated. Payments due by period (US$ in millions) Total 2026 2027 - 2028 2029 - 2030 2031 and thereafter Short-term debt $ 3,883 $ 3,883 $ — $ — $ — Long-term debt, including current portion (1) 10,412 1,378 4,128 1,517 3,389 Variable interest rate obligations 225 106 119 — — Interest obligations on fixed rate debt 1,488 299 467 359 363 Non-cancelable lease obligations (2) 1,992 568 642 295 487 Capital commitments 288 285 3 — — Freight supply agreements (3) 296 296 — — — Inventory purchase commitments 333 329 3 1 — Power supply purchase commitments 85 51 31 3 — Other commitments and obligations (4) 800 343 259 100 98 Total contractual cash obligations (5) $ 19,802 $ 7,538 $ 5,652 $ 2,275 $ 4,337 (1) Includes components of long-term debt attributable to unamortized premiums of $116 million and excludes components of long-term debt attributable to fair value hedge accounting of $128 million. (2) Represents future minimum payments under non-cancelable leases with initial terms of one year or more. Minimum lease payments have not been reduced by minimum sublease income receipts of $73 million due in future periods under non-cancelable subleases. (3) Represents purchase commitments for voyage and time on ocean freight vessels and railroad freight lines for the purpose of transporting agricultural commodities. The ocean freight service agreements are short term contracts with a duration of less than a year. Ocean freight service agreements with terms in excess of one year are included in non-cancelable lease obligations. The railroad freight service agreements require a minimum monthly payment regardless of the actual level of freight services used. The costs of our freight supply agreements are typically passed through to our customers as a component of the prices we charge for our products. However, changes in the market value of such freight services compared to the rates at which we have contracted them may affect margins on the sales of agricultural commodities. (4) Represents other purchase commitments and obligations, such as take-or-pay contracts, throughput contracts, and debt commitment fees. (5) Does not include estimated payments of liabilities associated with uncertain income tax positions. As of December 31, 2025, Bunge had uncertain income tax liabilities of $77 million, including interest and penalties. At this time, we are unable to make a reasonably reliable estimate of the timing of payments in individual years in connection with these tax liabilities; therefore, such amounts are not included in the above contractual obligations table. See Note 14- Income Taxes to our consolidated financial statements. Employee Benefit Plans We expect to contribute $19 million to our defined benefit pension plans and $6 million to our postretirement benefit plans in 2026. In the fourth quarter of 2025, we settled the U.S. Pension Plan through a lump sum buyout and conversion of a previously acquired third-party insurance buy-in contract to a buy-out arrangement. In connection with the settlement, the Company realized a pre-tax settlement loss of $118 million within Other income - net on the consolidated statements of income, comprising a $6 million settlement of the related defined benefit plan obligations, as well as the reclassification of $124 million from Accumulated other comprehensive loss. See Note 18- Employee Benefit Plans for further information. 51 Table of Contents Critical Accounting Policies and Estimates Our accounting policies are more fully described in Note 1- Nature of Business, Basis of Presentation and Significant Accounting Policies to our consolidated financial statements included as part of this Annual Report on Form 10-K. As disclosed in Note 1, the preparation of financial statements in conformity with U.S. GAAP requires management to make substantial judgments or estimates in their application that may significantly affect reported amounts in the consolidated financial statements and accompanying notes. Actual results could differ significantly from those estimates. We believe the following discussion addresses our most critical accounting policies, which are those that are most important to the portrayal of our financial condition and results of operations and require management's most difficult, subjective and complex judgments. Foreign Currency Transactions and Translation of Foreign Currency Financial Statements Our reporting currency is the U.S. dollar. The functional currency of the majority of our foreign subsidiaries is their local currency. The determination of functional currency may require significant judgment to identify the currency of the primary economic environment in which a subsidiary operates. This may include an evaluation of a number of economic factors including cash flow, sales price, sales market, expense, and financing indicators, as well as the extent of the subsidiary's intra-entity transactions. However, in accordance with U.S. GAAP, if a foreign entity's economy is determined to be highly inflationary, then such foreign entity's financial statements are remeasured as if the functional currency were the reporting currency. Monetary assets and liabilities denominated in currencies other than the functional currency are remeasured into their respective functional currencies at exchange rates in effect at the balance sheet date. The resulting exchange gain or loss is included in our consolidated statements of income as Foreign exchange (losses) gains - net unless the remeasurement gain or loss relates to an intercompany transaction that is of a long-term investment nature and for which settlement is neither planned nor anticipated in the foreseeable future, in which case the remeasurement gain or loss is reported as a component of Accumulated other comprehensive loss in our consolidated balance sheets. At period-end, amounts included in the consolidated statements of income, comprehensive income, cash flows, and changes in equity are translated using average exchange rates during each period. Assets and liabilities are translated at period-end exchange rates and resulting foreign currency translation adjustments are recorded in the consolidated balance sheets as a component of Accumulated other comprehensive loss. Inventories and Commodity Derivatives Our RMI, forward RMI purchase and sale contracts, and exchange-traded futures and options are primarily valued at fair value. RMI are freely-traded, have quoted market prices, may be sold without significant additional processing and have predictable and insignificant disposal costs (see Note 5- Inventories to our consolidated financial statements for RMI balances as of December 31, 2025). We estimate the fair values of commodity inventories and forward purchase and sale contracts on these inventories based on commodity futures exchange quotations, broker or dealer quotations, or market transactions in either listed or over-the-counter (\"OTC\") markets with appropriate adjustments for differences in local markets where our inventories are located. Certain inventories may utilize significant unobservable data related to local market adjustments to determine fair value. The significant unobservable inputs for RMI and physically-settled forward purchase and sale contracts relate to certain management estimates regarding transportation costs and other local market or location-related adjustments, primarily freight-related adjustments in the interior of Brazil and the lack of market corroborated information in Canada. In both situations, we use proprietary information such as purchase and sale contracts and contracted prices to value freight, premiums, and discounts in our contracts. Counterparty credit and performance risk on forward commodity purchase and sale contracts is included in the determination of fair value. From time to time, we have experienced instances of counterparty non-performance as a result of significant declines in counterparty profitability under these contracts due to movements in commodity prices between the time the contracts were executed and the contractual forward delivery period. However, based on historical experience with our suppliers and customers, our own credit risk, and knowledge of current market conditions, we do not view non-performance risk to be a significant input to fair value for the majority of our forward commodity purchase and sale contracts. Changes in the fair values of these inventories and contracts are recognized in our consolidated statements of income as a component of Cost of goods sold. If we used different methods or factors to estimate fair values, amounts reported as Inventories and Unrealized gains and losses on derivative contracts in the consolidated balance sheets and Cost of goods sold in the consolidated statements of income could differ. Additionally, if market conditions change subsequent to year-end, amounts reported in future periods as Inventories, Unrealized gains and losses on derivative contracts, and Cost of goods sold could differ. See Note 15- Fair Value Measurements to our consolidated financial statements for further details of commodity inventories and forward purchase and sale contracts on these inventories carried at fair value. 52 Table of Contents Derivatives - Designated Hedging Activities We manage currency risk on certain forecasted purchases, sales and selling, general and administrative expenses with currency forwards designated as cash flow hedges a nd we utilize cross-currency swaps to manage currency risk on foreign currency-denominated debt . Assuming normal market conditions, the change in the market value of such derivative instruments has historically been, and is expected to continue to be, highly effective at offsetting changes in the cash flows of the hedged item attributable to changes in currency exchange rates. Gains and losses arising from open and closed hedging transactions are deferred in Accumulated other comprehensive loss, net of applicable income taxes, and recognized as a component of earnings in the consolidated statement of income in the same caption as the hedged items when the hedged item is recognized in earnings. If it is determined that the derivative hedging instruments are no longer effective at offsetting changes in the cash flows of the hedged item attributable to changes in currency exchange rates, then the changes in the market value of the derivative instrument would be recorded immediately in the consolidated statements of income in the same caption as the hedged items. See Note 16- Derivative Instruments and Hedging Activities to our consolidated financial statements for further details and impacts of cash flow hedges on the consolidated financial statements. Business Combinations We account for business combinations under the acquisition method of accounting, which requires consideration transferred to be allocated to the assets acquired and liabilities assumed at their respective fair value at the date of the acquisition. The excess of the consideration transferred over the fair value of the identifiable assets acquired and the liabilities assumed is recorded as goodwill. We use various valuation methods to estimate the acquisition date fair value depending on the nature of the underlying asset or liability, including the income approach, market approach, and cost approach. For example, to determine the fair value of Property, plant, and equipment acquired as part of the Viterra Acquisition, we primarily utilized the cost approach, including replacement cost and trended cost methodologies. Determining fair value requires significant estimates and assumptions based on an evaluation of a number of factors, including market participants, projected growth rates, replacement cost, the amounts and timing of future cash flows, the discount rates applied to the cash flows, and the determination of useful life of an asset. For significant acquisitions, including the Viterra Acquisition in the current year, we engage third-party valuation specialists to assist in estimating the fair value of certain assets acquired and liabilities assumed. During the measurement period, which is up to one year from the acquisition date, adjustments may be made to the preliminary amounts recorded at the acquisition date, with the corresponding offset recorded to goodwill. Measurement period adjustments will be recorded in the period determined, as if it had been completed at the acquisition date. Upon conclusion of the measurement period, any subsequent adjustments are recorded to earnings. As of December 31, 2025, the measurement period is ongoing for the Viterra Acquisition. See Note 2- Acquisitions and Dispositions to our consolidated financial statements for further information on current year acquisitions. Goodwill G oodwill represents the excess consideration over the fair value assigned to identifiable assets and liabilities, including intangible assets, of a business acquired. Our goodwill balance is not amortized to expe",
+        "charRange": [
+          314184,
+          329184
+        ]
+      },
+      "riskFactors": {
+        "located": true,
+        "label": "Risk Factors",
+        "matchedHeading": "RISK FACTORS",
+        "text": "Risk Factors - We are a capital intensive business and depend on cash provided by our operations as well as access to external financing to operate and grow our business\" for a discussion of certain risks related to interest rates. Inflation Risk Inflationary factors generally affect us by increasing our labor and overhead costs, as well as costs associated with certain risks identified above, which may adversely affect our results of operations and financial position. We have historically been able to recover the impacts of inflation through sales price increases, however we cannot reasonably estimate our ability to successfully recover any impact of inflation through price increases in the future. Our inability to do so could harm our results of operations and financial position. Derivative Instruments Foreign Exchange Derivatives —We use a combination of foreign exchange forward, swap, futures, and options contracts in certain of our operations to mitigate the risk of exchange rate fluctuations in connection with certain commercial and balance sheet exposures. The foreign exchange forward, swap and option contracts may be designated as cash flow or fair value hedges. We may also use net investment hedges to partially offset the translation adjustments arising from the remeasurement of our investment in certain of our foreign subsidiaries. We assess, both at the inception of the hedge and on an ongoing basis, whether the derivatives that are used in hedge transactions are highly effective in offsetting changes in the hedged items. Interest Rate Derivatives —We may enter into interest rate swap agreements for the purpose of managing certain of our interest rate exposures. Interest rate swaps used by us as hedging instruments are recorded at fair value in the consolidated balance sheets with changes in fair value recorded contemporaneously in earnings. Certain of these agreements may be designated as fair value hedges. In such instances, the carrying amount of the associated hedged debt is also adjusted through earnings for changes in fair value arising from changes in benchmark interest rates. We may also enter into interest rate basis swap agreements that do not qualify as hedges for accounting purposes. The impact of changes in fair value of interest rate swap agreements is primarily presented in Interest expense. Commodity Derivatives —We primarily use derivative instruments to manage our exposure to movements associated with agricultural commodity prices. We generally use exchange-traded futures and options contracts to minimize the effects of changes in the prices of agricultural commodities held as inventories or subject to forward purchase and sale contracts, but may also enter into OTC commodity transactions, including swaps, which are settled in cash at maturity or termination based on exchange-quoted futures prices. Changes in fair values of exchange-traded futures contracts, representing the unrealized gains and/or losses on these instruments, are settled daily, generally through our 100% owned futures clearing subsidiary. Forward purchase and sale contracts are primarily settled through delivery of agricultural commodities. While we consider these exchange-traded futures and forward purchase and sale contracts to be effective economic hedges, we do not designate or account for the majority of our commodity contracts as hedges. Changes in fair values of these contracts and related RMI are included in Cost of goods sold in the consolidated statements of income. The forward contracts require performance of both us and the contract counterparty in future periods. Contracts to purchase agricultural commodities generally relate to current or future crop years for delivery periods quoted by regulated commodity exchanges. Contracts for the sale of agricultural commodities generally do not extend beyond one future crop cycle. Ocean Freight Derivatives —We use derivative instruments referred to as freight forward agreements, or FFAs, and FFA options to hedge portions of our current and anticipated ocean freight costs. Changes in the fair values of ocean freight derivatives are recorded in Cost of goods sold. Energy Derivatives —We use derivative instruments for various purposes, including to manage our exposure to volatility in energy costs and our exposure to market prices related to the sale of biofuels. Our operations use substantial amounts of energy, including natural gas, coal, and fuel oil, including bunker fuel. Changes in the fair values of energy derivatives are recorded in Cost of goods sold. 58 Table of Contents Other Derivatives —We may also enter into other derivatives, including credit default swaps, carbon emission derivatives and equity derivatives, to manage our exposure to credit risk and broader macroeconomic risks. The impact of changes in fair value of these instruments is presented in Cost of goods sold. For more information, see Note 16- Derivative Instruments and Hedging Activities to our consolidated financial statements included as part of this Annual Report on Form 10-K. Item 8. Financial Statements and Supplementary Data Our financial statements and related schedule required by this item are contained on pages F-1 through F-76 and on page E-1 included as part of this Annual Report on Form 10-K. See Item 15(a) for a listing of financial statements provided. Item 9. Changes in and Disagreements with Accountants on Accounting and Financial Disclosure None. Item 9A. Controls and Procedures Disclosure Controls and Procedures As of December 31, 2025, we carried out an evaluation, under the supervision and with the participation of our management, including our Chief Executive Officer and Chief Financial Officer, of the effectiveness of the design and operation of our \"disclosure controls and procedures,\" as defined in Exchange Act Rules 13a-15(e) and 15d-15(e). Based upon that evaluation, our Chief Executive Officer and Chief Financial Officer have concluded that our disclosure controls and procedures were effective at a reasonable assurance level as of the end of the fiscal year covered by this Annual Report on Form 10-K. Management's Report on Internal Control over Financial Reporting Bunge Global's management is responsible for establishing and maintaining adequate internal control over financial reporting, as defined in Exchange Act Rules 13a-15(f) and 15d-15(f). Bunge Global's internal control over financial reporting is designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation of financial statements for external purposes in accordance with U.S. Generally Accepted Accounting Principles. Under the supervision and with the participation of management, including our Chief Executive Officer and Chief Financial Officer, we conducted an evaluation of the effectiveness of our internal control over financial reporting as of the end of the fiscal year covered by this annual report based on the framework in Internal Control—Integrated Framework (2013) issued by the Committee of Sponsoring Organizations of the Treadway Commission (COSO). We have excluded the operations of Viterra from our assessment of internal control over financial reporting as of December 31, 2025 because we completed the acquisition of Viterra during the third quarter of our 2025 fiscal year. Viterra is a 100% owned subsidiary, whose total assets, excluding goodwill, and total net sales excluded from our assessment of internal control over financial reporting represent 33% and 22%, respectively, of the related consolidated financial statement amounts as of and for the year ended December 31, 2025. This exclusion is in accordance with the guidelines established by the SEC. Based on this assessment, management concluded that Bunge Global's internal control over financial reporting was effective as of the end of the fiscal year covered by this Annual Report. Deloitte & Touche LLP, the independent registered public accounting firm that has audited and reported on Bunge Global's consolidated financial statements included in this Annual Report, has issued its written attestation report on Bunge Global's internal control over financial reporting, which is included in this Annual Report on Form 10-K. Changes in Internal Control over Financial Reporting There have been no changes in the Company's internal control over financial reporting during the quarter ended December 31, 2025, that have materially affected, or are reasonably likely to materially affect, the Company's internal control over financial reporting. However, the Company is in the process of integrating Viterra and as a result of these integration 59 Table of Contents activities, certain controls have changed, and further changes are anticipated. Management expects the integration process to continue in phases over the next several years. Inherent Limitations on Effectiveness of Controls Our management, including our Chief Executive Officer and Chief Financial Officer, does not expect that our disclosure controls or our internal control over financial reporting will prevent or detect all errors and all fraud. A control system, no matter how well designed and operated, can provide only reasonable, not absolute, assurance that the control system's objectives will be met. The design of a control system must reflect the fact that there are resource constraints, and the benefits of controls must be considered relative to their costs. Further, because of the inherent limitations in all control systems, no evaluation of controls can provide absolute assurance that misstatements due to error or fraud will not occur or that all control issues and instances of fraud, if any, within the company have been detected. These inherent limitations include the realities that judgments in decision-making can be faulty and that breakdowns can occur because of simple error or mistake. Controls may also be circumvented by the individual acts of some persons, by collusion of two or more people or by management override of controls. The design of any system of controls is based in part on certain assumptions about the likelihood of future events, and there can be no assurance that any design will succeed in achieving its stated goals under all potential future conditions. Projections of any evaluation of control effectiveness to future periods are subject to risks. Over time, controls may become inadequate because of changes in conditions or deterioration in the degree of compliance with policies or procedures. 60 Table of Contents REPORT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM To the shareholders and the Board of Directors of Bunge Global SA Opinion on Internal Control over Financial Reporting We have audited the internal control over financial reporting of Bunge Global SA and subsidiaries (the &#8220;Company&#8221;) as of December 31, 2025, based on criteria established in Internal Control — Integrated Framework (2013) issued by the Committee of Sponsoring Organizations of the Treadway Commission (COSO). In our opinion, the Company maintained, in all material respects, effective internal control over financial reporting as of December 31, 2025, based on criteria established in Internal Control — Integrated Framework (2013) issued by COSO. We have also audited, in accordance with the standards of the Public Company Accounting Oversight Board (United States) (PCAOB), the consolidated financial statements and the related notes and the schedule listed in the Index at Item 15 as of and for the year ended December 31, 2025, of the Company and our report dated February 19, 2026, expressed an unqualified opinion on those financial statements. As described in Management's Report on Internal Control over Financial Reporting, management excluded from its assessment the internal control over financial reporting at Viterra Limited, which was acquired on July 2, 2025. Viterra is a 100% owned subsidiary, whose total assets, excluding goodwill, and total net sales excluded from our assessment of internal control over financial reporting represent 33% and 22%, respectively, of the related consolidated financial statement amounts as of and for the year ended December 31, 2025. Accordingly, our audit did not include the internal control over financial reporting at Viterra Limited. Basis for Opinion The Company's management is responsible for maintaining effective internal control over financial reporting and for its assessment of the effectiveness of internal control over financial reporting, included in the accompanying Management's Report on Internal Control over Financial Reporting. Our responsibility is to express an opinion on the Company's internal control over financial reporting based on our audit. We are a public accounting firm registered with the PCAOB and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB. We conducted our audit in accordance with the standards of the PCAOB. Those standards require that we plan and perform the audit to obtain reasonable assurance about whether effective internal control over financial reporting was maintained in all material respects. Our audit included obtaining an understanding of internal control over financial reporting, assessing the risk that a material weakness exists, testing and evaluating the design and operating effectiveness of internal control based on the assessed risk, and performing such other procedures as we considered necessary in the circumstances. We believe that our audit provides a reasonable basis for our opinion. Definition and Limitations of Internal Control over Financial Reporting A company's internal control over financial reporting is a process designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation of financial statements for external purposes in accordance with generally accepted accounting principles. A company's internal control over financial reporting includes those policies and procedures that (1) pertain to the maintenance of records that, in reasonable detail, accurately and fairly reflect the transactions and dispositions of the assets of the company; (2) provide reasonable assurance that transactions are recorded as necessary to permit preparation of financial statements in accordance with generally accepted accounting principles, and that receipts and expenditures of the company are being made only in accordance with authorizations of management and directors of the company; and (3) provide reasonable assurance regarding prevention or timely detection of unauthorized acquisition, use, or disposition of the company's assets that could have a material effect on the financial statements. Because of its inherent limitations, internal control over financial r",
+        "charRange": [
+          353205,
+          368205
+        ]
+      },
+      "keywordScan": {
+        "litigation": [
+          {
+            "charIndex": 86015,
+            "context": "a to Switzerland on November 1, 2023 (the \"Redomestication\") and to Bunge Global SA registered shares after the Redomestication, unless the context otherwise indicates. Cautionary Statement Regarding Forward Looking Statements The Private Securities Litigation Reform Act of 1995 provides a \"safe harbor\" for forward looking statements to encourage companies to provide prospective information to investors. This Annual Report includes forward looking statements that reflect our current expectations and projections about our future results, performance, prospects and opportunities. Forward looking"
+          },
+          {
+            "charIndex": 114092,
+            "context": "ly, we are exposed to the risk of claims and liabilities under these laws and regulations. Violations can result in substantial fines, administrative sanctions, criminal penalties, revocations of operating permits and/or shutdowns of our facilities, litigation, and other liabilities, as well as damage to our reputation. Our business could also be affected by the regulation or taxation of greenhouse gas (\"GHG\") emissions, policies related to national emission reduction plans, and regulations related to conservation and eliminating deforestation. A number of jurisdictions in which we operate hav"
+          },
+          {
+            "charIndex": 137389,
+            "context": "Bunge in November 2019. He leads Bunge's global legal and compliance functions, providing strategic counsel to the management team and board of directors and overseeing all worldwide legal affairs including complex merger and acquisition activities, litigation and corporate governance. Mr. Podwika joined Bunge from Nutrien Ltd. where he was Executive Vice President and Chief Legal Officer. He was previously Senior Vice President, General Counsel and Secretary with PotashCorp. Before joining PotashCorp, Mr. Podwika worked in the legal department of International Paper Company and was in private"
+          }
+        ],
+        "guidance": [
+          {
+            "charIndex": 439989,
+            "context": "receivables. As a result, there are no imputed interest amounts to be amortized under the interest method. Interest income is calculated based on the terms of the individual agreements and is recognized on an accrual basis. Bunge follows accounting guidance on the disclosure of the credit quality of financing receivables and the allowance for credit losses, which requires information to be disclosed at disaggregated levels, defined as portfolio segments and classes. Under this guidance, a class of receivables is considered impaired, based on current information and events, if Bunge determines"
+          },
+          {
+            "charIndex": 440222,
+            "context": "llows accounting guidance on the disclosure of the credit quality of financing receivables and the allowance for credit losses, which requires information to be disclosed at disaggregated levels, defined as portfolio segments and classes. Under this guidance, a class of receivables is considered impaired, based on current information and events, if Bunge determines it is probable that all amounts due under the original terms of the receivable will not be collected. Recognition of interest income is suspended once the borrower defaults on the originally scheduled delivery of agricultural commod"
+          },
+          {
+            "charIndex": 463158,
+            "context": "ax rate reconciliation as well as information on income taxes paid. The standard is intended to benefit investors by providing more detailed income tax disclosures that would be useful in making capital allocation decisions. The Company adopted this guidance on a prospective basis. The adoption of this guidance resulted in expanded disclosures in Note 14- Income Taxes. New Accounting Pronouncements In December 2025, the FASB issued ASU 2025-10, Government Grants (Topic 832) (\"ASU 2025-10\"), which provides specific authoritative guidance for recognition, measurement, and presentation of governm"
+          }
+        ],
+        "outlook": [
+          {
+            "charIndex": 300997,
+            "context": "ion, or dissolution of a subsidiary (other than BLFC) and following payment of its liabilities, the subsidiary may not have sufficient assets remaining to make payments to Bunge as a shareholder or otherwise. Credit Ratings —Bunge's debt ratings and outlook by major credit rating agencies at December 31, 2025 were as follows: Short-term Debt (1) Long-term Debt Outlook Standard & Poor's A-2 A- Stable Moody's P-2 Baa1 Stable Fitch F-2 BBB+ Stable (1) Short-term debt rating applies only to the commercial paper program with BLFC as the issuer. Following the announcement of the Viterra Acquisition,"
+          },
+          {
+            "charIndex": 301110,
+            "context": "y not have sufficient assets remaining to make payments to Bunge as a shareholder or otherwise. Credit Ratings —Bunge's debt ratings and outlook by major credit rating agencies at December 31, 2025 were as follows: Short-term Debt (1) Long-term Debt Outlook Standard & Poor's A-2 A- Stable Moody's P-2 Baa1 Stable Fitch F-2 BBB+ Stable (1) Short-term debt rating applies only to the commercial paper program with BLFC as the issuer. Following the announcement of the Viterra Acquisition, all three rating agencies reviewed our credit ratings and published updated credit opinions on us, reflecting th"
+          },
+          {
+            "charIndex": 301733,
+            "context": "profile of the Company both on a standalone basis, and a pro-forma at closing basis. Recent rating agency actions include the following: &#8226; Standard & Poor's upgraded Bunge's credit rating to A- on July 2, 2025 and removed CreditWatch Positive outlook and assigned a Stable outlook; &#8226; Standard & Poor's also assigned a A- issue-level rating to Bunge's outstanding $1 billion unsecured term loan due 2028 and Bunge's previously issued $2 billion Senior Notes; &#8226; Moody's upgraded Bunge's long-term debt credit rating to Baa1 on August 1, 2024 with stable outlook; and affirmed the rat"
+          }
+        ],
+        "impairment": [
+          {
+            "charIndex": 166671,
+            "context": "ults of operations and reduce the benefits of the acquisition. Additionally, acquisitions involve other risks, such as differing levels of management and internal control effectiveness at the acquired entities, systems integration risks, the risk of impairment charges relating to goodwill and intangible assets recorded in connection with acquisitions, the risk of significant accounting charges and expenses resulting from the completion and integration of a sizable acquisition, the need to fund increased capital expenditures and working capital requirements, our ability to retain and motivate e"
+          },
+          {
+            "charIndex": 212050,
+            "context": "liates, as presented on our Swiss standalone balance sheet. If we determine that the carrying amount of any such investment exceeds its fair value, we may conclude that such investment is impaired. Any recognized loss associated with such a non-cash impairment could result in our net assets no longer covering our statutory share capital and statutory capital reserves. Under Swiss law, if our net assets cover less than 50% of our statutory share capital and the non-distributable part of the statutory capital and profit reserves, the Board must take appropriate measures or, to the extent such me"
+          },
+          {
+            "charIndex": 260608,
+            "context": "T for the year ended December 31, 2025 was primarily due to lower Corporate and Other EBIT, resulting from higher SG&A expense and a reduction in Other income - net due to the settlement of one of the Company's U.S. defined benefit pension plans, an impairment charge related to certain long-term investments, and the absence of a prior year gain on the sale of Bunge's 50% ownership share in BP Bunge Bioenergia. This decrease was partially offset by higher Segment EBIT, resulting primarily from higher results in our Soybean Processing and Refining segment and a gain on the sale of Bunge's North"
+          }
+        ],
+        "regulatory": [
+          {
+            "charIndex": 88040,
+            "context": "es and laws affecting our business, including agricultural, trade, tariff and foreign investment policies, financial markets regulation and environmental, tax and biofuels regulation; &#8226; the impact of seasonality; &#8226; the outcome of pending regulatory and legal proceedings; &#8226; our ability to complete, integrate and benefit from acquisitions, divestitures, joint ventures and strategic alliances, including without limitation Bunge's business combination with Viterra Limited (\"Viterra\"); &#8226; the impact of industry conditions, including fluctuations in supply, demand and prices f"
+          },
+          {
+            "charIndex": 99646,
+            "context": "is expected to close in 2026, subject to customary closing conditions. On March 21, 2025, we entered into an agreement to sell our European margarines and spreads business. Completion of the sale is subject to customary closing conditions, including regulatory approval, and is expected to close in 2026. In April 2023, Bunge, through our 80% ownership of the Bunge Loders Croklaan (\"Loders\") joint venture with IOI Corporation Berhad, completed our purchase of a port-based refinery located in Avondale, Louisiana in the United States. The facility has multi-oil refining capabilities and provides a"
+          },
+          {
+            "charIndex": 115575,
+            "context": "to comply with the EUDR could result in fines, exclusion from public procurement processes and public funding and prohibition from dealing in the EU in these items. Our operations located in countries with effective and applicable carbon pricing and regulatory programs currently meet related existing obligations with no significant impact on our results of operations and competitive position. We regularly assess the potential impacts to our business resulting from regulation or policies aimed at reducing GHG emissions and deforestation. Potential consequences could include increased energy, tr"
+          }
+        ],
+        "settlement": [
+          {
+            "charIndex": 249879,
+            "context": "r inventories and borrowings. Increases in agricultural commodity prices will also generally cause our cash flow requirements to increase as our operations require increased use of cash and associated borrowings to acquire inventories and fund daily settlement requirements on exchange-traded futures that we use to hedge our physical inventories. Soybean Processing and Refining Our Soybean Processing and Refining segment is a globally integrated business principally involved in the purchase, storage, transportation, processing, distribution, refining, marketing, and sale of soybeans and soybean"
+          },
+          {
+            "charIndex": 260534,
+            "context": "92 million for the year ended December 31, 2024. The decrease in Total EBIT for the year ended December 31, 2025 was primarily due to lower Corporate and Other EBIT, resulting from higher SG&A expense and a reduction in Other income - net due to the settlement of one of the Company's U.S. defined benefit pension plans, an impairment charge related to certain long-term investments, and the absence of a prior year gain on the sale of Bunge's 50% ownership share in BP Bunge Bioenergia. This decrease was partially offset by higher Segment EBIT, resulting primarily from higher results in our Soybea"
+          },
+          {
+            "charIndex": 283904,
+            "context": "% 2025 Compared to 2024 Corporate and Other EBIT decreased 117%, to a loss of $796 million for the year ended December 31, 2025. The decrease was primarily attributable to a $118 million loss recorded in Other (expense) income - net, related to the settlement of one of the Company's US defined benefit pension plans and a $30 million impairment charge recorded in Other (expense) income - net, related to certain long-term investments held in Other non-current assets. The decrease was further attributable to the absence of a $195 million prior year gain on the sale of Bunge's 50% ownership share"
+          }
+        ],
+        "liability": [
+          {
+            "charIndex": 66192,
+            "context": "lAndOtherClaimsMember 2025-12-31 0001996862 bg:CivilAndOtherClaimsMember 2024-12-31 0001996862 us-gaap:AssetRetirementObligationCostsMember 2025-12-31 0001996862 us-gaap:AssetRetirementObligationCostsMember 2024-12-31 0001996862 country:BR bg:ICMSTaxLiabilityMember bg:TaxReturnExamination1990ToPresentMember 2025-01-01 2025-12-31 0001996862 country:BR bg:ICMSTaxLiabilityMember bg:TaxReturnExamination1990ToPresentMember 2024-01-01 2024-12-31 0001996862 country:BR bg:PisCofinsLiabilityMember bg:TaxReturnExamination2002ToPresentMember 2025-01-01 2025-12-31 0001996862 country:BR bg:PisCofinsLiabili"
+          },
+          {
+            "charIndex": 66305,
+            "context": "ementObligationCostsMember 2025-12-31 0001996862 us-gaap:AssetRetirementObligationCostsMember 2024-12-31 0001996862 country:BR bg:ICMSTaxLiabilityMember bg:TaxReturnExamination1990ToPresentMember 2025-01-01 2025-12-31 0001996862 country:BR bg:ICMSTaxLiabilityMember bg:TaxReturnExamination1990ToPresentMember 2024-01-01 2024-12-31 0001996862 country:BR bg:PisCofinsLiabilityMember bg:TaxReturnExamination2002ToPresentMember 2025-01-01 2025-12-31 0001996862 country:BR bg:PisCofinsLiabilityMember bg:TaxReturnExamination2002ToPresentMember 2024-01-01 2024-12-31 0001996862 bg:UnconsolidatedAffiliatesF"
+          },
+          {
+            "charIndex": 66420,
+            "context": "country:BR bg:ICMSTaxLiabilityMember bg:TaxReturnExamination1990ToPresentMember 2025-01-01 2025-12-31 0001996862 country:BR bg:ICMSTaxLiabilityMember bg:TaxReturnExamination1990ToPresentMember 2024-01-01 2024-12-31 0001996862 country:BR bg:PisCofinsLiabilityMember bg:TaxReturnExamination2002ToPresentMember 2025-01-01 2025-12-31 0001996862 country:BR bg:PisCofinsLiabilityMember bg:TaxReturnExamination2002ToPresentMember 2024-01-01 2024-12-31 0001996862 bg:UnconsolidatedAffiliatesFinancingGuaranteesMember 2025-12-31 0001996862 bg:ResidualValueGuaranteeMember 2025-12-31 0001996862 srt:MinimumMem"
+          }
+        ]
+      }
+    },
+    "8-K": {
+      "windowDays": 180,
+      "since": "2026-07-03",
+      "downloaded": [
+        {
+          "form": "8-K",
+          "filingDate": "2026-11-18",
+          "reportDate": "2026-11-16",
+          "accessionNumber": "0001628280-26-074820",
+          "items": [
+            "1.01",
+            "2.03",
+            "9.01"
+          ],
+          "majorItems": [
+            "1.01 Material agreement signed",
+            "2.03 New material debt or obligation"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/1996862/000162828026074820/bg-20261116.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1996862/000162828026074820/0001628280-26-074820-index.htm",
+          "textLength": 2884,
+          "truncated": false,
+          "text": "Item 1.01 Entry into Material Definitive Agreements BLFC Term Loan Agreement On November 16, 2026, Bunge Limited Finance Corp. (&#8220; BLFC &#8221;), a wholly owned subsidiary of Bunge Global SA (&#8220; Bunge &#8221;), entered into a Credit Agreement (the &#8220; Term Loan Agreement &#8221;), by and among BLFC, as borrower, the lenders from time to time party thereto (the &#8220; Lenders &#8221;), China Construction Bank Corporation, New York Branch, as administrative agent, and Bank of China Limited, New York Branch, as documentation agent. The Lenders are committed to make a single delayed draw term loan denominated in offshore Chinese Renminbi (&#8220; CNH &#8221;) to BLFC under the Term Loan Agreement in an aggregate principal amount not to exceed CNH 4,000,000,000. Once drawn, the term loan will mature on the date that is three years after the funding date (the &#8220; Maturity Date &#8221;). The term loan shall bear interest at 1.96% per annum. The proceeds of the loan under the Term Loan Agreement shall be used for general corporate purposes. The Term Loan Agreement contains customary representations and warranties and affirmative and negative covenants, including certain limitations on the ability of BLFC, among other things, to incur liens, incur indebtedness, or engage in mergers, consolidations or joint ventures, and customary events of default. The obligations of BLFC under the Term Loan Agreement are guaranteed by Bunge pursuant to a separate Guaranty, dated as of November 16, 2026 (the &#8220; Guaranty &#8221;). From time to time, certain of the Lenders under the Term Loan Agreement and/or their affiliates provide financial services to Bunge, BLFC and other subsidiaries of Bunge. These lenders, or their respective affiliates, have received, and may in the future receive, customary fees and expenses for those services. The foregoing descriptions of the Term Loan Agreement and Guaranty do not purport to be complete and are qualified in their entirety by reference to the full text of the documents included as Exhibits 10.1 and 10.2, respectively, hereto, and are incorporated herein by reference. Item 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant The information set forth in Item 1.01 of this Current Report on Form 8-K is hereby incorporated by reference in this Item 2.03. Item 9.01 Financial Statements and Exhibits (d): Exhibits. Exhibit No. Description 10 .1 Credit Agreement, dated November 16, 2026 10.2 Guaranty, dated November 16, 2026 SIGNATURE Pursuant to the requirements of the Securities Exchange Act of 1934, as amended, the Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. Date: November 18, 2026 BUNGE GLOBAL SA By: /s/Lisa Ware-Alexander Name: Lisa Ware-Alexander Title: Secretary",
+          "exhibits": [],
+          "problems": []
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-11-03",
+          "reportDate": "2026-10-30",
+          "accessionNumber": "0001628280-26-069484",
+          "items": [
+            "1.01",
+            "2.03",
+            "9.01"
+          ],
+          "majorItems": [
+            "1.01 Material agreement signed",
+            "2.03 New material debt or obligation"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/1996862/000162828026069484/bg-20261030.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1996862/000162828026069484/0001628280-26-069484-index.htm",
+          "textLength": 3071,
+          "truncated": false,
+          "text": "Item 1.01 Entry into Material Definitive Agreements Amendment to Existing Securitization Program On October 30, 2026, Bunge Global SA (&#8220;Bunge&#8221;) and certain of its subsidiaries amended its existing trade receivables securitization program (the &#8220;Securitization Program&#8221;) with a financial institution, as administrative agent, and certain commercial paper conduit purchasers and committed purchasers (collectively, the &#8220;Purchasers&#8221;) pursuant to the Thirty-First Amendment to the Receivables Transfer Agreement (the &#8220;Amendment&#8221;). Among other things, the Amendment extended the Securitization Program's original termination date by an additional 364 days to December 13, 2027. In addition, under the Amendment, the Purchasers permitted the merger of a Dutch originator in the Securitization Program into another Dutch subsidiary with the latter subsidiary surviving as a Dutch originator. Other relevant terms and conditions of the Securitization Program were substantially unchanged by the Amendment. The Securitization Program contains certain customary representations and warranties and affirmative covenants, including a representation as to the eligibility of the receivables being sold, and contain customary termination events and service defaults. Bunge and its subsidiaries are required to repurchase any receivables that are not eligible as represented on the date of sale or become subject to certain non-credit related obligor offsets following sale to the Securitization Program. Apart from such repurchase obligations, any recourse to Bunge and its subsidiaries under the Securitization Program will be limited to Bunge's first loss position as subordinated lender, which will be sized based on the historical performance of Bunge's pool of trade receivables. From time to time, certain of the Purchasers under the Securitization Program and/or their affiliates provide financial services to Bunge and other subsidiaries of Bunge. The foregoing descriptions of the Securitization Program and the related Amendment do not purport to be complete and are qualified in their entirety by reference to the full text of this document included as Exhibit 10.1 hereto and incorporated by reference herein. Item 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant The information set forth in Item 1.01 of this Current Report on Form 8-K is hereby incorporated by reference in this Item 2.03. Item 9.01 Financial Statements and Exhibits (d): Exhibits. Exhibit No. Description 10.1 Thirty-First Amendment to Receivables Transfer Agreement, dated October 30, 2026 104 Cover Page Interactive Data File (embedded within the Inline XBRL document) SIGNATURE Pursuant to the requirements of the Securities Exchange Act of 1934, as amended, the Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. Date: November 3, 2026 BUNGE GLOBAL SA By: /s/Lisa Ware-Alexander Name: Lisa Ware-Alexander Title: Secretary",
+          "exhibits": [],
+          "problems": []
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-10-29",
+          "reportDate": "2026-10-29",
+          "accessionNumber": "0001628280-26-068051",
+          "items": [
+            "2.02",
+            "9.01"
+          ],
+          "majorItems": [
+            "2.02 Earnings results"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/1996862/000162828026068051/bg-20261029.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1996862/000162828026068051/0001628280-26-068051-index.htm",
+          "textLength": 1151,
+          "truncated": false,
+          "text": "Item 2.02 Results of Operations and Financial Condition On October 29, 2026, Bunge Global SA (\"Bunge\") issued a press release announcing its financial results for the three and nine months ended September 30, 2026. The press release is furnished as Exhibit 99.1 to this report and incorporated herein by reference. In accordance with general instruction B.2 of Form 8-K, the information in this Item 2.02, including exhibits, is furnished pursuant to Items 2.02 and 9.01 and shall not be deemed \"filed\" for the purposes of Section 18 of the Securities Exchange Act of 1934, or otherwise subject to the liability of that section. Item 9.01 Financial Statements and Exhibits (d): Exhibits. Exhibit No. Description 99.1 Press Release, dated October 29, 2026 104 Cover Page Interactive Data File (embedded within the Inline XBRL document) SIGNATURE Pursuant to the requirements of the Securities Exchange Act of 1934, as amended, the Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. Date: October 29, 2026 BUNGE GLOBAL SA By: /s/John W. Neppl Name: John W. Neppl Title: Chief Financial Officer",
+          "exhibits": [
+            {
+              "type": "EX-99.1",
+              "url": "https://www.sec.gov/Archives/edgar/data/1996862/000162828026068051/epr09302026.htm",
+              "textLength": 42506,
+              "truncated": true,
+              "text": "EX-99.1\n2\nepr09302026.htm\nEX-99.1\n\n\n\n\nDocument Bunge Reports Third Quarter 2026 Results St. Louis, MO - October 29, 2026 - Bunge Global SA (NYSE&#58; BG) today reported third quarter 2026 results. &#8226; Q3 GAAP diluted EPS from continuing operations of $1.64 vs. $0.86 in the prior year&#59; $2.56 vs. $2.27 on an adjusted basis excluding certain gains&#47;charges and mark-to-market timing differences &#8226; Continued strong performance in Soybean and Softseed Processing and Refining segments, driven by solid execution and the increased capabilities of Bunge's expanded, more connected global network &#8226; Advanced key value-creation priorities, including Viterra-related synergies, and following quarter-end, started production at Bunge Chevron Ag Renewables' new oilseed processing line in Destrehan, La. &#8226; Maintaining full-year adjusted EPS outlook range of $9.25 to $9.75 &#216; Overview Greg Heckman, Bunge's Chief Executive Officer, commented&#58; &#34;Our team delivered a strong third quarter, demonstrating disciplined execution and the strength of the resilient, diversified business we've built. In a complex environment &#8211; marked by geopolitical uncertainty, shifting trade flows and evolving government policy &#8211; our global platform positioned us to execute on opportunities while effectively managing risk. At the same time, we continued to advance our key value-creation priorities, including Viterra-related synergies and progressing efforts to bring major growth investments online.&#8221; &#34;Looking ahead, we remain confident about the opportunities in front of us and our team's ability to successfully address the challenges ahead. The long-term demand drivers for our business remain strong. Our global footprint and diversified value chains position us to continue delivering value for our stakeholders, farmers and customers, across the food, feed and fuel industries in any environment.&#34; 1 &#216; Financial Highlights Three Months Ended September 30, Nine Months Ended September 30, (US$ in millions, except per share data) 2026 2025 2026 2025 Net income attributable to Bunge $ 318 $ 166 $ 1,064 $ 721 Net income per share from continuing operations- diluted (a) $ 1.64 $ 0.86 $ 5.45 $ 4.62 Mark-to-market timing differences (b) $ 0.28 $ 0.87 $ (0.12) $ 0.57 Certain (gains) &#38; charges (c) $ 0.64 $ 0.54 $ 1.05 $ 0.37 Adjusted Net income per share from continuing operations-diluted (a) (d) $ 2.56 $ 2.27 $ 6.38 $ 5.56 Segment EBIT (d) (e) $ 839 $ 671 $ 2,384 $ 1,731 Mark-to-market timing differences (b) 66 246 (35) 120 Certain (gains) &#38; charges (c) 92 7 105 (148) Adjusted Segment EBIT (d) $ 997 $ 924 $ 2,454 $ 1,703 Corporate and Other EBIT (d) (f) $ (172) $ (268) $ (473) $ (462) Certain (gains) &#38; charges (c) 21 101 91 171 Adjusted Corporate and Other EBIT (d) $ (151) $ (167) $ (382) $ (291) Total EBIT (d) $ 667 $ 403 $ 1,911 $ 1,269 Mark-to-market timing differences (b) 66 246 (35) 120 Certain (gains) &#38; charges (c) 113 108 196 23 Adjusted Total EBIT (d) $ 846 $ 757 $ 2,072 $ 1,412 (a) In the third quarter of 2025, Bunge concluded the sale of Viterra Limited's (&#34;Viterra&#34;) business in Hungary, as well as part of Viterra's business in Poland (the &#34;Divested Business&#34;). The Divested Business was classified as discontinued operations during Bunge's period of ownership. (b) Mark-to-market timing impact of certain commodity, freight, and foreign exchange contracts, readily marketable inventories (&#34;RMI&#34;), and related economic hedges associated with committed future operating capacity and sales. See note 2 in the Additional Financial Information section of this release for details. (c) Certain (gains) &#38; charges included in Total earnings before interest and tax (&#34;EBIT&#34;) and Net income attributable to Bunge. See Additional Financial Information for details. (d) Segment earnings before interest and tax (&#34;Segment EBIT&#34;), Adjusted Segment EBIT, Corporate and Other EBIT, Adjusted Corporate and Other EBIT, Total EBIT, Adjusted Total EBIT, and Adjusted Net income per share from continuing operations-diluted are non-GAAP financial measures. Reconciliations to the most directly comparable U.S. GAAP measures are included in the tables attached to this press release and the accompanying slide presentation posted on Bunge's website. (e) Segment EBIT comprises the aggregate EBIT of Bunge's Soybean Processing and Refining, Softseed Processing and Refining, Tropical Oils and Specialty Ingredients, and Grain Merchandising and Milling reportable segments, and excludes Corporate and Other activities. (f) Corporate and Other includes salaries and overhead for corporate functions, including acquisition and integration costs related to the Viterra Acquisition, that are not allocated to the Company's individual reporting segments, as well as certain other activities including Bunge Ventures, the Company's captive insurance activities, and accounts receivable securitization activities. 2 &#216; Third Quarter Results Reportable Segments Soybean Processing and Refining Three Months Ended Nine Months Ended (US$ in millions) Sep 30, 2026 Sep 30, 2025 Sep 30, 2026 Sep 30, 2025 Volumes (in thousand metric tons) Soybeans processed 11,745 12,139 34,026 29,553 Soybeans merchandised 5,274 7,246 18,453 13,577 Refined soy oil production 1,051 932 2,841 2,693 Net sales $ 11,442 $ 10,857 $ 33,065 $ 25,268 Cost of goods sold $ (10,646) $ (10,359) $ (30,817) $ (23,877) Selling, general and administrative expenses $ (174) $ (143) $ (481) $ (365) Foreign exchange gains (losses) &#8211; net $ (42) $ (42) $ (142) $ 9 EBIT attributable to noncontrolling interests $ (31) $ (3) $ (65) $ (13) Other income (expense) - net $ (12) $ 21 $ (15) $ 27 Income (loss) from affiliates $ 10 $ 6 $ 15 $ 19 Segment EBIT $ 547 $ 337 $ 1,560 $ 1,068 Mark-to-market timing differences 18 141 (173) (45) Adjusted Segment EBIT $ 565 $ 478 $ 1,387 $ 1,023 North America was the largest contributor to the improved performance, driven by stronger processing results, partially offset by lower refining. In South America, improved performance reflected stronger processing results in Argentina and Brazil, partially offset by lower fertilizer and refining results in both countries. Within the destination value chain, stronger processing results in Europe were partially offset by lower origination in South America and processing results in Asia. Global soybean oil merchandising results were lower than last year. Lower processing volumes in South America and Asia were partially offset by higher volumes in Europe. Processing volumes in the U.S. were in line with last year. 3 Softseed Processing and Refining Three Months Ended Nine Months Ended (US$ in millions) Sep 30, 2026 Sep 30, 2025 Sep 30, 2026 Sep 30, 2025 Volumes (in thousand metric tons) Softseeds processed 3,606 3,129 10,377 7,270 Softseeds merchandised 743 1,032 3,445 1,142 Refined softseed oil production 872 711 2,619 2,102 Net sales $ 4,302 $ 3,661 $ 12,301 $ 6,707 Cost of goods sold $ (3,865) $ (3,372) $ (11,428) $ (6,264) Selling, general and administrative expenses $ (70) $ (58) $ (194) $ (131) Foreign exchange gains (losses) &#8211; net $ (8) $ 11 $ 40 $ 43 EBIT attributable to noncontrolling interests $ — $ (1) $ (3) $ (2) Other income (expense) - net $ (4) $ (5) $ (10) $ (10) Income (loss) from affiliates $ (2) $ — $ (4) $ (6) Segment EBIT $ 353 $ 236 $ 702 $ 337 Mark-to-market timing differences (34) 39 67 34 Certain (gains) &#38; charges 10 — 10 — Adjusted Segment EBIT $ 329 $ 275 $ 779 $ 371 While all regions performed well, North America processing and refining were the primary drivers of the improvement. In Europe, stronger processing results were partially offset by lower refining and biodiesel results. In Argentina, processing and refining results were both lower. Global distribution results declined, partially offset by stronger canola origination in Canada and Australia. Softseed oils merchandising improved compared with last year. Softseed processing volumes increased across all regions, supported by the more favorable margin environment. 4 Tropical Oils and Specialty Ingredients Three Months Ended Nine Months Ended (US$ in millions) Sep 30, 2026 Sep 30, 2025 Sep 30, 2026 Sep 30, 2025 Volumes (in thousand metric tons) 674 639 1,973 1,881 Net sales $ 1,295 $ 1,207 $ 3,782 $ 3,442 Cost of goods sold $ (1,220) $ (1,063) $ (3,481) $ (3,174) Selling, general and administrative expenses $ (59) $ (57) $ (180) $ (176) Foreign exchange (losses) gains &#8211; net $ — $ (2) $ (4) $ (5) EBIT attributable to noncontrolling interests $ (1) $ (8) $ (12) $ (10) Other income (expense) - net $ (2) $ — $ (6) $ (5) Segment EBIT $ 13 $ 77 $ 99 $ 72 Mark-to-market timing differences 3 (27) (9) 27 Certain (gains) &#38; charges — 1 — 1 Adjusted Segment EBIT $ 16 $ 51 $ 90 $ 100 Results were lower in North America, Europe and Asia, primarily driven by near-term margin impacts associated with geopolitical trade disruptions, along with commissioning, ramp-up and plant transition costs related to both our tropical oils and soy protein concentrate businesses. Results from global tropical oils merchandising activities were higher than last year. 5 Grain Merchandising and Milling Three Months Ended Nine Months Ended (US$ in millions) Sep 30, 2026 Sep 30, 2025 Sep 30, 2026 Sep 30, 2025 Volumes (in thousand metric tons) 23,806 24,080 74,216 40,972 Net sales $ 6,764 $ 6,428 $ 20,555 $ 11,146 Cost of goods sold $ (6,714) $ (6,285) $ (20,171) $ (10,845) Selling, general and administrative expenses $ (133) $ (145) $ (389) $ (266) Foreign exchange (losses) gains &#8211; net $ (19) $ (15) $ (75) $ (41) EBIT attributable to noncontrolling interests $ (6) $ (1) $ (9) $ (6) Other income (expense) - net $ 21 $ 37 $ 88 $ 263 Income (loss) from affiliates $ 13 $ 2 $ 24 $ 3 Segment EBIT $ (74) $ 21 $ 23 $ 254 Mark-to-market timing differences 79 93 80 104 Certain (gains) &#38; charges 82 6 95 (149) Adjusted Segment EBIT $ 87 $ 120 $ 198 $ 209 Higher results in global grain merchandising and commercial services were more than offset by lower results in ocean freight, sugar and wheat milling. 6 Corporate and Other Three Months Ended Nine Months Ended (US$ in millions) Sep 30, 2026 Sep 30, 2025 Sep 30, 2026 Sep 30, 2025 Net sales $ 1 $ 2 $ 3 $ 4 Cost of goods sold $ (27) $ (13) $ (30) $ (9) Selling, general and administrative expenses $ (169) $ (275) $ (498) $ (538) Foreign exchange gains (losses) &#8211; net $ 6 $ (7) $ (2) $ 8 EBIT attributable to noncontrolling interests $ 2 $ 1 $ 3 $ 2 Other income (expense) - net $ 14 $ 24 $ 52 $ 71 Income (loss) from affiliates $ 1 $ — $ (1) $ — Corporate and Other EBIT $ (172) $ (268) $ (473) $ (462) Certain (gains) &#38; charges 21 101 91 171 Adjusted Corporate and Other EBIT $ (151) $ (167) $ (382) $ (291) Corporate Three Months Ended Nine Months Ended (US$ in millions) Sep 30, 2026 Sep 30, 2025 Sep 30, 2026 Sep 30, 2025 Corporate EBIT $ (168) $ (278) $ (499) $ (485) Certain (gains) &#38; charges 21 101 91 171 Adjusted Corporate EBIT $ (147) $ (177) $ (408) $ (314) Other Three Months Ended Nine Months Ended (US$ in millions) Sep 30, 2026 Sep 30, 2025 Sep 30, 2026 Sep 30, 2025 Other EBIT $ (4) $ 10 $ 26 $ 23 Certain (gains) &#38; charges — — — — Adjusted Other EBIT $ (4) $ 10 $ 26 $ 23 The decrease in Corporate expenses was primarily driven by performance-based compensation and favorable foreign exchange impacts. Lower Other results were largely related to our captive insurance program. 7 Cash Flow Nine Months Ended Sep 30, 2026 Sep 30, 2025 Cash provided by (used for) operating activities $ (2,302) $ (503) Certain reconciling items to Adjusted funds from operations (3) 4,310 1,684 Adjusted funds from operations (3) $ 2,008 $ 1,181 Cash used for operations in the nine months ended September 30, 2026, and September 30, 2025, was $2,302 million and $503 million, respectively. The increase of cash used for operations was primarily driven by net changes in working capital, partially offset by higher net income and higher depreciation as a result of the Viterra transaction. Adjusted funds from operations (FFO) was $2,008 million compared to $1,181 million in the prior year. (3) Income Taxes For the three months ended September 30, 2026, income tax expense was $168 million compared to $86 million in the prior year. For the nine months ended September 30, 2026, income tax expense was $390 million compared to $290 million in the prior year. The increase for both periods was primarily due to higher pre-tax income in 2026. Adjusting for notable items and mark-to-market timing differences, the quarter-ended adjusted effective income tax rate was approximately 25%. 8 &#216; Outlook (4) Taking into account third quarter results, the current margin and macro environment and forward curves, Bunge continues to expect full-year 2026 adjusted EPS in the range of $9.25 to $9.75. Compared to its previous full-year outlook&#58; &#8226; Soybean Processing and Refining results&#58; slightly lower &#8226; Softseed Processing and Refining results&#58; unchanged &#8226; Tropical Oils and Specialty Ingredients results&#58; lower &#8226; Grain Merchandising and Milling results&#58; higher &#8226; Corporate and Other results&#58; unchanged Additionally, the Company now expects the following for 2026&#58; &#8226; An adjusted annual effective tax rate in the range of 23% to 25% compared to its previous range of 22% to 26% &#8226; Net interest expense in the range of $640 to $670 million compared to its previous range of $620 to $660 million &#8226; Capital expenditures toward the higher end of the $1.5 to $1.7 billion range &#8226; Depreciation and amortization of approximately $975 million 9 &#216; Conference Call and Webcast Details Bunge Global SA's management will host a conference call at 8 a.m. Eastern (7 a.m. Central) on Thursday, October 29, 2026, to discuss the Company's results. Additionally, a slide presentation to accompany the discussion of results will be posted on www.bunge.com . To access the webcast, go to &#8220;Events &#38; Presentations&#8221; under &#8220;News &#38; Events&#8221; in the &#8220;Investor Center&#8221; section of the company's website. Select &#8220;Q3 2026 Bunge Global SA Conference Call&#8221; and follow the prompts. Please go to the website at least 15 minutes prior to the call to register and download any necessary audio software. To listen to the call, please dial 1-844-735-3666. If you are located outside the United States or Canada, dial 1-412-317-5706. Please dial in approximately 10 minutes before the scheduled start time. A call replay will be available later in the day on October 29, 2026, continuing through November 29, 2026. To access it, please dial 1-855-669-9658 in the United States and Canada, or 1-412-317-0088 in other locations. When prompted, enter confirmation code 2757104. &#216; About Bunge At Bunge (NYSE&#58; BG), our purpose is to connect farmers to consumers to deliver essential food, feed and fuel to the world. As a premier agribusiness solutions provider, our dedicated employees partner with farmers across the globe to move agricultural commodities from where they're grown to where they're needed—in faster, smarter, and more efficient ways. We are a world leader in grain origination, storage, distribution, oilseed processing and refining, offering a broad portfolio of plant-based oils, fats, and proteins. We work alongside our customers at both ends of the value chain to deliver quality products and develop tailored, innovative solutions that address evolving consumer needs. With 200+ years of experience and presence in over 50 countries, we are committed to strengthening global food security, advancing sustainability, and helping communities prosper where we operate. Bunge has its registered office in Geneva, Switzerland, and its corporate headquarters in St. Louis, Missouri. Learn more at Bunge.com. &#216; Website Information We routinely post important information for investors on our website, www.bunge.com , in the &#34;Investors&#34; section. We may use this website as a means of disclosing material, non-public information and for complying with our disclosure obligations under Regulation FD. Accordingly, investors should monitor the Investors section of our website, in addition to following our press releases, U.S. Securities and Exchange Commission (&#34;SEC&#34;) filings, public conference calls, presentations and webcasts. The information contained on, or that may be accessed through, our website is not incorporated by reference into, and is not a part of, this document. 10 &#216; Cautionary Statement Concerning Forward Looking Statements The Private Securities Litigation Reform Act of 1995 provides a &#34;safe harbor&#34; for forward looking statements to encourage companies to provide prospective information to investors. This press release includes forward looking statements that reflect our current expectations and projections about our future results, performance, prospects and opportunities. Forward looking statements include all statements that are not historical in nature. We have tried to identify these forward looking statements by using words including &#34;may,&#34; &#34;will,&#34; &#34;should,&#34; &#34;could,&#34; &#34;expect,&#34; &#34;anticipate,&#34; &#34;believe,&#34; &#34;plan,&#34; &#34;intend,&#34; &#34;estimate,&#34; &#34;continue&#34; and similar expressions. These forward looking statements are subject to a number of risks, uncertainties, assumptions and other factors that could cause our actual results, performance, prospects or opportunities to differ materially from those expressed in, or implied by, these forward looking statements. The following factors, among others, could cause actual results to differ from these forward looking statements&#58; &#8226; the impact on our employees, operations, and facilities from the war in Ukraine and the resulting economic and other sanctions imposed on Russia, including the impact on us resulting from the continuation and&#47;or escalation of the war and sanctions against Russia&#59; &#8226; the effect of weather conditions and the impact of crop and animal disease on our business&#59; &#8226; the impact of global and regional economic, agricultural, financial and commodities market, political, social and health conditions&#59; &#8226; changes in government policies and laws affecting our business, including agricultural, trade, tariff and foreign investment policies, financial markets regulation and environmental, tax and biofuels regulation&#59; &#8226; the impact of seasonality&#59; &#8226; the outcome of pending regulatory and legal proceedings&#59; &#8226; our ability to complete, integrate and benefit from acquisitions, divestitures, joint ventures and strategic alliances, including without limitation Bunge's business combination with Viterra Limited (&#34;Viterra&#34;)&#59; &#8226; the impact of industry conditions, including fluctuations in supply, demand and prices for agricultural commodities and other raw materials and products that we sell and use in our business, fluctuations in energy and freight costs and competitive developments in our industries&#59; &#8226; the effectiveness of our capital allocation plans, funding needs and financing sources&#59; &#8226; the effectiveness of our risk management strategies&#59; &#8226; operational risks, including industrial accidents, natural disasters, pandemics or epidemics, wars and cybersecurity incidents&#59; &#8226; changes in foreign exchange policy or rates&#59; &#8226; the impact of our dependence on third parties&#59; &#8226; our ability to attract and retain executive management and key personnel&#59; and &#8226; other factors affecting our business generally. The forward looking statements included in this release are made only as of the date of this release, and except as otherwise requi"
+            }
+          ],
+          "problems": []
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-10-05",
+          "reportDate": "2026-10-05",
+          "accessionNumber": "0001628280-26-064933",
+          "items": [
+            "5.02",
+            "9.01"
+          ],
+          "majorItems": [
+            "5.02 Executive or director change"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/1996862/000162828026064933/bg-20261005.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1996862/000162828026064933/0001628280-26-064933-index.htm",
+          "textLength": 2046,
+          "truncated": false,
+          "text": "Item 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers On October 5, 2026, Bunge Global SA (the \"Company\") announced that Joseph Podwika will step down from his role as the Company's Chief Legal Officer, effective November 9, 2026, upon the appointment of his successor, Mr. Ignacio Walker. Mr. Podwika will transition to a new role with the Company as Senior Advisor to the Chief Executive Officer until his retirement on November 5, 2027. In connection with his new position, effective January 1, 2027, Mr. Podwika's annual base salary rate will be reduced to $240,000 and he will no longer be eligible for an annual bonus under the Company's annual incentive plan (\"AIP\") for the 2027 performance year or to receive annual equity awards in 2027. Any outstanding awards will continue to be governed by the long-term incentive plan document and the terms and conditions of the award agreements. Mr. Podwika will continue to participate in the Company's benefit programs, including the Bunge Executive Severance Plan (the \"ESP\"), in the event of a qualifying termination of his employment prior to his retirement date. A description of the benefits and severance, including under the ESP, is provided in the Company's Definitive Proxy Statement on Schedule 14A, as filed with the Securities and Exchange Commission on April 10, 2026, and a copy of the ESP was attached as Exhibit 10.1 to the Company's Quarterly Report on Form 10-Q filed with the SEC on July 27, 2022. Item 9.01 Financial Statements and Exhibits (d): Exhibits. Exhibit No. Description 104 Cover Page Interactive Data File (embedded within the Inline XBRL document) SIGNATURE Pursuant to the requirements of the Securities Exchange Act of 1934, as amended, the Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. Date: October 5, 2026 BUNGE GLOBAL SA By: /s/Lisa Ware-Alexander Name: Lisa Ware-Alexander Title: Secretary",
+          "exhibits": [],
+          "problems": []
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-09-21",
+          "reportDate": "2026-09-17",
+          "accessionNumber": "0001628280-26-062880",
+          "items": [
+            "8.01",
+            "9.01"
+          ],
+          "majorItems": [
+            "8.01 Other important event"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/1996862/000162828026062880/bg-20260917.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1996862/000162828026062880/0001628280-26-062880-index.htm",
+          "textLength": 1445,
+          "truncated": false,
+          "text": "Item 8.01 Other Events On September 17, 2026, Bunge Limited Finance Corp. (&#8220; BLFC &#8221;) and Bunge Finance Europe B.V. (&#8220; BFE &#8221;), both wholly owned subsidiaries of Bunge Global SA (&#8220; Bunge &#8221;), and their creditors agreed to extend three of Bunge's revolving credit facilities as follows. Effective as of October 2, 2026, BLFC, Bunge and the lenders under their existing unsecured $1.1 billion 364-day revolving credit agreement have extended the maturity date from October 2, 2026 to October 1, 2027. Effective as of October 3, 2026, (i) BLFC, Bunge and the lenders under their existing unsecured $4.2 billion 5-year revolving credit agreement have extended the original termination date by a period of 12 months to October 3, 2031 and (ii) BFE, Bunge, and the lenders under their existing unsecured $3.5 billion 3-year revolving facility agreement have extended the original maturity date by a period of 12 months to October 3, 2029. Item 9.01 Financial Statements and Exhibits (d): Exhibits. Exhibit No. Description 104 Cover Page Interactive Data File (embedded within the Inline XBRL document) SIGNATURE Pursuant to the requirements of the Securities Exchange Act of 1934, as amended, the Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. Date: September 21, 2026 BUNGE GLOBAL SA By: /s/Lisa Ware-Alexander Name: Lisa Ware-Alexander Title: Secretary",
+          "exhibits": [],
+          "problems": []
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-09-03",
+          "reportDate": "2026-09-01",
+          "accessionNumber": "0001628280-26-060388",
+          "items": [
+            "5.02",
+            "9.01"
+          ],
+          "majorItems": [
+            "5.02 Executive or director change"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/1996862/000162828026060388/bg-20260901.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1996862/000162828026060388/0001628280-26-060388-index.htm",
+          "textLength": 2356,
+          "truncated": false,
+          "text": "Item 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers On September 1, 2026, Bunge Global SA (the \"Company\") announced that Matt Simmons notified the Company of his intention to retire as the Company's Controller and Chief Accounting Officer (&#8220;CAO&#8221;) effective March 31, 2027. Mr. Simmons is expected to remain with the Company through the transition period to facilitate an orderly transition of responsibilities. Mr. Simmons' retirement is not the result of any disagreement with the Company on any matter relating to the Company's accounting, financial reporting, operations, policies or practices. Richard James will succeed Mr. Simmons as the Company's Controller and CAO effective as of April 1, 2027. Mr. James, age 45, has served in various roles of increasing responsibility at Bunge for over fourteen years, most recently serving as Vice President, Finance Integration and Transformation since December 2022; prior to that he served as Corporate Controller from July 2019 through December 2022, as Controller of the Europe and Asia operations from March 2015 through June 2019, and as Director of Global Internal Audit from March 2012 through February 2015. Prior to Bunge, Mr. James served as Manager of Assurance services, among other roles, at Ernst & Young at their offices in New York and Toronto, Canada, after beginning his career at Arnold Hill & Co. LLP in their London, England office. Mr. James completed a Bachelor of Science degree in Biology from the University of London in 2002 and a Master of Business Administration from Columbia Business School in 2012. Mr. James is certified as a Certified Public Accountant, a Chartered Professional Accountant in Canada, a Chartered Accountant in England and Wales, and a Certified Internal Auditor. Item 9.01 Financial Statements and Exhibits (d): Exhibits. Exhibit No. Description 104 Cover Page Interactive Data File (embedded within the Inline XBRL document) SIGNATURE Pursuant to the requirements of the Securities Exchange Act of 1934, as amended, the Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. Date: September 3, 2026 BUNGE GLOBAL SA By: /s/Lisa Ware-Alexander Name: Lisa Ware-Alexander Title: Secretary",
+          "exhibits": [],
+          "problems": []
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-08-19",
+          "reportDate": "2026-08-17",
+          "accessionNumber": "0001104659-26-098782",
+          "items": [
+            "8.01",
+            "9.01"
+          ],
+          "majorItems": [
+            "8.01 Other important event"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/1996862/000110465926098782/tm2623458d1_8k.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1996862/000110465926098782/0001104659-26-098782-index.htm",
+          "textLength": 3833,
+          "truncated": false,
+          "text": "Item 8.01. Other Events.\n\n\n\nOn August 19, 2026, Bunge Limited Finance Corp.\n(&#8220;BLFC&#8221;), a wholly-owned finance subsidiary of Bunge Global SA (&#8220;Bunge&#8221;), completed the sale and issuance of $600\nmillion aggregate principal amount of 5.000% Senior Notes due 2031 (the &#8220;Senior Notes&#8221;), guaranteed by Bunge, pursuant to\nan underwriting agreement dated August 17, 2026, with Wells Fargo Securities, LLC, BofA Securities, Inc., Mizuho Securities USA LLC and\nRabo Securities USA, Inc., as representatives of the several underwriters (the &#8220;Underwriting Agreement&#8221;).\n\n\n\nThe Senior Notes were issued pursuant to an indenture,\ndated September 17, 2024 (the &#8220;Base Indenture&#8221;), by and among BLFC, Bunge and U.S. Bank Trust Company, National Association,\nas trustee (the &#8220;Trustee&#8221;), as supplemented by the Fifth Supplemental Indenture, dated August 19, 2026 (the &#8220;Fifth Supplemental\nIndenture&#8221;), by and among BLFC, Bunge and the Trustee.\n\n\n\nThe offering was made pursuant to a shelf registration\nstatement on Form S-3 dated September 9, 2024 (Registration No 333-282003) filed by Bunge and BLFC with the Securities and Exchange Commission.\nThe net proceeds of the offering were approximately $593.8 million, after deducting the underwriting discount and the estimated offering\nfees and expenses. The net proceeds from the offering are intended to be used for general corporate purposes. General corporate purposes\nmay include, without limitation, the repayment and refinancing of debt, including certain short-term indebtedness, working capital, capital\nexpenditures, stock repurchases and investments in subsidiaries.\n\n\n\nThe Underwriting Agreement, Base Indenture, Fifth\nSupplemental Indenture and the opinions relating to the validity of the Senior Notes and the related guarantee have been filed or incorporated\nby reference, as applicable, as Exhibit 1.1, Exhibit 4.1, Exhibit 4.2, Exhibit 5.1 and Exhibit 5.2, respectively, to this Current Report\non Form 8-K and each is incorporated herein by reference.\n\n\n\nOn August 17, 2026, Bunge issued a press release\nannouncing the pricing of the offering of the Senior Notes. A copy of the press release is attached as Exhibit 99.1 to this Current Report\non Form 8-K and is incorporated herein by reference.\n\n\n\n\nItem 9.01. Financial Statements and Exhibits.\n\n\n\n(d) Exhibits\n\n\n\n\n\nExhibit\n\nDescription\n\n\n\n\n\n1.1\n\nUnderwriting Agreement, dated August 17, 2026, among Bunge Limited Finance Corp., Bunge Global SA, Wells Fargo Securities, LLC, BofA Securities, Inc., Mizuho Securities USA LLC and Rabo Securities USA, Inc.\n\n\n\n\n\n4.1\n\nIndenture, dated September 17, 2024, by and among Bunge Limited Finance Corp., Bunge Global SA and U.S. Bank Trust Company, National Association (including the form of Senior Note) (incorporated by reference to Exhibit 4.1 to Bunge's Current Report on Form 8-K filed September 17, 2024)\n\n\n\n\n\n4.2\n\nFifth Supplemental Indenture, dated August 19, 2026, by and among Bunge Limited Finance Corp., Bunge Global SA and U.S. Bank Trust Company, National Association (including the form of Senior Note)\n\n\n\n\n\n5.1\n\nOpinion of Jones Day\n\n\n\n\n\n5.2\n\nOpinion of Homburger AG\n\n\n\n\n\n23.1\n\nConsent of Jones Day (included in Exhibit 5.1)\n\n\n\n\n\n23.2\n\nConsent of Homburger AG (included in Exhibit 5.2)\n\n\n\n\n\n99.1\n\nPress Release, dated August 17, 2026, announcing the pricing of the Senior Notes\n\n\n\n\n\n104\n\nCover Page Interactive Data File (embedded within the Inline XBRL document)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSIGNATURES\n\n\n\nPursuant\nto the requirements of the Securities Exchange Act of 1934, as amended, the Registrant has duly caused this report to be signed on its\nbehalf by the undersigned hereunto duly authorized.\n\n\n\nDate:\nAugust 19, 2026\n\n\n\n\n\n\nBUNGE GLOBAL SA\n\n\n\n\n\nBy\n/s/\nLisa Ware-Alexander\n\n\n\nLisa Ware-Alexander\n\n\n\nSecretary",
+          "exhibits": [
+            {
+              "type": "EX-99.1",
+              "url": "https://www.sec.gov/Archives/edgar/data/1996862/000110465926098782/tm2623458d1_ex99-1.htm",
+              "textLength": 8415,
+              "truncated": false,
+              "text": "EX-99.1\n6\ntm2623458d1_ex99-1.htm\nEXHIBIT 99.1\n\n\n\n\n\n\n\n\n\nExhibit 99.1\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMedia\nContact:\nBunge\nNews Bureau\nBunge\n636-359-0797\nnews@bunge.com\n\n\n\n\n\n\n\nInvestor\nContact:\n\n\n\nMark\nHaden\nBunge\nmark.haden@bunge.com\n\n\n\n\nBunge\nGlobal SA Announces Pricing of $600 Million Senior Notes Offering\n\n\n\nST.\nLOUIS, MO &ndash; Aug. 17, 2026 — Bunge Global SA (NYSE: BG) (the &ldquo;Company&rdquo; or &ldquo;Bunge&rdquo;) today\nannounced that Bunge Limited Finance Corp., its wholly owned finance subsidiary, has successfully priced a public offering of $600 million\naggregate principal amount of 5.000% senior unsecured notes due 2031 (the &ldquo;Senior Notes&rdquo;).\n\n\n\nThe\nSenior Notes will be fully and unconditionally guaranteed by Bunge Global SA on a senior unsecured basis. The offering was made pursuant\nto a registration statement filed with the U.S. Securities and Exchange Commission. The offering is expected to close on Aug. 19,\n2026, subject to the satisfaction of customary closing conditions.\n\n\n\nThe\nnet proceeds from the offering of the Senior Notes are intended to be used for general corporate purposes. General corporate purposes\nmay include, without limitation, the repayment and refinancing of debt, including certain short-term indebtedness, working capital, capital\nexpenditures, stock repurchases and investments in subsidiaries.\n\n\n\nWells\nFargo Securities, LLC, BofA Securities, Inc., Mizuho Securities USA LLC, Rabo Securities USA, Inc., Deutsche Bank Securities\nInc., ING Financial Markets LLC and SMBC Nikko Securities America, Inc. are acting as joint book-running managers for the offering\nof the Senior Notes. Academy Securities, Inc., BBVA Securities Inc., BMO Capital Markets Corp., BNP Paribas Securities Corp., Citigroup\nGlobal Markets Inc., Commerz Markets LLC, Commonwealth Bank of Australia, Credit Agricole Securities (USA) Inc., HSBC Securities (USA)\nInc., J.P. Morgan Securities LLC, Natixis Securities Americas LLC, Oversea-Chinese Banking Corporation Limited, Santander US Capital\nMarkets LLC, Scotia Capital (USA) Inc., Standard Chartered Bank and U.S. Bancorp Investments, Inc. are acting as senior co-managers\nfor the offering of the Senior Notes. ANZ Securities, Inc., DZ Financial Markets LLC, Goldman Sachs & Co. LLC, ICBC\nStandard Bank Plc, Loop Capital Markets LLC, Mischler Financial Group, Inc., PNC Capital Markets LLC, RBC Capital Markets, LLC,\nRB International Markets (USA) LLC, SEB Securities, Inc., SG Americas Securities, LLC and Westpac Capital Markets LLC are acting\nas co-managers for the offering of the Senior Notes.\n\n\n\nThis\noffering of Senior Notes may be made only by means of the prospectus supplement and the accompanying prospectus related to the offering.\nCopies of the prospectus supplement and the accompanying prospectus relating to the offering can be obtained by contacting Wells Fargo\nSecurities, LLC by phone at 1-800-645-3751 or by email at wfscustomerservice@wellsfargo.com , BofA Securities, Inc. by phone\nat 1-800-294-1322 or by email at dg.prospectus_requests@bofa.com , Mizuho Securities USA LLC by phone at 1-866-271-7403, or Rabo\nSecurities USA, Inc. by phone at 1-866-746-3850 or by email at DCMAmericas@rabobank.com .\n\n\n\n\n\n\n\n\n\n\n\n\nThis\npress release shall not constitute an offer to sell or a solicitation of an offer to buy, nor shall there be any sale of, these Senior\nNotes in any jurisdiction in which such an offer, solicitation or sale would be unlawful prior to registration or qualification under\nthe securities laws of any such jurisdiction.\n\n\n\nAbout\nBunge\n\n\n\nAt\nBunge (NYSE: BG), our purpose is to connect farmers to consumers to deliver essential food, feed and fuel to the world. As a premier\nagribusiness solutions provider, our dedicated employees partner with farmers across the globe to move agricultural commodities from\nwhere they're grown to where they're needed—in faster, smarter, and more efficient ways. We are a world leader in grain\norigination, storage, distribution, oilseed processing and refining, offering a broad portfolio of plant-based oils, fats, and proteins.\nWe work alongside our customers at both ends of the value chain to deliver quality products and develop tailored, innovative solutions\nthat address evolving consumer needs. With 200+ years of experience and presence in over 50 countries, we are committed to strengthening\nglobal food security, advancing sustainability, and helping communities prosper where we operate. Bunge has its registered office in\nGeneva, Switzerland and its corporate headquarters in St. Louis, Missouri.\n\n\n\nCautionary\nStatement Concerning Forward Looking Statements\n\n\n\nThe\nPrivate Securities Litigation Reform Act of 1995 provides a &quot;safe harbor&quot; for forward looking statements to encourage companies\nto provide prospective information to investors. This press release includes forward looking statements that reflect our current expectations\nabout the size, timing and terms of the proposed offering. Forward looking statements include all statements that are not historical\nin nature. We have tried to identify these forward looking statements by using words including &quot;may,&quot; &quot;will,&quot; &quot;should,&quot;\n&quot;could,&quot; &quot;expect,&quot; &quot;anticipate,&quot; &quot;believe,&quot; &quot;plan,&quot; &quot;intend,&quot; &quot;estimate,&quot;\n&quot;continue&quot; and similar expressions. These forward looking statements are subject to a number of risks, uncertainties, assumptions\nand other factors that could cause our actual results, performance, prospects or opportunities to differ materially from those expressed\nin, or implied by, these forward looking statements. The following factors, among others, could cause actual results to differ from these\nforward looking statements:\n\n\n\n\n&middot; our\nability to complete the proposed offering on the expected timing and terms, or at all;\n\n\n\n\n&middot; the\nimpact on our employees, operations, and facilities from the war in Ukraine and the resulting\neconomic and other sanctions imposed on Russia, including the impact on us resulting from\nthe continuation and/or escalation of the war and sanctions against Russia;\n\n\n\n\n&middot; the\neffect of weather conditions and the impact of crop and animal disease on our business;\n\n\n\n\n&middot; the\nimpact of global and regional economic, agricultural, financial and commodities market, political,\nsocial and health conditions;\n\n\n\n\n&middot; changes\nin government policies and laws affecting our business, including agricultural, trade, tariff\nand foreign investment policies, financial markets regulation and environmental, tax and\nbiofuels regulation;\n\n\n\n\n&middot; the\nimpact of seasonality;\n\n\n\n\n&middot; the\noutcome of pending regulatory and legal proceedings;\n\n\n\n\n&middot; our\nability to complete, integrate and benefit from acquisitions, divestitures, joint ventures\nand strategic alliances, including without limitation Bunge's business combination\nwith Viterra Limited;\n\n\n\n\n\n\n\n\n\n\n\n\n\n&middot; the\nimpact of industry conditions, including fluctuations in supply, demand and prices for agricultural\ncommodities and other raw materials and products that we sell and use in our business, fluctuations\nin energy and freight costs and competitive developments in our industries;\n\n\n\n\n&middot; the\neffectiveness of our capital allocation plans, funding needs and financing sources;\n\n\n\n\n&middot; the\neffectiveness of our risk management strategies;\n\n\n\n\n&middot; operational\nrisks, including industrial accidents, natural disasters, pandemics or epidemics, wars and\ncybersecurity incidents;\n\n\n\n\n&middot; changes\nin foreign exchange policy or rates;\n\n\n\n\n&middot; the\nimpact of our dependence on third parties;\n\n\n\n\n&middot; our\nability to attract and retain executive management and key personnel; and\n\n\n\n\n&middot; other\nfactors affecting our business generally.\n\n\n\nThe\nforward looking statements included in this release are made only as of the date of this release, and except as otherwise required by\nfederal securities law, we do not have any obligation to publicly update or revise any forward looking statements to reflect subsequent\nevents or circumstances.\n\n\n\nYou\nshould refer to &quot;Item 1A. Risk Factors&quot; in our Annual Report on Form 10-K for the year ended December 31, 2025, filed\nwith the SEC on February 19, 2026, as well as other risks and uncertainties set forth from time to time in reports subsequently\nfiled with the SEC."
+            }
+          ],
+          "problems": []
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-07-29",
+          "reportDate": "2026-07-29",
+          "accessionNumber": "0001628280-26-050334",
+          "items": [
+            "2.02",
+            "9.01"
+          ],
+          "majorItems": [
+            "2.02 Earnings results"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/1996862/000162828026050334/bg-20260729.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1996862/000162828026050334/0001628280-26-050334-index.htm",
+          "textLength": 1136,
+          "truncated": false,
+          "text": "Item 2.02 Results of Operations and Financial Condition On July 29, 2026, Bunge Global SA (\"Bunge\") issued a press release announcing its financial results for the three and six months ended June 30, 2026. The press release is furnished as Exhibit 99.1 to this report and incorporated herein by reference. In accordance with general instruction B.2 of Form 8-K, the information in this Item 2.02, including exhibits, is furnished pursuant to Items 2.02 and 9.01 and shall not be deemed \"filed\" for the purposes of Section 18 of the Securities Exchange Act of 1934, or otherwise subject to the liability of that section. Item 9.01 Financial Statements and Exhibits (d): Exhibits. Exhibit No. Description 99.1 Press Release, dated July 29, 2026 104 Cover Page Interactive Data File (embedded within the Inline XBRL document) SIGNATURE Pursuant to the requirements of the Securities Exchange Act of 1934, as amended, the Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. Date: July 29, 2026 BUNGE GLOBAL SA By: /s/John W. Neppl Name: John W. Neppl Title: Chief Financial Officer",
+          "exhibits": [
+            {
+              "type": "EX-99.1",
+              "url": "https://www.sec.gov/Archives/edgar/data/1996862/000162828026050334/epr06302026.htm",
+              "textLength": 38843,
+              "truncated": true,
+              "text": "EX-99.1\n2\nepr06302026.htm\nEX-99.1\n\n\n\n\nDocument Bunge Reports Second Quarter 2026 Results St. Louis, MO - July 29, 2026 - Bunge Global SA (NYSE&#58; BG) today reported second quarter 2026 results &#8226; Q2 GAAP diluted EPS of $3.47 vs. $2.61 in the prior year&#59; $2.00 vs. $1.31 on an adjusted basis excluding certain gains&#47;charges and mark-to-market timing differences &#8226; Higher results primarily driven by strong performances in Soybean and Softseed Processing and Refining segments, supported by solid execution amid improving market conditions &#8226; Repurchased &#126;$250 million of shares, completing the $2 billion program related to the Viterra transaction &#8226; Increasing full-year adjusted EPS outlook range to $9.25 to $9.75 from $9.00 to $9.50 &#216; Overview Greg Heckman, Bunge's Chief Executive Officer, commented&#58; &#8220; Our team delivered another strong quarter, navigating a complex global environment with agility, focus and disciplined execution. Against a backdrop of geopolitical uncertainty and shifting trade flows, our expanded global platform did exactly what it was designed to do — capture opportunities and deliver for customers at both ends of the value chain.&#8221; &#8220; The drivers of long-term demand remain strong, and with our global footprint and enhanced capabilities, we are confident in our ability to execute across a wide range of market conditions. As we look ahead, we remain focused on what matters most&#58; serving our customers and creating long-term value for all our stakeholders across food, feed, and fuel.&#8221; 1 &#216; Financial Highlights Three Months Ended June 30, Six Months Ended June 30, (US$ in millions, except per share data) 2026 2025 2026 2025 Net income attributable to Bunge $ 678 $ 354 $ 746 $ 555 Net income per share-diluted $ 3.47 $ 2.61 $ 3.81 $ 4.10 Mark-to-market timing differences (a) $ (1.67) $ (0.69) $ (0.39) $ (0.62) Certain (gains) &#38; charges (b) $ 0.20 $ (0.61) $ 0.41 $ (0.36) Adjusted Net income per share-diluted (c) $ 2.00 $ 1.31 $ 3.83 $ 3.12 Segment EBIT (c)(d) $ 1,226 $ 656 $ 1,545 $ 1,060 Mark-to-market timing differences (a) (437) (128) (101) (126) Certain (gains) &#38; charges (b) 7 (155) 13 (155) Adjusted Segment EBIT (c) $ 796 $ 373 $ 1,457 $ 779 Corporate and Other EBIT (c)(e) $ (166) $ (118) $ (301) $ (194) Certain (gains) &#38; charges (b) 35 38 70 70 Adjusted Corporate and Other EBIT (c) $ (131) $ (80) $ (231) $ (124) Total EBIT (c) $ 1,060 $ 538 $ 1,244 $ 866 Mark-to-market timing differences (a) (437) (128) (101) (126) Certain (gains) &#38; charges (b) 42 (117) 83 (85) Adjusted Total EBIT (c) $ 665 $ 293 $ 1,226 $ 655 (a) Mark-to-market timing impact of certain commodity, freight, and foreign exchange contracts, readily marketable inventories (&#34;RMI&#34;), and related economic hedges associated with committed future operating capacity and sales. See note 2 in the Additional Financial Information section of this release for details. (b) Certain (gains) &#38; charges included in Total earnings before interest and tax (&#34;EBIT&#34;) and Net income attributable to Bunge. See Additional Financial Information for details. (c) Segment earnings before interest and tax (&#34;Segment EBIT&#34;), Adjusted Segment EBIT, Corporate and Other EBIT, Adjusted Corporate and Other EBIT, Total EBIT, Adjusted Total EBIT, and Adjusted Net income per share-diluted are non-GAAP financial measures. Reconciliations to the most directly comparable U.S. GAAP measures are included in the tables attached to this press release and the accompanying slide presentation posted on Bunge's website. (d) Segment EBIT comprises the aggregate EBIT of Bunge's Soybean Processing and Refining, Softseed Processing and Refining, Tropical Oils and Specialty Ingredients, and Grain Merchandising and Milling reportable segments, and excludes Corporate and Other activities. (e) Corporate and Other includes salaries and overhead for corporate functions, including acquisition and integration costs related to the Viterra Acquisition, that are not allocated to the Company's individual reporting segments, as well as certain other activities including Bunge Ventures, the Company's captive insurance activities, and accounts receivable securitization activities. 2 &#216; Second Quarter Results Reportable Segments Soybean Processing and Refining Three Months Ended Six Months Ended (US$ in millions) Jun 30, 2026 Jun 30, 2025 Jun 30, 2026 Jun 30, 2025 Volumes (in thousand metric tons) Soybeans processed 11,524 9,304 22,281 17,414 Soybeans merchandised 8,046 4,098 13,179 6,331 Refined soy oil production 933 902 1,790 1,761 Net Sales $ 12,071 $ 7,750 $ 21,623 $ 14,411 Cost of goods sold $ (11,017) $ (7,192) $ (20,171) $ (13,518) Selling, general and administrative expense $ (164) $ (113) $ (307) $ (222) Foreign exchange gains (losses) &#8211; net $ (53) $ 31 $ (100) $ 51 EBIT attributable to noncontrolling interests $ (38) $ (13) $ (34) $ (10) Other income (expense) - net $ 5 $ (5) $ (3) $ 6 Income (loss) from affiliates $ — $ 2 $ 5 $ 13 Segment EBIT $ 804 $ 460 $ 1,013 $ 731 Mark-to-market timing differences (359) (156) (191) (186) Adjusted Segment EBIT $ 445 $ 304 $ 822 $ 545 Higher results were primarily driven by the North and South American value chains. In North America, stronger processing performance in the US was partially offset by lower refining results. In South America, higher results reflected improvements in Argentina processing and refining and Brazil processing. Within the destination value chain, stronger processing results in Asia were more than offset by lower processing results in Europe and lower distribution performance. Results from global soybean oil merchandising activities were lower than last year. Processing volumes increased in both South and North America as well as in Europe, with the largest increase driven by the company's greater production capacity in Argentina. Higher merchandised volumes reflected the combined company's expanded soybean origination footprint. 3 Softseed Processing and Refining Three Months Ended Six Months Ended (US$ in millions) Jun 30, 2026 Jun 30, 2025 Jun 30, 2026 Jun 30, 2025 Volumes (in thousand metric tons) Softseeds processed 3,490 1,947 6,771 4,141 Softseeds merchandised 1,296 15 2,702 110 Refined softseed oil production 974 663 1,747 1,391 Net Sales $ 4,095 $ 1,531 $ 7,999 $ 3,046 Cost of goods sold $ (3,795) $ (1,486) $ (7,563) $ (2,892) Selling, general and administrative expense $ (63) $ (38) $ (124) $ (73) Foreign exchange gains (losses) &#8211; net $ 42 $ 16 $ 48 $ 32 EBIT attributable to noncontrolling interests $ — $ (1) $ (3) $ (1) Other income (expense) - net $ (4) $ (2) $ (6) $ (5) Income (loss) from affiliates $ (2) $ (1) $ (2) $ (6) Segment EBIT $ 273 $ 19 $ 349 $ 101 Mark-to-market timing differences (18) (5) 101 (5) Adjusted Segment EBIT $ 255 $ 14 $ 450 $ 96 Results increased across all regions, reflecting a more favorable market environment and strong execution. In North America and Argentina, stronger processing results were the primary drivers of improved performance, while refining results were modestly higher in both regions. In Europe, stronger processing results more than offset lower refining and biodiesel performance. Results from global softseed oils merchandising activities were slightly higher than last year. Higher softseed processed volumes primarily reflected the combined company's increased production capacity in Argentina, Canada, and Europe. Higher merchandised volumes were driven by the company's expanded global softseeds origination footprint. 4 Tropical Oils and Specialty Ingredients Three Months Ended Six Months Ended (US$ in millions) Jun 30, 2026 Jun 30, 2025 Jun 30, 2026 Jun 30, 2025 Volumes (in thousand metric tons) 660 624 1,299 1,242 Net Sales $ 1,259 $ 1,152 $ 2,487 $ 2,235 Cost of goods sold $ (1,221) $ (1,096) $ (2,261) $ (2,111) Selling, general and administrative expense $ (60) $ (61) $ (121) $ (119) Foreign exchange (losses) gains &#8211; net $ — $ (3) $ (4) $ (3) EBIT attributable to noncontrolling interests $ — $ — $ (11) $ (2) Other income (expense) - net $ (2) $ (2) $ (4) $ (5) Segment EBIT $ (24) $ (10) $ 86 $ (5) Mark-to-market timing differences 53 36 (12) 54 Adjusted Segment EBIT $ 29 $ 26 $ 74 $ 49 Higher results in Europe and Asia were partially offset by lower results in North America. Results from global tropical oils merchandising activities were slightly higher than last year. 5 Grain Merchandising and Milling Three Months Ended Six Months Ended (US$ in millions) Jun 30, 2026 Jun 30, 2025 Jun 30, 2026 Jun 30, 2025 Volumes (in thousand metric tons) 23,852 8,382 50,410 16,892 Net Sales $ 6,614 $ 2,334 $ 13,791 $ 4,718 Cost of goods sold $ (6,325) $ (2,251) $ (13,457) $ (4,560) Selling, general and administrative expense $ (129) $ (62) $ (256) $ (121) Foreign exchange (losses) gains &#8211; net $ (18) $ (14) $ (56) $ (26) EBIT attributable to noncontrolling interests $ 1 $ (3) $ (3) $ (5) Other income (expense) - net $ 19 $ 181 $ 67 $ 226 Income (loss) from affiliates $ 11 $ 2 $ 11 $ 1 Segment EBIT $ 173 $ 187 $ 97 $ 233 Mark-to-market timing differences (113) (3) 1 11 Certain (gains) &#38; charges 7 (155) 13 (155) Adjusted Segment EBIT $ 67 $ 29 $ 111 $ 89 Higher results in ocean freight, commercial services, global cotton and wheat milling were partially offset by lower results in global grain merchandising and sugar. Higher volumes primarily reflected the company's expanded grain &#8209; handling footprint and capabilities. Prior year results included corn milling, which was divested in 2025. 6 Corporate and Other Three Months Ended Six Months Ended (US$ in millions) Jun 30, 2026 Jun 30, 2025 Jun 30, 2026 Jun 30, 2025 Net Sales $ 2 $ 2 $ 2 $ 2 Cost of goods sold $ (2) $ (6) $ (3) $ 4 Selling, general and administrative expense $ (190) $ (144) $ (329) $ (263) Foreign exchange gains (losses) &#8211; net $ 3 $ 14 $ (8) $ 15 EBIT attributable to noncontrolling interests $ — $ 1 $ 1 $ 1 Other income (expense) - net $ 21 $ 15 $ 38 $ 47 Income (loss) from affiliates $ — $ — $ (2) $ — Corporate and Other EBIT $ (166) $ (118) $ (301) $ (194) Certain (gains) &#38; charges 35 38 70 70 Adjusted Corporate and Other EBIT $ (131) $ (80) $ (231) $ (124) Corporate Three Months Ended Six Months Ended (US$ in millions) Jun 30, 2026 Jun 30, 2025 Jun 30, 2026 Jun 30, 2025 Corporate EBIT $ (183) $ (119) $ (331) $ (207) Certain (gains) &#38; charges 35 38 70 70 Adjusted Corporate EBIT $ (148) $ (81) $ (261) $ (137) Other Three Months Ended Six Months Ended (US$ in millions) Jun 30, 2026 Jun 30, 2025 Jun 30, 2026 Jun 30, 2025 Other EBIT $ 17 $ 1 $ 30 $ 13 Certain (gains) &#38; charges — — — — Adjusted Other EBIT $ 17 $ 1 $ 30 $ 13 The increase in Corporate expenses was primarily driven by the addition of Viterra. The year-over-year comparison was also impacted by timing of performance-based compensation. Higher Other results were largely related to our captive insurance program and Bunge Ventures. 7 Cash Flow Six Months Ended Jun 30, 2026 Jun 30, 2025 Cash provided by (used for) operating activities $ (1,126) $ (1,357) Certain reconciling items to Adjusted funds from operations (3) 2,417 2,050 Adjusted funds from operations (3) $ 1,291 $ 693 Cash used for operations in the six months ended June 30, 2026 and June 30, 2025 was $1,126 million and $1,357 million, respectively. The reduction of cash used for operations was primarily driven by higher net income and higher depreciation as a result of the Viterra transaction, partially offset by net changes in working capital. Adjusted funds from operations (FFO) was $1,291 million compared to $693 million in the prior year. (3) Income Taxes For the three months ended June 30, 2026, income tax expense was $236 million compared to $124 million in the prior year. For the six months ended June 30, 2026, income tax expense was $222 million compared to $204 million in the prior year. The increase for both the three and six months ended was primarily due to higher pre-tax income in 2026. Adjusting for notable items and mark-to-market timing differences, the quarter-ended adjusted effective income tax rate was approximately 25%. 8 &#216; Outlook (4) Taking into account second quarter results, the current margin and macro environment and forward curves, Bunge now expects full-year 2026 adjusted EPS in the range of $9.25 to $9.75, which is up from its previous range of $9.00 to $9.50. Compared to its previous full-year outlook&#58; &#8226; Soybean Processing and Refining results&#58; higher &#8226; Softseed Processing and Refining results&#58; slightly higher &#8226; Tropical Oils and Specialty Ingredients results&#58; unchanged &#8226; Grain Merchandising and Milling results&#58; lower &#8226; Corporate and Other results&#58; unchanged Additionally, the Company continues to expect the following for 2026&#58; &#8226; An adjusted annual effective tax rate in the range of 22% to 26% &#8226; Net interest expense in the range of $620 to $660 million &#8226; Capital expenditures in the range of $1.5 to $1.7 billion &#8226; Depreciation and amortization of approximately $975 million 9 &#216; Conference Call and Webcast Details Bunge Global SA's management will host a conference call at 8 a.m. Eastern (7 a.m. Central) on Wednesday, July 29, 2026, to discuss the Company's results. Additionally, a slide presentation to accompany the discussion of results will be posted on www.bunge.com . To access the webcast, go to &#8220;Events &#38; Presentations&#8221; under &#8220;News &#38; Events&#8221; in the &#8220;Investor Center&#8221; section of the company's website. Select &#8220;Q2 2026 Bunge Global SA Conference Call&#8221; and follow the prompts. Please go to the website at least 15 minutes prior to the call to register and download any necessary audio software. To listen to the call, please dial 1-844-735-3666. If you are located outside the United States or Canada, dial 1-412-317-5706. Please dial in approximately 10 minutes before the scheduled start time. A call replay will be available later in the day on July 29, 2026, continuing through August 29, 2026. To access it, please dial 1-855-669-9658 in the United States and Canada, or 1-412-317-0088 in other locations. When prompted, enter confirmation code 2928248. &#216; About Bunge At Bunge (NYSE&#58; BG), our purpose is to connect farmers to consumers to deliver essential food, feed and fuel to the world. As a premier agribusiness solutions provider, our dedicated employees partner with farmers across the globe to move agricultural commodities from where they're grown to where they're needed—in faster, smarter, and more efficient ways. We are a world leader in grain origination, storage, distribution, oilseed processing and refining, offering a broad portfolio of plant-based oils, fats, and proteins. We work alongside our customers at both ends of the value chain to deliver quality products and develop tailored, innovative solutions that address evolving consumer needs. With 200+ years of experience and presence in over 50 countries, we are committed to strengthening global food security, advancing sustainability, and helping communities prosper where we operate. Bunge has its registered office in Geneva, Switzerland, and its corporate headquarters in St. Louis, Missouri. Learn more at Bunge.com. &#216; Website Information We routinely post important information for investors on our website, www.bunge.com , in the &#34;Investors&#34; section. We may use this website as a means of disclosing material, non-public information and for complying with our disclosure obligations under Regulation FD. Accordingly, investors should monitor the Investors section of our website, in addition to following our press releases, U.S. Securities and Exchange Commission (&#34;SEC&#34;) filings, public conference calls, presentations and webcasts. The information contained on, or that may be accessed through, our website is not incorporated by reference into, and is not a part of, this document. 10 &#216; Cautionary Statement Concerning Forward Looking Statements The Private Securities Litigation Reform Act of 1995 provides a &#34;safe harbor&#34; for forward looking statements to encourage companies to provide prospective information to investors. This press release includes forward looking statements that reflect our current expectations and projections about our future results, performance, prospects and opportunities. Forward looking statements include all statements that are not historical in nature. We have tried to identify these forward looking statements by using words including &#34;may,&#34; &#34;will,&#34; &#34;should,&#34; &#34;could,&#34; &#34;expect,&#34; &#34;anticipate,&#34; &#34;believe,&#34; &#34;plan,&#34; &#34;intend,&#34; &#34;estimate,&#34; &#34;continue&#34; and similar expressions. These forward looking statements are subject to a number of risks, uncertainties, assumptions and other factors that could cause our actual results, performance, prospects or opportunities to differ materially from those expressed in, or implied by, these forward looking statements. The following factors, among others, could cause actual results to differ from these forward looking statements&#58; &#8226; the impact on our employees, operations, and facilities from the war in Ukraine and the resulting economic and other sanctions imposed on Russia, including the impact on us resulting from the continuation and&#47;or escalation of the war and sanctions against Russia&#59; &#8226; the effect of weather conditions and the impact of crop and animal disease on our business&#59; &#8226; the impact of global and regional economic, agricultural, financial and commodities market, political, social and health conditions&#59; &#8226; changes in government policies and laws affecting our business, including agricultural, trade, tariff and foreign investment policies, financial markets regulation and environmental, tax and biofuels regulation&#59; &#8226; the impact of seasonality&#59; &#8226; the outcome of pending regulatory and legal proceedings&#59; &#8226; our ability to complete, integrate and benefit from acquisitions, divestitures, joint ventures and strategic alliances, including without limitation Bunge's business combination with Viterra Limited (&#34;Viterra&#34;)&#59; &#8226; the impact of industry conditions, including fluctuations in supply, demand and prices for agricultural commodities and other raw materials and products that we sell and use in our business, fluctuations in energy and freight costs and competitive developments in our industries&#59; &#8226; the effectiveness of our capital allocation plans, funding needs and financing sources&#59; &#8226; the effectiveness of our risk management strategies&#59; &#8226; operational risks, including industrial accidents, natural disasters, pandemics or epidemics, wars and cybersecurity incidents&#59; &#8226; changes in foreign exchange policy or rates&#59; &#8226; the impact of our dependence on third parties&#59; &#8226; our ability to attract and retain executive management and key personnel&#59; and &#8226; other factors affecting our business generally. The forward looking statements included in this release are made only as of the date of this release, and except as otherwise required by federal securities law, we do not have any obligation to publicly update or revise any forward looking statements to reflect subsequent events or circumstances. You should refer to &#34;Item 1A. Risk Factors&#34; in our Annual Report on Form 10-K for the year ended December 31, 2025 filed with the SEC on February 19, 2026, as well as other risks and uncertainties set forth from time to time in reports subsequently filed with the SEC. Investor Contact&#58; Mark Haden Bunge Global SA Mark.Haden&#64;bunge.com Media Contact&#58; Bunge News Bureau Bunge Global SA 636-359-0797 n"
+            }
+          ],
+          "problems": []
+        }
+      ],
+      "failed": [],
+      "skipped": [
+        {
+          "form": "8-K",
+          "filingDate": "2026-11-24",
+          "reportDate": "2026-11-23",
+          "accessionNumber": "0001628280-26-075684",
+          "items": [
+            "5.03",
+            "9.01"
+          ],
+          "majorItems": [],
+          "url": "https://www.sec.gov/Archives/edgar/data/1996862/000162828026075684/bg-20261123.htm",
+          "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/1996862/000162828026075684/0001628280-26-075684-index.htm",
+          "reason": "no major item"
+        }
+      ]
+    }
+  },
+  "xbrlTrend": {
+    "revenue": {
+      "tag": "Revenues",
+      "points": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-09-30",
+          "val": 23804000000,
+          "accn": "0001628280-26-068130",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-10-29",
+          "frame": "CY2026Q3"
+        },
+        {
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "val": 69706000000,
+          "accn": "0001628280-26-068130",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-10-29"
+        },
+        {
+          "start": "2026-04-01",
+          "end": "2026-06-30",
+          "val": 24041000000,
+          "accn": "0001628280-26-050540",
+          "fy": 2026,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-07-29",
+          "frame": "CY2026Q2"
+        },
+        {
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "val": 45902000000,
+          "accn": "0001628280-26-050540",
+          "fy": 2026,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-07-29"
+        },
+        {
+          "start": "2026-01-01",
+          "end": "2026-03-31",
+          "val": 21861000000,
+          "accn": "0001628280-26-028235",
+          "fy": 2026,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2026-04-29",
+          "frame": "CY2026Q1"
+        },
+        {
+          "start": "2025-10-01",
+          "end": "2025-12-31",
+          "val": 23762000000,
+          "accn": "0001628280-26-009842",
+          "fy": 2025,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-02-19",
+          "frame": "CY2025Q4"
+        },
+        {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "val": 70329000000,
+          "accn": "0001628280-26-009842",
+          "fy": 2025,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-02-19",
+          "frame": "CY2025"
+        },
+        {
+          "start": "2025-07-01",
+          "end": "2025-09-30",
+          "val": 22155000000,
+          "accn": "0001628280-26-068130",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-10-29",
+          "frame": "CY2025Q3"
+        }
+      ]
+    },
+    "eps": {
+      "tag": "EarningsPerShareDiluted",
+      "points": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-09-30",
+          "val": 1.64,
+          "accn": "0001628280-26-068130",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-10-29",
+          "frame": "CY2026Q3"
+        },
+        {
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "val": 5.45,
+          "accn": "0001628280-26-068130",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-10-29"
+        },
+        {
+          "start": "2026-04-01",
+          "end": "2026-06-30",
+          "val": 3.47,
+          "accn": "0001628280-26-050540",
+          "fy": 2026,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-07-29",
+          "frame": "CY2026Q2"
+        },
+        {
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "val": 3.81,
+          "accn": "0001628280-26-050540",
+          "fy": 2026,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-07-29"
+        },
+        {
+          "start": "2026-01-01",
+          "end": "2026-03-31",
+          "val": 0.35,
+          "accn": "0001628280-26-028235",
+          "fy": 2026,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2026-04-29",
+          "frame": "CY2026Q1"
+        },
+        {
+          "start": "2025-10-01",
+          "end": "2025-12-31",
+          "val": 0.49,
+          "accn": "0001628280-26-009842",
+          "fy": 2025,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-02-19",
+          "frame": "CY2025Q4"
+        },
+        {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "val": 4.91,
+          "accn": "0001628280-26-009842",
+          "fy": 2025,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-02-19",
+          "frame": "CY2025"
+        },
+        {
+          "start": "2025-07-01",
+          "end": "2025-09-30",
+          "val": 0.84,
+          "accn": "0001628280-26-068130",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-10-29",
+          "frame": "CY2025Q3"
+        }
+      ]
+    },
+    "netIncome": {
+      "tag": "NetIncomeLoss",
+      "points": [
+        {
+          "start": "2026-07-01",
+          "end": "2026-09-30",
+          "val": 318000000,
+          "accn": "0001628280-26-068130",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-10-29",
+          "frame": "CY2026Q3"
+        },
+        {
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "val": 1064000000,
+          "accn": "0001628280-26-068130",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-10-29"
+        },
+        {
+          "start": "2026-04-01",
+          "end": "2026-06-30",
+          "val": 678000000,
+          "accn": "0001628280-26-050540",
+          "fy": 2026,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-07-29",
+          "frame": "CY2026Q2"
+        },
+        {
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "val": 746000000,
+          "accn": "0001628280-26-050540",
+          "fy": 2026,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-07-29"
+        },
+        {
+          "start": "2026-01-01",
+          "end": "2026-03-31",
+          "val": 68000000,
+          "accn": "0001628280-26-028235",
+          "fy": 2026,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2026-04-29",
+          "frame": "CY2026Q1"
+        },
+        {
+          "start": "2025-10-01",
+          "end": "2025-12-31",
+          "val": 95000000,
+          "accn": "0001628280-26-009842",
+          "fy": 2025,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-02-19",
+          "frame": "CY2025Q4"
+        },
+        {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "val": 816000000,
+          "accn": "0001628280-26-009842",
+          "fy": 2025,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-02-19"
+        },
+        {
+          "start": "2025-07-01",
+          "end": "2025-09-30",
+          "val": 166000000,
+          "accn": "0001628280-26-068130",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-10-29",
+          "frame": "CY2025Q3"
+        }
+      ]
+    },
+    "operatingIncome": {
+      "tag": null,
+      "points": []
+    }
+  },
+  "companyMetrics": {
+    "ticker": "BG",
+    "name": "Bunge Global SA",
+    "sector": "Fats & Oils",
+    "pe": 14.73,
+    "pb": 1.03,
+    "ret3m": -18.2661,
+    "ret6m": -18.2586,
+    "ret1y": 0.0112,
+    "pctBelow52wHigh": 35.1,
+    "evEbitda": 10.3188,
+    "fcfYield": -5.2264,
+    "netDebtEbitda": 5.0207,
+    "peg": null,
+    "roe": 5.01,
+    "debtEquity": 1.028,
+    "roic": null,
+    "fcfConversion": -107.7206,
+    "basicShareChange": 17.435,
+    "revenueGrowth": 32.43,
+    "epsGrowth": -38.55,
+    "fcfGrowth": -267.75,
+    "operatingMargin": null,
+    "marginTrend": null,
+    "sentiment": -0.6,
+    "analyst": 77.5,
+    "beta": 0.7661113
+  },
+  "cachedNews": {
+    "headlines": [
+      {
+        "title": "Bunge: Cheap Earnings, Expensive Working Capital",
+        "url": "https://finnhub.io/api/news?id=892c7742d5cf0c9e8df31f03177a7bdf69d5fb6a343984ca810a63afcdb17fbd",
+        "source": "SeekingAlpha",
+        "date": "2026-12-25"
+      },
+      {
+        "title": "Tyson Foods, ADM and Bunge: valuation risks and trade-relief upside compared",
+        "url": "https://finnhub.io/api/news?id=5a13a5292fae73ebf2a17152b7950f5a1bce7f317ea693e8213f3ead4db1b813",
+        "source": "Yahoo",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "Bunge Stock And Other US Agriculture Names Back In Focus After China Trade Truce",
+        "url": "https://finnhub.io/api/news?id=20063d091fd8f52a362ce33eb0f483c3661ab67c2c2944326d01e03f1d2ca967",
+        "source": "Yahoo",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "Is Bunge Global Stock Underperforming the Nasdaq?",
+        "url": "https://finnhub.io/api/news?id=11a150ca09de75988982089f99610c665832f610344bdb04e92564540bebfab7",
+        "source": "Yahoo",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "JB Pritzker Cheers Farm Bill Passage as Year-Round E15 Gas Moves Closer, but Analysts Warn Widespread Adoption Could Take Years",
+        "url": "https://finnhub.io/api/news?id=68b63eda7a1b06aa41046ce0f871d1a45d77271705d945b931d4d5c9894b89ca",
+        "source": "Benzinga",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "This Overlooked Agriculture Stock Just Declared Its 121st Consecutive Quarterly Dividend",
+        "url": "https://finnhub.io/api/news?id=7ea8dd0aaba88631d9f6aae83bf7e4191447071294d26ba21821e34b177a1a83",
+        "source": "Yahoo",
+        "date": "2026-12-16"
+      }
+    ],
+    "cachedAt": "2026-12-29T18:01:37.173Z"
+  }
+}
