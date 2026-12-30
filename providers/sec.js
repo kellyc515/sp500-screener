@@ -810,7 +810,12 @@ function scoringDebtAt(usGaap, date, accn, asOfMs) {
       method: longTermOnly && shortTerm ? [...selected.method, shortTerm.tagName] : selected.method,
     };
   }
-  // Two totals that disagree: don't guess.
+  // A total larger than its long-term pieces also holds short-term debt those
+  // pieces leave out (Lennox: 1,621 total = 1,166 + 455 commercial paper).
+  const total = get('DebtAndCapitalLeaseObligations');
+  const pieces = ['LongTermDebtAndCapitalLeaseObligationsCurrent', 'LongTermDebtAndCapitalLeaseObligations'].map(get).filter(Boolean);
+  if (total && pieces.length === 2 && total.value >= pieces[0].value + pieces[1].value) return result([total]);
+  // Otherwise two totals that disagree: don't guess.
   if (/conflicting|contradicts/.test(selected.reason || '')) return null;
 
   const noncurrent = get('LongTermDebtNoncurrent') || get('LongTermDebtAndCapitalLeaseObligations');
@@ -823,26 +828,80 @@ function scoringDebtAt(usGaap, date, accn, asOfMs) {
   }
   // LongTermDebt includes current maturities.
   const longTermTotal = get('LongTermDebt');
-  return longTermTotal ? result([longTermTotal, shortTerm].filter(Boolean)) : null;
+  if (longTermTotal) return result([longTermTotal, shortTerm].filter(Boolean));
+  const combined = get('DebtLongtermAndShorttermCombinedAmount');
+  if (combined) return result([combined]);
+
+  // Companies whose only long-term debt is notes or convertibles. Each main
+  // tag is paired with its own current-portion tag.
+  for (const [main, current] of [
+    ['LongTermNotesAndLoans', 'NotesPayableCurrent'],
+    ['LongTermNotesPayable', 'NotesPayableCurrent'],
+    ['ConvertibleLongTermNotesPayable', 'ConvertibleNotesPayableCurrent'],
+    ['ConvertibleDebtNoncurrent', 'ConvertibleDebtCurrent'],
+    ['SeniorLongTermNotes', 'SeniorNotesCurrent'],
+    ['UnsecuredLongTermDebt', 'UnsecuredDebtCurrent'],
+    ['NotesPayable', null],
+  ]) {
+    const mainFact = get(main);
+    if (mainFact) return result([mainFact, current && get(current), shortTerm].filter(Boolean));
+  }
+  return null;
+}
+
+// Companies that pay off their debt usually report 0 once and then stop using
+// the tag. If the last word from every debt tag is 0, the company is debt
+// free. A company with no debt tags at all stays blank: some (PACCAR, KKR)
+// carry large debts under custom tags that SEC's data doesn't expose here.
+const DEBT_FREE_TAGS = [
+  'DebtAndCapitalLeaseObligations', 'LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities',
+  'LongTermDebtAndCapitalLeaseObligations', 'LongTermDebtAndCapitalLeaseObligationsCurrent',
+  'LongTermDebtNoncurrent', 'LongTermDebtCurrent', 'LongTermDebt', 'DebtCurrent', 'ShortTermBorrowings',
+  'DebtLongtermAndShorttermCombinedAmount', 'DebtInstrumentCarryingAmount', 'OtherLongTermDebtNoncurrent',
+  'OtherShortTermBorrowings', 'OtherBorrowings', 'CommercialPaper', 'LineOfCredit', 'LongTermLineOfCredit',
+  'NotesPayable', 'NotesPayableCurrent', 'LongTermNotesPayable', 'LongTermNotesAndLoans', 'SeniorNotes',
+  'SeniorLongTermNotes', 'SeniorNotesCurrent', 'SecuredDebt', 'UnsecuredDebt', 'UnsecuredLongTermDebt',
+  'SubordinatedDebt', 'JuniorSubordinatedNotes', 'ConvertibleDebt', 'ConvertibleDebtNoncurrent',
+  'ConvertibleDebtCurrent', 'ConvertibleLongTermNotesPayable', 'ConvertibleNotesPayableCurrent',
+];
+
+function reportsNoDebt(usGaap, asOfMs) {
+  const latest = DEBT_FREE_TAGS
+    .map((tag) => unitsArray(usGaap[tag], 'USD', asOfMs))
+    .filter(Boolean)
+    .map((rows) => [...rows].sort((a, b) => String(b.end).localeCompare(String(a.end)))[0]);
+  if (!latest.length) return false;
+  const lastDate = latest.map((row) => row.end).sort().pop();
+  return latest.filter((row) => row.end === lastDate).every((row) => num(row.val) === 0);
 }
 
 function scoringDebtEquity(usGaap, balanceCandidates, asOfMs) {
-  if (!balanceCandidates.length) return null;
+  const blank = (reason) => ({ value: null, audit: { reason } });
+  if (!balanceCandidates.length) return blank('no recent balance sheet');
   const newestMs = new Date(balanceCandidates[0].date).getTime();
-  for (const { date, accession } of balanceCandidates) {
-    const lagDays = (newestMs - new Date(date).getTime()) / (24 * 60 * 60 * 1000);
-    if (lagDays > SCORING_DEBT_MAX_LAG_DAYS) break;
-    const debt = scoringDebtAt(usGaap, date, accession, asOfMs);
-    if (!debt) continue;
-    const equity = firstInstantFactAt(usGaap, [
-      'StockholdersEquity',
-      'StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest',
-    ], date, accession, asOfMs);
-    if (!equity) continue;
+  const equityAt = ({ date, accession }) => firstInstantFactAt(usGaap, [
+    'StockholdersEquity',
+    'StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest',
+  ], date, accession, asOfMs);
+  const ratio = (debt, equity, date) => {
+    const audit = { reason: null, date, debt: debt.value, equity: equity.value, method: debt.method };
     // Not meaningful for scoring when equity is zero or negative.
-    return equity.value > 0 ? +(debt.value / equity.value).toFixed(3) : null;
+    if (equity.value <= 0) return { value: null, audit: { ...audit, reason: 'equity is zero or negative' } };
+    return { value: +(debt.value / equity.value).toFixed(3), audit };
+  };
+
+  for (const candidate of balanceCandidates) {
+    const lagDays = (newestMs - new Date(candidate.date).getTime()) / (24 * 60 * 60 * 1000);
+    if (lagDays > SCORING_DEBT_MAX_LAG_DAYS) break;
+    const debt = scoringDebtAt(usGaap, candidate.date, candidate.accession, asOfMs);
+    const equity = equityAt(candidate);
+    if (debt && equity) return ratio(debt, equity, candidate.date);
   }
-  return null;
+  const newestEquity = equityAt(balanceCandidates[0]);
+  if (newestEquity && reportsNoDebt(usGaap, asOfMs)) {
+    return ratio({ value: 0, method: ['last reported debt is zero'] }, newestEquity, balanceCandidates[0].date);
+  }
+  return blank('no reliable long-term debt figure');
 }
 
 function priorBalanceDate(periodStart) {
@@ -986,6 +1045,7 @@ function deriveFundamentals(submissions, facts, options = {}) {
   let fcfConversion = null;
   let basicShareChange = null;
   let netDebtBalanceCandidates = [];
+  let debtEquityAudit = { reason: 'missing SEC company facts' };
   let roicAudit = { reason: 'missing SEC company facts' };
   let fcfConversionAudit = { reason: 'missing SEC company facts' };
   let basicShareChangeAudit = { reason: 'missing SEC company facts' };
@@ -1017,7 +1077,7 @@ function deriveFundamentals(submissions, facts, options = {}) {
       roe = +((netIncome / equity) * 100).toFixed(2);
     }
 
-    debtEquity = scoringDebtEquity(usGaap, netDebtBalanceCandidates, asOfMs);
+    ({ value: debtEquity, audit: debtEquityAudit } = scoringDebtEquity(usGaap, netDebtBalanceCandidates, asOfMs));
 
     // Revenue growth: compare the two most recent comparable annual 10-K periods.
     const revenueSeries = bestRevenueSeries(usGaap, asOfMs);
@@ -1294,6 +1354,7 @@ function deriveFundamentals(submissions, facts, options = {}) {
     fcfConversion,
     basicShareChange,
     roicAudit,
+    debtEquityAudit,
     fcfConversionAudit,
     basicShareChangeAudit,
     netDebtBalanceCandidates,

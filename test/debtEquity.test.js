@@ -24,7 +24,7 @@ test('does not double count DebtCurrent', () => {
 });
 test('ignores a years-old balance from an abandoned tag', () => {
   assert.equal(debtEquity({ LongTermDebtNoncurrent: [row(0, '2019-12-31', 'old')], LongTermDebt: [row(70)] }), 0.7);
-  assert.equal(debtEquity({ LongTermDebtNoncurrent: [row(0, '2019-12-31', 'old')] }), null);
+  assert.equal(debtEquity({ LongTermDebtNoncurrent: [row(40, '2019-12-31', 'old')] }), null);
 });
 test('adds short-term borrowings to a long-term-only total', () => {
   assert.equal(debtEquity({ LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities: [row(60)], ShortTermBorrowings: [row(5)] }), 0.65);
@@ -32,4 +32,11 @@ test('adds short-term borrowings to a long-term-only total', () => {
 test('a reported zero stays zero, negative equity is blank', () => {
   assert.equal(debtEquity({ LongTermDebtNoncurrent: [row(0)] }), 0);
   assert.equal(debtEquity({ LongTermDebtNoncurrent: [row(50)], StockholdersEquity: [row(-10)] }), null);
+});
+test('debt free when the last reported debt is zero, blank when there are no debt tags', () => {
+  assert.equal(debtEquity({ LongTermDebt: [row(30, '2022-12-31', 'a'), row(0, '2023-12-31', 'b')] }), 0);
+  assert.equal(debtEquity({}), null);
+});
+test('reads convertible notes', () => {
+  assert.equal(debtEquity({ ConvertibleLongTermNotesPayable: [row(20)], ConvertibleNotesPayableCurrent: [row(5)] }), 0.25);
 });

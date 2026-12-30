@@ -18,7 +18,7 @@ for (const c of companies) {
   if (!gaap) { unresolved.push(c.ticker + '|' + c.debtEquity + '|nodata'); continue; }
   const usGaap = Object.fromEntries(Object.entries(gaap).map(([tag, rows]) => [tag, { units: { USD: rows } }]));
   const d = sec.deriveFundamentals(null, { facts: { 'us-gaap': usGaap } });
-  if (d.debtEquity !== null) { resolved.push([c.ticker, c.debtEquity, d.debtEquity].join('|')); continue; }
+  if (d.debtEquity !== null) { const a = d.debtEquityAudit; resolved.push([c.ticker, c.debtEquity, d.debtEquity, M(a.debt), M(a.equity), a.date.slice(2), a.method.map((t) => t.replace(/[a-z]+/g, (w) => w.slice(0, 2))).join('+')].join('|')); continue; }
   const eq = (gaap.StockholdersEquity || gaap.StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest || [])
     .slice().sort((a, b) => b.end.localeCompare(a.end))[0];
   const date = d.netDebtBalanceCandidates[0] && d.netDebtBalanceCandidates[0].date;
@@ -27,14 +27,16 @@ for (const c of companies) {
     .map(([tag, rows]) => [tag, rows.slice().sort((a, b) => b.end.localeCompare(a.end))[0]])
     .sort((a, b) => b[1].val - a[1].val).slice(0, 7)
     .map(([tag, r]) => tag + '=' + M(r.val) + (r.end === date ? '' : '@' + r.end.slice(2, 7)));
+  if (d.debtEquityAudit.reason === 'equity is zero or negative') { unresolved.push(c.ticker + '|' + c.debtEquity + '|NEG'); continue; }
   unresolved.push([c.ticker, c.debtEquity, 'eq' + (eq ? M(eq.val) : '?'), ...tags].join('|'));
 }
 // Annotations are the only output readable through GitHub's API, so the full
 // lists go there in chunks as well as into the log.
 const emit = (title, lines) => {
   console.log(title + ': ' + lines.length + '\n' + lines.join('\n'));
-  for (let i = 0, part = 1; i < lines.length; i += 45, part++) {
-    console.log('::notice title=' + title + ' ' + part + '::' + lines.slice(i, i + 45).join('%0A'));
-  }
+  let chunk = [], part = 1;
+  const flush = () => { if (chunk.length) console.log('::notice title=' + title + ' ' + part++ + '::' + chunk.join('%0A')); chunk = []; };
+  for (const line of lines) { if (chunk.join('___').length + line.length > 3500) flush(); chunk.push(line); }
+  flush();
 };
 emit(process.env.PART === 'resolved' ? 'Resolved' : 'Unresolved', process.env.PART === 'resolved' ? resolved : unresolved);
