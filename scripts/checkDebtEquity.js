@@ -14,7 +14,7 @@ const companies = Object.values(JSON.parse(fs.readFileSync(companiesPath, 'utf8'
   const lines = [];
   for (const { ticker } of companies) {
     const d = await sec.fetchFundamentals(ticker);
-    const a = d.debtEquityAudit || { reason: 'fetch failed' };
+    const a = d.debtEquityAudit || { reason: 'no SEC data' };
     lines.push([ticker, d.debtEquity ?? '', d.roe ?? '', a.reason ? a.reason.slice(0, 14) : (a.method[0].startsWith('last') ? 'debtfree' : '')].join('|'));
   }
   console.log(lines.join('\n'));

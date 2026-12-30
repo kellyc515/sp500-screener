@@ -902,7 +902,7 @@ function freshestAnnual(usGaap, tagNames, asOfMs) {
   return best ? best.value : null;
 }
 
-function scoringDebtEquity(usGaap, balanceCandidates, asOfMs) {
+function scoringDebtEquity(usGaap, balanceCandidates, sic, asOfMs) {
   const blank = (reason) => ({ value: null, audit: { reason } });
   if (!balanceCandidates.length) return blank('no recent balance sheet');
   const newestMs = new Date(balanceCandidates[0].date).getTime();
@@ -921,8 +921,11 @@ function scoringDebtEquity(usGaap, balanceCandidates, asOfMs) {
     const equity = equityAt(candidate);
     if (debt && equity) return ratio(debt, equity, candidate.date);
   }
+  // Financial companies often carry debt under custom tags (Ameriprise), so a
+  // zero elsewhere proves nothing for them.
+  const isFinancial = sic === null || (sic >= 6000 && sic <= 6799);
   const newestEquity = equityAt(balanceCandidates[0]);
-  if (newestEquity && reportsNoDebt(usGaap, asOfMs)) {
+  if (!isFinancial && newestEquity && reportsNoDebt(usGaap, asOfMs)) {
     return ratio({ value: 0, method: ['last reported debt is zero'] }, newestEquity, balanceCandidates[0].date);
   }
   return blank('no reliable long-term debt figure');
@@ -1069,7 +1072,7 @@ function deriveFundamentals(submissions, facts, options = {}) {
   let fcfConversion = null;
   let basicShareChange = null;
   let netDebtBalanceCandidates = [];
-  let debtEquityAudit = { reason: 'missing SEC company facts' };
+  let debtEquityAudit = null; // stays null when there was no SEC data to read
   let roicAudit = { reason: 'missing SEC company facts' };
   let fcfConversionAudit = { reason: 'missing SEC company facts' };
   let basicShareChangeAudit = { reason: 'missing SEC company facts' };
@@ -1085,7 +1088,11 @@ function deriveFundamentals(submissions, facts, options = {}) {
     // Companies switch tags over the years and SEC keeps the old values, so
     // "first tag that exists" can return a figure from long ago (Qualcomm's
     // ROE read 278% against a real ~45%). Take whichever tag is current.
-    const netIncome = freshestAnnual(usGaap, ['NetIncomeLoss', 'ProfitLoss'], asOfMs);
+    const netIncome = freshestAnnual(usGaap, [
+      'NetIncomeLoss',
+      'NetIncomeLossAvailableToCommonStockholdersBasic',
+      'ProfitLoss', // includes minority owners' share, so last choice
+    ], asOfMs);
     const equity = latestEquity(usGaap, netDebtBalanceCandidates, asOfMs);
     // ROE and Debt/Equity are not economically meaningful for this scoring
     // model when shareholder equity is zero or negative. Keep them null rather
@@ -1100,7 +1107,7 @@ function deriveFundamentals(submissions, facts, options = {}) {
       roe = +((netIncome / equity) * 100).toFixed(2);
     }
 
-    ({ value: debtEquity, audit: debtEquityAudit } = scoringDebtEquity(usGaap, netDebtBalanceCandidates, asOfMs));
+    ({ value: debtEquity, audit: debtEquityAudit } = scoringDebtEquity(usGaap, netDebtBalanceCandidates, sic, asOfMs));
 
     // Revenue growth: compare the two most recent comparable annual 10-K periods.
     const revenueSeries = bestRevenueSeries(usGaap, asOfMs);
