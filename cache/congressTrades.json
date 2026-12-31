@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-30T17:37:48.200Z"
+    "updatedAt": "2026-12-31T17:50:53.358Z"
   },
   "trades": [
     {
@@ -951,6 +951,19 @@
       "transactionDate": "2026-11-17",
       "disclosureDate": "2026-12-15",
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+    },
+    {
+      "id": "https://efdsearch.senate.gov/search/view/ptr/3018731b-fdd3-4f8a-9646-62d4a653b979/|INTR|2026-11-17|Sale|$1,001 - $15,000",
+      "chamber": "Senate",
+      "ticker": "INTR",
+      "member": "Richard Blumenthal",
+      "district": "CT",
+      "assetDescription": "INTER & CO INC",
+      "type": "Sale",
+      "amount": "$1,001 - $15,000",
+      "transactionDate": "2026-11-17",
+      "disclosureDate": "2026-12-30",
+      "link": "https://efdsearch.senate.gov/search/view/ptr/3018731b-fdd3-4f8a-9646-62d4a653b979/"
     },
     {
       "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036891.pdf|AAPL|2026-11-16|Purchase|$1,001 - $15,000",
